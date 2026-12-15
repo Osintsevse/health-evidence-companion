@@ -1,6 +1,6 @@
 ---
 name: health-mental-health
-description: Explain adult psychiatry concepts, medicine classes, monitoring, interactions and withdrawal using current official sources. Use for antidepressant mechanisms, SSRI or SNRI questions, diagnostic criteria education and psychiatrist questions. Do not diagnose, prescribe, taper treatment or ingest full private therapy records.
+description: Explain adult psychiatry concepts, medicine classes, monitoring, interactions and withdrawal using current official sources. Use for antidepressant mechanisms, SSRI or SNRI questions, diagnostic criteria education and psychiatrist questions. Do not diagnose, prescribe, taper treatment or ingest full private therapy records. Include insomnia, delirium, cognitive impairment, dementia and Alzheimer disease. Address habits, lapses and the distinction between habits and dependence.
 ---
 
 # Psychiatry information
@@ -44,3 +44,17 @@ Use the shared emergency or psychological-risk workflow when current danger is p
 ## Find packaged knowledge
 
 Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+
+## Adult health and source checks
+
+Use the relevant question in [Dementia and Alzheimer disease](references/DEMENTIA.md), [Sleep health and daytime alertness](references/SLEEP_HEALTH.md). Address immediate danger before research.
+
+For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+
+## Targeted questions
+
+For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+
+- [Choosing and practising yoga](references/YOGA.md)
+- [Building, changing and sustaining habits](references/HABITS.md)
+- [Harm reduction and dependence](references/HARMFUL_HABITS.md)

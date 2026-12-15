@@ -45,15 +45,61 @@ def combined_review_queue(catalog, as_of, interval_days=90, domain='all'):
     return sorted(result,key=lambda row:(not row['due'],not row['limited_access_or_reading'],row['planned_review_on'],row['qualified_id']))
 
 
+def trace_source(root, catalog, qualified_id):
+    """Trace explicit clinical links. Never query external services or follow catalog paths."""
+    if not re.fullmatch(r"medical:S[0-9]{2,}", qualified_id):
+        raise ValueError("Expected a medical source ID such as medical:S428")
+    record = next((row for row in catalog['records']
+                   if row['qualified_id'] == qualified_id), None)
+    if record is None:
+        raise ValueError("Unknown medical source")
+    sid = record['id']
+    checkout = (root / 'knowledge/clinical').is_dir()
+    folder = root / ('knowledge/clinical' if checkout else 'references')
+
+    def read(path, key):
+        return json.loads(path.read_text(encoding="utf-8"))[key]
+
+    def linked(rows):
+        return [row['id'] for row in rows if sid in row['source_ids']]
+
+    topics = read(folder / 'navigation.json', 'topics')
+    routes = read(folder / 'routes.json', 'routes')
+    reviews = read(folder / 'source-review.json', 'records')
+    cases = read(root / 'evals/medical-expansion/cases.json', 'cases') if checkout else None
+    return {
+        'scope': 'Explicit medical graph links only. Check actual passages and indirect dependencies separately.',
+        'source': record,
+        'topics': linked(topics),
+        'routes': linked(routes),
+        'synthetic_cases': linked(cases) if cases is not None else None,
+        'cases_packaged': cases is not None,
+        'reading_history': [row for row in reviews if row['source_id'] == sid]
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--as-of", required=True, type=dt.date.fromisoformat)
     parser.add_argument("--interval-days", type=int, default=90)
     parser.add_argument("--domain",choices=("all","medical","psychology"),default="all")
     parser.add_argument("--catalog",type=Path,help="Public compiled catalog; defaults to bundled references or canonical knowledge")
+    parser.add_argument("--trace", help="Inspect explicit clinical links for one medical:S... ID")
     args = parser.parse_args()
+    if args.trace and (args.catalog or args.domain == "psychology"):
+        parser.error("--trace requires the bundled medical catalog")
     catalog_path=args.catalog or (ROOT/"knowledge/source-catalog.json" if (ROOT/"knowledge/source-catalog.json").is_file() else ROOT/"references/source-catalog.json")
     sources = json.loads(catalog_path.read_text(encoding="utf-8"))
+    if args.trace:
+        try:
+            trace = trace_source(ROOT, sources, args.trace)
+            trace["plan"] = next(row for row in combined_review_queue(
+                sources, args.as_of, args.interval_days, "medical")
+                if row["qualified_id"] == args.trace)
+        except ValueError as exc:
+            parser.error(str(exc))
+        print(json.dumps(trace, indent=2, ensure_ascii=True))
+        return
     print(json.dumps({"as_of": args.as_of.isoformat(), "interval_days": args.interval_days,
         "scope": "Offline planning only; not live verification or a scheduled monitor",
         "domain":args.domain, "sources": combined_review_queue(sources, args.as_of, args.interval_days,args.domain)}, indent=2, ensure_ascii=True))

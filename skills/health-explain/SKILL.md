@@ -1,6 +1,6 @@
 ---
 name: health-explain
-description: Help people reason about symptoms and possible diagnoses, check self-diagnosis hypotheses, understand test results, choose safe self-care and prepare clinician questions with current primary sources. Use for symptom assessment, urgency, home observations, OTC care, allergies, laboratory results, vaccination and getting started. Informational assistance with a short disclaimer; no definitive diagnosis, prescription or medical clearance.
+description: Help people reason about symptoms and possible diagnoses, check self-diagnosis hypotheses, understand test results, choose safe self-care and prepare clinician questions with current primary sources. Use for symptom assessment, urgency, home observations, OTC care, allergies, laboratory results, vaccination and getting started. Informational assistance with a short disclaimer; no definitive diagnosis, prescription or medical clearance. Includes oncology, skin disease, dental problems, X-rays and CT reports, organ disease, operations and recovery.
 ---
 
 # Health explanations
@@ -86,3 +86,37 @@ Use [the knowledge search guide](references/knowledge-search.md) when you need t
 ## Longevity evidence
 
 For lifespan, healthy ageing, geroprotectors, smoking cessation or future rejuvenation, read [the longevity entry](references/57_LONGEVITY_AND_PREVENTION.md), then only the relevant complete card in `references/longevity/`. Use the [statistics guide](references/longevity/40_STATISTICS_GUIDE.md) for numerical comparisons. Preserve source reading scope, outcome, denominator, comparator, time and uncertainty. Distinguish observational associations, randomized clinical endpoints, biomarkers, animal results and sponsor-only reports. Do not invent personal breakthrough probabilities or prescribe an experimental longevity regimen. Recheck rapidly changing trial evidence before consequential use.
+
+## Adult health and source checks
+
+Use the relevant question in [Adult urology](references/UROLOGY.md), [Gynaecology and cervical screening](references/GYNAECOLOGY.md), [Geriatrics and maintaining independence](references/GERIATRICS.md), [Dementia and Alzheimer disease](references/DEMENTIA.md), [Sleep health and daytime alertness](references/SLEEP_HEALTH.md), [Immune function and recurrent infections](references/IMMUNE_HEALTH.md), [Nutrition evidence and diagnostic pitfalls](references/NUTRITION_EVIDENCE.md), [Healthy ageing and prevention outcomes](references/HEALTHY_AGEING.md). Address immediate danger before research.
+
+For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+
+## Targeted questions
+
+For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+
+- [Cancer assessment and care](references/ONCOLOGY.md)
+- [Emerging therapies and trial evidence](references/EMERGING_THERAPIES.md)
+- [Checking medicine combinations](references/DRUG_INTERACTIONS.md)
+- [Older medicines and alternatives](references/MEDICINE_REVIEW.md)
+- [Dental pain, injury and imaging](references/DENTISTRY.md)
+- [X-rays, CT and reports](references/IMAGING.md)
+- [Time-critical symptoms and injuries](references/URGENT_SIGNS.md)
+- [Safe home observations](references/SELF_CHECKS.md)
+- [Daily life with asthma, allergy or diabetes](references/LIVING_WITH_CONDITIONS.md)
+- [When conditions and treatments interact](references/MULTIMORBIDITY.md)
+- [Life after organ removal](references/AFTER_SURGERY.md)
+- [Map of operations and surgical sources](references/OPERATIONS.md)
+- [Before and after an operation](references/PERIOPERATIVE.md)
+- [Organ diseases and overlapping symptoms](references/ORGAN_SYSTEMS.md)
+- [Sexual health and time-sensitive prevention](references/SEXUAL_HEALTH.md)
+- [Skin diseases and changing lesions](references/DERMATOLOGY.md)
+- [Open journals and medical references](references/OPEN_SOURCES.md)
+- [Reading clinical trials](references/JOURNAL_APPRAISAL.md)
+- [Building an active week](references/WEEKLY_ACTIVITY.md)
+- [Choosing between exercise options](references/CHOOSING_ACTIVITIES.md)
+- [Choosing and practising yoga](references/YOGA.md)
+- [Building, changing and sustaining habits](references/HABITS.md)
+- [Harm reduction and dependence](references/HARMFUL_HABITS.md)

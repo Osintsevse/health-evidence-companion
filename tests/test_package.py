@@ -163,7 +163,9 @@ class PackageTests(unittest.TestCase):
 
     def test_unknown_source_id_is_rejected(self):
         path = self.root / 'README.md'
-        path.write_text(path.read_text() + '\nUnsupported claim [S999].\n')
+        sources = json.loads((self.root / 'knowledge/sources.json').read_text(encoding='utf-8'))
+        missing = max(int(row['id'][1:]) for row in sources) + 1
+        path.write_text(path.read_text() + f'\nUnsupported claim [S{missing}].\n')
         with self.assertRaisesRegex(ValueError, 'Unknown source ID'):
             validate(self.root)
 

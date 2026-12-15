@@ -30,3 +30,7 @@ Source refresh must not collect real-user queries, transcripts, genetics or medi
 ## Combined-package source domains
 
 The medical and psychology registers retain their original schemas, source IDs, dates and access histories. source-catalog.json provides domain-qualified identifiers and duplicate-URL aliases. The bundled health-contribute source planner can prepare an all-domain or one-domain queue without network access. Its counts are records, not independent studies; transfer does not count as a new source review.
+
+## Worked checks and source impact
+
+Use the verification guide in `knowledge/clinical/VERIFY_EVIDENCE.md` for topic searches, corrections and source-to-question tracing. In the packaged medical references, open VERIFY_EVIDENCE.md when available.

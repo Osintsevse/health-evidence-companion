@@ -83,7 +83,7 @@ Use five minutes as the recognised prolonged-seizure emergency threshold, or soo
 
 ## Poisoning and overdose, even without symptoms
 
-First actions: **For collapse, seizure, breathing difficulty or inability to awaken, call emergency services now and use the CPR/airway pathway.** For possible poisoning without these signs, contact the local poison or urgent medical service immediately. Give substance, formulation, amount if known, time, approximate age and symptoms. Keep packaging available without delay. Do not induce vomiting or give a home antidote. S277 S278
+First actions: **For collapse, seizure, breathing difficulty or inability to awaken, call emergency services now and use the CPR/airway pathway.** In England, call 999 or go to A&E for suspected harmful exposure even without symptoms. Use NHS 111 if unsure whether the substance is harmful. Elsewhere follow the local emergency or poison service immediately. Give substance, formulation, amount if known, time, approximate age and symptoms. Keep packaging available without delay. Do not induce vomiting or give a home antidote. S277 S278
 
 Do not use chat toxicity calculations to reassure about uncertain amounts, child exposures, mixed medicines or intentional overdose. Paracetamol/acetaminophen overdose can initially feel completely normal. Suspected excess, repeated excess or overlapping cold remedies needs immediate expert assessment, not waiting for pain or jaundice. Hospital timed blood tests and antidote protocols do not mean staying home until a test time. Intentional ingestion needs prompt medical and safety support; remain with the person when safe and avoid judgement. S279
 
@@ -101,7 +101,7 @@ Shaking, sweating, hunger and confusion can fit hypoglycaemia, particularly with
 
 ## Burns, fractures and head injury
 
-Burn first actions: **Stop exposure safely, cool a thermal burn with cool running water for 20 minutes and remove nearby jewellery/clothing unless stuck.** Keep the rest of the person warm. Cover the cooled area loosely with a suitable clean non-adherent covering; cling film can be laid over, not wrapped around. Seek emergency assessment for large/deep burns, face involvement, breathing concerns, electrical or chemical injury. Do not use ice, butter, oils or creams, or burst blisters. Chemical/electrical hazards require isolation and specific instructions; a small skin mark does not prove minor injury. S283
+Burn first actions: **Stop exposure safely, cool a thermal burn with cool running water for 20 minutes and remove nearby jewellery/clothing unless stuck.** Keep the rest of the person warm. Cover the cooled area loosely with a suitable clean non-adherent covering; cling film can be laid over, not wrapped around. Seek emergency assessment for large/deep burns, burns of the face, genitals or buttocks, breathing concerns, electrical or chemical injury. Do not use ice, butter, oils or creams, or burst blisters. Chemical/electrical hazards require isolation and specific instructions; a small skin mark does not prove minor injury. S283
 
 Fracture first actions: **Keep still, support the injured part in its found position and seek care.** Emergency help is appropriate for open fracture, suspected neck/back/pelvis injury, major long-bone injury, shock, numbness or cold limb. Cover wounds without pushing bone back. Do not straighten, test weight bearing or massage. A swollen painful small-limb injury without these signs still needs assessment but may use supported transport under local advice. Ability to move does not exclude fracture. S284
 
@@ -123,7 +123,7 @@ Do not waste time attempting to “squeeze water out” with abdominal thrusts, 
 
 For heat exposure with confusion, poor coordination, seizure, collapse or severe breathing problems: **Call emergency services now, move to shade/cool surroundings and begin active cooling immediately.** Remove excess clothing; use available cool water with fanning or cool wet coverings while waiting. Do not wait for a thermometer or dry skin: suspected heat stroke is an emergency even if sweating. Do not force drinks with impaired consciousness. Trained event teams may use supervised cold-water immersion; an unresponsive person must not be left in a bath where their airway is at risk. S295 S293
 
-A fully alert person with milder heat exhaustion can rest somewhere cool, cool the skin and drink water or appropriate rehydration fluid if swallowing safely. Stay with them. NHS expects improvement within 30 minutes; persistent illness requires escalation, but new confusion/collapse means call immediately rather than waiting for that interval. This is recognition, not a temperature-only diagnosis. S295
+A fully alert person with milder heat exhaustion can rest somewhere cool, cool the skin and drink water or appropriate rehydration fluid if swallowing safely. Stay with them. In England, call 999 for suspected heatstroke immediately, including confusion or collapse. Also call 999 if still unwell after 30 minutes of cooling, rest in a cool place and fluids. This is recognition, not a temperature-only diagnosis. S295
 
 For suspected hypothermia after cold exposure, especially confusion, slurred speech, slow breathing or a floppy unusually sleepy infant: **Get emergency medical help, move gently to shelter and prevent further cooling.** Remove wet clothing carefully, insulate with dry coverings including the head and protect from cold ground/wind. Monitor breathing; use the dispatcher/CPR pathway for unresponsiveness and abnormal breathing. A warm non-alcoholic drink is only for someone fully awake and swallowing safely. Do not use a hot bath, direct intense heat, alcohol or limb rubbing; do not force activity. Do not assume absent shivering means recovery. S296
 
@@ -140,6 +140,8 @@ Once calling and immediate care are underway, explain only what helps the next d
 This module supports verified lay first aid and existing prescribed rescue plans. It does not authorise independent injections, IV fluids, oxygen titration, intubation, spine manipulation or prescription regimens. Arrange practical accredited first-aid education outside an emergency. Explain evidence and regional differences during preparation, not beside an unresponsive person. Sources are guidance/product material inspected in relevant sections, not project trials or validation of the assistant as an emergency service.
 
 ## Source register
+
+England routes in S277, S283 and S295 rechecked 2026-12-15.
 
 - S267: [Adult basic life support Guidelines](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines). relevant_sections_opened_and_read
 - S268: [First Aid Guidelines](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines). relevant_sections_opened_and_read

@@ -96,9 +96,17 @@ for _skill in ['health-record-import','health-record-design','health-research','
 
 CLINICAL_TOPICS = ['EMERGENCY','MEDICINES','NUTRITION','ANATOMY','CHRONIC','NEURO',
                    'SYMPTOMS','DIAGNOSTICS','NAVIGATION','AGEING_REHAB','ENDOMETRIOSIS','ARCHITECTURE',
-                   'PEDIATRICS','PEDIATRIC_CARE','FONTANELS','PEDIATRIC_NEUROSONOGRAPHY']
+                   'PEDIATRICS','PEDIATRIC_CARE','FONTANELS','PEDIATRIC_NEUROSONOGRAPHY',
+                   'UROLOGY', 'GYNAECOLOGY', 'GERIATRICS', 'DEMENTIA',
+                   'SLEEP_HEALTH', 'IMMUNE_HEALTH', 'NUTRITION_EVIDENCE', 'HEALTHY_AGEING',
+                   'ONCOLOGY', 'EMERGING_THERAPIES', 'DRUG_INTERACTIONS', 'MEDICINE_REVIEW',
+                   'DENTISTRY', 'IMAGING', 'URGENT_SIGNS', 'SELF_CHECKS',
+                   'LIVING_WITH_CONDITIONS', 'MULTIMORBIDITY', 'AFTER_SURGERY', 'OPERATIONS',
+                   'PERIOPERATIVE', 'ORGAN_SYSTEMS', 'SEXUAL_HEALTH', 'DERMATOLOGY',
+                   'OPEN_SOURCES', 'JOURNAL_APPRAISAL', 'WEEKLY_ACTIVITY', 'CHOOSING_ACTIVITIES',
+                   'YOGA', 'HABITS', 'HARMFUL_HABITS']
 CLINICAL_PACK = ['knowledge/clinical/'+name+'.md' for name in CLINICAL_TOPICS] + [
-    'knowledge/clinical/CLINICAL_INDEX.md','knowledge/clinical/navigation.json',
+    'knowledge/clinical/VERIFY_EVIDENCE.md', 'knowledge/clinical/CLINICAL_INDEX.md','knowledge/clinical/navigation.json',
     'knowledge/clinical/routes.json','knowledge/clinical/source-review.json',
     'knowledge/clinical/intake-question-bank.json','knowledge/clinical/terminology.json',
     'knowledge/clinical/source-use-policy.json','docs/medical-source-attribution.md',
@@ -150,6 +158,10 @@ for _skill in LONGEVITY_SKILLS:
 MAP['health-allergology'] = COMMON + [
     'knowledge/05_ALLERGY_SKIN_EYES.md', 'knowledge/15_ALLERGOLOGY.md',
     'knowledge/44_LABS_BP_ALLERGY_CHILDREN.md', 'knowledge/clinical/EMERGENCY.md',
+    'knowledge/clinical/IMMUNE_HEALTH.md', 'knowledge/clinical/VERIFY_EVIDENCE.md',
+    'knowledge/clinical/DERMATOLOGY.md', 'knowledge/clinical/LIVING_WITH_CONDITIONS.md',
+    'knowledge/clinical/JOURNAL_APPRAISAL.md', 'knowledge/clinical/AFTER_SURGERY.md',
+    'knowledge/clinical/source-review.json', 'docs/medical-source-attribution.md',
 ]
 
 # Each card travels with the skills that answer its question.

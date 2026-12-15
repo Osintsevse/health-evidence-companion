@@ -167,6 +167,10 @@
       "local_path": "evidence-methods.md"
     },
     {
+      "canonical_path": "knowledge/clinical/AFTER_SURGERY.md",
+      "local_path": "AFTER_SURGERY.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/AGEING_REHAB.md",
       "local_path": "AGEING_REHAB.md"
     },
@@ -179,6 +183,10 @@
       "local_path": "ARCHITECTURE.md"
     },
     {
+      "canonical_path": "knowledge/clinical/CHOOSING_ACTIVITIES.md",
+      "local_path": "CHOOSING_ACTIVITIES.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/CHRONIC.md",
       "local_path": "CHRONIC.md"
     },
@@ -187,12 +195,32 @@
       "local_path": "CLINICAL_INDEX.md"
     },
     {
+      "canonical_path": "knowledge/clinical/DEMENTIA.md",
+      "local_path": "DEMENTIA.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/DENTISTRY.md",
+      "local_path": "DENTISTRY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/DERMATOLOGY.md",
+      "local_path": "DERMATOLOGY.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/DIAGNOSTICS.md",
       "local_path": "DIAGNOSTICS.md"
     },
     {
+      "canonical_path": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "local_path": "DRUG_INTERACTIONS.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/EMERGENCY.md",
       "local_path": "EMERGENCY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/EMERGING_THERAPIES.md",
+      "local_path": "EMERGING_THERAPIES.md"
     },
     {
       "canonical_path": "knowledge/clinical/ENDOMETRIOSIS.md",
@@ -203,8 +231,52 @@
       "local_path": "FONTANELS.md"
     },
     {
+      "canonical_path": "knowledge/clinical/GERIATRICS.md",
+      "local_path": "GERIATRICS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/GYNAECOLOGY.md",
+      "local_path": "GYNAECOLOGY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/HABITS.md",
+      "local_path": "HABITS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/HARMFUL_HABITS.md",
+      "local_path": "HARMFUL_HABITS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/HEALTHY_AGEING.md",
+      "local_path": "HEALTHY_AGEING.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/IMAGING.md",
+      "local_path": "IMAGING.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/IMMUNE_HEALTH.md",
+      "local_path": "IMMUNE_HEALTH.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/JOURNAL_APPRAISAL.md",
+      "local_path": "JOURNAL_APPRAISAL.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/LIVING_WITH_CONDITIONS.md",
+      "local_path": "LIVING_WITH_CONDITIONS.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/MEDICINES.md",
       "local_path": "MEDICINES.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/MEDICINE_REVIEW.md",
+      "local_path": "MEDICINE_REVIEW.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/MULTIMORBIDITY.md",
+      "local_path": "MULTIMORBIDITY.md"
     },
     {
       "canonical_path": "knowledge/clinical/NAVIGATION.md",
@@ -219,6 +291,26 @@
       "local_path": "NUTRITION.md"
     },
     {
+      "canonical_path": "knowledge/clinical/NUTRITION_EVIDENCE.md",
+      "local_path": "NUTRITION_EVIDENCE.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/ONCOLOGY.md",
+      "local_path": "ONCOLOGY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/OPEN_SOURCES.md",
+      "local_path": "OPEN_SOURCES.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/OPERATIONS.md",
+      "local_path": "OPERATIONS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/ORGAN_SYSTEMS.md",
+      "local_path": "ORGAN_SYSTEMS.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/PEDIATRICS.md",
       "local_path": "PEDIATRICS.md"
     },
@@ -231,8 +323,44 @@
       "local_path": "PEDIATRIC_NEUROSONOGRAPHY.md"
     },
     {
+      "canonical_path": "knowledge/clinical/PERIOPERATIVE.md",
+      "local_path": "PERIOPERATIVE.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/SELF_CHECKS.md",
+      "local_path": "SELF_CHECKS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/SEXUAL_HEALTH.md",
+      "local_path": "SEXUAL_HEALTH.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/SLEEP_HEALTH.md",
+      "local_path": "SLEEP_HEALTH.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/SYMPTOMS.md",
       "local_path": "SYMPTOMS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/URGENT_SIGNS.md",
+      "local_path": "URGENT_SIGNS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/UROLOGY.md",
+      "local_path": "UROLOGY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/VERIFY_EVIDENCE.md",
+      "local_path": "VERIFY_EVIDENCE.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/WEEKLY_ACTIVITY.md",
+      "local_path": "WEEKLY_ACTIVITY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/YOGA.md",
+      "local_path": "YOGA.md"
     },
     {
       "canonical_path": "knowledge/longevity/00_READING_PLAN.md",

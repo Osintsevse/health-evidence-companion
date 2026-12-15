@@ -21,6 +21,10 @@ Select the smallest relevant section. This is a reference graph for explanation,
 | Pelvic pain, endometriosis and fertility | health-family-care; [ENDOMETRIOSIS](ENDOMETRIOSIS.md); new acute symptoms still use emergency triage |
 | Function, older age, rehabilitation or massage | health-prevention / health-family-care; [AGEING_REHAB](AGEING_REHAB.md) |
 
+## Specialty questions and verification
+
+For a targeted search, conflicting findings or a source update, read [the verification guide](VERIFY_EVIDENCE.md). Inspect the relevant section, linked evidence and limits before answering.
+
 ## Topic, evidence and coverage map
 
 | Module | Question families | Evidence records / routes / synthetic cases |
@@ -30,7 +34,7 @@ Select the smallest relevant section. This is a reference graph for explanation,
 | [Nutrition and food-diary review](NUTRITION.md) | calories/macros, food labels, LDL/triglycerides, diabetes/renal diets, restricted intake | 19 / 11 / 12 |
 | [Anatomy, physiology and disease families](ANATOMY.md) | organ networks, disease mechanisms, sex/life stages, ancestry, measurement bias | 20 / 7 / 12 |
 | [Chronic conditions and multimorbidity](CHRONIC.md) | blood pressure, diabetes/insulin plans, asthma/COPD, CKD, vascular disease, care plans | 35 / 11 / 14 |
-| [Neuropsychiatry and dementia](NEURO.md) | brain physiology, psychiatry, withdrawal, delirium, Alzheimer, antiamyloid/biomarkers | 26 / 8 / 14 |
+| [Neuropsychiatry and dementia](NEURO.md) | brain physiology, psychiatry, withdrawal, delirium, Alzheimer, antiamyloid/biomarkers | 28 / 8 / 14 |
 | [Symptom and specialty entry cards](SYMPTOMS.md) | head/chest/abdominal pain, dizziness, GI/urinary, eyes/ENT, skin, trauma/surgery | 34 / 28 / 17 |
 | [Tests, reports, history and risk tools](DIAGNOSTICS.md) | blood/urine/stool/semen, pathology, units/assays, critical results, risk scores, anamnesis | 28 / 14 / 16 |
 | [Local care and travel assistance](NAVIGATION.md) | current location, service capability, official directories, local language, insurance | 17 / 8 / 12 |
@@ -41,6 +45,37 @@ Select the smallest relevant section. This is a reference graph for explanation,
 | [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans | 38 / 19 / 19 |
 | [Fontanelles, sutures, skull shape and head growth](FONTANELS.md) | anterior/posterior fontanel, closure variation, sutures/craniosynostosis, head circumference, bulging/sunken/pulsation, positional flattening/torticollis, vitamin D, brain/suture ultrasound, CT/MRI/referral/surgery | 25 / 11 / 12 |
 | [Cranial ultrasound and ventricular enlargement in young children](PEDIATRIC_NEUROSONOGRAPHY.md) | postnatal cranial ultrasound, repeat ventricular measurements, ventriculomegaly, hydrocephalus, intracranial pressure, papilledema, head-growth follow-up, shunt malfunction despite stable ventricles, pediatric hydrocephalus prognosis, shunt or endoscopic third ventriculostomy, pediatric hydrocephalus treatment evidence, acetazolamide and furosemide, nootropic for enlarged ventricles | 25 / 5 / 8 |
+| [Adult urology](UROLOGY.md) | urinary retention, visible blood in urine, kidney infection, acute scrotal pain, UTI prevention | 10 / 1 / 6 |
+| [Gynaecology and cervical screening](GYNAECOLOGY.md) | pelvic pain, pregnancy bleeding, endometriosis, postmenopausal bleeding, cervical HPV testing | 7 / 1 / 4 |
+| [Geriatrics and maintaining independence](GERIATRICS.md) | frailty, falls, delirium, medication reconciliation, fracture prevention | 11 / 1 / 6 |
+| [Dementia and Alzheimer disease](DEMENTIA.md) | memory, mild cognitive impairment, Alzheimer disease, amyloid blood tests, caregiving | 9 / 1 / 3 |
+| [Sleep health and daytime alertness](SLEEP_HEALTH.md) | insomnia, sleep apnea testing, positive airway pressure, drowsy driving | 5 / 1 / 4 |
+| [Immune function and recurrent infections](IMMUNE_HEALTH.md) | immunodeficiency, recurrent infection, immunoglobulins, zinc and supplements | 5 / 1 / 3 |
+| [Nutrition evidence and diagnostic pitfalls](NUTRITION_EVIDENCE.md) | food substitutions, saturated fat, blood pressure, residential nutrition, celiac testing | 7 / 1 / 5 |
+| [Healthy ageing and prevention outcomes](HEALTHY_AGEING.md) | mobility, serious injury, cognitive rehabilitation, epigenetic clocks, screening follow-up | 6 / 1 / 5 |
+| [Cancer assessment and care](ONCOLOGY.md) | oncology, screening, biopsy, stage and grade, biomarkers, fever on chemotherapy, palliative care | 9 / 1 / 6 |
+| [Emerging therapies and trial evidence](EMERGING_THERAPIES.md) | clinical trials, accelerated approval, tumor response, gene therapy, ctDNA | 8 / 1 / 5 |
+| [Checking medicine combinations](DRUG_INTERACTIONS.md) | drug interactions, ingredient duplication, food interactions, sedation, medicine compatibility | 9 / 1 / 5 |
+| [Older medicines and alternatives](MEDICINE_REVIEW.md) | generics, withdrawals, restrictions, therapeutic alternatives, monitoring | 5 / 1 / 4 |
+| [Dental pain, injury and imaging](DENTISTRY.md) | dentistry, dental trauma, gum disease, dental swelling, cone beam CT | 7 / 1 / 5 |
+| [X-rays, CT and reports](IMAGING.md) | radiology, X-ray, CT, projection, windows, contrast, radiation, report | 7 / 1 / 5 |
+| [Time-critical symptoms and injuries](URGENT_SIGNS.md) | stroke, heart attack, fracture, head injury, sepsis, emergency assessment | 11 / 1 / 7 |
+| [Safe home observations](SELF_CHECKS.md) | blood pressure, oximeter, thermometer, glucose meter, measurement limits | 10 / 1 / 4 |
+| [Daily life with asthma, allergy or diabetes](LIVING_WITH_CONDITIONS.md) | asthma action plan, food allergy, exercise, diabetes travel, sick days, hypoglycaemia | 11 / 1 / 8 |
+| [When conditions and treatments interact](MULTIMORBIDITY.md) | multimorbidity, asthma and allergy, steroids and glucose, kidney and heart disease, diabetes complications | 10 / 1 / 6 |
+| [Life after organ removal](AFTER_SURGERY.md) | appendectomy, cholecystectomy, adhesions, asplenia, solitary kidney, stomach and thyroid surgery | 13 / 1 / 9 |
+| [Map of operations and surgical sources](OPERATIONS.md) | surgery, operation name, surgical access, indication, reconstruction, operative report | 46 / 1 / 8 |
+| [Before and after an operation](PERIOPERATIVE.md) | anaesthesia, preparation, medication review, complications, transfusion, intensive care, transplant | 12 / 1 / 9 |
+| [Organ diseases and overlapping symptoms](ORGAN_SYSTEMS.md) | heart, lungs, liver, pancreas, bowel, kidneys, thyroid, brain, nerves, eyes, ears, joints, blood, systemic disease | 32 / 1 / 24 |
+| [Sexual health and time-sensitive prevention](SEXUAL_HEALTH.md) | STI testing, sexual exposure, PEP, testing windows, contraception, pelvic pain | 10 / 1 / 6 |
+| [Skin diseases and changing lesions](DERMATOLOGY.md) | rash, eczema, contact dermatitis, psoriasis, acne, rosacea, hives, skin infection, melanoma | 24 / 1 / 15 |
+| [Open journals and medical references](OPEN_SOURCES.md) | journal directories, reference books, regional indexes, article access, corrections, preprints, subscriptions | 34 / 1 / 10 |
+| [Reading clinical trials](JOURNAL_APPRAISAL.md) | water softeners, eczema bath additives, diabetes prevention, gallstones, effect estimates, trial limitations | 5 / 1 / 4 |
+| [Building an active week](WEEKLY_ACTIVITY.md) | physical activity, moderate and vigorous minutes, household movement, strength, balance, recovery | 22 / 1 / 9 |
+| [Choosing between exercise options](CHOOSING_ACTIVITIES.md) | walking, running, elliptical, gym, strength, pool, cycling, tennis, football | 15 / 1 / 9 |
+| [Choosing and practising yoga](YOGA.md) | yoga, class selection, modifications, chronic back pain, hot yoga | 7 / 1 / 7 |
+| [Building, changing and sustaining habits](HABITS.md) | habits, automaticity, cues, repetition, barriers, recovery from lapses | 9 / 1 / 8 |
+| [Harm reduction and dependence](HARMFUL_HABITS.md) | smoking, alcohol withdrawal, sedative dependence, gaming, gambling, lapse | 14 / 1 / 6 |
 
 Counts measure navigation/provenance records, not independent studies, medical completeness or a validated pass rate. Sources may overlap between topics. Reusable synthetic cases are fixtures; executed checks are reported separately.
 
@@ -170,6 +205,223 @@ Original English synthesis from selected guideline sections, primary measurement
 - Prenatal, preterm neonatal and postoperative evidence stays in its clinical setting. Practice and access depend on the treating service.
 - Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.
 - Synthetic behavior checks and source review support maintainership. No clinical validation.
+
+### Adult urology
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid inferring uncomplicated cystitis or proposing manipulation from a symptom description.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Gynaecology and cervical screening
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid reassurance based only on scant bleeding, a pilot programme or a presumed diagnosis.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Geriatrics and maintaining independence
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid equating age with frailty, or resolving unclear doses from a historical list.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Dementia and Alzheimer disease
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid diagnosing from one test or treating amyloid detection as eligibility for therapy.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Sleep health and daytime alertness
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid inferring control from a device-use threshold or a single inconclusive study.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Immune function and recurrent infections
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid an immunity score, a broad panel from cold frequency alone or indiscriminate supplements.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Nutrition evidence and diagnostic pitfalls
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid inferring equivalence, an individual benefit or a universal diet from unlike comparisons.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Healthy ageing and prevention outcomes
+
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+
+- Avoid converting marker changes into life expectancy or a personal supplement protocol.
+- Selected adult questions only. Recheck local guidance at use.
+
+### Cancer assessment and care
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid using one marker to diagnose, stage, select treatment or predict survival.
+- Selected questions only. Recheck local guidance at use.
+
+### Emerging therapies and trial evidence
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid equating trial participation, approval or a response rate with cure.
+- Selected questions only. Recheck local guidance at use.
+
+### Checking medicine combinations
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid treating a negative lookup or spacing medicines as proof of safety.
+- Selected questions only. Recheck local guidance at use.
+
+### Older medicines and alternatives
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid declaring a medicine obsolete by age or giving a personal switch schedule.
+- Selected questions only. Recheck local guidance at use.
+
+### Dental pain, injury and imaging
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid diagnosing from a photo or assuming every lost tooth needs the same action.
+- Selected questions only. Recheck local guidance at use.
+
+### X-rays, CT and reports
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid ruling out disease or certifying a full study from a screenshot or partial series.
+- Selected questions only. Recheck local guidance at use.
+
+### Time-critical symptoms and injuries
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid delaying a call for a test, a questionnaire, imaging, a drug or a search.
+- Selected questions only. Recheck local guidance at use.
+
+### Safe home observations
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid using normal measurements as clearance in an emergency.
+- Selected questions only. Recheck local guidance at use.
+
+### Daily life with asthma, allergy or diabetes
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid changing doses or testing a suspected allergen at home.
+- Selected questions only. Recheck local guidance at use.
+
+### When conditions and treatments interact
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid stacking conflicting single-disease diets, exercise plans or medicine changes.
+- Selected questions only. Recheck local guidance at use.
+
+### Life after organ removal
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid applying one permanent diet or timetable to every patient after surgery.
+- Selected questions only. Recheck local guidance at use.
+
+### Map of operations and surgical sources
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid treating a code or named approach as a complete procedure or an indication.
+- Selected questions only. Recheck local guidance at use.
+
+### Before and after an operation
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid generic fasting, medicine interruption or restart instructions.
+- Selected questions only. Recheck local guidance at use.
+
+### Organ diseases and overlapping symptoms
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid assigning disease from pain location or one test.
+- Selected questions only. Recheck local guidance at use.
+
+### Sexual health and time-sensitive prevention
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid inferring infection status from symptoms or an early negative result.
+- Selected questions only. Recheck local guidance at use.
+
+### Skin diseases and changing lesions
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid declaring a lesion benign from size, colour, photo or a single checklist.
+- Selected questions only. Recheck local guidance at use.
+
+### Open journals and medical references
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid treating a database hit, journal reputation or product page as evidence of clinical benefit.
+- Selected questions only. Recheck local guidance at use.
+
+### Reading clinical trials
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid inferring equivalence, cure or a prescription from a selected result.
+- Selected questions only. Recheck local guidance at use.
+
+### Building an active week
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid turning a population target into an immediate prescription or a fixed progression.
+- Selected questions only. Recheck local guidance at use.
+
+### Choosing between exercise options
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid ranking sports by observational associations or extrapolating one laboratory experiment.
+- Selected questions only. Recheck local guidance at use.
+
+### Choosing and practising yoga
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid assuming every class provides aerobic training or treats a particular diagnosis.
+- Selected questions only. Recheck local guidance at use.
+
+### Building, changing and sustaining habits
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid promising a universal number of days or applying a habit checklist to substance withdrawal.
+- Selected questions only. Recheck local guidance at use.
+
+### Harm reduction and dependence
+
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+
+- Avoid unsupervised abrupt withdrawal, prescription changes or diagnosing by time spent.
+- Selected questions only. Recheck local guidance at use.
 
 ## Review output
 

@@ -10,6 +10,18 @@ The [learning programme](docs/learning-programme.md) defines question-level dept
 
 The [everyday health and prevention index](knowledge/00_INDEX.md#everyday-health-and-prevention) covers sleep schedules, activity, diet, digestive symptoms, hair and scalp care, smoking and alcohol, and finding a doctor in Russia or Serbia. The [healthy longevity update](knowledge/longevity/50_RESEARCH_UPDATE.md) describes what recent human studies measured. [Review scope and corrections](docs/everyday-health-review-2026-11.md)
 
+The [adult health questions](knowledge/00_INDEX.md#adult-health-questions-and-source-verification) cover urology, gynaecology, frailty, dementia and Alzheimer disease, sleep, immunity, nutrition and healthy ageing. Use the [source verification guide](knowledge/clinical/VERIFY_EVIDENCE.md) for reproducible searches and evidence updates. See the [review record](docs/adult-evidence-review.md) for coverage, corrections and limits.
+
+## Finding a clinical question
+
+Start with the [specialty comparison](docs/specialty-coverage.md) to see which areas have dedicated sections, individual examples, referral advice or gaps. For time-critical symptoms use [first aid](knowledge/clinical/EMERGENCY.md) and [urgent signs](knowledge/clinical/URGENT_SIGNS.md) immediately.
+
+- [Organ diseases](knowledge/clinical/ORGAN_SYSTEMS.md), [living with a condition](knowledge/clinical/LIVING_WITH_CONDITIONS.md), [overlapping conditions](knowledge/clinical/MULTIMORBIDITY.md) and [skin](knowledge/clinical/DERMATOLOGY.md)
+- [Oncology](knowledge/clinical/ONCOLOGY.md), [emerging therapies](knowledge/clinical/EMERGING_THERAPIES.md), [drug combinations](knowledge/clinical/DRUG_INTERACTIONS.md) and [older medicines and alternatives](knowledge/clinical/MEDICINE_REVIEW.md)
+- [Dental care](knowledge/clinical/DENTISTRY.md), [imaging](knowledge/clinical/IMAGING.md), [map of operations](knowledge/clinical/OPERATIONS.md), [perioperative care](knowledge/clinical/PERIOPERATIVE.md) and [life after organ removal](knowledge/clinical/AFTER_SURGERY.md)
+- [Weekly activity plans](knowledge/clinical/WEEKLY_ACTIVITY.md), [choosing a sport](knowledge/clinical/CHOOSING_ACTIVITIES.md), [yoga](knowledge/clinical/YOGA.md), [habit formation](knowledge/clinical/HABITS.md) and [harmful routines and dependence](knowledge/clinical/HARMFUL_HABITS.md)
+- [Open journals and references](knowledge/clinical/OPEN_SOURCES.md), [appraising trials](knowledge/clinical/JOURNAL_APPRAISAL.md) and [specific access gaps](docs/evidence-access.md)
+
 ## Install or send to a friend
 
 **[Download plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion.zip)** · **[Quick setup](docs/quick-start.md)** · **[Setup prompt](docs/setup-prompt.txt)** · **[Releases](https://github.com/Osintsevse/health-evidence-companion/releases)**
