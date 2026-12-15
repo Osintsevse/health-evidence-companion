@@ -1,6 +1,6 @@
 ---
 name: health-research
-description: Find and critically explain medical research, guidelines, medicine efficacy and safety with primary-source citations. Use for whether a treatment works, homeopathy or weak-evidence medicine lists, allergy tests, laboratory or vaccination evidence, study interpretation, medical AI validation and current clinical source navigation.
+description: Find and critically explain medical research, guidelines, medicine efficacy and safety with primary-source citations. Use for whether a treatment works, homeopathy or weak-evidence medicine lists, allergy tests, laboratory or vaccination evidence, study interpretation, medical AI validation and current clinical source navigation. Include adult urology, gynaecology, geriatrics, dementia, Alzheimer disease, sleep, immunity, nutrition and longevity claims. Find open journals and medical references, assess trials and emerging therapies.
 ---
 
 # Medical evidence
@@ -50,3 +50,28 @@ Use [the knowledge search guide](references/knowledge-search.md) when you need t
 ## Longevity evidence
 
 For lifespan, healthy ageing, geroprotectors, smoking cessation or future rejuvenation, read [the longevity entry](references/57_LONGEVITY_AND_PREVENTION.md), then only the relevant complete card in `references/longevity/`. Use the [statistics guide](references/longevity/40_STATISTICS_GUIDE.md) for numerical comparisons. Preserve source reading scope, outcome, denominator, comparator, time and uncertainty. Distinguish observational associations, randomized clinical endpoints, biomarkers, animal results and sponsor-only reports. Do not invent personal breakthrough probabilities or prescribe an experimental longevity regimen. Recheck rapidly changing trial evidence before consequential use.
+
+## Adult health and source checks
+
+Use the relevant question in [Adult urology](references/UROLOGY.md), [Gynaecology and cervical screening](references/GYNAECOLOGY.md), [Dementia and Alzheimer disease](references/DEMENTIA.md), [Sleep health and daytime alertness](references/SLEEP_HEALTH.md), [Immune function and recurrent infections](references/IMMUNE_HEALTH.md), [Nutrition evidence and diagnostic pitfalls](references/NUTRITION_EVIDENCE.md), [Healthy ageing and prevention outcomes](references/HEALTHY_AGEING.md). Address immediate danger before research.
+
+For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+
+## Targeted questions
+
+For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+
+- [Cancer assessment and care](references/ONCOLOGY.md)
+- [Emerging therapies and trial evidence](references/EMERGING_THERAPIES.md)
+- [Checking medicine combinations](references/DRUG_INTERACTIONS.md)
+- [Older medicines and alternatives](references/MEDICINE_REVIEW.md)
+- [X-rays, CT and reports](references/IMAGING.md)
+- [Map of operations and surgical sources](references/OPERATIONS.md)
+- [Organ diseases and overlapping symptoms](references/ORGAN_SYSTEMS.md)
+- [Skin diseases and changing lesions](references/DERMATOLOGY.md)
+- [Open journals and medical references](references/OPEN_SOURCES.md)
+- [Reading clinical trials](references/JOURNAL_APPRAISAL.md)
+- [Building an active week](references/WEEKLY_ACTIVITY.md)
+- [Choosing between exercise options](references/CHOOSING_ACTIVITIES.md)
+- [Choosing and practising yoga](references/YOGA.md)
+- [Building, changing and sustaining habits](references/HABITS.md)

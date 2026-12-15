@@ -1,6 +1,6 @@
 ---
 name: health-first-aid
-description: Give short, clear first-aid instructions for a nonclinician facing suspected stroke, heart attack, choking, abnormal breathing, severe bleeding, anaphylaxis, seizure, poisoning or injury. Recognize danger and follow local emergency dispatch; do not establish a definitive diagnosis or delay help for research, photos or archive work.
+description: Give short, clear first-aid instructions for a nonclinician facing suspected stroke, heart attack, choking, abnormal breathing, severe bleeding, anaphylaxis, seizure, poisoning or injury. Recognize danger and follow local emergency dispatch; do not establish a definitive diagnosis or delay help for research, photos or archive work. Recognize possible stroke, heart attack, fracture, sepsis and limits of home checks.
 ---
 
 # First aid for a person at the scene
@@ -28,3 +28,18 @@ For tick or snake exposures, use the relevant complete section of [tick and snak
 ## Find packaged knowledge
 
 Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. Give immediate emergency actions before any search. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+
+## Clinical claims
+
+Never delay emergency action or a requested record-only task for research. If separately explaining medical evidence, follow [source verification](references/VERIFY_EVIDENCE.md). Cite inspected primary sources near significant claims and distinguish current guidance from dated records. Keep private details out of searches.
+
+## Targeted questions
+
+For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+
+- [Checking medicine combinations](references/DRUG_INTERACTIONS.md)
+- [Dental pain, injury and imaging](references/DENTISTRY.md)
+- [Time-critical symptoms and injuries](references/URGENT_SIGNS.md)
+- [Safe home observations](references/SELF_CHECKS.md)
+- [Before and after an operation](references/PERIOPERATIVE.md)
+- [Skin diseases and changing lesions](references/DERMATOLOGY.md)

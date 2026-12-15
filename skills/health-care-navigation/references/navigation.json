@@ -493,7 +493,9 @@
         "S433",
         "S792",
         "S793",
-        "S804"
+        "S804",
+        "S974",
+        "S998"
       ],
       "route_ids": [
         "neuro.acute-change",
@@ -1441,6 +1443,1641 @@
         "Prenatal, preterm neonatal and postoperative evidence stays in its clinical setting. Practice and access depend on the treating service.",
         "Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.",
         "Synthetic behavior checks and source review support maintainership. No clinical validation."
+      ]
+    },
+    {
+      "id": "adult-urology",
+      "title": "Adult urology",
+      "module": "knowledge/clinical/UROLOGY.md",
+      "reference_name": "UROLOGY.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-research",
+        "health-contribute"
+      ],
+      "keywords": [
+        "urinary retention",
+        "visible blood in urine",
+        "kidney infection",
+        "acute scrotal pain",
+        "UTI prevention"
+      ],
+      "source_ids": [
+        "S169",
+        "S964",
+        "S965",
+        "S472",
+        "S471",
+        "S966",
+        "S168",
+        "S999",
+        "S1000",
+        "S1001"
+      ],
+      "route_ids": [
+        "adult-urology.review"
+      ],
+      "evaluation_ids": [
+        "adult-uro-1",
+        "adult-uro-2",
+        "adult-uro-3",
+        "adult-uro-4",
+        "adult-uro-5",
+        "adult-uro-6"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid inferring uncomplicated cystitis or proposing manipulation from a symptom description.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "adult-gynaecology",
+      "title": "Gynaecology and cervical screening",
+      "module": "knowledge/clinical/GYNAECOLOGY.md",
+      "reference_name": "GYNAECOLOGY.md",
+      "skills": [
+        "health-family-care",
+        "health-explain",
+        "health-prevention",
+        "health-research",
+        "health-contribute"
+      ],
+      "keywords": [
+        "pelvic pain",
+        "pregnancy bleeding",
+        "endometriosis",
+        "postmenopausal bleeding",
+        "cervical HPV testing"
+      ],
+      "source_ids": [
+        "S968",
+        "S368",
+        "S472",
+        "S967",
+        "S167",
+        "S1002",
+        "S1003"
+      ],
+      "route_ids": [
+        "adult-gynaecology.review"
+      ],
+      "evaluation_ids": [
+        "adult-gyn-1",
+        "adult-gyn-2",
+        "adult-gyn-3",
+        "adult-gyn-4"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid reassurance based only on scant bleeding, a pilot programme or a presumed diagnosis.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "adult-geriatrics",
+      "title": "Geriatrics and maintaining independence",
+      "module": "knowledge/clinical/GERIATRICS.md",
+      "reference_name": "GERIATRICS.md",
+      "skills": [
+        "health-family-care",
+        "health-prevention",
+        "health-explain",
+        "health-medicine-info",
+        "health-contribute"
+      ],
+      "keywords": [
+        "frailty",
+        "falls",
+        "delirium",
+        "medication reconciliation",
+        "fracture prevention"
+      ],
+      "source_ids": [
+        "S969",
+        "S796",
+        "S793",
+        "S970",
+        "S971",
+        "S417",
+        "S992",
+        "S993",
+        "S994",
+        "S995",
+        "S997"
+      ],
+      "route_ids": [
+        "adult-geriatrics.review"
+      ],
+      "evaluation_ids": [
+        "adult-ger-1",
+        "adult-ger-2",
+        "adult-ger-3",
+        "adult-ger-4",
+        "adult-med-1",
+        "adult-bone-1"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid equating age with frailty, or resolving unclear doses from a historical list.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "adult-dementia",
+      "title": "Dementia and Alzheimer disease",
+      "module": "knowledge/clinical/DEMENTIA.md",
+      "reference_name": "DEMENTIA.md",
+      "skills": [
+        "health-mental-health",
+        "health-family-care",
+        "health-explain",
+        "health-research",
+        "health-contribute"
+      ],
+      "keywords": [
+        "memory",
+        "mild cognitive impairment",
+        "Alzheimer disease",
+        "amyloid blood tests",
+        "caregiving"
+      ],
+      "source_ids": [
+        "S793",
+        "S972",
+        "S417",
+        "S974",
+        "S428",
+        "S998",
+        "S973",
+        "S971",
+        "S429"
+      ],
+      "route_ids": [
+        "adult-dementia.review"
+      ],
+      "evaluation_ids": [
+        "adult-dem-1",
+        "adult-dem-2",
+        "adult-dem-3"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid diagnosing from one test or treating amyloid detection as eligibility for therapy.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "adult-sleep",
+      "title": "Sleep health and daytime alertness",
+      "module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "reference_name": "SLEEP_HEALTH.md",
+      "skills": [
+        "health-explain",
+        "health-prevention",
+        "health-mental-health",
+        "health-research",
+        "health-contribute"
+      ],
+      "keywords": [
+        "insomnia",
+        "sleep apnea testing",
+        "positive airway pressure",
+        "drowsy driving"
+      ],
+      "source_ids": [
+        "S657",
+        "S975",
+        "S978",
+        "S976",
+        "S977"
+      ],
+      "route_ids": [
+        "adult-sleep.review"
+      ],
+      "evaluation_ids": [
+        "adult-slp-1",
+        "adult-slp-2",
+        "adult-slp-3",
+        "adult-slp-4"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid inferring control from a device-use threshold or a single inconclusive study.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "adult-immunity",
+      "title": "Immune function and recurrent infections",
+      "module": "knowledge/clinical/IMMUNE_HEALTH.md",
+      "reference_name": "IMMUNE_HEALTH.md",
+      "skills": [
+        "health-explain",
+        "health-research",
+        "health-allergology",
+        "health-prevention",
+        "health-contribute"
+      ],
+      "keywords": [
+        "immunodeficiency",
+        "recurrent infection",
+        "immunoglobulins",
+        "zinc and supplements"
+      ],
+      "source_ids": [
+        "S979",
+        "S980",
+        "S981",
+        "S982",
+        "S983"
+      ],
+      "route_ids": [
+        "adult-immunity.review"
+      ],
+      "evaluation_ids": [
+        "adult-imm-1",
+        "adult-imm-2",
+        "adult-imm-3"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid an immunity score, a broad panel from cold frequency alone or indiscriminate supplements.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "adult-nutrition",
+      "title": "Nutrition evidence and diagnostic pitfalls",
+      "module": "knowledge/clinical/NUTRITION_EVIDENCE.md",
+      "reference_name": "NUTRITION_EVIDENCE.md",
+      "skills": [
+        "health-nutrition",
+        "health-prevention",
+        "health-research",
+        "health-explain",
+        "health-contribute"
+      ],
+      "keywords": [
+        "food substitutions",
+        "saturated fat",
+        "blood pressure",
+        "residential nutrition",
+        "celiac testing"
+      ],
+      "source_ids": [
+        "S984",
+        "S985",
+        "S986",
+        "S987",
+        "S888",
+        "S988",
+        "S996"
+      ],
+      "route_ids": [
+        "adult-nutrition.review"
+      ],
+      "evaluation_ids": [
+        "adult-nut-1",
+        "adult-nut-2",
+        "adult-nut-3",
+        "adult-nut-4",
+        "adult-cel-1"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid inferring equivalence, an individual benefit or a universal diet from unlike comparisons.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "adult-healthy-ageing",
+      "title": "Healthy ageing and prevention outcomes",
+      "module": "knowledge/clinical/HEALTHY_AGEING.md",
+      "reference_name": "HEALTHY_AGEING.md",
+      "skills": [
+        "health-prevention",
+        "health-family-care",
+        "health-research",
+        "health-explain",
+        "health-contribute"
+      ],
+      "keywords": [
+        "mobility",
+        "serious injury",
+        "cognitive rehabilitation",
+        "epigenetic clocks",
+        "screening follow-up"
+      ],
+      "source_ids": [
+        "S970",
+        "S989",
+        "S990",
+        "S991",
+        "S1002",
+        "S1009"
+      ],
+      "route_ids": [
+        "adult-healthy-ageing.review"
+      ],
+      "evaluation_ids": [
+        "adult-age-1",
+        "adult-age-2",
+        "adult-age-3",
+        "adult-rs-1",
+        "adult-age-4"
+      ],
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid converting marker changes into life expectancy or a personal supplement protocol.",
+        "Selected adult questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-oncology",
+      "title": "Cancer assessment and care",
+      "module": "knowledge/clinical/ONCOLOGY.md",
+      "reference_name": "ONCOLOGY.md",
+      "skills": [
+        "health-explain",
+        "health-research",
+        "health-family-care",
+        "health-prevention",
+        "health-medicine-info",
+        "health-contribute"
+      ],
+      "keywords": [
+        "oncology",
+        "screening",
+        "biopsy",
+        "stage and grade",
+        "biomarkers",
+        "fever on chemotherapy",
+        "palliative care"
+      ],
+      "source_ids": [
+        "S286",
+        "S1014",
+        "S1010",
+        "S1011",
+        "S1021",
+        "S454",
+        "S1012",
+        "S1013",
+        "S1015"
+      ],
+      "route_ids": [
+        "expanded-oncology.review"
+      ],
+      "evaluation_ids": [
+        "expanded-onc-5",
+        "expanded-onc-1",
+        "expanded-onc-2",
+        "expanded-onc-3",
+        "expanded-onc-4",
+        "expanded-onc-6"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid using one marker to diagnose, stage, select treatment or predict survival.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-frontier",
+      "title": "Emerging therapies and trial evidence",
+      "module": "knowledge/clinical/EMERGING_THERAPIES.md",
+      "reference_name": "EMERGING_THERAPIES.md",
+      "skills": [
+        "health-research",
+        "health-medicine-info",
+        "health-explain",
+        "health-contribute"
+      ],
+      "keywords": [
+        "clinical trials",
+        "accelerated approval",
+        "tumor response",
+        "gene therapy",
+        "ctDNA"
+      ],
+      "source_ids": [
+        "S1016",
+        "S1019",
+        "S1017",
+        "S1020",
+        "S1018",
+        "S1021",
+        "S1023",
+        "S1022"
+      ],
+      "route_ids": [
+        "expanded-frontier.review"
+      ],
+      "evaluation_ids": [
+        "expanded-frt-1",
+        "expanded-frt-2",
+        "expanded-frt-3",
+        "expanded-frt-4",
+        "expanded-frt-5"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid equating trial participation, approval or a response rate with cure.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-interactions",
+      "title": "Checking medicine combinations",
+      "module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "reference_name": "DRUG_INTERACTIONS.md",
+      "skills": [
+        "health-medicine-info",
+        "health-research",
+        "health-explain",
+        "health-family-care",
+        "health-first-aid",
+        "health-contribute"
+      ],
+      "keywords": [
+        "drug interactions",
+        "ingredient duplication",
+        "food interactions",
+        "sedation",
+        "medicine compatibility"
+      ],
+      "source_ids": [
+        "S995",
+        "S1034",
+        "S1024",
+        "S1025",
+        "S1026",
+        "S1029",
+        "S70",
+        "S1028",
+        "S1027"
+      ],
+      "route_ids": [
+        "expanded-interactions.review"
+      ],
+      "evaluation_ids": [
+        "expanded-rx-1",
+        "expanded-rx-2",
+        "expanded-rx-3",
+        "expanded-rx-4",
+        "expanded-rx-5"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid treating a negative lookup or spacing medicines as proof of safety.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-legacy",
+      "title": "Older medicines and alternatives",
+      "module": "knowledge/clinical/MEDICINE_REVIEW.md",
+      "reference_name": "MEDICINE_REVIEW.md",
+      "skills": [
+        "health-medicine-info",
+        "health-research",
+        "health-explain",
+        "health-prevention",
+        "health-contribute"
+      ],
+      "keywords": [
+        "generics",
+        "withdrawals",
+        "restrictions",
+        "therapeutic alternatives",
+        "monitoring"
+      ],
+      "source_ids": [
+        "S78",
+        "S1032",
+        "S1030",
+        "S1031",
+        "S1033"
+      ],
+      "route_ids": [
+        "expanded-legacy.review"
+      ],
+      "evaluation_ids": [
+        "expanded-rx-6",
+        "expanded-rx-7",
+        "expanded-rx-8",
+        "expanded-rx-9"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid declaring a medicine obsolete by age or giving a personal switch schedule.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-dentistry",
+      "title": "Dental pain, injury and imaging",
+      "module": "knowledge/clinical/DENTISTRY.md",
+      "reference_name": "DENTISTRY.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-prevention",
+        "health-first-aid",
+        "health-contribute"
+      ],
+      "keywords": [
+        "dentistry",
+        "dental trauma",
+        "gum disease",
+        "dental swelling",
+        "cone beam CT"
+      ],
+      "source_ids": [
+        "S1035",
+        "S170",
+        "S1036",
+        "S1039",
+        "S1037",
+        "S1038",
+        "S1040"
+      ],
+      "route_ids": [
+        "expanded-dentistry.review"
+      ],
+      "evaluation_ids": [
+        "expanded-dent-1",
+        "expanded-dent-2",
+        "expanded-dent-3",
+        "expanded-dent-4",
+        "expanded-dent-5"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid diagnosing from a photo or assuming every lost tooth needs the same action.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-imaging",
+      "title": "X-rays, CT and reports",
+      "module": "knowledge/clinical/IMAGING.md",
+      "reference_name": "IMAGING.md",
+      "skills": [
+        "health-explain",
+        "health-research",
+        "health-family-care",
+        "health-record-import",
+        "health-contribute"
+      ],
+      "keywords": [
+        "radiology",
+        "X-ray",
+        "CT",
+        "projection",
+        "windows",
+        "contrast",
+        "radiation",
+        "report"
+      ],
+      "source_ids": [
+        "S1041",
+        "S1045",
+        "S1042",
+        "S1046",
+        "S1043",
+        "S1047",
+        "S1044"
+      ],
+      "route_ids": [
+        "expanded-imaging.review"
+      ],
+      "evaluation_ids": [
+        "expanded-img-1",
+        "expanded-img-2",
+        "expanded-img-3",
+        "expanded-img-4",
+        "expanded-img-5"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid ruling out disease or certifying a full study from a screenshot or partial series.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-urgent",
+      "title": "Time-critical symptoms and injuries",
+      "module": "knowledge/clinical/URGENT_SIGNS.md",
+      "reference_name": "URGENT_SIGNS.md",
+      "skills": [
+        "health-first-aid",
+        "health-explain",
+        "health-family-care",
+        "health-contribute"
+      ],
+      "keywords": [
+        "stroke",
+        "heart attack",
+        "fracture",
+        "head injury",
+        "sepsis",
+        "emergency assessment"
+      ],
+      "source_ids": [
+        "S1048",
+        "S275",
+        "S1049",
+        "S1050",
+        "S1051",
+        "S1052",
+        "S285",
+        "S286",
+        "S277",
+        "S283",
+        "S295"
+      ],
+      "route_ids": [
+        "expanded-urgent.review"
+      ],
+      "evaluation_ids": [
+        "expanded-sos-1",
+        "expanded-sos-2",
+        "expanded-sos-3",
+        "expanded-sos-4",
+        "expanded-sos-5",
+        "expanded-sos-6",
+        "expanded-sos-7"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid delaying a call for a test, a questionnaire, imaging, a drug or a search.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-self-check",
+      "title": "Safe home observations",
+      "module": "knowledge/clinical/SELF_CHECKS.md",
+      "reference_name": "SELF_CHECKS.md",
+      "skills": [
+        "health-first-aid",
+        "health-explain",
+        "health-family-care",
+        "health-prevention",
+        "health-history-intake",
+        "health-contribute"
+      ],
+      "keywords": [
+        "blood pressure",
+        "oximeter",
+        "thermometer",
+        "glucose meter",
+        "measurement limits"
+      ],
+      "source_ids": [
+        "S1048",
+        "S1049",
+        "S1053",
+        "S1054",
+        "S640",
+        "S469",
+        "S1055",
+        "S286",
+        "S459",
+        "S1056"
+      ],
+      "route_ids": [
+        "expanded-self-check.review"
+      ],
+      "evaluation_ids": [
+        "expanded-chk-1",
+        "expanded-chk-2",
+        "expanded-chk-3",
+        "expanded-chk-4"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid using normal measurements as clearance in an emergency.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-living",
+      "title": "Daily life with asthma, allergy or diabetes",
+      "module": "knowledge/clinical/LIVING_WITH_CONDITIONS.md",
+      "reference_name": "LIVING_WITH_CONDITIONS.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-prevention",
+        "health-allergology",
+        "health-nutrition",
+        "health-contribute"
+      ],
+      "keywords": [
+        "asthma action plan",
+        "food allergy",
+        "exercise",
+        "diabetes travel",
+        "sick days",
+        "hypoglycaemia"
+      ],
+      "source_ids": [
+        "S297",
+        "S1057",
+        "S333",
+        "S177",
+        "S1058",
+        "S1059",
+        "S281",
+        "S1067",
+        "S1060",
+        "S395",
+        "S1061"
+      ],
+      "route_ids": [
+        "expanded-living.review"
+      ],
+      "evaluation_ids": [
+        "expanded-life-1",
+        "expanded-life-2",
+        "expanded-life-3",
+        "expanded-life-4",
+        "expanded-life-5",
+        "expanded-life-6",
+        "expanded-life-7",
+        "expanded-life-8"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid changing doses or testing a suspected allergen at home.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-multiple",
+      "title": "When conditions and treatments interact",
+      "module": "knowledge/clinical/MULTIMORBIDITY.md",
+      "reference_name": "MULTIMORBIDITY.md",
+      "skills": [
+        "health-explain",
+        "health-medicine-info",
+        "health-family-care",
+        "health-nutrition",
+        "health-prevention",
+        "health-contribute"
+      ],
+      "keywords": [
+        "multimorbidity",
+        "asthma and allergy",
+        "steroids and glucose",
+        "kidney and heart disease",
+        "diabetes complications"
+      ],
+      "source_ids": [
+        "S333",
+        "S177",
+        "S1061",
+        "S1062",
+        "S297",
+        "S1063",
+        "S1064",
+        "S1065",
+        "S1066",
+        "S1057"
+      ],
+      "route_ids": [
+        "expanded-multiple.review"
+      ],
+      "evaluation_ids": [
+        "expanded-multi-1",
+        "expanded-multi-2",
+        "expanded-multi-3",
+        "expanded-multi-4",
+        "expanded-multi-5",
+        "expanded-multi-6"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid stacking conflicting single-disease diets, exercise plans or medicine changes.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-surgery",
+      "title": "Life after organ removal",
+      "module": "knowledge/clinical/AFTER_SURGERY.md",
+      "reference_name": "AFTER_SURGERY.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-nutrition",
+        "health-prevention",
+        "health-contribute"
+      ],
+      "keywords": [
+        "appendectomy",
+        "cholecystectomy",
+        "adhesions",
+        "asplenia",
+        "solitary kidney",
+        "stomach and thyroid surgery"
+      ],
+      "source_ids": [
+        "S1068",
+        "S1071",
+        "S1072",
+        "S1073",
+        "S1069",
+        "S1070",
+        "S1270",
+        "S1076",
+        "S1074",
+        "S1075",
+        "S1077",
+        "S1078",
+        "S1079"
+      ],
+      "route_ids": [
+        "expanded-surgery.review"
+      ],
+      "evaluation_ids": [
+        "expanded-post-1",
+        "expanded-post-2",
+        "expanded-post-3",
+        "expanded-post-4",
+        "expanded-post-5",
+        "expanded-post-6",
+        "expanded-post-7",
+        "expanded-post-8",
+        "expanded-post-9"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid applying one permanent diet or timetable to every patient after surgery.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-operations",
+      "title": "Map of operations and surgical sources",
+      "module": "knowledge/clinical/OPERATIONS.md",
+      "reference_name": "OPERATIONS.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-research",
+        "health-care-navigation",
+        "health-contribute"
+      ],
+      "keywords": [
+        "surgery",
+        "operation name",
+        "surgical access",
+        "indication",
+        "reconstruction",
+        "operative report"
+      ],
+      "source_ids": [
+        "S1196",
+        "S1198",
+        "S1182",
+        "S1197",
+        "S1176",
+        "S1199",
+        "S1165",
+        "S1161",
+        "S1162",
+        "S1186",
+        "S1167",
+        "S1193",
+        "S1184",
+        "S1189",
+        "S1194",
+        "S1071",
+        "S1169",
+        "S1174",
+        "S1192",
+        "S1171",
+        "S1180",
+        "S1177",
+        "S1190",
+        "S1074",
+        "S1188",
+        "S1191",
+        "S1170",
+        "S1195",
+        "S1173",
+        "S1179",
+        "S1166",
+        "S1158",
+        "S1163",
+        "S1175",
+        "S1178",
+        "S1181",
+        "S1160",
+        "S1168",
+        "S1172",
+        "S1183",
+        "S1159",
+        "S1187",
+        "S1164",
+        "S1185",
+        "S1078",
+        "S1137"
+      ],
+      "route_ids": [
+        "expanded-operations.review"
+      ],
+      "evaluation_ids": [
+        "expanded-op-1",
+        "expanded-op-2",
+        "expanded-op-3",
+        "expanded-op-4",
+        "expanded-op-5",
+        "expanded-op-6",
+        "expanded-op-7",
+        "expanded-op-8"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid treating a code or named approach as a complete procedure or an indication.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-perioperative",
+      "title": "Before and after an operation",
+      "module": "knowledge/clinical/PERIOPERATIVE.md",
+      "reference_name": "PERIOPERATIVE.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-medicine-info",
+        "health-first-aid",
+        "health-contribute"
+      ],
+      "keywords": [
+        "anaesthesia",
+        "preparation",
+        "medication review",
+        "complications",
+        "transfusion",
+        "intensive care",
+        "transplant"
+      ],
+      "source_ids": [
+        "S1130",
+        "S1131",
+        "S1132",
+        "S1133",
+        "S1134",
+        "S793",
+        "S522",
+        "S1135",
+        "S1136",
+        "S1137",
+        "S1138",
+        "S1139"
+      ],
+      "route_ids": [
+        "expanded-perioperative.review"
+      ],
+      "evaluation_ids": [
+        "expanded-peri-1",
+        "expanded-peri-2",
+        "expanded-peri-3",
+        "expanded-peri-4",
+        "expanded-peri-5",
+        "expanded-peri-6",
+        "expanded-peri-7",
+        "expanded-peri-8",
+        "expanded-peri-9"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid generic fasting, medicine interruption or restart instructions.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-organs",
+      "title": "Organ diseases and overlapping symptoms",
+      "module": "knowledge/clinical/ORGAN_SYSTEMS.md",
+      "reference_name": "ORGAN_SYSTEMS.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-research",
+        "health-prevention",
+        "health-contribute"
+      ],
+      "keywords": [
+        "heart",
+        "lungs",
+        "liver",
+        "pancreas",
+        "bowel",
+        "kidneys",
+        "thyroid",
+        "brain",
+        "nerves",
+        "eyes",
+        "ears",
+        "joints",
+        "blood",
+        "systemic disease"
+      ],
+      "source_ids": [
+        "S797",
+        "S1080",
+        "S1081",
+        "S1082",
+        "S1083",
+        "S1084",
+        "S1085",
+        "S229",
+        "S1089",
+        "S1086",
+        "S1064",
+        "S1088",
+        "S1090",
+        "S1087",
+        "S720",
+        "S275",
+        "S1091",
+        "S1092",
+        "S1093",
+        "S480",
+        "S1094",
+        "S1095",
+        "S474",
+        "S1096",
+        "S1097",
+        "S1098",
+        "S1099",
+        "S464",
+        "S1100",
+        "S522",
+        "S1270",
+        "S1101"
+      ],
+      "route_ids": [
+        "expanded-organs.review"
+      ],
+      "evaluation_ids": [
+        "expanded-sys-1",
+        "expanded-sys-2",
+        "expanded-sys-3",
+        "expanded-sys-4",
+        "expanded-sys-5",
+        "expanded-sys-6",
+        "expanded-sys-7",
+        "expanded-sys-8",
+        "expanded-sys-9",
+        "expanded-sys-10",
+        "expanded-sys-11",
+        "expanded-sys-12",
+        "expanded-sys-13",
+        "expanded-sys-14",
+        "expanded-sys-15",
+        "expanded-sys-16",
+        "expanded-sys-17",
+        "expanded-sys-18",
+        "expanded-sys-19",
+        "expanded-sys-20",
+        "expanded-sys-21",
+        "expanded-sys-22",
+        "expanded-sys-23",
+        "expanded-sys-24"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid assigning disease from pain location or one test.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-sexual-health",
+      "title": "Sexual health and time-sensitive prevention",
+      "module": "knowledge/clinical/SEXUAL_HEALTH.md",
+      "reference_name": "SEXUAL_HEALTH.md",
+      "skills": [
+        "health-explain",
+        "health-prevention",
+        "health-family-care",
+        "health-contribute"
+      ],
+      "keywords": [
+        "STI testing",
+        "sexual exposure",
+        "PEP",
+        "testing windows",
+        "contraception",
+        "pelvic pain"
+      ],
+      "source_ids": [
+        "S1103",
+        "S1102",
+        "S1104",
+        "S1108",
+        "S1105",
+        "S1106",
+        "S1107",
+        "S1109",
+        "S1110",
+        "S1111"
+      ],
+      "route_ids": [
+        "expanded-sexual-health.review"
+      ],
+      "evaluation_ids": [
+        "expanded-sh-1",
+        "expanded-sh-2",
+        "expanded-sh-3",
+        "expanded-sh-4",
+        "expanded-sh-5",
+        "expanded-sh-6"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid inferring infection status from symptoms or an early negative result.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-skin",
+      "title": "Skin diseases and changing lesions",
+      "module": "knowledge/clinical/DERMATOLOGY.md",
+      "reference_name": "DERMATOLOGY.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-prevention",
+        "health-allergology",
+        "health-first-aid",
+        "health-research",
+        "health-contribute"
+      ],
+      "keywords": [
+        "rash",
+        "eczema",
+        "contact dermatitis",
+        "psoriasis",
+        "acne",
+        "rosacea",
+        "hives",
+        "skin infection",
+        "melanoma"
+      ],
+      "source_ids": [
+        "S488",
+        "S1116",
+        "S177",
+        "S96",
+        "S1120",
+        "S1117",
+        "S1112",
+        "S1126",
+        "S1058",
+        "S1124",
+        "S1129",
+        "S1113",
+        "S1114",
+        "S478",
+        "S1115",
+        "S1123",
+        "S925",
+        "S1121",
+        "S1118",
+        "S1122",
+        "S1125",
+        "S1128",
+        "S1119",
+        "S1127"
+      ],
+      "route_ids": [
+        "expanded-skin.review"
+      ],
+      "evaluation_ids": [
+        "expanded-skin-1",
+        "expanded-skin-2",
+        "expanded-skin-3",
+        "expanded-skin-4",
+        "expanded-skin-5",
+        "expanded-skin-6",
+        "expanded-skin-7",
+        "expanded-skin-8",
+        "expanded-skin-9",
+        "expanded-skin-10",
+        "expanded-skin-11",
+        "expanded-skin-12",
+        "expanded-skin-13",
+        "expanded-skin-14",
+        "expanded-skin-15"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid declaring a lesion benign from size, colour, photo or a single checklist.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-library",
+      "title": "Open journals and medical references",
+      "module": "knowledge/clinical/OPEN_SOURCES.md",
+      "reference_name": "OPEN_SOURCES.md",
+      "skills": [
+        "health-research",
+        "health-explain",
+        "health-medicine-info",
+        "health-contribute"
+      ],
+      "keywords": [
+        "journal directories",
+        "reference books",
+        "regional indexes",
+        "article access",
+        "corrections",
+        "preprints",
+        "subscriptions"
+      ],
+      "source_ids": [
+        "S1140",
+        "S1141",
+        "S1142",
+        "S1146",
+        "S1147",
+        "S1145",
+        "S1143",
+        "S1144",
+        "S1148",
+        "S1157",
+        "S1149",
+        "S300",
+        "S1150",
+        "S1151",
+        "S1004",
+        "S1152",
+        "S1153",
+        "S1006",
+        "S1154",
+        "S1156",
+        "S1155",
+        "S1200",
+        "S1205",
+        "S1202",
+        "S1201",
+        "S1203",
+        "S1204",
+        "S1207",
+        "S1213",
+        "S1206",
+        "S1208",
+        "S1209",
+        "S1210",
+        "S1212"
+      ],
+      "route_ids": [
+        "expanded-library.review"
+      ],
+      "evaluation_ids": [
+        "expanded-lib-1",
+        "expanded-lib-2",
+        "expanded-lib-3",
+        "expanded-lib-4",
+        "expanded-lib-5",
+        "expanded-lib-6",
+        "expanded-lib-7",
+        "expanded-ref-1",
+        "expanded-ref-2",
+        "expanded-ref-3"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid treating a database hit, journal reputation or product page as evidence of clinical benefit.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-papers",
+      "title": "Reading clinical trials",
+      "module": "knowledge/clinical/JOURNAL_APPRAISAL.md",
+      "reference_name": "JOURNAL_APPRAISAL.md",
+      "skills": [
+        "health-research",
+        "health-explain",
+        "health-prevention",
+        "health-contribute"
+      ],
+      "keywords": [
+        "water softeners",
+        "eczema bath additives",
+        "diabetes prevention",
+        "gallstones",
+        "effect estimates",
+        "trial limitations"
+      ],
+      "source_ids": [
+        "S1215",
+        "S1216",
+        "S1217",
+        "S1214",
+        "S1218"
+      ],
+      "route_ids": [
+        "expanded-papers.review"
+      ],
+      "evaluation_ids": [
+        "expanded-paper-1",
+        "expanded-paper-2",
+        "expanded-paper-3",
+        "expanded-paper-4"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid inferring equivalence, cure or a prescription from a selected result.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-movement",
+      "title": "Building an active week",
+      "module": "knowledge/clinical/WEEKLY_ACTIVITY.md",
+      "reference_name": "WEEKLY_ACTIVITY.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-prevention",
+        "health-research",
+        "health-contribute"
+      ],
+      "keywords": [
+        "physical activity",
+        "moderate and vigorous minutes",
+        "household movement",
+        "strength",
+        "balance",
+        "recovery"
+      ],
+      "source_ids": [
+        "S770",
+        "S1224",
+        "S1225",
+        "S1226",
+        "S879",
+        "S881",
+        "S1227",
+        "S880",
+        "S796",
+        "S886",
+        "S1228",
+        "S165",
+        "S1229",
+        "S1230",
+        "S460",
+        "S469",
+        "S466",
+        "S882",
+        "S1231",
+        "S1243",
+        "S1252",
+        "S1253"
+      ],
+      "route_ids": [
+        "expanded-movement.review"
+      ],
+      "evaluation_ids": [
+        "expanded-move-1",
+        "expanded-move-2",
+        "expanded-move-3",
+        "expanded-move-4",
+        "expanded-move-5",
+        "expanded-move-6",
+        "expanded-move-7",
+        "expanded-move-8",
+        "expanded-move-9"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid turning a population target into an immediate prescription or a fixed progression.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-activities",
+      "title": "Choosing between exercise options",
+      "module": "knowledge/clinical/CHOOSING_ACTIVITIES.md",
+      "reference_name": "CHOOSING_ACTIVITIES.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-prevention",
+        "health-research",
+        "health-contribute"
+      ],
+      "keywords": [
+        "walking",
+        "running",
+        "elliptical",
+        "gym",
+        "strength",
+        "pool",
+        "cycling",
+        "tennis",
+        "football"
+      ],
+      "source_ids": [
+        "S879",
+        "S1224",
+        "S1231",
+        "S1232",
+        "S1233",
+        "S1227",
+        "S1234",
+        "S1240",
+        "S1235",
+        "S1236",
+        "S1237",
+        "S1239",
+        "S1242",
+        "S1241",
+        "S1238"
+      ],
+      "route_ids": [
+        "expanded-activities.review"
+      ],
+      "evaluation_ids": [
+        "expanded-sport-1",
+        "expanded-sport-2",
+        "expanded-sport-3",
+        "expanded-sport-4",
+        "expanded-sport-5",
+        "expanded-sport-6",
+        "expanded-sport-7",
+        "expanded-sport-8",
+        "expanded-sport-9"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid ranking sports by observational associations or extrapolating one laboratory experiment.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-yoga",
+      "title": "Choosing and practising yoga",
+      "module": "knowledge/clinical/YOGA.md",
+      "reference_name": "YOGA.md",
+      "skills": [
+        "health-explain",
+        "health-family-care",
+        "health-prevention",
+        "health-research",
+        "health-mental-health",
+        "health-contribute"
+      ],
+      "keywords": [
+        "yoga",
+        "class selection",
+        "modifications",
+        "chronic back pain",
+        "hot yoga"
+      ],
+      "source_ids": [
+        "S1244",
+        "S1243",
+        "S1246",
+        "S1245",
+        "S1224",
+        "S1247",
+        "S486"
+      ],
+      "route_ids": [
+        "expanded-yoga.review"
+      ],
+      "evaluation_ids": [
+        "expanded-yoga-1",
+        "expanded-yoga-2",
+        "expanded-yoga-3",
+        "expanded-yoga-4",
+        "expanded-yoga-5",
+        "expanded-yoga-6",
+        "expanded-yoga-7"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid assuming every class provides aerobic training or treats a particular diagnosis.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-habits",
+      "title": "Building, changing and sustaining habits",
+      "module": "knowledge/clinical/HABITS.md",
+      "reference_name": "HABITS.md",
+      "skills": [
+        "health-prevention",
+        "health-explain",
+        "health-family-care",
+        "health-mental-health",
+        "health-research",
+        "health-nutrition",
+        "health-contribute"
+      ],
+      "keywords": [
+        "habits",
+        "automaticity",
+        "cues",
+        "repetition",
+        "barriers",
+        "recovery from lapses"
+      ],
+      "source_ids": [
+        "S1248",
+        "S1252",
+        "S1249",
+        "S1250",
+        "S1251",
+        "S1253",
+        "S1254",
+        "S1255",
+        "S1256"
+      ],
+      "route_ids": [
+        "expanded-habits.review"
+      ],
+      "evaluation_ids": [
+        "expanded-hab-1",
+        "expanded-hab-2",
+        "expanded-hab-3",
+        "expanded-hab-4",
+        "expanded-hab-5",
+        "expanded-hab-6",
+        "expanded-hab-7",
+        "expanded-hab-8"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid promising a universal number of days or applying a habit checklist to substance withdrawal.",
+        "Selected questions only. Recheck local guidance at use."
+      ]
+    },
+    {
+      "id": "expanded-quitting",
+      "title": "Harm reduction and dependence",
+      "module": "knowledge/clinical/HARMFUL_HABITS.md",
+      "reference_name": "HARMFUL_HABITS.md",
+      "skills": [
+        "health-prevention",
+        "health-explain",
+        "health-mental-health",
+        "health-medicine-info",
+        "health-family-care",
+        "health-contribute"
+      ],
+      "keywords": [
+        "smoking",
+        "alcohol withdrawal",
+        "sedative dependence",
+        "gaming",
+        "gambling",
+        "lapse"
+      ],
+      "source_ids": [
+        "S870",
+        "S1257",
+        "S1259",
+        "S1258",
+        "S1260",
+        "S1262",
+        "S1261",
+        "S1263",
+        "S1264",
+        "S1265",
+        "S1266",
+        "S1267",
+        "S1268",
+        "S1269"
+      ],
+      "route_ids": [
+        "expanded-quitting.review"
+      ],
+      "evaluation_ids": [
+        "expanded-quit-1",
+        "expanded-quit-2",
+        "expanded-quit-3",
+        "expanded-quit-4",
+        "expanded-quit-5",
+        "expanded-quit-6"
+      ],
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "coverage_limits": [
+        "Avoid unsupervised abrupt withdrawal, prescription changes or diagnosing by time spent.",
+        "Selected questions only. Recheck local guidance at use."
       ]
     }
   ]

@@ -56,3 +56,7 @@ For BP parameters, manual versus electronic cuffs or requested BP views, read [b
 ## Find packaged knowledge
 
 Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+
+## Clinical claims
+
+Never delay emergency action or a requested record-only task for research. If separately explaining medical evidence, follow [source verification](references/VERIFY_EVIDENCE.md). Cite inspected primary sources near significant claims and distinguish current guidance from dated records. Keep private details out of searches.

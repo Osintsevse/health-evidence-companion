@@ -27,6 +27,8 @@ def render(root=ROOT):
       '| Treatment proposals or prognosis for pediatric ventricular enlargement | health-family-care and health-medicine-info; [pediatric treatment and prognosis](PEDIATRIC_NEUROSONOGRAPHY.md#treatment-and-prognosis-depend-on-the-diagnosis) |',
       '| Pelvic pain, endometriosis and fertility | health-family-care; [ENDOMETRIOSIS](ENDOMETRIOSIS.md); new acute symptoms still use emergency triage |',
       '| Function, older age, rehabilitation or massage | health-prevention / health-family-care; [AGEING_REHAB](AGEING_REHAB.md) |','',
+      '## Specialty questions and verification','',
+      'For a targeted search, conflicting findings or a source update, read [the verification guide](VERIFY_EVIDENCE.md). Inspect the relevant section, linked evidence and limits before answering.','',
       '## Topic, evidence and coverage map','',
       '| Module | Question families | Evidence records / routes / synthetic cases |','|---|---|']
     for topic in navigation['topics']:

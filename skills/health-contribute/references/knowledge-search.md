@@ -33,7 +33,7 @@ Global `--root` and `--index` options precede the command. An installed helper n
 
 ## Query and result limits
 
-Queries accept up to 500 characters and 24 tokens; `--limit` is 1-20. English and Russian navigation terms are supported by a small reviewed vocabulary. Multiword phrases are expanded together; a bounded Russian suffix heuristic matches only curated alias entries. This is lexical navigation, not general translation, a complete morphological analyzer or semantic retrieval. Vocabulary groups can contain related navigation terms; they do not assert equivalent diagnoses, measurements or interventions.
+If the original question exceeds 24 tokens or 500 characters, first extract a short public search phrase. Preserve decisive negatives and population details, remove personal identifiers and split compound questions. If results are thin, try a separate English phrase using synonyms and check the topic index. Queries accept up to 500 characters and 24 tokens; `--limit` is 1-20. English and Russian navigation terms are supported by a small reviewed vocabulary. Multiword phrases are expanded together; a bounded Russian suffix heuristic matches only curated alias entries. This is lexical navigation, not general translation, a complete morphological analyzer or semantic retrieval. Vocabulary groups can contain related navigation terms; they do not assert equivalent diagnoses, measurements or interventions.
 
 Form an independent general query without identifiers or a real person's chronology. The helper's lack of query storage does not remove the execution host's own logs and policies.
 

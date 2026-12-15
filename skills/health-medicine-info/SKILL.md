@@ -1,6 +1,6 @@
 ---
 name: health-medicine-info
-description: Explain medicine ingredients, mechanisms, instructions, efficacy, homeopathy and drug interaction evidence. Use for brands versus ingredients, Serbian or Russian labels, formulation differences, weak or unproven treatment claims, combination cold remedies, duplicate ingredients, alcohol or supplement interactions and informational prescription checks. Do not prescribe or change treatment.
+description: Explain medicine ingredients, mechanisms, instructions, efficacy, homeopathy and drug interaction evidence. Use for brands versus ingredients, Serbian or Russian labels, formulation differences, weak or unproven treatment claims, combination cold remedies, duplicate ingredients, alcohol or supplement interactions and informational prescription checks. Do not prescribe or change treatment. Review drug combinations, older products, recalls, generics and therapeutic alternatives.
 ---
 
 # Medicine information
@@ -48,3 +48,22 @@ For chronic-pain therapy evidence, read the complete PAIN-E1 heading in [outcome
 ## Find packaged knowledge
 
 Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+
+## Adult health and source checks
+
+Use the relevant question in [Geriatrics and maintaining independence](references/GERIATRICS.md). Address immediate danger before research.
+
+For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+
+## Targeted questions
+
+For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+
+- [Cancer assessment and care](references/ONCOLOGY.md)
+- [Emerging therapies and trial evidence](references/EMERGING_THERAPIES.md)
+- [Checking medicine combinations](references/DRUG_INTERACTIONS.md)
+- [Older medicines and alternatives](references/MEDICINE_REVIEW.md)
+- [When conditions and treatments interact](references/MULTIMORBIDITY.md)
+- [Before and after an operation](references/PERIOPERATIVE.md)
+- [Open journals and medical references](references/OPEN_SOURCES.md)
+- [Harm reduction and dependence](references/HARMFUL_HABITS.md)

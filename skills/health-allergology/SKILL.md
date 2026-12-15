@@ -1,6 +1,6 @@
 ---
 name: health-allergology
-description: Explain suspected allergies, allergy tests, rhinitis, hives, contact reactions and allergy medicines. Use for allergist questions, Serbian product identification and preparation for specialist review. Suspected anaphylaxis needs immediate first aid.
+description: Explain suspected allergies, allergy tests, rhinitis, hives, contact reactions and allergy medicines. Use for allergist questions, Serbian product identification and preparation for specialist review. Suspected anaphylaxis needs immediate first aid. Distinguish recurrent infections and immune deficiency from allergy. Include eczema and skin reactions.
 ---
 
 # Allergology
@@ -15,3 +15,16 @@ For a stable question, start with the symptom or decision the person wants help 
 - **A specialist visit.** Identify what remains uncertain and the question a clinician could resolve, such as whether a targeted test would change avoidance, whether recurrent nasal symptoms involve asthma, or whether immunotherapy merits discussion.
 
 Use age- and product-specific sources for children and during pregnancy or breastfeeding. Apply the [response limits](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) and the [source-use policy](references/source-use-policy.json). Keep individual histories outside the public knowledge base.
+
+## Adult health and source checks
+
+Use the relevant question in [Immune function and recurrent infections](references/IMMUNE_HEALTH.md). Address immediate danger before research.
+
+For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+
+## Targeted questions
+
+For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+
+- [Daily life with asthma, allergy or diabetes](references/LIVING_WITH_CONDITIONS.md)
+- [Skin diseases and changing lesions](references/DERMATOLOGY.md)

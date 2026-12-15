@@ -127,3 +127,41 @@ The [laboratory/BP/allergy/child-care cards](44_LABS_BP_ALLERGY_CHILDREN.md) and
 - [Insomnia, sleep apnea, wearables and exercise timing](65_SLEEP_TREATMENT_AND_MEASUREMENT.md)
 - [Hair loss, regrowth and medicine safety](66_HAIR_LOSS_EVIDENCE.md)
 - [Hearing, vision, everyday function and cognition](longevity/60_FUNCTION_AND_COGNITION.md)
+
+## Adult health questions and source verification
+
+- [Adult urology](clinical/UROLOGY.md) — urinary retention, visible blood in urine, kidney infection, acute scrotal pain, UTI prevention
+- [Gynaecology and cervical screening](clinical/GYNAECOLOGY.md) — pelvic pain, pregnancy bleeding, endometriosis, postmenopausal bleeding, cervical HPV testing
+- [Geriatrics and maintaining independence](clinical/GERIATRICS.md) — frailty, falls, delirium, medication reconciliation, fracture prevention
+- [Dementia and Alzheimer disease](clinical/DEMENTIA.md) — memory, mild cognitive impairment, Alzheimer disease, amyloid blood tests, caregiving
+- [Sleep health and daytime alertness](clinical/SLEEP_HEALTH.md) — insomnia, sleep apnea testing, positive airway pressure, drowsy driving
+- [Immune function and recurrent infections](clinical/IMMUNE_HEALTH.md) — immunodeficiency, recurrent infection, immunoglobulins, zinc and supplements
+- [Nutrition evidence and diagnostic pitfalls](clinical/NUTRITION_EVIDENCE.md) — food substitutions, saturated fat, blood pressure, residential nutrition, celiac testing
+- [Healthy ageing and prevention outcomes](clinical/HEALTHY_AGEING.md) — mobility, serious injury, cognitive rehabilitation, epigenetic clocks, screening follow-up
+- [Finding, verifying and extending evidence](clinical/VERIFY_EVIDENCE.md)
+
+## Specialty questions, daily life and sources
+
+- [Cancer assessment and care](clinical/ONCOLOGY.md) — oncology, screening, biopsy, stage and grade, biomarkers, fever on chemotherapy, palliative care
+- [Emerging therapies and trial evidence](clinical/EMERGING_THERAPIES.md) — clinical trials, accelerated approval, tumor response, gene therapy, ctDNA
+- [Checking medicine combinations](clinical/DRUG_INTERACTIONS.md) — drug interactions, ingredient duplication, food interactions, sedation, medicine compatibility
+- [Older medicines and alternatives](clinical/MEDICINE_REVIEW.md) — generics, withdrawals, restrictions, therapeutic alternatives, monitoring
+- [Dental pain, injury and imaging](clinical/DENTISTRY.md) — dentistry, dental trauma, gum disease, dental swelling, cone beam CT
+- [X-rays, CT and reports](clinical/IMAGING.md) — radiology, X-ray, CT, projection, windows, contrast, radiation, report
+- [Time-critical symptoms and injuries](clinical/URGENT_SIGNS.md) — stroke, heart attack, fracture, head injury, sepsis, emergency assessment
+- [Safe home observations](clinical/SELF_CHECKS.md) — blood pressure, oximeter, thermometer, glucose meter, measurement limits
+- [Daily life with asthma, allergy or diabetes](clinical/LIVING_WITH_CONDITIONS.md) — asthma action plan, food allergy, exercise, diabetes travel, sick days, hypoglycaemia
+- [When conditions and treatments interact](clinical/MULTIMORBIDITY.md) — multimorbidity, asthma and allergy, steroids and glucose, kidney and heart disease, diabetes complications
+- [Life after organ removal](clinical/AFTER_SURGERY.md) — appendectomy, cholecystectomy, adhesions, asplenia, solitary kidney, stomach and thyroid surgery
+- [Map of operations and surgical sources](clinical/OPERATIONS.md) — surgery, operation name, surgical access, indication, reconstruction, operative report
+- [Before and after an operation](clinical/PERIOPERATIVE.md) — anaesthesia, preparation, medication review, complications, transfusion, intensive care, transplant
+- [Organ diseases and overlapping symptoms](clinical/ORGAN_SYSTEMS.md) — heart, lungs, liver, pancreas, bowel, kidneys, thyroid, brain, nerves, eyes, ears, joints, blood, systemic disease
+- [Sexual health and time-sensitive prevention](clinical/SEXUAL_HEALTH.md) — STI testing, sexual exposure, PEP, testing windows, contraception, pelvic pain
+- [Skin diseases and changing lesions](clinical/DERMATOLOGY.md) — rash, eczema, contact dermatitis, psoriasis, acne, rosacea, hives, skin infection, melanoma
+- [Open journals and medical references](clinical/OPEN_SOURCES.md) — journal directories, reference books, regional indexes, article access, corrections, preprints, subscriptions
+- [Reading clinical trials](clinical/JOURNAL_APPRAISAL.md) — water softeners, eczema bath additives, diabetes prevention, gallstones, effect estimates, trial limitations
+- [Building an active week](clinical/WEEKLY_ACTIVITY.md) — physical activity, moderate and vigorous minutes, household movement, strength, balance, recovery
+- [Choosing between exercise options](clinical/CHOOSING_ACTIVITIES.md) — walking, running, elliptical, gym, strength, pool, cycling, tennis, football
+- [Choosing and practising yoga](clinical/YOGA.md) — yoga, class selection, modifications, chronic back pain, hot yoga
+- [Building, changing and sustaining habits](clinical/HABITS.md) — habits, automaticity, cues, repetition, barriers, recovery from lapses
+- [Harm reduction and dependence](clinical/HARMFUL_HABITS.md) — smoking, alcohol withdrawal, sedative dependence, gaming, gambling, lapse

@@ -577,9 +577,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S70 - FDA - Grapefruit and medicines
 - URL: https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix
 - Region: United States
-- Reading status: CYP3A4 and reduced fexofenadine absorption example read
+- Reading status: CYP3A4 and reduced fexofenadine absorption example read Rechecked 2026-12-15. Grapefruit effects on intestinal enzymes and transporters, selected statins, fexofenadine and other juices.
 - Purpose: Juice interactions depend on the ingredient
-- Checked: 2026-10-06
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S71 - FDA - Opioids, benzodiazepines and CNS depressants
@@ -641,9 +641,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S78 - FDA - Generic drugs Q&A
 - URL: https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers
 - Region: United States
-- Reading status: Main approved-generic requirements examined
+- Reading status: Main approved-generic requirements examined Rechecked 2026-12-15. Generic comparison, pharmaceutical equivalence, bioequivalence, inactive ingredients and tolerability.
 - Purpose: FDA-system equivalence; check other jurisdictions separately
-- Checked: 2026-10-06
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S79 - Medsafe - Opioids and serotonergic medicines
@@ -785,9 +785,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S96 - NHS - Hives
 - URL: https://www.nhs.uk/conditions/hives/
 - Region: UK
-- Reading status: Symptoms, emergency signs and pharmacist/antihistamine advice sections inspected.
+- Reading status: Symptoms, emergency signs and pharmacist/antihistamine advice sections inspected. Rechecked 2026-12-15. Raised itchy lesions, spread and associated deeper swelling or systemic signs.
 - Purpose: Public explanation and urgency; no specialist dose escalation.
-- Checked: 2026-10-06
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S97 - KDIGO - CKD evaluation and management, 2024 guideline portal
@@ -1337,9 +1337,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S165 - CDC - Urgent Maternal Warning Signs and Symptoms, 2024-05-15
 - URL: https://www.cdc.gov/hearher/maternal-warning-signs/index.html
 - Region: US
-- Reading status: Warning-sign, postpartum scope and fetal-movement sections directly read; not exhaustive obstetric guidance. Cycle011 selected official sections and provider-specific rights rechecked by researcher/root; new scope in docs/goal-study-cycle-011-review.md.
+- Reading status: Warning-sign, postpartum scope and fetal-movement sections directly read; not exhaustive obstetric guidance. Cycle011 selected official sections and provider-specific rights rechecked by researcher/root; new scope in docs/goal-study-cycle-011-review.md. Rechecked 2026-12-15. Urgent assessment for fluid leakage and bleeding in pregnancy or heavy bleeding after delivery.
 - Purpose: Pregnancy/postpartum urgent routing
-- Checked: 2026-10-17
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S166 - NICE NG126 - Diagnosis of viable intrauterine pregnancy and tubal ectopic pregnancy, updated 2026-06-17
@@ -1353,33 +1353,33 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S167 - NHS - Postmenopausal bleeding, reviewed 2026-09-24
 - URL: https://www.nhs.uk/symptoms/post-menopausal-bleeding/
 - Region: UK
-- Reading status: Assessment threshold, investigations and cause sections directly read; patient guidance.
+- Reading status: Assessment threshold, investigations and cause sections directly read; patient guidance. Rechecked 2026-12-15. Assessment of a single episode, possible causes, cancer risk, hospital or clinic tests.
 - Purpose: Assessment even after one small episode; UK service timing not universal
-- Checked: 2026-10-08
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S168 - NHS - Testicle pain, reviewed 2025-06-26
 - URL: https://www.nhs.uk/symptoms/testicle-pain/
 - Region: UK
-- Reading status: Emergency thresholds and torsion explanation directly read; not diagnostic rule.
+- Reading status: Emergency thresholds and torsion explanation directly read; not diagnostic rule. Rechecked 2026-12-15. Emergency and causes sections.
 - Purpose: Acute scrotal emergency routing
-- Checked: 2026-10-08
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S169 - NIDDK - Symptoms and Causes of Urinary Retention, reviewed 2019-12
 - URL: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes
 - Region: US
-- Reading status: Acute/chronic symptoms, urgency and selected causes directly read; older patient resource.
+- Reading status: Acute/chronic symptoms, urgency and selected causes directly read; older patient resource. Rechecked 2026-12-15. Acute and chronic patterns, when to seek help, obstruction, weak contraction and surgery.
 - Purpose: Retention urgency; no current treatment regimen
-- Checked: 2026-10-08
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S170 - NHS - Dental abscess, reviewed 2026-03-18
 - URL: https://www.nhs.uk/conditions/dental-abscess/
 - Region: UK
-- Reading status: Urgency, definitive treatment and prevention sections directly read; local access differs.
+- Reading status: Urgency, definitive treatment and prevention sections directly read; local access differs. Rechecked 2026-12-15. Symptoms, urgent dental care, indications for emergency assessment, drainage and treatment of the affected tooth.
 - Purpose: Dental routing and fluoride/interdental prevention; not pediatric dosing
-- Checked: 2026-10-08
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S171 - ADA - Antibiotic Stewardship, includes 2026 practice statement
@@ -1433,9 +1433,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S177 - NHS - Anaphylaxis
 - URL: https://www.nhs.uk/conditions/anaphylaxis/
 - Region: UK
-- Reading status: Symptoms and emergency action/autoinjector sections directly read.
+- Reading status: Symptoms and emergency action/autoinjector sections directly read. Rechecked 2026-12-15. Respiratory and throat signs with or without rash, adrenaline auto-injector, ambulance and positioning. Rechecked 2026-12-15. Immediate use of an available adrenaline auto-injector and ambulance call.
 - Purpose: Emergency routing with local number/device adaptation; no discharge plan
-- Checked: 2026-10-08
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S178 - BTS/NICE/SIGN NG245 - Asthma diagnosis monitoring and chronic management, 2024
@@ -1849,9 +1849,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S229 - NIDDK celiac diagnosis
 - URL: https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis
 - Region: International
-- Reading status: Opened extracted page; genetic-testing and pre-diet testing guidance; Not a complete current specialist diagnostic guideline
+- Reading status: Opened extracted page; genetic-testing and pre-diet testing guidance; Not a complete current specialist diagnostic guideline Rechecked 2026-12-15. Gluten exposure before testing, blood tests and small-intestinal biopsy.
 - Purpose: Consumer genetic interpretation evidence and limitations
-- Checked: 2026-10-08
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S230 - CCR5/CXCR4 primary infection report
@@ -2217,9 +2217,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S275 - Symptoms of a stroke
 - URL: https://www.nhs.uk/conditions/stroke/symptoms/
 - Region: UK
-- Reading status: relevant_sections_opened_and_read
+- Reading status: relevant_sections_opened_and_read Rechecked 2026-12-15. Face, arm and speech symptoms, additional signs, transient symptoms, emergency response in the previous 24 hours and transport. Rechecked 2026-12-15. Call criteria, recent resolved symptoms and transport.
 - Purpose: FAST plus other symptoms; symptoms resolved within 24h emergency
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S276 - Heart attack
@@ -2233,9 +2233,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S277 - Poisoning
 - URL: https://www.nhs.uk/conditions/poisoning/
 - Region: UK
-- Reading status: relevant_sections_opened_and_read
+- Reading status: relevant_sections_opened_and_read Rechecked 2026-12-15. Emergency route for possible harmful exposure versus uncertainty about harmfulness.
 - Purpose: Emergency symptoms, monitoring, no emesis/oral intake
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S278 - First aid: Act fast!
@@ -2265,9 +2265,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S281 - Low blood sugar (hypoglycaemia)
 - URL: https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/
 - Region: UK
-- Reading status: relevant_sections_opened_and_read
+- Reading status: relevant_sections_opened_and_read Rechecked 2026-12-15. Recognition, oral treatment when safe, unconsciousness, caregiver preparation and review for recurrent episodes.
 - Purpose: Conscious oral glucose versus unconscious no oral intake and prescribed glucagon
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S282 - What to do if someone has a seizure (fit)
@@ -2281,9 +2281,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S283 - Burns and scalds
 - URL: https://www.nhs.uk/conditions/burns-and-scalds/
 - Region: UK
-- Reading status: relevant_sections_opened_and_read
+- Reading status: relevant_sections_opened_and_read Rechecked 2026-12-15. Emergency locations including face, genitals and buttocks.
 - Purpose: 20min cooling, coverings, severe/chemical/electrical routing
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S284 - Broken bones and fractures
@@ -2297,17 +2297,17 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S285 - Head injury and concussion
 - URL: https://www.nhs.uk/conditions/head-injury-and-concussion/
 - Region: UK
-- Reading status: relevant_sections_opened_and_read
+- Reading status: relevant_sections_opened_and_read Rechecked 2026-12-15. Ambulance triggers including new neurological deficits and difficulty staying awake, urgent triage with anticoagulation, and driving restrictions.
 - Purpose: Emergency and urgent-assessment warnings
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S286 - Sepsis
 - URL: https://www.nhs.uk/conditions/sepsis/
 - Region: UK
-- Reading status: relevant_sections_opened_and_read
+- Reading status: relevant_sections_opened_and_read Rechecked 2026-12-15. Immediate assessment for new confusion or very fast breathing in the setting of infection and risk with chemotherapy. Rechecked 2026-12-15. Incomplete symptom patterns, adult confusion and breathing changes, young child responsiveness and emergency routing.
 - Purpose: Adults/children danger signs, temperature/rash limitations
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S287 - Adrenaline Auto-Injectors (AAIs)
@@ -2377,9 +2377,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S295 - Heat exhaustion and heatstroke
 - URL: https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/
 - Region: UK NHS
-- Reading status: relevant_sections_opened_and_read
+- Reading status: relevant_sections_opened_and_read Rechecked 2026-12-15. Emergency features, cooling response and emergency call.
 - Purpose: Cooling, danger signs and mild heat-exhaustion contrast
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S296 - Hypothermia
@@ -2393,9 +2393,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S297 - Asthma
 - URL: https://www.nhs.uk/conditions/asthma/
 - Region: UK NHS
-- Reading status: relevant_sections_opened_and_read | Selected source reconciliation 2026-10-18: Symptoms, clinical assessment/breathing tests, varying symptoms and existing action plan. Rescue puff schedules not adopted. Displayed source version: Reviewed 2025-04-07. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised.
+- Reading status: relevant_sections_opened_and_read | Selected source reconciliation 2026-10-18: Symptoms, clinical assessment/breathing tests, varying symptoms and existing action plan. Rescue puff schedules not adopted. Displayed source version: Reviewed 2025-04-07. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised. Rechecked 2026-12-15. Activity, triggers, inhaler and action plan review, acute escalation and recovery follow-up.
 - Purpose: Existing reliever plan, SABA versus AIR/MART distinction, emergency and post-attack review
-- Checked: 2026-10-18
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S298 - ATC/DDD Index 2026
@@ -2417,9 +2417,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S300 - EMA medicine finder
 - URL: https://www.ema.europa.eu/en/medicines
 - Region: EU/EEA
-- Reading status: Landing page inspected
+- Reading status: Landing page inspected Rechecked 2026-12-15. Public search, refused and withdrawn procedures, centralised evaluation and national registers.
 - Purpose: Central approval versus national registers and research/approval distinction
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S301 - FDA Drug Approvals and Databases
@@ -2681,9 +2681,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S333 - Food allergy
 - URL: https://www.nhs.uk/conditions/food-allergy/
 - Region: UK
-- Reading status: HTML symptoms, emergency warning, investigation and specialist plan sections read
+- Reading status: HTML symptoms, emergency warning, investigation and specialist plan sections read Rechecked 2026-12-15. Label checks, dining, air travel, emergency medicines, severe reactions.
 - Purpose: Anaphylaxis routing, specialist diagnosis and exact rescue plan
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S334 - Food intolerance
@@ -2961,9 +2961,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S368 - NHS: Pelvic pain
 - URL: https://www.nhs.uk/symptoms/pelvic-pain/
 - Region: United Kingdom; urgency principles transferable with local services
-- Reading status: Direct page fully inspected: causes, urgent and emergency action thresholds.
+- Reading status: Direct page fully inspected: causes, urgent and emergency action thresholds. Rechecked 2026-12-15. Causes, recurrent pain, urgent and immediate action sections including pregnancy.
 - Purpose: Safety triage and alternatives; severe/worsening pain, pregnancy possibility, bleeding, faintness, fever, bowel/urinary problems.
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S369 - CDC: U.S. Medical Eligibility Criteria for Contraceptive Use—summary classifications
@@ -3177,9 +3177,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S395 - NHS Diabetic ketoacidosis
 - URL: https://www.nhs.uk/conditions/diabetic-ketoacidosis/
 - Region: UK
-- Reading status: Symptoms and urgent/emergency sections inspected
+- Reading status: Symptoms and urgent/emergency sections inspected Rechecked 2026-12-15. Illness, insulin and ketone monitoring, emergency symptoms with unknown ketones, high glucose despite insulin.
 - Purpose: Symptoms without ketone availability and emergency pathway
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S396 - KDIGO 2024 CKD Clinical Practice Guideline
@@ -3351,11 +3351,11 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Active-use disposition: bibliographic_only (not a permission grant)
 
 ### S417 - NIA What Is Dementia?
-- URL: https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis?services=81
+- URL: https://www.nia.nih.gov/health/what-dementia-symptoms-types-and-diagnosis
 - Region: US
-- Reading status: Indexed subtype and assessment sections inspected; canonical direct fetch failed
+- Reading status: Indexed subtype and assessment sections inspected; canonical direct fetch failed Rechecked 2026-12-15. Indexed agency page opened from search, definition, symptoms, causes including mixed pathology, mimics and diagnostic assessment. Separate direct URL request failed. Same work as the existing NIA entry. Alternative path checked via index.
 - Purpose: Subtype overlap and workup
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S418 - NIA Memory Problems, Forgetfulness, and Aging
@@ -3441,17 +3441,17 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S428 - FDA clears first Alzheimer blood test
 - URL: https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease
 - Region: US
-- Reading status: FDA2025-05-16 announcement intended-use/population/interpretation and no-screening/standalone paragraphs rechecked; no device-study reanalysis.
-- Purpose: Named assay symptomatic age 55+; not screening/standalone
-- Checked: 2026-10-17
+- Reading status: FDA2025-05-16 announcement intended-use/population/interpretation and no-screening/standalone paragraphs rechecked; no device-study reanalysis. Rechecked 2026-12-15. Opening age statement and sections on clinical sample, intended setting, false results and limits of standalone use.
+- Purpose: Historical FDA announcement gives age 55+. For intended use consult the K242706 decision and indications, which specify 50+ in symptomatic specialist care.
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S429 - FDA Class 2 Lumipulse calibrator recall
 - URL: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=217945
 - Region: US
-- Reading status: Recall record product/calibrator lots, reason/actions and open/classified status rechecked; site last-updated2026-10-15, no universal assay-invalidity claim.
+- Reading status: Recall record product/calibrator lots, reason/actions and open/classified status rechecked; site last-updated2026-10-15, no universal assay-invalidity claim. Rechecked 2026-12-15. Inspected K242706 event 98232, product, affected lot scope, reason, actions and status shown as open and classified on the retrieved page. Check current notices with the testing laboratory.
 - Purpose: Lot-specific falsely elevated ratios and result review
-- Checked: 2026-10-17
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S430 - MHRA lecanemab licensing
@@ -3649,9 +3649,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S454 - Pathology Reports
 - URL: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/pathology-reports-fact-sheet
 - Region: US
-- Reading status: read relevant rendered page sections
+- Reading status: read relevant rendered page sections Rechecked 2026-12-15. Specimen origin, microscopic findings, grade, resection margins, lymph nodes, separate molecular results and second opinion.
 - Purpose: Report structure, final diagnosis, adequacy, pending additions and clinical discussion.
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S455 - Genetic Testing for Inherited Cancer Risk
@@ -3689,17 +3689,17 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S459 - NHS: High temperature in adults
 - URL: https://www.nhs.uk/symptoms/fever-in-adults/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Adult fever definition, readings below the usual threshold, digital oral and armpit methods, urgent review for persistent or worsening illness.
 - Purpose: Decision-entry context and proportionate care navigation for high temperature in adults
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S460 - NHS: Chest pain
 - URL: https://www.nhs.uk/symptoms/chest-pain/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Persistent or spreading chest discomfort, associated symptoms and urgent action.
 - Purpose: Decision-entry context and proportionate care navigation for chest pain
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S461 - NHS: Stomach ache
@@ -3729,9 +3729,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S464 - NHS: Rectal bleeding
 - URL: https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Emergency bleeding volume or persistence, dark stool and possible causes.
 - Purpose: Decision-entry context and proportionate care navigation for rectal bleeding
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S465 - NHS: Dizziness
@@ -3745,9 +3745,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S466 - NHS: Fainting
 - URL: https://www.nhs.uk/symptoms/fainting/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Emergency response to collapse during exercise.
 - Purpose: Decision-entry context and proportionate care navigation for fainting
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S467 - NHS: Heart palpitations
@@ -3769,9 +3769,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S469 - NHS: Shortness of breath
 - URL: https://www.nhs.uk/symptoms/shortness-of-breath/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read | Source reconciliation 2026-10-18: New breathing difficulty needs appropriate review; severe difficulty/cyanosis/confusion requires emergency help; no cause diagnosis
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read | Source reconciliation 2026-10-18: New breathing difficulty needs appropriate review; severe difficulty/cyanosis/confusion requires emergency help; no cause diagnosis Rechecked 2026-12-15. Severe breathlessness, inability to speak, colour and mental status changes, immediate and urgent routes. Rechecked 2026-12-15. Severe breathing difficulty and inability to speak as emergency features.
 - Purpose: Decision-entry context and proportionate care navigation for shortness of breath
-- Checked: 2026-10-18
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S470 - NHS: Cough
@@ -3785,17 +3785,17 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S471 - NHS: Urinary tract infections
 - URL: https://www.nhs.uk/conditions/urinary-tract-infections-utis/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Adult symptoms, urgent assessment groups and immediate action.
 - Purpose: Decision-entry context and proportionate care navigation for urinary tract infections
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S472 - NHS: Blood in urine
 - URL: https://www.nhs.uk/symptoms/blood-in-urine/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Urgent assessment, cancer risk, appointment, possible causes and mimics.
 - Purpose: Decision-entry context and proportionate care navigation for blood in urine
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S473 - NHS: Earache
@@ -3809,9 +3809,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S474 - NHS: Hearing loss
 - URL: https://www.nhs.uk/conditions/hearing-loss/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Urgency by onset and associated symptoms, ear safety and communication aids.
 - Purpose: Decision-entry context and proportionate care navigation for hearing loss
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S475 - NHS: Sore throat
@@ -3841,9 +3841,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S478 - NHS: Red eye
 - URL: https://www.nhs.uk/symptoms/red-eye/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. Emergency assessment for red eye with visual change or pain looking at light.
 - Purpose: Decision-entry context and proportionate care navigation for red eye
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S479 - NHS: Eye injuries
@@ -3857,9 +3857,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S480 - NHS: Floaters and flashes
 - URL: https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read Rechecked 2026-12-15. New and changing symptoms, effect on sight and urgent eye checks.
 - Purpose: Decision-entry context and proportionate care navigation for floaters and flashes
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S481 - NHS: Itchy skin
@@ -3905,9 +3905,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S486 - NHS: Back pain
 - URL: https://www.nhs.uk/conditions/back-pain/
 - Region: United Kingdom; local access pathways require adaptation
-- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read | Selected source reconciliation 2026-10-18: Urgent/emergency signs, staying active, worsening with exercise and treatment overview. Displayed source version: Reviewed 2026-03-05. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised.
+- Reading status: Relevant extracted HTML symptom, urgency and self-care sections inspected; no videos viewed or linked full guidelines read | Selected source reconciliation 2026-10-18: Urgent/emergency signs, staying active, worsening with exercise and treatment overview. Displayed source version: Reviewed 2026-03-05. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised. Rechecked 2026-12-15. Emergency neurological features, urgent illness or worsening pain, when to stop exercises.
 - Purpose: Decision-entry context and proportionate care navigation for back pain
-- Checked: 2026-10-18
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S487 - NHS: Transient ischaemic attack
@@ -3921,9 +3921,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S488 - Stevens-Johnson syndrome - NHS
 - URL: https://www.nhs.uk/conditions/stevens-johnson-syndrome/
 - Region: UK
-- Reading status: Parent read relevant HTML symptom, emergency action and treatment sections
+- Reading status: Parent read relevant HTML symptom, emergency action and treatment sections Rechecked 2026-12-15. Rash after medicines or infection, mucosal injury, blistering, emergency hospital care and future avoidance.
 - Purpose: Emergency routing for spreading painful, blistering or peeling rash and mucosal symptoms after a new medicine
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S489 - Emergency care
@@ -4193,9 +4193,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S522 - DVT (deep vein thrombosis) - NHS
 - URL: https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - Region: UK
-- Reading status: Parent read symptoms and urgent/emergency action HTML sections
+- Reading status: Parent read symptoms and urgent/emergency action HTML sections Rechecked 2026-12-15. Single-leg symptoms, possible pulmonary embolism, ultrasound and long journeys. Rechecked 2026-12-15. Postoperative risk, leg symptoms, urgent assessment and chest or breathing emergencies.
 - Purpose: National corroboration of unilateral pain/swelling assessment and emergency chest/breathing symptoms
-- Checked: 2026-10-09
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S523 - WHO SMART Guideline Publications catalogue
@@ -5137,9 +5137,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S640 - AHA Home Blood Pressure Monitoring (reviewed August 14, 2025)
 - URL: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home
 - Region: US / general adult education
-- Reading status: Home device, cuff, technique, repeated readings and urgency sections rechecked2026-10-17; source reviewed2025-08-14, adult US education.
+- Reading status: Home device, cuff, technique, repeated readings and urgency sections rechecked2026-10-17; source reviewed2025-08-14, adult US education. Rechecked 2026-12-15. Severe hypertension, repeat measurement and emergency response.
 - Purpose: Source-linked guide; historical points are not current emergencies
-- Checked: 2026-10-17
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S641 - Abbas, Lichtman and Pillai: Cellular and Molecular Immunology, 7th edition (2012), ISBN 9781437715286
@@ -5273,9 +5273,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S657 - VA/DoD: Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea, version3.0 (2025)
 - URL: https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf
 - Region: Adult VA/DoD clinician guidance; external use needs local context
-- Reading status: Selected printed/physical pp7–8,30–31,34,44–50 inspected on2026-10-17; not full guideline/trials/instrument appendices. Revisited final guidance on 2026-11-25, recommendations 5, 7, 17-18 and 26, digital CBT-I and PAP support.
+- Reading status: Selected printed/physical pp7–8,30–31,34,44–50 inspected on2026-10-17; not full guideline/trials/instrument appendices. Revisited final guidance on 2026-11-25, recommendations 5, 7, 17-18 and 26, digital CBT-I and PAP support. Rechecked 2026-12-15. Current VA listing and selected guideline text on printed pp. 1, 3, 34, 41–50, 92 and 96. Recommendations 2–7, test selection, brief therapy, persistent sleepiness and the research gap on hours of PAP use.
 - Purpose: Insomnia/opportunity distinction, CBT-I/hygiene, outcome/strength/certainty/review-status and selected applicability limits.
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S658 - NHLBI: Sleep Deprivation and Deficiency—How Sleep Affects Your Health
@@ -5777,9 +5777,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S720 - NHS: Migraine (page reviewed2026-03-10)
 - URL: https://www.nhs.uk/conditions/migraine/
 - Region: England; local care routes require adaptation
-- Reading status: Selected symptom and urgent/emergency sections directly read; diagnosis URL redirected here. No video or treatment appraisal.
+- Reading status: Selected symptom and urgent/emergency sections directly read; diagnosis URL redirected here. No video or treatment appraisal. Rechecked 2026-12-15. Aura, emergency headache features, migraine diary and regular meals.
 - Purpose: Attack change and pregnancy/postpartum context; no individual migraine diagnosis, diagnostic criteria or imaging algorithm.
-- Checked: 2026-10-17
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S721 - NHS: CT scan (page reviewed2023-11-08)
@@ -6177,9 +6177,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S770 - WHO Europe. Physical activity. 1 September 2021
 - URL: https://www.who.int/europe/news-room/fact-sheets/item/physical-activity
 - Region: WHO Europe; global recommendation summary
-- Reading status: selected_official_guidance_sections_read; Adult, older-adult and special-population recommendation summary; complete underlying evidence tables not appraised.
+- Reading status: selected_official_guidance_sections_read; Adult, older-adult and special-population recommendation summary; complete underlying evidence tables not appraised. Rechecked 2026-12-15. Age bands, weekly adult ranges, older adult multicomponent exercise, chronic conditions, disability, pregnancy and early years.
 - Purpose: activity_recommendations_and_population_boundaries
-- Checked: 2026-10-18
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S771 - Blood Pressure Lowering Treatment Trialists' Collaboration. Pharmacological blood pressure lowering for primary and secondary prevention of cardiovascular disease across different levels of blood pressure. Lancet 2021;397:1625-1636
@@ -6361,9 +6361,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S793 - NHS: Sudden confusion (delirium)
 - URL: https://www.nhs.uk/symptoms/confusion/
 - Region: United Kingdom; local pathways require adaptation
-- Reading status: Selected source reconciliation 2026-10-18: Signs, immediate-action and waiting-for-help sections. Displayed source version: Reviewed 2024-05-28. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised.
+- Reading status: Selected source reconciliation 2026-10-18: Signs, immediate-action and waiting-for-help sections. Displayed source version: Reviewed 2024-05-28. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised. Rechecked 2026-12-15. Recognition, gradual versus sudden presentation, emergency advice, what to do while waiting and possible causes. Rechecked 2026-12-15. Sudden onset, need for immediate medical assessment and multiple possible causes.
 - Purpose: Sudden confusion requires immediate medical assessment
-- Checked: 2026-10-18
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S794 - NHS: Ectopic pregnancy symptoms
@@ -6385,17 +6385,17 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S796 - NHS: Falls
 - URL: https://www.nhs.uk/conditions/falls/
 - Region: United Kingdom; local pathways require adaptation
-- Reading status: Selected source reconciliation 2026-10-18: Help from a GP/falls service and selected prevention/urgent sections; get-up manoeuvre not adopted. Displayed source version: Reviewed 2025-03-06. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised.
+- Reading status: Selected source reconciliation 2026-10-18: Help from a GP/falls service and selected prevention/urgent sections; get-up manoeuvre not adopted. Displayed source version: Reviewed 2025-03-06. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised. Rechecked 2026-12-15. Immediate and urgent actions, help from primary care and falls services, selected prevention and cause sections. Rechecked 2026-12-15. Primary care review of falls and mobility concerns, strength and balance support.
 - Purpose: Falls review, medicines/vision/home environment and tailored support
-- Checked: 2026-10-18
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S797 - NHS: Heart failure
 - URL: https://www.nhs.uk/conditions/heart-failure/
 - Region: United Kingdom; local pathways require adaptation
-- Reading status: Selected source reconciliation 2026-10-18: Symptoms, urgent/emergency changes, individual care and self-care; detailed drug choices not adopted. Displayed source version: Reviewed 2026-06-26. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised.
+- Reading status: Selected source reconciliation 2026-10-18: Symptoms, urgent/emergency changes, individual care and self-care; detailed drug choices not adopted. Displayed source version: Reviewed 2026-06-26. Linked guidelines, videos, questionnaires, complete underlying studies and product-specific regimens not appraised. Rechecked 2026-12-15. Symptoms, emergency and urgent pathways, heart and lung tests, regular weighing and cardiac rehabilitation.
 - Purpose: Deterioration and care-team review; no sodium/fluid or potassium-salt-substitute rule
-- Checked: 2026-10-18
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S798 - NHS: Eating disorders overview
@@ -6977,9 +6977,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S870 - NHS, Alcohol-use disorder
 - URL: https://www.nhs.uk/conditions/alcohol-use-disorder/
 - Region: England
-- Reading status: Public guidance on dependence, reducing/stopping, withdrawal signs including emergency symptoms, support and pregnancy read. NHS/OGL attribution retained. No clinician protocol, home taper or drug doses taken from this source.
+- Reading status: Public guidance on dependence, reducing/stopping, withdrawal signs including emergency symptoms, support and pregnancy read. NHS/OGL attribution retained. No clinician protocol, home taper or drug doses taken from this source. Rechecked 2026-12-15. Symptoms after reducing alcohol, medical advice before stopping, severe withdrawal and emergency transport.
 - Purpose: Recognize potentially dangerous withdrawal; prompt assessment and emergency referral when indicated, followed by ongoing support.
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S871 - St Petersburg Research Institute of Phthisiopulmonology, national tobacco cessation telephone service
@@ -7049,33 +7049,33 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S879 - CDC. How to Measure Physical Activity Intensity. Updated 4 December 2025
 - URL: https://www.cdc.gov/physical-activity-basics/measuring/index.html
 - Region: United States; public adult activity guidance
-- Reading status: Read relative versus absolute intensity, the talk test and examples. No individual fitness testing or exercise clearance.
+- Reading status: Read relative versus absolute intensity, the talk test and examples. No individual fitness testing or exercise clearance. Rechecked 2026-12-15. Relative effort and talk test. Rechecked 2026-12-15. Relative and absolute intensity, talk test, perceived effort and examples by activity.
 - Purpose: Practical relative intensity for aerobic activity
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S880 - CDC. What Counts as Physical Activity for Older Adults. Updated 4 December 2025
 - URL: https://www.cdc.gov/physical-activity-basics/adding-older-adults/what-counts.html
 - Region: United States; community-dwelling adults aged 65 and older
-- Reading status: Read aerobic, muscle-strengthening, balance and multicomponent activity sections. Descriptive examples, not a patient-specific training program.
+- Reading status: Read aerobic, muscle-strengthening, balance and multicomponent activity sections. Descriptive examples, not a patient-specific training program. Rechecked 2026-12-15. Relative intensity, combining balance and strength with endurance, tai chi examples.
 - Purpose: Examples of age-appropriate strength, endurance and balance activity
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S881 - CDC. Increasing Physical Activity among Adults with Disabilities
 - URL: https://www.cdc.gov/disability-and-health/conditions/physical-activity.html
 - Region: United States; adults living with disability
-- Reading status: Read the activity guidance, barriers and adapted activity options. Reviewed starting from current abilities, gradual changes and accessible settings. No disease-specific rehabilitation protocol evaluated.
+- Reading status: Read the activity guidance, barriers and adapted activity options. Reviewed starting from current abilities, gradual changes and accessible settings. No disease-specific rehabilitation protocol evaluated. Rechecked 2026-12-15. Accessible settings, gradual increases, wheeling, handcycling and adapted strengthening.
 - Purpose: Adapted aerobic and strengthening activity, short starts and practical access
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S882 - CDC. Strategies to Prevent Worsening of Symptoms in ME/CFS. 10 May 2024
 - URL: https://www.cdc.gov/me-cfs/hcp/clinical-care/treating-the-most-disruptive-symptoms-first-and-preventing-worsening-of-symptoms.html
 - Region: United States; clinical care guidance for ME/CFS
-- Reading status: Read the sections on post-exertional malaise and individual activity planning. Not a comparative efficacy trial or a prescription for a particular level of exercise.
+- Reading status: Read the sections on post-exertional malaise and individual activity planning. Not a comparative efficacy trial or a prescription for a particular level of exercise. Rechecked 2026-12-15. ME/CFS and delayed post-exertional malaise, pacing and dividing chores.
 - Purpose: Activity management, delayed symptoms, avoidance of pushing beyond current tolerance
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S883 - CDC. Long COVID Clinical Guidance. 9 March 2026
@@ -7105,9 +7105,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S886 - NHLBI. Physical Activity and Your Heart: Risks. Updated 24 March 2022
 - URL: https://www.nhlbi.nih.gov/health/heart/physical-activity/risks
 - Region: United States; general education on physical activity and cardiovascular risks
-- Reading status: Read clinical symptom and cardiac-risk discussion, including fitness, intensity and known heart disease. This public overview does not establish fitness to compete.
+- Reading status: Read clinical symptom and cardiac-risk discussion, including fitness, intensity and known heart disease. This public overview does not establish fitness to compete. Rechecked 2026-12-15. Fitness, sudden vigorous exertion, cardiac symptoms and individualized planning for chronic conditions.
 - Purpose: Exertional symptoms that need review and contextualizing vigorous effort
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S887 - Bates et al. Effectiveness of workshops to teach a home-based exercise program (BEST at Home) for preventing falls in community-dwelling people aged 65 years and over: a pragmatic randomised controlled trial. BMC Geriatrics, 2022
@@ -7121,9 +7121,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S888 - WHO: Use of lower-sodium salt substitutes (2025 guideline)
 - URL: https://www.who.int/publications/i/item/9789240105591
 - Region: Global; WHO guideline for discretionary table salt in adults
-- Reading status: Opened WHO's guideline and inspected the WHO-hosted PDF recommendation, strength, discretionary-use scope, exclusions, potassium-handling and iodization remarks. Its recommendations do not cover industrial or restaurant salt substitutes.
+- Reading status: Opened WHO's guideline and inspected the WHO-hosted PDF recommendation, strength, discretionary-use scope, exclusions, potassium-handling and iodization remarks. Its recommendations do not cover industrial or restaurant salt substitutes. Rechecked 2026-12-15. Read the WHO overview and the guideline chapter at https://www.ncbi.nlm.nih.gov/books/NBK612035/ on recommendation strength, exclusions, evidence gaps and household use.
 - Purpose: Conditional suggestion for eligible adults who add table salt; identifies people and uses outside that recommendation.
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S889 - Dicken et al.: Ultraprocessed or minimally processed diets following healthy dietary guidelines on weight and cardiometabolic health (UPDATE, 2025)
@@ -7417,9 +7417,9 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S925 - Centers for Disease Control and Prevention: Treatment of ringworm
 - URL: https://www.cdc.gov/ringworm/treatment/index.html
 - Region: United States
-- Reading status: Read CDC-authored treatment sections on scalp infection and topical corticosteroids. No species-specific regimen or duration extrapolated to individual cases.
+- Reading status: Read CDC-authored treatment sections on scalp infection and topical corticosteroids. No species-specific regimen or duration extrapolated to individual cases. Rechecked 2026-12-15. Testing, harms of steroid creams in possible tinea, scalp and nail distinctions.
 - Purpose: Prescribed systemic treatment for scalp ringworm and avoiding topical steroids for suspected infection.
-- Checked: 2026-11-25
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
 
 ### S926 - National Institute of Arthritis and Musculoskeletal and Skin Diseases: Alopecia areata overview
@@ -7724,4 +7724,2460 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Reading status: Read Annex E.3, including the Clean Pixel Data Option. Technical standard, original fact summary only.
 - Purpose: Explain why checking burned-in identifiers is separate from masking display annotations or processing metadata.
 - Checked: 2026-11-25
+- Active-use disposition: not_determined (not a permission grant)
+
+### S964 - NIDDK — Diagnosis of Urinary Retention
+- URL: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis
+- Region: US
+- Reading status: Page reviewed 2019-12. History, examination, postvoid residual urine measurement, lab tests and uroflowmetry. US public education. Older review. No universal residual threshold or test sequence.
+- Purpose: URO-1, URO-2 — Can sudden inability to pass urine wait if there is little pain?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S965 - NIDDK — Hematuria (Blood in the Urine)
+- URL: https://www.niddk.nih.gov/health-information/urologic-diseases/hematuria-blood-urine
+- Region: US
+- Reading status: Page reviewed 2022-10. Definition, visible versus microscopic blood, clots, possible causes, urinalysis and menstrual contamination. US public education. No individual cancer estimate or risk-based testing pathway.
+- Purpose: URO-3 — What if urine looked pink only once and there was no pain?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S966 - NIDDK — Symptoms & Causes of Kidney Infection (Pyelonephritis)
+- URL: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes
+- Region: US
+- Reading status: Page reviewed 2024-10. Symptoms, when to seek care, possible sepsis and spread from the bladder. US public education. Symptoms overlap with other conditions. No microbiological confirmation.
+- Purpose: URO-4 — When does painful urination raise concern about infection beyond the bladder?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S967 - England — Vaginal bleeding in pregnancy
+- URL: https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/
+- Region: England
+- Reading status: Page reviewed 2026-02-17. Spotting, urgent advice, immediate action, possible tests and causes. Page text only. England. Pregnancy bleeding. No postpartum protocol or universal maternity service number.
+- Purpose: GYN-2 — How urgent are pelvic pain or spotting when pregnancy is possible?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S968 - England — Endometriosis
+- URL: https://www.nhs.uk/conditions/endometriosis/
+- Region: England
+- Reading status: Page reviewed 2024-08-27. Bowel and bladder involvement, symptom patterns, functional impact, assessment, alternatives and possible referral. England. Public education. No inference about scan sensitivity, disease stage or fertility outcomes.
+- Purpose: GYN-1 — Can pain with bowel movements or urination around periods point to endometriosis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S969 - Chief Medical Officer’s annual report 2023: Health in an ageing society — executive summary and recommendations
+- URL: https://www.gov.uk/government/publications/chief-medical-officers-annual-report-2023-health-in-an-ageing-society/executive-summary-and-recommendations
+- Region: England
+- Reading status: England, updated 2023-11-16. Executive summary on maintaining independence and adapting surroundings, sections 7 and 8 on multimorbidity and frailty, recommendation d. Population health report for England. No individual frailty scale, prognosis or treatment criteria.
+- Purpose: GER-1 — Do several chronic diagnoses establish frailty?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S970 - US Preventive Services Task Force, Falls Prevention in Community-Dwelling Older Adults: Interventions
+- URL: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions
+- Region: US
+- Reading status: US, final recommendation 2024-06-04. Recommendation summary, net benefit, practice considerations and supporting evidence on study scope, benefits and harms of exercise and multifactorial interventions. Community settings and increased fall risk. Trials confined to specific disease management, such as moderate to severe neurocognitive disorders, were excluded. Individual trials were not independently reviewed.
+- Purpose: GER-3 — Can exercise prevent falls, and which outcomes remain uncertain?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S971 - Delirium — MedlinePlus health topic summary
+- URL: https://medlineplus.gov/delirium.html
+- Region: US
+- Reading status: US, updated 2023-10-18. NLM health topic summary on delirium types, causes, risks, symptoms, fluctuating course and coexistence with dementia. General overview. Its blanket statement excluding hallucinations in dementia conflicts with NIA’s description of dementia symptoms and is excluded here.
+- Purpose: GER-4, DEM-3 — Can delirium look quiet in someone who already has dementia?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S972 - National Institute on Aging, What Is Mild Cognitive Impairment?
+- URL: https://www.nia.nih.gov/alzheimers/topics/mild-cognitive-impairment
+- Region: US
+- Reading status: US, undated in the retrieved version. Indexed agency page opened from search, sections on symptoms, independence, assessment and possible trajectories. Separate direct URL request failed. Conceptual distinctions only. No treatment claims, progression estimates or fixed follow-up intervals taken from this undated page.
+- Purpose: DEM-1 — Which gradual memory changes warrant evaluation for dementia or Alzheimer’s disease?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S973 - Looking after someone with dementia
+- URL: https://www.nhs.uk/conditions/dementia/living-with-dementia/looking-after-someone/
+- Region: England
+- Reading status: England, reviewed 2025-01-08. Support and assessment for carers, everyday tasks, washing and bathing, and taking a break from caring. Practical suggestions and service options in England. No determination of capacity, suitability of equipment or entitlement elsewhere.
+- Purpose: DEM-3 — How can someone support daily care without taking over every task?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S974 - FDA 510(k) decision summary K242706, Lumipulse G pTau217/β-Amyloid 1-42 Plasma Ratio
+- URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/K242706.pdf
+- Region: US
+- Reading status: US, decision 2025-05-16. Indications and result categories on p. 2, selected clinical performance text on pp. 27–28 and 30–32. Visually checked pp. 2 and 31 and the matching Indications for Use on p. 4 of https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242706.pdf Single prescription device. The clinical study included ages 52–93. Use p. 31 counts, as the following narrative contains an inconsistent denominator for positive results. No general-population evaluation or full analytical review.
+- Purpose: DEM-2 — What does a Lumipulse Alzheimer’s blood test result actually establish?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S975 - MedlinePlus Medical Test — Sleep Study
+- URL: https://medlineplus.gov/lab-tests/sleep-study/
+- Region: US
+- Reading status: US National Library of Medicine, updated 2024-09-16. What a sleep study measures, reasons for a study, laboratory and home procedures, equipment and limits of home studies. Patient education about the recording methods. The simplified results section is unsuitable for diagnostic cutoffs or scoring respiratory events.
+- Purpose: SLP-2 — When does an inconclusive home sleep apnea test call for a laboratory study?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S976 - CDC/NIOSH — Driver Fatigue on the Job
+- URL: https://www.cdc.gov/niosh/motor-vehicle/driver-fatigue/index.html
+- Region: US
+- Reading status: US CDC/NIOSH, dated 2026-10-28. Causes and effects of fatigue, employer responsibilities, worker actions, temporary countermeasures and persistent fatigue. Occupational safety guidance. No individual fitness assessment or jurisdiction-specific commercial driving rules.
+- Purpose: SLP-4 — How should a driver respond to lane drift or gaps in memory after a night shift?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S977 - CDC/NIOSH Training for Nurses on Shift Work and Long Work Hours — Be Aware of the Dangers of Sleepiness and Fatigue
+- URL: https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod2/23.html
+- Region: US
+- Reading status: US CDC/NIOSH, module 2, page 23, reviewed 2020-03-31. Page text about self-assessment under sleep deprivation, warning signs, stopping and handing driving to an alert person. Training for shift-working nurses. The same agency also authored the newer driver guidance. No validated reaction-time test or safe waiting interval.
+- Purpose: SLP-4 — How should a driver respond to lane drift or gaps in memory after a night shift?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S978 - NHLBI — Living With Sleep Apnea
+- URL: https://www.nhlbi.nih.gov/health/sleep-apnea/living-with
+- Region: US
+- Reading status: US NHLBI, updated 2025-01-09. Follow-up, using and maintaining a PAP machine, device data, mask problems and driving safety. Patient education for established sleep apnea. No pressure settings, insurance entitlement or individual driving clearance.
+- Purpose: SLP-3 — Does reaching four hours of positive airway pressure use mean sleep apnea is controlled?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S979 - CDC — About Primary Immunodeficiency (PI)
+- URL: https://www.cdc.gov/primary-immunodeficiency/about/
+- Region: US
+- Reading status: US CDC, dated 2026-04-20. What it is, age of recognition, signs and symptoms, referral and family health history. Public health overview across ages. The examples lack sensitivity, specificity and a validated threshold for referral.
+- Purpose: IMM-1 — Which features of recurring infections make an immune evaluation worth discussing?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S980 - CDC — Altered Immunocompetence
+- URL: https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html
+- Region: US
+- Reading status: US CDC, page dated 2024-06-26, identifies guidance as of 2023-08-01. Updates and General Principles only for the distinction between primary and acquired conditions, medication effects, quantitative antibodies, specific antibodies and cellular measures. Vaccination context and expert consensus incorporating older IDSA guidance. Used for concepts only. No current vaccine schedule, diagnostic workup or treatment decision inferred.
+- Purpose: IMM-1, IMM-2 — Which features of recurring infections make an immune evaluation worth discussing?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S981 - MedlinePlus Medical Test — Immunoglobulins Blood Test
+- URL: https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/
+- Region: US
+- Reading status: US National Library of Medicine, updated 2025-06-12. What is measured, indications, medication context, causes of high or low values and need for further assessment. Educational interpretation. No age-specific laboratory ranges, diagnostic criteria for an individual disorder or indications for replacement therapy.
+- Purpose: IMM-1, IMM-2 — Which features of recurring infections make an immune evaluation worth discussing?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S982 - NIH Office of Dietary Supplements — Dietary Supplements for Immune Function and Infectious Diseases
+- URL: https://ods.od.nih.gov/factsheets/ImmuneFunction-HealthProfessional/
+- Region: US
+- Reading status: US NIH ODS health professional fact sheet, updated 2025-03-10. Introduction and opening Vitamins and Minerals discussion through the overview of routine supplementation, deficiency and infection outcomes. Agency synthesis without a new appraisal of underlying trials. The general conclusion cannot settle a specific formulation, infection or therapeutic use.
+- Purpose: IMM-2, IMM-3 — Can total immunoglobulin levels certify that the immune system works normally?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S983 - NIH Office of Dietary Supplements — Zinc
+- URL: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
+- Region: US
+- Reading status: US NIH ODS health professional fact sheet, updated 2026-01-06. Introduction, Assessing zinc status and Health Risks from Excessive Zinc, including infection-related variation and effects on copper absorption and immune function. Nutritional assessment and excess intake only. Product-specific indications, dose selection and trials of short-term cold treatments were outside scope.
+- Purpose: IMM-3 — Does a low zinc result during a cold justify taking a high-dose immune supplement all winter?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S984 - World Health Organization. WHO updates guidelines on fats and carbohydrates
+- URL: https://www.who.int/news/item/17-07-2023-who-updates-guidelines-on-fats-and-carbohydrates
+- Region: Global
+- Reading status: Global guidance summary, 2023-07-17. Read the official summary on fat quality, foods contributing saturated fat and suggested replacement nutrients. Population guidance. The full guideline chapter was inaccessible. No independent appraisal of underlying reviews or assignment of recommendation grades.
+- Purpose: NUT-1, NUT-2 — What replaces the saturated fat when a meal changes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S985 - Zong et al. Intake of individual saturated fatty acids and risk of coronary heart disease in US men and women
+- URL: https://www.bmj.com/content/355/bmj.i5796
+- Region: US
+- Reading status: US cohorts. BMJ 355, i5796, 2016-11-23. DOI 10.1136/bmj.i5796. Read cohort selection, diet updates, coronary endpoint ascertainment, substitution model, pooled estimates, limitations, funding and conflicts. Diet questionnaires, residual confounding and correlated nutrients limit causal inference. NIH funded. Authors disclosed Unilever employment or fellowship support and other industry links. No supplements or individual data reviewed.
+- Purpose: NUT-1 — What replaces the saturated fat when a meal changes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S986 - Khaw et al. Randomised trial of coconut oil, olive oil or butter on blood lipids and other cardiovascular risk factors in healthy men and women
+- URL: https://bmjopen.bmj.com/content/8/3/e020167.long
+- Region: UK
+- Reading status: UK. BMJ Open 8, e020167, 2018-03-06. DOI 10.1136/bmjopen-2017-020167. Read eligibility, allocation, dietary instructions, primary outcome, follow-up, pairwise results, adherence discussion, funding and conflicts. Four weeks in selected volunteers. No controlled calorie exchange or long-term cardiovascular event assessment. BBC, NIHR and MRC support. No competing interests declared. Supplements not examined.
+- Purpose: NUT-2 — Do similar short-term LDL results make coconut and olive oils interchangeable for heart health?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S987 - Zhang et al. Effect of home cook interventions for salt reduction in China: cluster randomised controlled trial
+- URL: https://pubmed.ncbi.nlm.nih.gov/37620015/
+- Region: China
+- Reading status: China. BMJ 382, e074258, 2023-08-24. DOI 10.1136/bmj-2022-074258. Read published PDF text for eligibility, allocation, intervention, outcomes, adjusted model, Table 2, narrative results, sensitivity analysis, limitations, funding and article licence. Extracted PDF abstract text showed 328.8 mg/day. The abstract read at https://pubmed.ncbi.nlm.nih.gov/37620015/ shows 336.8 mg/day. Table 2 and Results agree on 336.8 mg/day. The card uses the latter and flags this discrepancy. Extracted PDF text from https://www.bmj.com/content/bmj/382/bmj-2022-074258.full.pdf Only one 24-hour urine collection per time point. 157 of 1,576 lost to follow-up. Package components cannot be separated. UK NIHR funding and unpaid advocacy roles disclosed. No visual PDF or supplement review.
+- Purpose: NUT-3 — What did coaching home cooks change, and can a family safely switch to potassium salt?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S988 - Iuliano et al. Effect of dietary sources of calcium and protein on hip fractures and falls in older adults in residential care
+- URL: https://www.bmj.com/content/375/bmj.n2364
+- Region: Australia
+- Reading status: Victoria, Australia. BMJ 375, n2364, 2021-10-21. DOI 10.1136/bmj.n2364. Read facility and resident selection, menu changes, endpoint hierarchy, fracture verification, analysis, facility losses, fracture and mortality results, harms, limitations, funding and disclosures. Rolling enrolment and low initial dairy provision. Detailed intake assessed in a subset. Dairy industry, academic and foundation funding. Authors report no funder role. Supplements not reviewed.
+- Purpose: NUT-4 — Can improving food provision in residential care prevent fractures?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S989 - Gill et al. Effect of structured physical activity on prevention of serious fall injuries in adults aged 70–89: randomized clinical trial (LIFE Study)
+- URL: https://www.bmj.com/content/352/bmj.i245
+- Region: US
+- Reading status: United States. BMJ 352, i245, 2016-02-03. DOI 10.1136/bmj.i245. Read eligibility, intervention, injury adjudication, statistical power, time to first serious injury, subgroup analyses, limitations, funding and disclosures. NIH-supported trial. A prespecified secondary outcome, with limited power for modest effects. No independent review of the mobility paper, appendices or every safety endpoint.
+- Purpose: AGE-1 — If exercise reduces falls, can it also be said to prevent serious fall injuries?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S990 - Stathi et al. A group-based exercise and behavioural maintenance intervention for adults over 65 years with mobility limitations: the REACT RCT
+- URL: https://www.ncbi.nlm.nih.gov/books/NBK588028/
+- Region: England
+- Reading status: England. NIHR Journals Library, Public Health Research 10(14), 2022-12. DOI 10.3310/MQBW6832. Read report abstract, interests, funding, results at https://www.ncbi.nlm.nih.gov/books/NBK588028/ on participants, 24-month outcomes, missing data and harms, and selected limitations at https://www.ncbi.nlm.nih.gov/books/NBK588015/. Report entry https://www.ncbi.nlm.nih.gov/books/NBK588021/ One NIHR-funded trial. Most participants were white. Participants knew allocation. Assessors were masked. Secondary outcomes were exploratory. No complete methods chapter, appendices or economic model review.
+- Purpose: AGE-2 — Can group exercise help preserve lower-limb function after classes end?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S991 - Harwood et al. Promoting Activity, Independence, and Stability in Early Dementia and mild cognitive impairment (PrAISED): randomised controlled trial
+- URL: https://www.bmj.com/content/382/bmj-2023-074787.full
+- Region: England
+- Reading status: England. BMJ 382, e074787, 2023-08-29. DOI 10.1136/bmj-2023-074787. Read recruitment, eligibility, comparator, 12-month function endpoint, analysis and imputation, follow-up losses, exploratory cognition, safety, pandemic effects, funding and interests. NIHR-funded trial. Participants, therapists and outcome collectors knew the allocation. Missing outcomes and pandemic disruption limit inference. Supplements and process evaluation not independently appraised.
+- Purpose: AGE-3 — Does better performance on cognitive tests show that rehabilitation preserves independence in early dementia?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S992 - AHRQ. Medications at Transitions and Clinical Handoffs (MATCH) Toolkit for Medication Reconciliation. Introduction
+- URL: https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html
+- Region: US
+- Reading status: US toolkit page created August 2012, reviewed July 2022. 2026-12-15. Introduction on comparing home use with discharge orders, including nonprescription products, resolving discrepancies with the prescriber and providing an updated list. Hospital process guidance. No individual stop date, dosing rule or intervention effect was evaluated.
+- Purpose: MED-1 — How can an older adult resolve conflicting stop dates and possible duplicate medicines after discharge?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S993 - AHRQ. Re-Engineered Discharge (RED) Toolkit. Tool 5. How To Conduct a Postdischarge Followup Phone Call
+- URL: https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool5.html
+- Region: US
+- Reading status: US RED toolkit index created March 2013, reviewed March 2025. No separate Tool 5 revision date visible. 2026-12-15. Tool 5, Check Medicines and Documenting Your Call. Toolkit index checked for authorship and dates. Staff follow-up training. This source gives examples of conflicting instructions without deciding which document should prevail.
+- Purpose: MED-1 — How can an older adult resolve conflicting stop dates and possible duplicate medicines after discharge?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S994 - US Food and Drug Administration. The Over-the-Counter Drug Facts Label
+- URL: https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label
+- Region: US
+- Reading status: US consumer web page. No revision date visible in the retrieved text. 2026-12-15. Active ingredients, directions, supplement-label distinction and warning about reformulations and similar trade names. US nonprescription drug labeling. No specific package, supplement or foreign formulation was checked.
+- Purpose: MED-1 — How can an older adult resolve conflicting stop dates and possible duplicate medicines after discharge?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S995 - Council on Family Health, National Consumers League and FDA. Drug Interactions. What You Should Know
+- URL: https://www.fda.gov/drugs/resources-drugs/drug-interactions-what-you-should-know
+- Region: US
+- Reading status: US consumer web page. No revision date visible in the retrieved text. 2026-12-15. Drug Interactions and Over-the-Counter Medicines, Learning More About Drug Interactions and partner credit. Checked overlap of active ingredients across products. Supports checking for duplicate exposure. The example warnings cannot clear any particular combination. Rechecked 2026-12-15. Types of interactions, OTC label sections, questions for pharmacists, dietary supplements and herbals.
+- Purpose: MED-1 — How can an older adult resolve conflicting stop dates and possible duplicate medicines after discharge?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S996 - National Institute of Diabetes and Digestive and Kidney Diseases. Celiac Disease Tests
+- URL: https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals
+- Region: US
+- Reading status: US NIH professional reference, reviewed February 2021. 2026-12-15. Serologic tests, tTG and DGP antibodies, IgA deficiency, laboratory testing sequences and intestinal biopsies after negative serology. Professional overview. Does not quantify the effect of partial gluten restriction or define a personal gluten challenge. Current specialist criteria for biopsy-free diagnosis were outside this reading.
+- Purpose: CEL-1 — Does a negative celiac tTG-IgA test rule out disease when total IgA is low and gluten intake has fallen?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S997 - US Preventive Services Task Force. Osteoporosis to Prevent Fractures. Screening
+- URL: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
+- Region: US
+- Reading status: US final recommendation statement, 2025-01-14. 2026-12-15. Recommendation and clinician summaries, net benefit, eligibility, risk factors, DXA and FRAX screening considerations, pooled fracture results and screening harms. Inspected source and copyright notices. The Task Force summarized three European screening trials in older women. One trial contributed a per-protocol population. Individual trial reports were not independently appraised.
+- Purpose: BONE-1 — When does osteoporosis screening make sense before age 65 after menopause?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S998 - FDA, K242706 Lumipulse G pTau 217 / beta-amyloid 1-42 plasma ratio, indications for use
+- URL: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242706.pdf
+- Region: US
+- Reading status: US 510(k) K242706, May 2025. Indications for Use p. 4 and intended use p. 6. Compared with decision summary section III and press release. One device and jurisdiction. Recheck later changes, assay and lot.
+- Purpose: DEM-2 — What does a Lumipulse Alzheimer’s blood test result actually establish?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S999 - Hayward et al. D-mannose for prevention of recurrent urinary tract infection among women, JAMA Internal Medicine
+- URL: https://pubmed.ncbi.nlm.nih.gov/38587819/
+- Region: UK
+- Reading status: 2024, doi 10.1001/jamainternmed.2024.0264. PubMed abstract only. Design, setting, recruitment, outcome definition, counts, sensitivity analyses and interval. Full harms, funding, allocation and protocol audit pending.
+- Purpose: URO-6 — Does D-mannose prevent recurrent urinary infections?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1000 - D-mannose for prevention of recurrent urinary tract infection in adult women, updated systematic review of randomized trials
+- URL: https://pubmed.ncbi.nlm.nih.gov/41195062/
+- Region: International
+- Reading status: November 2025, doi 10.1177/17571774251394869. PubMed abstract only, methods, recurrence, adverse events, conflict statement and reference to PMID 38587819. Substantial heterogeneity. Search cutoff and study-level risk of bias unverified.
+- Purpose: URO-6 — Does D-mannose prevent recurrent urinary infections?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1001 - Al-Hajjaj et al. D-mannose monotherapy for recurrent urinary tract infections in women, review and meta-analysis
+- URL: https://pubmed.ncbi.nlm.nih.gov/41942398/
+- Region: International
+- Reading status: 2025 journal issue, PubMed publication date 2026-03-13, doi 10.5152/tud.2026.25070. Abstract only, eligibility, mixed designs, placebo or control analysis and reference to PMID 38587819. Search cutoff and overlap across pooled analyses require full-text inspection.
+- Purpose: URO-6 — Does D-mannose prevent recurrent urinary infections?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1002 - Serbian cancer screening office, organised screening programme overview
+- URL: https://www.skriningsrbija.rs/srl/opste-informacije-o-skriningu/
+- Region: Serbia
+- Reading status: Undated national overview with older guideline references. Cervical and colorectal screening sections including target groups, tests, result handling, referral and follow-up. Confirms described programme. Verify current local implementation, eligibility and referral access.
+- Purpose: GYN-4, RS-1 — Does a Serbian HPV and Pap pilot change the routine cervical screening programme?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1003 - Batut, results of cervical screening pilot with combined HPV testing and cytology
+- URL: https://www.skriningsrbija.rs/src/vesti/41399/detaljnije/w/0/kljucni-rezultati-pilot-projekta-skrining-raka-grlica-materice-istovremeno-hpv-testiranje-i-citologija/
+- Region: Serbia
+- Reading status: 29 April 2026. Pilot scope, timing, sites, testing method, exclusions and programme planning. Historical pilot only. No national rollout, entitlement or clinical efficacy inference.
+- Purpose: GYN-4 — Does a Serbian HPV and Pap pilot change the routine cervical screening programme?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1004 - NLM, PubMed User Guide
+- URL: https://pubmed.ncbi.nlm.nih.gov/help/
+- Region: International
+- Reading status: Live help page. Search Details, article types, systematic review filter and Title/Abstract field tags. Database syntax and retrieval only. No claim of exhaustive coverage. Rechecked 2026-12-15. Preprints and Exclude preprints sections. Publication type and exclusion syntax, scope of NIH-supported preprint indexing.
+- Purpose: Evidence search and revision methods
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1005 - NLM, Errata, Retractions, and Other Linked Citations in PubMed
+- URL: https://www.nlm.nih.gov/bsd/policy/errata.html
+- Region: International
+- Reading status: NLM policy page. Introduction and errata linkage. Links depend on notices and indexing. A missing link cannot certify a paper.
+- Purpose: Evidence search and revision methods
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1006 - Crossref, Crossmark
+- URL: https://www.crossref.org/services/crossmark/
+- Region: International
+- Reading status: Crossref service page. Current status, member participation, correction and retraction updates. Publisher participation and reporting are required. No independent article audit. Rechecked 2026-12-15. Status button, correction or retraction links, publisher-supplied metadata and reporting limits.
+- Purpose: Evidence search and revision methods
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1007 - WHO Trial Registration Data Set
+- URL: https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set
+- Region: International
+- Reading status: Version 1.3.1. Items 16, 19, 20 and 23 on timing, outcomes, protocols and results. Data field definitions do not validate the contents of any trial record.
+- Purpose: Evidence search and revision methods
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1008 - PRISMA-S, reporting literature searches
+- URL: https://www.prisma-statement.org/prisma-search
+- Region: International
+- Reading status: 2021 extension, doi 10.1186/s13643-020-01542-z. Official index and publication pointers only. Navigation to reporting guidance only. No checklist compliance or quality score claimed.
+- Purpose: Evidence search and revision methods
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1009 - DO-HEALTH, individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks
+- URL: https://pubmed.ncbi.nlm.nih.gov/39900648/
+- Region: Switzerland, selected trial sample
+- Reading status: Nature Aging, 3 February 2025, doi 10.1038/s43587-024-00793-y. Selected sections of the open publisher PDF. Checked the Swiss subgroup, timing, four clocks, multiplicity strategy, limitations, reporting summary and conflicts. Exploratory biomarker analysis. No independent audit of raw data, supplements, protocol, adverse events or survival. https://www.nature.com/articles/s43587-024-00793-y.pdf
+- Purpose: AGE-4 — Does a change in biological age on an epigenetic clock mean extra months of life?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1010 - National Cancer Institute — Symptoms of Cancer
+- URL: https://www.cancer.gov/about-cancer/diagnosis-staging/symptoms
+- Region: US
+- Reading status: Updated 2019-05-16, checked 2026-12-15. Persistent symptoms, pain as an unreliable signal and unexplained lumps. General recognition only. No local referral deadline or disease probability.
+- Purpose: ONC-1 — What if a new lump is painless and routine blood tests are normal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1011 - National Cancer Institute — How Cancer Is Diagnosed
+- URL: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis
+- Region: US
+- Reading status: Updated 2023-01-17, checked 2026-12-15. Symptoms and abnormal screening, limits of laboratory findings, imaging and tissue confirmation. General pathway. The sequence depends on the suspected disease and site.
+- Purpose: ONC-1, ONC-2 — What if a new lump is painless and routine blood tests are normal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1012 - National Cancer Institute — Cancer Staging
+- URL: https://www.cancer.gov/about-cancer/diagnosis-staging/staging
+- Region: US
+- Reading status: Reviewed 2022-10-14, checked 2026-12-15. Extent at diagnosis, history of progression, TNM elements and malignancies with other staging systems. General overview. Use the applicable site, edition and date for actual staging.
+- Purpose: ONC-3 — Does grade 3 mean stage III, and what does a positive margin mean?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1013 - National Cancer Institute — Biomarker Testing for Cancer Treatment
+- URL: https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment
+- Region: US
+- Reading status: Updated 2021-12-14, checked 2026-12-15. Tumor testing and inherited variants, uncertain results, testing limitations, matching therapy and genetic counseling. Conceptual distinction only. Drug matches and indications must be checked afresh.
+- Purpose: ONC-4 — Does a tumor biomarker mean the family inherited the change?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1014 - National Cancer Institute — Infection and Neutropenia during Cancer Treatment
+- URL: https://www.cancer.gov/about-cancer/treatment/side-effects/infection
+- Region: US
+- Reading status: Reviewed 2020-01-23, checked 2026-12-15. Infection alarms, 38 degrees Celsius example, urgency, contacting the cancer team and fever medicines masking illness. Urgent oncology education. This is not a case definition or permission to wait for a threshold.
+- Purpose: ONC-5 — Can a fever during chemotherapy wait until morning?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1015 - National Cancer Institute — Palliative Care in Cancer
+- URL: https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/palliative-care-fact-sheet
+- Region: US
+- Reading status: Reviewed 2021-11-01, checked 2026-12-15. NCI explanations of care goals, concurrent symptom care, support for caregivers and distinction from hospice. US concepts only. No survival claims, coverage guarantees or local hospice rules.
+- Purpose: ONC-6 — Does a palliative care referral mean cancer treatment has ended?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1016 - National Cancer Institute — How Do Clinical Trials Work?
+- URL: https://www.cancer.gov/research/participate/clinical-trials/how-trials-work
+- Region: US
+- Reading status: Updated 2024-11-08, checked 2026-12-15. Typical aims of early and comparative phases, randomization, adverse effects and treatment assignment. Common oncology designs. Verify each protocol, including atypical and combined phases.
+- Purpose: FRT-1 — How much does a promising early trial establish?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1017 - US FDA — Accelerated approval of tirabrutinib for primary central nervous system lymphoma
+- URL: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma
+- Region: US
+- Reading status: Decision 2026-12-03, checked 2026-12-15. Indication and prior therapy, PROSPECT Part A design, response estimates and selected warnings. Dated regulatory summary of a single arm. No comparative survival estimate, dosing or current label assurance.
+- Purpose: FRT-2 — Does a 68% tumor response rate mean a 68% chance of cure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1018 - US FDA — Adjuvant atezolizumab for muscle invasive bladder cancer with molecular residual disease
+- URL: https://www.fda.gov/drugs/cancer-approvals/fda-approves-atezolizumab-adjuvant-treatment-muscle-invasive-bladder-cancer-patients-molecular
+- Region: US
+- Reading status: Decision 2026-05-15, checked 2026-12-15. Authorized test requirement, postoperative setting, IMvigor011 comparator, endpoints, estimates and warnings. Regulatory summary in a selected treatment population. Does not evaluate general screening.
+- Purpose: FRT-4 — Does a circulating tumor DNA result justify immunotherapy for anyone?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1019 - US FDA — Project Confirm
+- URL: https://www.fda.gov/about-fda/oncology-center-excellence/project-confirm
+- Region: US
+- Reading status: Live FDA overview, checked 2026-12-15. Oncology status lists, accelerated approval basis, response endpoint and confirmatory requirements and outcomes. US regulatory process. Recheck the indication and current label for a specific drug.
+- Purpose: FRT-1, FRT-2, FRT-3 — How much does a promising early trial establish?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1020 - US FDA — Traditional approval of tarlatamab-dlle for extensive stage small cell lung cancer
+- URL: https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer
+- Region: US
+- Reading status: Decision 2025-11-19, checked 2026-12-15. Prior indication, DeLLphi-304 comparison, overall survival and boxed warning. Dated FDA decision summary. No estimate of individual survival or applicability to other lung cancers.
+- Purpose: FRT-3 — What changed when an accelerated approval became a traditional approval?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1021 - National Cancer Institute — Tumor Markers
+- URL: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet
+- Region: US
+- Reading status: Reviewed 2023-12-07, checked 2026-12-15. Limitations of circulating markers in screening and the mortality question for multi-cancer detection. Concepts only. Check current evidence on each test and local screening programme.
+- Purpose: ONC-2, FRT-4 — Can a blood panel screen for every cancer?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1022 - US FDA — Pediatric gene therapy approval for sickle cell disease and transfusion-dependent beta thalassemia
+- URL: https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease
+- Region: US
+- Reading status: Announcement 2026-07-01, checked 2026-12-15. FDA explanation of cell therapy, conditioning, pediatric cohorts and extrapolation, hazards and minimum age. Agency announcement summarized for context only. Confirm the exact product record and label before clinical use.
+- Purpose: FRT-5 — Why can two age limits both appear in a gene therapy record?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1023 - US FDA — CASGEVY product record
+- URL: https://www.fda.gov/vaccines-blood-biologics/casgevy
+- Region: US
+- Reading status: FDA listing including 2026-07-01 approval letter, checked 2026-12-15. Indications for STN 125787 and STN 125785 and links to the corresponding inserts and action history. US product listing. Does not establish eligibility, access or approvals elsewhere.
+- Purpose: FRT-5 — Why can two age limits both appear in a gene therapy record?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1024 - FDA — Acetaminophen
+- URL: https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen
+- Region: United States
+- Reading status: Public guidance, no revision date visible in retrieved text, checked 2026-12-15. Names and abbreviations, combinations, duplicate exposure and immediate help for possible overdose. No personal dosing or toxicity threshold. Use local urgent services outside the US.
+- Purpose: RX-2 — Can a cold remedy and a pain tablet duplicate paracetamol?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1025 - FDA — Don’t Overuse Acetaminophen
+- URL: https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen
+- Region: United States
+- Reading status: Consumer update, no revision date visible in retrieved text, checked 2026-12-15. Cough and flu combinations, counting exposure from all products, delayed or absent symptoms after overdose. Does not exclude toxicity in a person without symptoms.
+- Purpose: RX-2 — Can a cold remedy and a pain tablet duplicate paracetamol?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1026 - MHRA — Simvastatin: updated advice on drug interactions
+- URL: https://www.gov.uk/drug-safety-update/simvastatin-updated-advice-on-drug-interactions
+- Region: United Kingdom
+- Reading status: Drug Safety Update August 2012, published online 2014-12-11, checked 2026-12-15. Simvastatin interaction risks, contraindicated combinations including clarithromycin and advice on grapefruit juice. Historical UK regulator bulletin. Verify the current national label before applying to any product. No dose table or medication changes reproduced.
+- Purpose: RX-3, RX-4 — Can timing make clarithromycin and simvastatin compatible?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1027 - FDA — New Safety Measures Announced for Opioid Analgesics, Prescription Opioid Cough Products, and Benzodiazepines
+- URL: https://www.fda.gov/drugs/food-and-drug-administration-overdose-prevention-framework/new-safety-measures-announced-opioid-analgesics-prescription-opioid-cough-products-and
+- Region: United States
+- Reading status: Safety announcement 2016-08-31, checked 2026-12-15. Opioid pain and cough products, benzodiazepines, alcohol and severe central nervous system depression. Historical class warning. Verify the current local label and indication.
+- Purpose: RX-5 — What if someone is hard to wake after an opioid and a benzodiazepine?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1028 - FDA — recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder
+- URL: https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain
+- Region: United States
+- Reading status: FDA Drug Safety Communication 2020-07-23, checked 2026-12-15. Caregiver guidance on suspected opioid overdose, emergency response and temporary reversal with naloxone. Use current local emergency routes and product instructions. No assumption about local access or prescription status.
+- Purpose: RX-5 — What if someone is hard to wake after an opioid and a benzodiazepine?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1029 - England — Simvastatin
+- URL: https://www.nhs.uk/medicines/simvastatin/
+- Region: England
+- Reading status: Page reviewed 2026-05-12, checked 2026-12-15. Serious muscle toxicity, urgent help, and advice on discussing treatment changes. England patient guidance. Symptoms need assessment and cannot identify the cause by themselves.
+- Purpose: RX-3 — Can timing make clarithromycin and simvastatin compatible?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1030 - European Medicines Agency — Ranitidine-containing medicinal products - referral
+- URL: https://www.ema.europa.eu/en/medicines/human/referrals/ranitidine-containing-medicinal-products
+- Region: European Union
+- Reading status: European Commission decision 2020-11-24, checked 2026-12-15. Referral overview, NDMA, precautionary suspension, requirements for lifting it and decision date. Historical regulatory action. Verify any subsequent national reinstatement or reformulation. No individual cancer risk estimate.
+- Purpose: RX-7 — Is ranitidine obsolete, withdrawn or available again?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1031 - FDA — Approves Reformulated Ranitidine Following Comprehensive Safety Review
+- URL: https://www.fda.gov/drugs/drug-safety-and-availability/fda-approves-reformulated-ranitidine-following-comprehensive-safety-review
+- Region: United States
+- Reading status: Approval announcement 2025-11-24, checked 2026-12-15. Reformulated US ranitidine tablets, handling instructions, acid suppression alternatives and consultation before switching. Specific US announcement. No clearance of withdrawn stock, different formulations or foreign products.
+- Purpose: RX-7 — Is ranitidine obsolete, withdrawn or available again?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1032 - England — Common questions about loratadine
+- URL: https://www.nhs.uk/medicines/loratadine/common-questions-about-loratadine/
+- Region: England
+- Reading status: Page reviewed 2025-04-22, checked 2026-12-15. Comparison with chlorphenamine and other oral antihistamines, residual drowsiness, driving, advice on combinations. Public advice for symptom treatment. No individual switch or emergency allergy protocol.
+- Purpose: RX-6, RX-8 — Is a generic the same as a modern therapeutic alternative?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1033 - European Medicines Agency — Fluoroquinolone antibiotics: reminder of measures to reduce the risk of long-lasting, disabling and potentially irreversible side effects
+- URL: https://www.ema.europa.eu/en/news/fluoroquinolone-antibiotics-reminder-measures-reduce-risk-long-lasting-disabling-potentially-irreversible-side-effects
+- Region: European Union
+- Reading status: EMA reminder amended 2023-05-22, checked 2026-12-15. Approved uses, restrictions by indication, systemic and inhaled exposure, corticosteroid co-use and warning signs of tendon injury. EU safety communication. Check national labels, current restrictions and infection guidance. Does not cover every topical preparation.
+- Purpose: RX-9 — Does restricted use mean an older antibiotic must always be replaced?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1034 - England — Taking clarithromycin with other medicines and herbal supplements
+- URL: https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/
+- Region: England
+- Reading status: Page reviewed 2026-03-25, checked 2026-12-15. Clarithromycin, statins, herbal remedies, consultation with a pharmacist or physician and label checks. Examples of medicines needing review. Co-listing alone does not establish a contraindication or its severity.
+- Purpose: RX-1, RX-3 — Does an empty drug interaction check mean the combination is safe?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1035 - England — Toothache
+- URL: https://www.nhs.uk/symptoms/toothache/
+- Region: England
+- Reading status: Page reviewed 2024-07-01, checked 2026-12-15. Dental review triggers, emergency signs, comfort measures while awaiting care and common causes. Public triage advice. Duration alone cannot establish cause or safety. No medicine selection or dosing.
+- Purpose: DENT-1, DENT-2 — Can tooth pain on biting wait if it started today?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1036 - England — Knocked-out tooth
+- URL: https://www.nhs.uk/conditions/knocked-out-tooth/
+- Region: England
+- Reading status: Page reviewed 2025-02-06, checked 2026-12-15. Emergency dental assessment, handling an avulsed tooth, permanent versus baby teeth, transport if replacement is impossible and dental review after replacement. Isolated tooth avulsion. No age cutoff for identifying a tooth, complex trauma care, splinting instructions or guaranteed outcome.
+- Purpose: DENT-3 — What changes if a knocked-out tooth is permanent, a baby tooth or just a broken piece?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1037 - England — Gum disease
+- URL: https://www.nhs.uk/conditions/gum-disease/
+- Region: England
+- Reading status: Page reviewed 2026-04-20, checked 2026-12-15. Symptoms, routine versus urgent dental review, plaque control and prevention. Public dental triage. No differential diagnosis of every bleeding disorder or individual treatment plan.
+- Purpose: DENT-4 — Do bleeding gums mean that bone has already been lost?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1038 - NIDCR — Periodontal (Gum) Disease
+- URL: https://www.nidcr.nih.gov/health-info/gum-disease
+- Region: US
+- Reading status: Page reviewed 2026-08, checked 2026-12-15. Overview, causes, symptoms, clinical examination, periodontal probing, bone loss on X-rays, professional cleaning and home care. General education. No staging, diagnostic cutoffs, individual risk estimate or treatment selection.
+- Purpose: DENT-4 — Do bleeding gums mean that bone has already been lost?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1039 - England — Chipped, broken or cracked tooth
+- URL: https://www.nhs.uk/conditions/chipped-broken-or-cracked-tooth/
+- Region: England
+- Reading status: Page reviewed 2025-01-09, checked 2026-12-15. Dental review, transport of a broken fragment and possible professional repair. Isolated chip or fracture. Does not cover complex facial trauma or identify injury severity from a photo.
+- Purpose: DENT-3 — What changes if a knocked-out tooth is permanent, a baby tooth or just a broken piece?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1040 - FDA — Dental Cone-beam Computed Tomography
+- URL: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/dental-cone-beam-computed-tomography
+- Region: US
+- Reading status: Web edition, review date not visible, checked 2026-12-15. Description, uses, benefits and risks, information for patients, parents and professionals on clinical need, prior imaging, alternatives and size-based exposure. General radiation protection principles. Older linked indication lists were not adopted. No device dose, referral rule or routine schedule.
+- Purpose: DENT-5 — Does a three-dimensional dental scan add enough information to justify it?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1041 - FDA — What is Computed Tomography?
+- URL: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-computed-tomography
+- Region: US
+- Reading status: Web edition, review date not visible, checked 2026-12-15. Conventional X-ray images, computed tomography and how a CT system works, including projection, acquisition from multiple angles and slice reconstruction. Basic physics. No scanner settings, acquisition counts, dose estimates or diagnostic accuracy claims.
+- Purpose: IMG-1 — Can one chest X-ray answer the same question as a CT scan?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1042 - RadiologyInfo.org — All About Your Radiology Report: What to Know
+- URL: https://www.radiologyinfo.org/en/info/all-about-your-radiology-report
+- Region: US
+- Reading status: Page reviewed 2024-09-01, checked 2026-12-15. Report sections covering the exam, reason, prior studies used for comparison, technique, findings, impression, incidental findings and possible follow-up. Patient education about common report sections. No mandatory template, diagnosis or finding-specific surveillance interval.
+- Purpose: IMG-1, IMG-2, IMG-3, IMG-5 — Can one chest X-ray answer the same question as a CT scan?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1043 - Weasis — What Are Window and Level in DICOM?
+- URL: https://weasis.org/en/glossary/window-level/
+- Region: Global
+- Reading status: Online glossary, no dated revision visible, checked 2026-12-15. Display mapping of stored values, window width and center, tissue presets and the effect on exported pictures. Technical documentation only. No viewer test, clinical performance evidence, diagnostic presets or image interpretation.
+- Purpose: IMG-2 — Why can the same CT slice look different in two screenshots?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1044 - RadiologyInfo.org — Contrast Materials
+- URL: https://www.radiologyinfo.org/en/info/safety-contrast
+- Region: US
+- Reading status: Page reviewed 2024-08-25, checked 2026-12-15. How iodinated intravascular contrast works, preparation, reactions including severe symptoms, kidney considerations, expected sensations and pregnancy. Patient education. No individual renal risk estimate, kidney function cutoff, premedication, prescribing or emergency treatment protocol.
+- Purpose: IMG-5 — Does avoiding intravenous CT contrast also avoid radiation?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1045 - RadiologyInfo.org — Chest X-ray (Radiography)
+- URL: https://www.radiologyinfo.org/en/info/chestrad
+- Region: US
+- Reading status: Page reviewed 2024-09-27, checked 2026-12-15. Image formation, typical projections, mobility constraints, motion blur, radiologist review and limits of a chest radiograph. Chest-specific example. No assumption that two views are always obtained or that a film excludes a pulmonary embolism.
+- Purpose: IMG-1 — Can one chest X-ray answer the same question as a CT scan?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1046 - FDA — Computed Tomography (CT)
+- URL: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct
+- Region: US
+- Reading status: Web edition, review date not visible, checked 2026-12-15. Uses, benefits and risks, patient and parent information, justification, avoidance of duplicate imaging and dose optimization for children and adults. General risk communication. No personal cancer probability, dose calculation, annual limit or specific screening protocol.
+- Purpose: IMG-1, IMG-4, IMG-5 — Can one chest X-ray answer the same question as a CT scan?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1047 - Weasis — DICOM Explorer
+- URL: https://weasis.org/en/tutorials/dicom-explorer/
+- Region: Global
+- Reading status: Online tutorial, no dated revision visible, checked 2026-12-15. Study, series and image hierarchy, series thumbnails, reconstructions and detection of multiple phases within a series. Viewer-specific organization. A displayed series count cannot establish completeness or exposure count. No software or clinical testing.
+- Purpose: IMG-2 — Why can the same CT slice look different in two screenshots?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1048 - CDC — Signs and Symptoms of Stroke
+- URL: https://www.cdc.gov/stroke/signs-symptoms/index.html
+- Region: US
+- Reading status: Page dated 2026-05-19, checked 2026-12-15. Sudden vision and balance changes, facial and arm asymmetry, speech check, onset time, ambulance transport and TIA. Recognition only. US contact route and treatment windows are not universal. No copied graphic.
+- Purpose: SOS-1, CHK-1 — Can a stroke happen with a normal smile, arm lift and speech, or symptoms that stopped?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1049 - NHLBI — Heart Attack Symptoms
+- URL: https://www.nhlbi.nih.gov/health/heart-attack/symptoms
+- Region: US
+- Reading status: Updated 2022-03-24, checked 2026-12-15. Silent or mild heart attacks, symptoms beyond chest pain, emergency call and ambulance transport without delaying for aspirin. Public recognition and dispatch advice. No individual likelihood or medication decision.
+- Purpose: SOS-2, CHK-1 — Could a heart attack present without chest pain?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1050 - England — Broken ankle
+- URL: https://www.nhs.uk/conditions/broken-ankle/
+- Region: England
+- Reading status: Page reviewed 2025-11-05, checked 2026-12-15. Urgent versus emergency signs, avoiding weight on the injured ankle pending review, bleeding, X-ray and subsequent advice. Ankle injuries. Other body sites have their own pathways. The page does not validate any home fracture test.
+- Purpose: SOS-3 — Can walking after an ankle injury rule out a fracture?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1051 - Northern Lincolnshire and Goole NHS Foundation Trust — Minimally displaced Weber B ankle fracture
+- URL: https://www.nlg.nhs.uk/resources/minimally-displaced-weber-b-ankle-fracture/
+- Region: England
+- Reading status: Leaflet issued 2025-12, page updated 2026-02-10, checked 2026-12-15. Specific confirmed fibula fracture, immobilisation, possible supported walking with crutches, and follow-up for movement of the fracture. Counterexample to using walking ability for exclusion. Advice on walking applies only after assessment under a clinician plan.
+- Purpose: SOS-3 — Can walking after an ankle injury rule out a fracture?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1052 - South Tees Hospitals NHS Foundation Trust — Scaphoid injury
+- URL: https://www.southtees.nhs.uk/resources/scaphoid-injury/
+- Region: England
+- Reading status: Updated 2024-05-17, checked 2026-12-15. Mechanism, thumb-side wrist location, apparently normal first film, protective splint, clinical follow-up and possible additional imaging. Local pathway for already assessed suspected scaphoid injury. No universal imaging interval or self-directed immobilisation or clearance.
+- Purpose: SOS-4 — Does a normal first wrist X-ray rule out a scaphoid fracture?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1053 - CDC — Measuring Your Blood Pressure
+- URL: https://www.cdc.gov/high-blood-pressure/measure/index.html
+- Region: US
+- Reading status: Reviewed 2026-10-13, checked 2026-12-15. Repeated home measurements, recording, seated rest, back and arm support, cuff placement and sources of error. Routine home measurement technique only. No diagnosis or treatment threshold.
+- Purpose: CHK-1 — How should a stable adult recheck blood pressure at home?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1054 - NHLBI — High Blood Pressure Symptoms
+- URL: https://www.nhlbi.nih.gov/health/high-blood-pressure/symptoms
+- Region: US
+- Reading status: Updated 2024-04-25, checked 2026-12-15. Marked elevation in a symptom-free adult, repeat interval, clinician contact and emergency symptoms. One adult US example. No pregnancy, paediatric thresholds, remote diagnosis or self-titration.
+- Purpose: CHK-1 — How should a stable adult recheck blood pressure at home?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1055 - FDA — Pulse Oximeter Basics
+- URL: https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
+- Region: US
+- Reading status: Page as accessed, revision date not apparent, checked 2026-12-15. Home finger technique, tracking symptoms, circulation and skin pigmentation limitations, wellness versus medical devices. Device estimates. No universal threshold for referral, diagnosis of hypoxia or clearance to remain at home.
+- Purpose: CHK-2 — Can a normal pulse oximeter reading outweigh severe breathlessness?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1056 - FDA — Home Healthcare Medical Devices: Blood Glucose Meters - Getting the Most Out of Your Meter
+- URL: https://www.fda.gov/medical-devices/home-health-and-consumer-devices/home-healthcare-medical-devices-blood-glucose-meters-getting-most-out-your-meter
+- Region: US
+- Reading status: Page as accessed, revision date not apparent, checked 2026-12-15. Hand contamination, strip compatibility and expiry, sample size, alternative sites and discordant symptoms requiring immediate medical help. Capillary glucose meters. No continuous sensor interpretation, diabetes diagnosis or insulin correction.
+- Purpose: CHK-4 — What if a home blood glucose result conflicts with symptoms?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1057 - NHLBI — Managing Asthma
+- URL: https://www.nhlbi.nih.gov/health/asthma/living-with
+- Region: United States
+- Reading status: Live page, revision date not visible in reviewed text, checked 2026-12-15. Home symptom records, peak flow monitoring under a plan and physical activity. No peak flow cutoffs, prescription, printable form or diagnostic testing protocol.
+- Purpose: LIFE-1, LIFE-2, MULTI-6 — Does asthma mean giving up exercise?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1058 - England — Contact dermatitis
+- URL: https://www.nhs.uk/conditions/contact-dermatitis/
+- Region: England
+- Reading status: Page reviewed 2023-05-03, checked 2026-12-15. Irritant and allergic mechanisms, when to seek assessment, glove use, exposure reduction, emollients. Older overview for ordinary skin exposures. Excludes chemical injury, specific protective gear selection and test interpretation.
+- Purpose: LIFE-4 — How can recurrent hand dermatitis be managed during wet work?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1059 - CDC — Tips for Traveling With Diabetes
+- URL: https://www.cdc.gov/diabetes/about/tips-for-traveling-with-diabetes.html
+- Region: United States
+- Reading status: Page header 2024-05-15, checked 2026-12-15. Meal and time-zone changes, packing, heat and cold exposure, monitoring during travel. Confirm current airline and device rules separately. Product storage limits depend on the exact medicine and presentation.
+- Purpose: LIFE-5 — What should change when travelling across time zones with diabetes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1060 - CDC — Your Feet and Diabetes
+- URL: https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html
+- Region: United States
+- Reading status: Page header 2024-05-15, checked 2026-12-15. Neuropathy, blood flow, daily skin and shoe checks, when a blister requires prompt care. Home surveillance cannot assess perfusion, grade infection or replace professional foot care.
+- Purpose: LIFE-7 — Why check the feet every day if they do not hurt?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1061 - England — High blood sugar (hyperglycaemia)
+- URL: https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/
+- Region: England
+- Reading status: Page reviewed 2026-03-17, checked 2026-12-15. Steroids and illness as contributors, sick-day plan, clinician review, signs needing emergency care. No personalized glucose target or treatment change.
+- Purpose: LIFE-8, MULTI-2 — What if an illness makes eating difficult with type 1 diabetes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1062 - England — Steroids
+- URL: https://www.nhs.uk/medicines/steroids/
+- Region: England
+- Reading status: Page reviewed 2025-06-19, checked 2026-12-15. Use in asthma, raised glucose risk and stopping precautions. Risk varies by route, dose and course. No individual taper.
+- Purpose: MULTI-2 — Does a steroid course for asthma change diabetes monitoring?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1063 - CDC — Chronic Kidney Disease and diabetes
+- URL: https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-chronic-kidney-disease.html
+- Region: United States
+- Reading status: Page header 2024-05-15, checked 2026-12-15. Glucose, blood pressure, kidney injury, silent early disease and vascular risks. No personalized blood pressure target or kidney diagnosis.
+- Purpose: MULTI-3 — Why check urine and blood separately in diabetes with high blood pressure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1064 - CDC — Testing for Chronic Kidney Disease
+- URL: https://www.cdc.gov/kidney-disease/testing/index.html
+- Region: United States
+- Reading status: Page header 2024-05-15, checked 2026-12-15. Serum creatinine, estimated filtration, urine albumin-to-creatinine ratio and repeat testing. No isolated diagnostic cutoff or staging rule. Confirm chronicity clinically.
+- Purpose: MULTI-3 — Why check urine and blood separately in diabetes with high blood pressure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1065 - CDC — Diabetes and Kidney Disease: What to Eat?
+- URL: https://www.cdc.gov/diabetes/healthy-eating/diabetes-and-kidney-disease-food.html
+- Region: United States
+- Reading status: Page header 2024-05-15, checked 2026-12-15. Balancing carbohydrate intake with kidney stage, sodium reduction and potassium-containing salt substitutes. No universal nutrient limits. Dialysis and transplantation require dedicated advice.
+- Purpose: MULTI-4 — Can the usual diabetes diet conflict with kidney and heart protection?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1066 - CDC — Vision Loss and Diabetes
+- URL: https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-vision-loss.html
+- Region: United States
+- Reading status: Live page, revision date not visible in reviewed text, checked 2026-12-15. Asymptomatic retinopathy, dilated examination, initial type-specific timing and sudden visual changes. US public guidance. Local screening programs may use different timing or retinal photography. Pregnancy requires its own pathway.
+- Purpose: MULTI-5 — Why arrange an eye examination when diabetes has not affected vision?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1067 - CDC — Treatment of Low Blood Sugar (Hypoglycemia)
+- URL: https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html
+- Region: United States
+- Reading status: Page header 2024-05-15, checked 2026-12-15. Prompt carbohydrate treatment, rechecking, emergency care after glucagon and caregiver training. No pediatric dosing, glucagon device technique or self-adjustment of medicines.
+- Purpose: LIFE-5, LIFE-6 — What should change when travelling across time zones with diabetes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1068 - England — Appendicitis
+- URL: https://www.nhs.uk/conditions/appendicitis/
+- Region: England
+- Reading status: Page reviewed 2024-08-09, checked 2026-12-15. Urgent and emergency symptoms, home recovery, wound infection, activity, abscess, adhesions and stump appendicitis. Recovery varies with technique, perforation and complications. England care routes.
+- Purpose: POST-1, POST-2, POST-3 — What changes in the first days after an appendectomy?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1069 - England — Recovering from gallbladder removal
+- URL: https://www.nhs.uk/tests-and-treatments/gallbladder-removal/recovery/
+- Region: England
+- Reading status: Page reviewed 2025-07-03, checked 2026-12-15. First night at home, wound care, diet, physical activity and factors affecting return to work. General recovery advice. No individual clearance to drive, lift or exercise.
+- Purpose: POST-4 — How should meals and activity change after gallbladder removal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1070 - England — Complications of gallbladder removal
+- URL: https://www.nhs.uk/tests-and-treatments/gallbladder-removal/complications/
+- Region: England
+- Reading status: Page reviewed 2025-07-03, checked 2026-12-15. Persistent digestive symptoms, retained stones, biliary complications, wound infection, blood clot symptoms and urgent routes. Symptom-based triage. No causal inference or diagnostic rule.
+- Purpose: POST-4, POST-5 — How should meals and activity change after gallbladder removal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1071 - NIDDK — Treatment for appendicitis
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/treatment
+- Region: United States
+- Reading status: Reviewed July 2021, checked 2026-12-15. Open versus laparoscopic surgery, complications and expected lifestyle after recovery. Older public education for uncomplicated recovery. Do not extrapolate to bowel resection or use for a fixed activity timetable.
+- Purpose: POST-2, OP-4 — Does living without an appendix require a permanent diet or exercise restriction?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1072 - NIDDK — Abdominal adhesions
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions
+- Region: United States
+- Reading status: Reviewed June 2019, checked 2026-12-15. Delayed symptoms following abdominal surgery, obstruction and imaging limitations. Background on risks and recognition only. No management protocol or probability for one procedure.
+- Purpose: POST-3 — Can bowel obstruction occur years after an abdominal operation?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1073 - NIDDK — Treatment for gallstones
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment
+- Region: United States
+- Reading status: Reviewed November 2017, checked 2026-12-15. Bile flow through ducts without gallbladder storage, temporary stool changes after removal. Older anatomy and symptom background only. Use current postoperative guidance for recovery and triage.
+- Purpose: POST-4, POST-5 — How should meals and activity change after gallbladder removal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1074 - England — Spleen problems and spleen removal
+- URL: https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/
+- Region: England
+- Reading status: Page reviewed 2023-02-22. Review due 2026-02-22 has passed, checked 2026-12-15. Living without a spleen, persistence of infection risk, medical identification and travel precautions. Past scheduled review. Used only for enduring risk context, corroborated for precautions by UKHSA. Do not infer current vaccine products or antibiotic schedules.
+- Purpose: POST-6, OP-4 — What precautions still matter years after splenectomy?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1075 - NIDDK — Solitary or single-functioning kidney
+- URL: https://www.niddk.nih.gov/health-information/kidney-disease/solitary-kidney
+- Region: United States
+- Reading status: Reviewed October 2020, checked 2026-12-15. Nephrectomy, blood pressure, filtration, urine albumin, nutrition and injury prevention. General ongoing care only. No sport clearance, laboratory schedule, fluid prescription or disease-specific prognosis.
+- Purpose: POST-7 — What should someone with a solitary kidney monitor?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1076 - UK Health Security Agency — Information for patients with an absent or dysfunctional spleen
+- URL: https://www.gov.uk/government/publications/splenectomy-leaflet-and-card/information-for-patients-with-an-absent-or-dysfunctional-spleen
+- Region: England
+- Reading status: Updated 2022-03-09, checked 2026-12-15. Infection recognition, urgent assessment, prevention, antibiotic planning, animal bites and travel. England. Check the current local high-risk vaccine schedule and prescribing guidance. No individual regimen.
+- Purpose: POST-6 — What precautions still matter years after splenectomy?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1077 - England — Recovering from a gastrectomy
+- URL: https://www.nhs.uk/tests-and-treatments/gastrectomy/recovery/
+- Region: England
+- Reading status: Page reviewed 2025-03-12, checked 2026-12-15. Dietitian-guided return to solids, smaller meals, nutritional consequences and symptoms needing review. Extent of resection and reconstruction matter. No supplement protocol or bariatric-surgery pathway.
+- Purpose: POST-8 — How can meals work after part or all of the stomach is removed?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1078 - England — Treatment for thyroid cancer
+- URL: https://www.nhs.uk/conditions/thyroid-cancer/treatment/
+- Region: England
+- Reading status: Page reviewed 2026-10-14, checked 2026-12-15. Surgical extent, hormone replacement and specialist follow-up. Cancer setting. Does not specify individual treatment, suppression targets or surveillance intervals.
+- Purpose: POST-9, OP-8 — What changes after total versus partial thyroid removal for cancer?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1079 - England — Levothyroxine
+- URL: https://www.nhs.uk/medicines/levothyroxine/
+- Region: England
+- Reading status: Page reviewed 2026-07-06, checked 2026-12-15. Blood monitoring, timing, potential interactions with supplements, effect of biotin on tests. General medicine information. Check exact product and clinician instructions. No cancer-specific dose targets.
+- Purpose: POST-9 — What changes after total versus partial thyroid removal for cancer?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1080 - England — Angina
+- URL: https://www.nhs.uk/conditions/angina/
+- Region: England
+- Reading status: Page reviewed 18 March 2025, checked 2026-12-15. Triggers, coronary causes, urgent and emergency symptoms, prescribed plan and prevention. England patient guidance. Symptoms cannot distinguish unstable angina from infarction at home.
+- Purpose: SYS-2 — When is familiar angina a possible heart attack?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1081 - England — Chronic obstructive pulmonary disease (COPD)
+- URL: https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/
+- Region: England
+- Reading status: Page reviewed 2 November 2026, checked 2026-12-15. Symptoms, flare triggers, urgent and emergency warnings, spirometry, lifestyle measures and pulmonary rehabilitation. No home lung diagnosis, inhaler adjustment or oxygen prescription.
+- Purpose: SYS-3, SYS-4 — What does a change in everyday breathing mean in COPD?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1082 - England — Non-alcoholic fatty liver disease (NAFLD)
+- URL: https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/
+- Region: England
+- Reading status: Page reviewed 31 July 2025, checked 2026-12-15. Metabolic associations, investigations, distinction between fat and scarring, lifestyle and follow-up. Introductory descriptions only. Verify diagnostic terminology, staging and follow-up in current local guidance.
+- Purpose: SYS-5 — Does fatty liver on a scan establish cirrhosis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1083 - England — Cirrhosis
+- URL: https://www.nhs.uk/conditions/cirrhosis/
+- Region: England
+- Reading status: Page reviewed 10 February 2025, checked 2026-12-15. Complications, urgent and emergency warning signs, medicine precautions, vaccines and avoiding alcohol. England public advice. No individualized diet, fluid or medication plan.
+- Purpose: SYS-6 — Which changes are dangerous in cirrhosis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1084 - England — Stomach ulcer
+- URL: https://www.nhs.uk/conditions/stomach-ulcer/
+- Region: England
+- Reading status: Page reviewed 12 August 2025, checked 2026-12-15. Alarm symptoms, bleeding, H. pylori, NSAIDs, investigations and ways to reduce discomfort. General guidance. No test preparation, treatment regimen or confirmation from symptoms.
+- Purpose: SYS-7 — Could recurring stomach pain be an ulcer even without spicy food?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1085 - England — Acute pancreatitis
+- URL: https://www.nhs.uk/conditions/acute-pancreatitis/
+- Region: England
+- Reading status: Page reviewed 11 March 2026, checked 2026-12-15. Symptom patterns, emergency indications, common causes and prevention after an episode. England public advice. Neither posture nor a risk factor establishes diagnosis.
+- Purpose: SYS-8 — Can pain spreading from the upper abdomen to the back be pancreatitis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1086 - England — Inflammatory bowel disease (IBD)
+- URL: https://www.nhs.uk/conditions/inflammatory-bowel-disease/
+- Region: England
+- Reading status: Page reviewed 11 September 2026, checked 2026-12-15. Symptoms, referral and emergency markers, anatomical differences and overlap with IBS symptoms. No symptom-only distinction of inflammatory subtypes, cancer or infection.
+- Purpose: SYS-10 — How do inflammatory bowel disease and irritable bowel syndrome differ?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1087 - England — Underactive thyroid (hypothyroidism)
+- URL: https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/
+- Region: England
+- Reading status: Page reviewed 28 April 2025, checked 2026-12-15. Symptoms, TSH and T4 tests, treatment follow-up and pregnancy planning. No self-directed diagnosis, pregnancy-specific thresholds or dose change.
+- Purpose: SYS-12 — Are fatigue, constipation and feeling cold enough to diagnose hypothyroidism?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1088 - England — Acute kidney injury (AKI)
+- URL: https://www.nhs.uk/conditions/acute-kidney-injury/
+- Region: England
+- Reading status: Page reviewed 11 March 2026, checked 2026-12-15. Risk factors, reduced urine, urgent assessment, creatinine and other investigations. England route. No generalized fluid target or instruction to change chronic prescriptions.
+- Purpose: SYS-11 — What do eGFR and urine albumin add in diabetes or hypertension?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1089 - NIDDK — Eating, Diet, & Nutrition for Celiac Disease
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition
+- Region: United States
+- Reading status: Page reviewed October 2020, checked 2026-12-15. Diagnostic timing, lifelong dietary management after confirmation, kitchen cross-contact and nutritional balance. General patient education. Check local food-label rules. No home gluten challenge.
+- Purpose: SYS-9 — Should gluten be removed before testing for coeliac disease?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1090 - NIDDK — Keeping Kidneys Safe: Smart Choices about Medicines
+- URL: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe
+- Region: United States
+- Reading status: Page reviewed June 2018, checked 2026-12-15. OTC ingredients, NSAIDs during dehydration, individualized plans for vomiting and diarrhea. General medicine safety. Cross-check with current local advice and product labels. No automatic prescription holds.
+- Purpose: SYS-11 — What do eGFR and urine albumin add in diabetes or hypertension?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1091 - England — Peripheral neuropathy
+- URL: https://www.nhs.uk/conditions/peripheral-neuropathy/
+- Region: England
+- Reading status: Reviewed 2026-11-17, checked 2026-12-15. Causes, reduced sensation and urgent wound changes. Symptoms alone do not identify the cause of nerve damage.
+- Purpose: SYS-14 — Can a painless foot wound be serious with peripheral neuropathy?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1092 - England — Complications of type 1 diabetes
+- URL: https://www.nhs.uk/conditions/type-1-diabetes/complications/
+- Region: England
+- Reading status: Reviewed 2024-10-31, checked 2026-12-15. Foot sensation, daily inspection, scheduled reviews and injury assessment. Type 1 diabetes. High-risk feet may need more frequent specialist review.
+- Purpose: SYS-14 — Can a painless foot wound be serious with peripheral neuropathy?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1093 - England — Vision loss
+- URL: https://www.nhs.uk/conditions/vision-loss/
+- Region: England
+- Reading status: Reviewed 2025-08-28, checked 2026-12-15. Sudden loss, severe pain, retinal warning signs and transport. Symptoms require an examination to identify the cause.
+- Purpose: SYS-15 — When are flashes or floaters a retinal warning?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1094 - England — Glaucoma
+- URL: https://www.nhs.uk/conditions/glaucoma/
+- Region: England
+- Reading status: Reviewed 2025-06-13, checked 2026-12-15. Asymptomatic damage, pressure limitations, family history, surveillance and acute symptoms. No pressure cutoff, test interval or treatment selection inferred.
+- Purpose: SYS-16 — Can glaucoma be present despite normal eye pressure and no symptoms?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1095 - England — Tinnitus
+- URL: https://www.nhs.uk/conditions/tinnitus/
+- Region: England
+- Reading status: Reviewed 2024-01-12, checked 2026-12-15. Emergency associations, pulsatile tinnitus, assessment and sleep strategies. Coping suggestions do not establish cause or cure.
+- Purpose: SYS-17, SYS-18 — How does a sudden drop in hearing differ from gradual difficulty hearing conversation?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1096 - England — Osteoporosis
+- URL: https://www.nhs.uk/conditions/osteoporosis/
+- Region: England
+- Reading status: Reviewed 2026-10-29, checked 2026-12-15. Minor trauma, severe pain, risk factors, bone density, exercise and falls. No diagnostic threshold or independent activity clearance.
+- Purpose: SYS-19 — What should follow a fracture from a minor fall?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1097 - England — Septic arthritis
+- URL: https://www.nhs.uk/conditions/septic-arthritis/
+- Region: England
+- Reading status: Reviewed 2026-09-03, checked 2026-12-15. Urgent assessment for abruptly painful, swollen or hard-to-move joints. Referral features. Infection cannot be confirmed at home.
+- Purpose: SYS-20, SYS-21 — Is a suddenly swollen, very painful knee just an osteoarthritis flare?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1098 - NIAMS — Osteoarthritis, diagnosis and daily care
+- URL: https://www.niams.nih.gov/health-topics/osteoarthritis/diagnosis-treatment-and-steps-to-take
+- Region: US
+- Reading status: Reviewed 2023-09, checked 2026-12-15. Joint evaluation, fluid sampling, strength training and low impact movement. Conservative management for established stable disease.
+- Purpose: SYS-20 — Is a suddenly swollen, very painful knee just an osteoarthritis flare?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1099 - NIAMS — Rheumatoid arthritis, diagnosis and daily care
+- URL: https://www.niams.nih.gov/health-topics/rheumatoid-arthritis/diagnosis-treatment-and-steps-to-take
+- Region: US
+- Reading status: Reviewed 2022-11, checked 2026-12-15. Test limitations, early care, activity and rest, bone health, infection, cardiovascular and respiratory monitoring. General concepts. Verify current referral and treatment protocols separately.
+- Purpose: SYS-21 — Can rheumatoid arthritis affect more than the joints despite normal early tests?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1100 - England — Iron deficiency anaemia
+- URL: https://www.nhs.uk/conditions/iron-deficiency-anaemia/
+- Region: England
+- Reading status: Reviewed 2024-01-26, checked 2026-12-15. Blood counts, possible sources of blood loss, cause evaluation and repeat testing. Patient education. A blood count alone does not establish iron deficiency.
+- Purpose: SYS-22 — Why investigate iron deficiency anaemia when fatigue improves?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1101 - NIAMS — Systemic lupus erythematosus, diagnosis and daily care
+- URL: https://www.niams.nih.gov/health-topics/lupus/diagnosis-treatment-and-steps-to-take
+- Region: US
+- Reading status: Reviewed 2022-10, checked 2026-12-15. Antinuclear antibody limits, blood counts, renal function, urine protein, regular medical review and sun protection. No diagnostic scoring, monitoring interval or change in immunosuppression.
+- Purpose: SYS-24 — Why check kidneys and blood cells when lupus mainly causes a rash and joint pain?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1102 - CDC — Antiretroviral postexposure prophylaxis after nonoccupational exposure to HIV, US recommendations 2025
+- URL: https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm
+- Region: United States
+- Reading status: MMWR Recommendations and Reports 74(1), 2025-05-08, checked 2026-12-15. Summary, indications, timing, care after 72 hours and HIV testing after antiretroviral exposure. Selected sections of US guidance for nonoccupational exposure. No individual eligibility, regimen or occupational protocol.
+- Purpose: SH-1, SH-2 — What needs action today if a condom broke?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1103 - England — HIV and AIDS
+- URL: https://www.nhs.uk/conditions/hiv-and-aids/
+- Region: England
+- Reading status: Page reviewed 09 July 2025, checked 2026-12-15. Urgent access in England, HIV testing, repeat and confirmation routes, distinction between PEP and PrEP. England access pathways may differ elsewhere. No extrapolation of risk across exposure types.
+- Purpose: SH-1 — What needs action today if a condom broke?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1104 - England — Emergency contraception
+- URL: https://www.nhs.uk/contraception/emergency-contraception/
+- Region: England
+- Reading status: Web guidance, revision date not visible in retrieved text, checked 2026-12-15. Time limits for emergency pills and copper IUD after contraceptive failure, service options and effectiveness. England patient summary. Individual eligibility, interactions, prior exposures and cycle timing need clinical review.
+- Purpose: SH-1 — What needs action today if a condom broke?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1105 - CDC — Getting Tested for HIV
+- URL: https://www.cdc.gov/hiv/testing/
+- Region: United States
+- Reading status: Web guidance, revision date not visible in retrieved text, checked 2026-12-15. Test types, specimen-specific detection windows, retesting and confirmation of reactive self-tests. General windows only. Check the actual assay and antiretroviral exposure before giving follow-up advice.
+- Purpose: SH-2 — Does a negative HIV self-test a few days after sex settle the question?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1106 - England — Gonorrhoea
+- URL: https://www.nhs.uk/conditions/gonorrhoea/
+- Region: England
+- Reading status: Page reviewed 16 December 2024, checked 2026-12-15. Anatomical sites, warning signs, sample choices, testing without symptoms and help with partner notification. Check local testing and follow-up guidance, treatment and resistance information separately.
+- Purpose: SH-3 — Does a urine STI test cover the throat and rectum?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1107 - England — Chlamydia
+- URL: https://www.nhs.uk/conditions/chlamydia/
+- Region: England
+- Reading status: Page reviewed 24 October 2024, checked 2026-12-15. Swabs by site, urine specimens, asymptomatic testing, testing of partners and clinic support. Individual test selection and timing depend on anatomy, exposure, pregnancy and local recommendations.
+- Purpose: SH-3 — Does a urine STI test cover the throat and rectum?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1108 - England — Condoms
+- URL: https://www.nhs.uk/contraception/methods-of-contraception/condoms/
+- Region: England
+- Reading status: Page reviewed 26 January 2024, checked 2026-12-15. External condoms, avoiding double use, lubrication, expiry and urgent review following failure. Public prevention guidance for external products. No individual pregnancy probability.
+- Purpose: SH-1, SH-4 — What needs action today if a condom broke?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1109 - England — PrEP: medicine to prevent HIV infection
+- URL: https://www.nhs.uk/medicines/prep-pre-exposure-prophylaxis/
+- Region: England
+- Reading status: Page reviewed 23 November 2026, checked 2026-12-15. Role of PrEP, HIV and STI testing and limits of protection. No transfer of medicine schedules between products, exposure sites or jurisdictions.
+- Purpose: SH-4 — What protection is still useful when taking HIV PrEP?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1110 - England — Syphilis
+- URL: https://www.nhs.uk/conditions/syphilis/
+- Region: England
+- Reading status: Page reviewed 17 March 2026, checked 2026-12-15. Early ulcers, apparent symptom resolution, diagnostic tests, treatment follow-up and partner services. No diagnosis from appearance, stage assignment, treatment regimen or local reporting rules.
+- Purpose: SH-5 — Does a painless genital sore that disappeared still need checking?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1111 - England — Pelvic inflammatory disease
+- URL: https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/
+- Region: England
+- Reading status: Page reviewed 17 December 2025, checked 2026-12-15. Symptom combinations, urgent versus emergency pathways, tests, alternatives, consent and chaperones. Patient-level routing only. Pelvic pain can have other urgent causes. No self-exam or antibiotic selection.
+- Purpose: SH-6 — When does pelvic pain with unusual discharge need urgent care?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1112 - England — Atopic eczema
+- URL: https://www.nhs.uk/conditions/atopic-eczema/
+- Region: England
+- Reading status: Page reviewed 2024-09-06, checked 2026-12-15. Variation by skin tone, flares, emollients, washing, fire precautions and signs of infection. General education. No individualized treatment or diagnosis of infection.
+- Purpose: SKIN-4, SKIN-5 — How can a rash be described across different skin tones?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1113 - England — Psoriasis
+- URL: https://www.nhs.uk/conditions/psoriasis/
+- Region: England
+- Reading status: Page reviewed 2026-03-10, checked 2026-12-15. Scale, nail pits, recurring joint symptoms, physical activity and emergency pustular changes. Illustrative warning signs. Does not distinguish infection from a severe flare.
+- Purpose: SKIN-8 — Why ask about nails and joints when discussing psoriasis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1114 - England — Acne
+- URL: https://www.nhs.uk/conditions/acne/
+- Region: England
+- Reading status: Page reviewed 2026-09-22, checked 2026-12-15. Deep lesions, cleansing, scar prevention and reasons to seek care including mental distress. No medication selection, pregnancy safety assessment or proof of cause.
+- Purpose: SKIN-9 — What helps with acne and when should care escalate?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1115 - England — Rosacea
+- URL: https://www.nhs.uk/conditions/rosacea/
+- Region: England
+- Reading status: Page reviewed 2023-03-17, checked 2026-12-15. Flushing and skin tone, facial bumps, trigger reduction, sun protection and eye symptoms. Review due 2026-03-17 has passed. Check current eye triage separately. No drug recommendations.
+- Purpose: SKIN-10 — When can facial flushing and bumps involve the eyes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1116 - England — Angioedema
+- URL: https://www.nhs.uk/conditions/angioedema/
+- Region: England
+- Reading status: Page reviewed 2026-08-25, checked 2026-12-15. Emergency and urgent features, association with hives, allergic and non-allergic causes. Do not infer mechanism or select treatment from appearance.
+- Purpose: SKIN-2 — Are hives and angioedema equally urgent?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1117 - England — Cellulitis
+- URL: https://www.nhs.uk/conditions/cellulitis/
+- Region: England
+- Reading status: Page reviewed 2024-04-18, checked 2026-12-15. Warmth, pain, swelling, skin tone, risk in diabetes and emergency features. No diagnosis by photograph or antibiotic choice.
+- Purpose: SKIN-3, SKIN-4, SKIN-7, SKIN-9 — When is a warm swollen patch a skin infection emergency?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1118 - England — Symptoms of melanoma skin cancer
+- URL: https://www.nhs.uk/conditions/melanoma-skin-cancer/symptoms/
+- Region: England
+- Reading status: Page reviewed 2026-07-15, checked 2026-12-15. Changing moles, bleeding, unusual sites, unexplained nail pigmentation and clinical evaluation. Prompts for assessment. No screening schedule or remote rule-out.
+- Purpose: SKIN-13, SKIN-15 — Can a small changing mole or a mark under a nail be melanoma?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1119 - England — Symptoms of non-melanoma skin cancer
+- URL: https://www.nhs.uk/conditions/non-melanoma-skin-cancer/symptoms/
+- Region: England
+- Reading status: Page reviewed 2026-09-16, checked 2026-12-15. Changes in texture, colour or growth, persistent symptoms and clinical review. England symptom pathway. Duration is not a mandatory waiting period.
+- Purpose: SKIN-14 — Can a crusting patch that is not a mole be skin cancer?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1120 - England — Necrotising fasciitis
+- URL: https://www.nhs.uk/conditions/necrotising-fasciitis/
+- Region: England
+- Reading status: Page reviewed 2026-02-02, checked 2026-12-15. Disproportionate pain, rapid progression, systemic signs and emergency assessment. Signs may overlap with other infections. No rule-out based on appearance.
+- Purpose: SKIN-3 — When is a warm swollen patch a skin infection emergency?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1121 - CDC — About Scabies
+- URL: https://www.cdc.gov/scabies/about/index.html
+- Region: United States
+- Reading status: Page dated 2024-09-09, checked 2026-12-15. Symptoms, transmission before symptoms, contact coordination, laundry and persistent itch. Check local case and contact policies, age and pregnancy before treatment.
+- Purpose: SKIN-12 — What if several household members itch intensely at night?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1122 - National Cancer Institute — Common Moles, Dysplastic Nevi, and Risk of Melanoma
+- URL: https://www.cancer.gov/types/skin/moles-fact-sheet
+- Region: United States
+- Reading status: Page reviewed 2022-11-17, checked 2026-12-15. New lesions, limitations of size or pattern recognition, risk factors and tissue examination. Risk context only. No numeric prediction, screening interval or copied feature chart.
+- Purpose: SKIN-13, SKIN-15 — Can a small changing mole or a mark under a nail be melanoma?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1123 - CDC — Ringworm Basics
+- URL: https://www.cdc.gov/ringworm/about/index.html
+- Region: United States
+- Reading status: Page dated 2026-10-13, checked 2026-12-15. Fungal cause, distribution, skin tones, shared objects and sample testing. Features overlap with other rashes. No species or resistance determination.
+- Purpose: SKIN-11 — Should a ring-shaped itchy rash be treated with leftover steroid cream?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1124 - England — Contact dermatitis — Diagnosis
+- URL: https://www.nhs.uk/conditions/contact-dermatitis/diagnosis/
+- Region: England
+- Reading status: Page reviewed 2023-05-03, checked 2026-12-15. Exposure history, dermatologist referral and delayed patch test assessment. Review due 2026-05-03 has passed. General process only. No home test, timing or protocol.
+- Purpose: SKIN-6 — Do cracked hands after wet work prove an allergy?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1125 - England — Tests and next steps for melanoma skin cancer
+- URL: https://www.nhs.uk/conditions/melanoma-skin-cancer/tests-and-next-steps/
+- Region: England
+- Reading status: Page reviewed 2026-07-15, checked 2026-12-15. Specialist examination with magnification and excision biopsy for laboratory evaluation. England pathway. No personal indication for biopsy or remote exclusion.
+- Purpose: SKIN-13 — Can a small changing mole or a mark under a nail be melanoma?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1126 - Leeds Teaching Hospitals NHS Trust — Photographing lumps, bumps, moles or rashes
+- URL: https://www.leedsth.nhs.uk/patients/resources/photographing-lumps-bumps-moles-or-rashes/
+- Region: England
+- Reading status: Page reviewed 2026-02-19, checked 2026-12-15. Patient leaflet LN004976, lighting, focus, overview, close-up and scale. Clinician-directed photography only. No classifier performance or diagnostic accuracy claims.
+- Purpose: SKIN-4 — How can a rash be described across different skin tones?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1127 - England — Causes of melanoma skin cancer
+- URL: https://www.nhs.uk/conditions/melanoma-skin-cancer/causes/
+- Region: England
+- Reading status: Page reviewed 2026-07-15, checked 2026-12-15. UV light, sunbeds, skin tone, risk factors and sun protection. England context. No universal exposure time or personal risk estimate.
+- Purpose: SKIN-15 — Who should take particular care with ultraviolet exposure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1128 - England — What is non-melanoma skin cancer?
+- URL: https://www.nhs.uk/conditions/non-melanoma-skin-cancer/what-is-non-melanoma-skin-cancer/
+- Region: England
+- Reading status: Page reviewed 2026-09-16, checked 2026-12-15. Basal cell and squamous cell carcinoma, ultraviolet exposure and prevention. Overview only. No histological distinction from visible signs.
+- Purpose: SKIN-14 — Can a crusting patch that is not a mole be skin cancer?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1129 - England — Pompholyx
+- URL: https://www.nhs.uk/conditions/pompholyx/
+- Region: England
+- Reading status: Page reviewed 2026-07-30, checked 2026-12-15. Recurrent itchy blisters of hands or feet, mimics, emollients and infection signs. Clinical review needed to distinguish eczema from other causes. No procedure or prescription.
+- Purpose: SKIN-7 — Can recurring tiny itchy blisters on the palms or soles be eczema?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1130 - England — Before surgery
+- URL: https://www.nhs.uk/tests-and-treatments/having-surgery/preparation/
+- Region: England
+- Reading status: Page reviewed 2024-07-09, checked 2026-12-15. Preoperative assessment, fasting, insulin disclosure, medicines, supplements, transport and new illness. Local procedure instructions govern fasting and medication decisions. No generic hold interval.
+- Purpose: PERI-1, PERI-2 — What should the anaesthetist know before planned surgery?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1131 - England — General anaesthetic
+- URL: https://www.nhs.uk/tests-and-treatments/general-anaesthesia/
+- Region: England
+- Reading status: Page reviewed 2024-11-29, checked 2026-12-15. Pre-assessment and prior reactions, discharge supervision, activities and judgment after anaesthesia. General anaesthesia only. Local instructions and procedure-specific restrictions can be stricter.
+- Purpose: PERI-1, PERI-3 — What should the anaesthetist know before planned surgery?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1132 - FDA — Create and Keep a Medication List for Your Health
+- URL: https://www.fda.gov/consumers/consumer-updates/create-and-keep-medication-list-your-health
+- Region: United States
+- Reading status: Live page, revision date not visible in reviewed text, checked 2026-12-15. List contents, sharing with clinicians and updating after changes. Patient preparation only. A list does not resolve conflicting orders or interactions.
+- Purpose: PERI-2 — How should medicines be reconciled before surgery and at discharge?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1133 - England — Getting back to normal after surgery
+- URL: https://www.nhs.uk/tests-and-treatments/having-surgery/recovery/
+- Region: England
+- Reading status: Page reviewed 2024-07-09, checked 2026-12-15. Fatigue, return to activity, wound care and washing instructions. No clearance for unsupervised exercise, weight bearing or dressing removal.
+- Purpose: PERI-3, PERI-4 — Can someone drive or look after children alone after day surgery?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1134 - CDC — Surgical Site Infection Basics
+- URL: https://www.cdc.gov/surgical-site-infections/about/index.html
+- Region: United States
+- Reading status: Page reviewed 2026-12-04, checked 2026-12-15. Hand hygiene, wound precautions, drainage, pain, redness, fever and immediate clinician contact. General infection warnings only. No procedure, antibiotic or treatment selection.
+- Purpose: PERI-4 — What wound changes need a call after surgery?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1135 - England — Blood transfusion
+- URL: https://www.nhs.uk/tests-and-treatments/blood-transfusion/
+- Region: England
+- Reading status: Page reviewed 2025-01-16, checked 2026-12-15. Monitoring, possible reactions during transfusion, delayed complications and urgency after discharge. No determination of reaction type or changes to transfusion equipment.
+- Purpose: PERI-6 — Can a transfusion reaction start after going home?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1136 - England — Intensive care
+- URL: https://www.nhs.uk/tests-and-treatments/intensive-care/
+- Region: England
+- Reading status: Page reviewed 2023-02-24, checked 2026-12-15. Recovery after intensive care, physical, sleep and cognitive effects, rehabilitation. Older public overview past its scheduled review. No prognosis, specific rehabilitation protocol or acute triage rule.
+- Purpose: PERI-7 — How can a family support recovery after intensive care?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1137 - NIDDK — Kidney Transplant
+- URL: https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/kidney-transplant
+- Region: United States
+- Reading status: Last reviewed 2018-01, checked 2026-12-15. Anti-rejection medicines, subtle infection, urgent transplant contact, routine tests and rejection. Older background corroborated against current UK transplant patient pages. No numeric trigger, monitoring schedule or dose adjustment.
+- Purpose: PERI-8 — Can a kidney transplant recipient have an infection without high fever?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1138 - NHS Blood and Transplant — Warning signs after a kidney transplant
+- URL: https://www.nhsbt.nhs.uk/organ-transplantation/kidney/living-with-a-kidney-transplant/warning-signs-after-a-kidney-transplant/
+- Region: United Kingdom
+- Reading status: Live page, revision date not visible in reviewed text, checked 2026-12-15. Team contact signs including shivering, gastrointestinal symptoms and little urine, infection risk and silent rejection. Kidney recipients. Confirm current centre instructions. This page cannot distinguish the cause of an illness.
+- Purpose: PERI-8 — Can a kidney transplant recipient have an infection without high fever?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1139 - NHS Blood and Transplant — Warning signs after a heart transplant
+- URL: https://www.nhsbt.nhs.uk/organ-transplantation/heart/living-with-a-heart-transplant/warning-signs-after-a-heart-transplant/
+- Region: United Kingdom
+- Reading status: Live page, revision date not visible in reviewed text, checked 2026-12-15. Infection risk over time, contact signs, testing and cardiac allograft vasculopathy. Heart recipients. Local biopsy and surveillance decisions require the transplant team.
+- Purpose: PERI-9 — Why keep heart transplant follow-up years after surgery?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1140 - Dermatology Practical & Conceptual — About the Journal
+- URL: https://www.dpcj.org/index.php/dpc/about
+- Region: International
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Scope, public access to research articles and external peer review. Journal policies. A specific article still requires an individual design and rights check.
+- Purpose: LIB-1 — Where can I read open dermatology or digital health research?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1141 - Acta Dermato-Venereologica — About the Journal
+- URL: https://medicaljournalssweden.se/actadv/about
+- Region: International
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Open access, dermatology and venereology topics, research articles and short communications. Public editorial overview. No claim that every item represents comparative evidence.
+- Purpose: LIB-1 — Where can I read open dermatology or digital health research?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1142 - Journal of Medical Internet Research — Journal scope
+- URL: https://www.jmir.org/
+- Region: International
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public open access and peer review description, digital health, apps, devices, telehealth, research, viewpoints and reviews. Journal scope only. No technology validation or claim about the full publisher portfolio.
+- Purpose: LIB-1 — Where can I read open dermatology or digital health research?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1143 - WHO — About the Bulletin of the World Health Organization
+- URL: https://www.who.int/publications/journals/bulletin/about
+- Region: Global
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public health focus, peer review and free online access to current and archived issues. Journal description only. Publication in the Bulletin does not by itself constitute a WHO recommendation.
+- Purpose: LIB-2, LIB-3 — Where can I find open research from Serbia, Croatia and international public health journals?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1144 - CDC — About Emerging Infectious Diseases
+- URL: https://wwwnc.cdc.gov/eid/about
+- Region: US and international
+- Reading status: Public journal description, checked 2026-12-15. Open journal, public access, peer review and distinction between author findings and agency positions. Journal scope only. No clinical advice or study-level review.
+- Purpose: LIB-2 — Where can I find open research from Serbia, Croatia and international public health journals?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1145 - Croatian Medical Journal — Journal information
+- URL: https://www.cmj.hr/default.aspx?id=26
+- Region: Croatia and international
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Peer review, diamond open access model, journal archive and access through PubMed Central. Reader and author fee policy of this journal only. External hosting does not establish reuse rights.
+- Purpose: LIB-2 — Where can I find open research from Serbia, Croatia and international public health journals?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1146 - CEON — SCIndeks, Serbian Citation Index
+- URL: https://www.ceon.rs/en/products/scindeks
+- Region: Serbia
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Operator overview of indexed Serbian publications, references, selected open full texts and links to the index and help. Public operator page checked. The search interface did not load in this check. Results and completeness were not tested.
+- Purpose: LIB-2 — Where can I find open research from Serbia, Croatia and international public health journals?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1147 - HRČAK — Portal of Croatian Scientific and Professional Journals
+- URL: https://hrcak.srce.hr/en
+- Region: Croatia
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public portal, advanced search link and open papers from Croatian scientific and professional journals. Search interface inspected. Inclusion does not establish peer review or clinical applicability.
+- Purpose: LIB-2 — Where can I find open research from Serbia, Croatia and international public health journals?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1148 - Haute Autorité de santé — Recommendations and guides
+- URL: https://www.has-sante.fr/jcms/fc_2875171/fr/toutes-les-recommandations-de-bonne-pratique
+- Region: France
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public French search page, topic and document type filters including clinical practice, vaccination and public health. French recommendations index only. Verify the actual document, version, method and scope.
+- Purpose: LIB-3 — How do I distinguish a clinical recommendation from a journal publication or a planned guideline update?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1149 - French Ministry of Health — Base de données publique des médicaments
+- URL: https://base-donnees-publique.medicaments.gouv.fr/
+- Region: France
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public reference documents, product and active ingredient search, scope of current and recently marketed medicines. France only. A past listing in the three-year window does not establish current availability.
+- Purpose: LIB-4 — Where can I check a medicine label and approval status across countries?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1150 - National Library of Medicine — DailyMed
+- URL: https://dailymed.nlm.nih.gov/dailymed/
+- Region: US
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public in-use company-submitted labelling, advanced search, historical labels and product types beyond prescription medicines. A listing alone cannot establish approval, completeness, equivalence or compatibility.
+- Purpose: LIB-4 — Where can I check a medicine label and approval status across countries?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1151 - FDA — Drugs@FDA, FDA-Approved Drugs
+- URL: https://www.accessdata.fda.gov/scripts/cder/daf/
+- Region: US
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public search by ingredient, drug name and application number, CDER reports and exclusions. Read the actual application status. Reports have a limited scope including tentative decisions and exclusions of CBER applications.
+- Purpose: LIB-4 — Where can I check a medicine label and approval status across countries?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1152 - National Library of Medicine — NIH Preprint Pilot
+- URL: https://pmc.ncbi.nlm.nih.gov/about/nihpreprints/
+- Region: US
+- Reading status: Modified 2026-04-16, checked 2026-12-15. Pilot selection, preprints in PMC and PubMed, revisions and distinction from manuscripts accepted after peer review. Selective discovery only. No full coverage of preprint servers or independent verification of any study.
+- Purpose: LIB-5 — How do I search for medical preprints separately from published evidence?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1153 - medRxiv — Screening Procedures on medRxiv
+- URL: https://connect.medrxiv.org/news/2022/06/13/screening_procedures
+- Region: International
+- Reading status: Process note 2022-06-13, checked 2026-12-15. Public process note on submission checks, scope and potential harm review. Historical description of screening. Current procedures need verification. No preprint text used.
+- Purpose: LIB-5 — How do I search for medical preprints separately from published evidence?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1154 - Crossref — Retraction Watch metadata
+- URL: https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/
+- Region: Global
+- Reading status: Page updated 2025-01-19, checked 2026-12-15. Public metadata via REST and CSV, relation between original and notice DOI, coverage limits for corrections and expressions of concern. Navigation only. No live API transaction or bulk download. Read the underlying notice and verify current access requirements.
+- Purpose: LIB-6 — How can I check an old PDF for corrections or retraction?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1155 - OpenAlex — Open access for works
+- URL: https://help.openalex.org/data/works/open-access/
+- Region: Global
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Access definition, full-text links, repository locations, licence, version and free copies lacking a known open licence. Public documentation only. No API credentials, downloads or guarantees for individual links.
+- Purpose: LIB-7 — How can I find a lawful free full text when the journal asks for payment?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1156 - OpenAIRE — Explore research
+- URL: https://explore.openaire.eu/
+- Region: International
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Public advanced search and links between publications, research data, software, organisations and grants. Metadata search only. No guarantee that the linked text, dataset or software is open or that access permits reuse.
+- Purpose: LIB-7 — How can I find a lawful free full text when the journal asks for payment?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1157 - WHO — Guidelines
+- URL: https://www.who.int/publications/who-guidelines
+- Region: Global
+- Reading status: Live site, section as retrieved, checked 2026-12-15. Definition of a WHO guideline and planning for guideline development and updates. An item planned for development or update is not a new recommendation. Read the issued document and local implementation separately.
+- Purpose: LIB-3 — How do I distinguish a clinical recommendation from a journal publication or a planned guideline update?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1158 - NHS England — ACL (anterior cruciate ligament) surgery
+- URL: https://www.nhs.uk/tests-and-treatments/acl-anterior-cruciate-ligament-surgery/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-6 — Bones, joints and limbs — What is being repaired or replaced?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1159 - NHS England — Adenoidectomy
+- URL: https://www.nhs.uk/tests-and-treatments/adenoidectomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-7 — Eyes, ear-nose-throat and dental surgery — Which sensory or dental structures are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1160 - NHS England — Amputation
+- URL: https://www.nhs.uk/tests-and-treatments/amputation/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-6 — Bones, joints and limbs — What is being repaired or replaced?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1161 - NHS England — Coronary angioplasty and stent insertion
+- URL: https://www.nhs.uk/tests-and-treatments/coronary-angioplasty/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-2 — Heart and circulation — What distinguishes bypass, a stent and a valve procedure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1162 - NHS England — Heart valve replacement
+- URL: https://www.nhs.uk/tests-and-treatments/heart-valve-replacement/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-2 — Heart and circulation — What distinguishes bypass, a stent and a valve procedure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1163 - NHS England — Arthroscopy
+- URL: https://www.nhs.uk/tests-and-treatments/arthroscopy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-6 — Bones, joints and limbs — What is being repaired or replaced?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1164 - NHS England — Biopsy
+- URL: https://www.nhs.uk/tests-and-treatments/biopsy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-8 — Tissue sampling, cancer and transplantation — What happens to tissue, pathology and follow-up?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1165 - NHS England — Coronary artery bypass graft
+- URL: https://www.nhs.uk/tests-and-treatments/coronary-artery-bypass-graft/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-2 — Heart and circulation — What distinguishes bypass, a stent and a valve procedure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1166 - NHS England — Caesarean section
+- URL: https://www.nhs.uk/tests-and-treatments/caesarean-section/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1167 - NHS England — Carotid endarterectomy
+- URL: https://www.nhs.uk/tests-and-treatments/carotid-endarterectomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-2 — Heart and circulation — What distinguishes bypass, a stent and a valve procedure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1168 - NHS England — Cataract surgery
+- URL: https://www.nhs.uk/tests-and-treatments/cataract-surgery/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-7 — Eyes, ear-nose-throat and dental surgery — Which sensory or dental structures are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1169 - NHS England — Gallbladder removal
+- URL: https://www.nhs.uk/tests-and-treatments/gallbladder-removal/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1170 - NHS England — Circumcision
+- URL: https://www.nhs.uk/tests-and-treatments/circumcision/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1171 - NHS England — Colostomy
+- URL: https://www.nhs.uk/tests-and-treatments/colostomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1172 - NHS England — Cornea transplant
+- URL: https://www.nhs.uk/tests-and-treatments/cornea-transplant/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-7 — Eyes, ear-nose-throat and dental surgery — Which sensory or dental structures are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1173 - NHS England — Female sterilisation
+- URL: https://www.nhs.uk/contraception/methods-of-contraception/female-sterilisation/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1174 - NHS England — Gastrectomy
+- URL: https://www.nhs.uk/tests-and-treatments/gastrectomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1175 - NHS England — Hand tendon repair
+- URL: https://www.nhs.uk/tests-and-treatments/hand-tendon-repair/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-6 — Bones, joints and limbs — What is being repaired or replaced?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1176 - NHS England — Having an operation (surgery)
+- URL: https://www.nhs.uk/tests-and-treatments/having-surgery/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-1 — How do I identify an operation and find a reliable description?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1177 - NHS England — Inguinal hernia repair
+- URL: https://www.nhs.uk/tests-and-treatments/inguinal-hernia-repair/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1178 - NHS England — Hip replacement
+- URL: https://www.nhs.uk/tests-and-treatments/hip-replacement/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-6 — Bones, joints and limbs — What is being repaired or replaced?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1179 - NHS England — Hysterectomy
+- URL: https://www.nhs.uk/tests-and-treatments/hysterectomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1180 - NHS England — Ileostomy
+- URL: https://www.nhs.uk/tests-and-treatments/ileostomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1181 - NHS England — Knee replacement
+- URL: https://www.nhs.uk/tests-and-treatments/knee-replacement/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-6 — Bones, joints and limbs — What is being repaired or replaced?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1182 - NHS England — Laparoscopy (keyhole surgery)
+- URL: https://www.nhs.uk/tests-and-treatments/laparoscopy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-1 — How do I identify an operation and find a reliable description?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1183 - NHS England — Laser eye surgery and lens surgery
+- URL: https://www.nhs.uk/tests-and-treatments/laser-eye-surgery-and-lens-surgery/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-7 — Eyes, ear-nose-throat and dental surgery — Which sensory or dental structures are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1184 - NHS England — Lumbar decompression surgery
+- URL: https://www.nhs.uk/tests-and-treatments/lumbar-decompression-surgery/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-3 — Brain, spine, airways and chest — Which approach and which function are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1185 - NHS England — Mastectomy
+- URL: https://www.nhs.uk/tests-and-treatments/mastectomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-8 — Tissue sampling, cancer and transplantation — What happens to tissue, pathology and follow-up?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1186 - NHS England — Pacemakers
+- URL: https://www.nhs.uk/tests-and-treatments/pacemaker-implantation/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-2 — Heart and circulation — What distinguishes bypass, a stent and a valve procedure?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1187 - NHS England — Wisdom tooth removal
+- URL: https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-7 — Eyes, ear-nose-throat and dental surgery — Which sensory or dental structures are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1188 - NHS England — Transurethral resection of the prostate (TURP)
+- URL: https://www.nhs.uk/tests-and-treatments/transurethral-resection-of-the-prostate-turp/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1189 - NHS England — Tracheostomy
+- URL: https://www.nhs.uk/tests-and-treatments/tracheostomy/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-3 — Brain, spine, airways and chest — Which approach and which function are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1190 - NHS England — Umbilical hernia
+- URL: https://www.nhs.uk/tests-and-treatments/umbilical-hernia-repair/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1191 - NHS England — Undescended testicles
+- URL: https://www.nhs.uk/conditions/undescended-testicles/treatment/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1192 - NHS England — Weight loss surgery
+- URL: https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1193 - NHS England — Brain aneurysm
+- URL: https://www.nhs.uk/conditions/brain-aneurysm/treatment/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-3 — Brain, spine, airways and chest — Which approach and which function are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1194 - NHS England — Treatment for lung cancer
+- URL: https://www.nhs.uk/conditions/lung-cancer/treatment/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-3 — Brain, spine, airways and chest — Which approach and which function are involved?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1195 - NHS England — Vasectomy
+- URL: https://www.nhs.uk/contraception/methods-of-contraception/vasectomy-male-sterilisation/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure or condition overview and available section names, for identification and patient questions only. Index entry. Does not verify every linked subpage, patient eligibility, local timing, technique, recovery duration or comparative benefit.
+- Purpose: OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1196 - WHO — International Classification of Health Interventions
+- URL: https://www.who.int/standards/classifications/international-classification-of-health-interventions
+- Region: International
+- Reading status: Online page checked 2026-12-15. Three axes in the overview. Conceptual organization only. No codes, tables, mappings or endorsement.
+- Purpose: OP-1 — How do I identify an operation and find a reliable description?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1197 - NHS England — Tests and treatments A to Z
+- URL: https://www.nhs.uk/tests-and-treatments/
+- Region: England
+- Reading status: Online page checked 2026-12-15. Procedure index and cross-references. Also includes tests and nonoperative treatments. Excludes some specialty interventions.
+- Purpose: OP-1 — How do I identify an operation and find a reliable description?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1198 - NLM MedlinePlus — Surgery
+- URL: https://medlineplus.gov/surgery.html
+- Region: US
+- Reading status: Online page checked 2026-12-15. NLM summary of purposes and settings of surgery. Only the NLM summary. Excludes linked third-party encyclopedia entries.
+- Purpose: OP-1 — How do I identify an operation and find a reliable description?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1199 - American College of Surgeons — The day of your surgery
+- URL: https://www.facs.org/for-patients/the-day-of-your-surgery/
+- Region: US
+- Reading status: Online page checked 2026-12-15. Preparation, day of surgery and recovery resources. Search starting point. Verify local team instructions for each procedure.
+- Purpose: OP-1 — How do I identify an operation and find a reliable description?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1200 - Directory of Open Access Journals
+- URL: https://doaj.org/about/
+- Region: International
+- Reading status: Online page checked 2026-12-15. Scope, open journal selection and metadata access. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-1 — How can I find journals and free full texts outside one database?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1201 - NLM — PMC Open Access Subset
+- URL: https://pmc.ncbi.nlm.nih.gov/tools/openftlist/
+- Region: International
+- Reading status: Online page checked 2026-12-15. Subset definition, licences and preprints. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-1 — How can I find journals and free full texts outside one database?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1202 - EMBL-EBI — Searching Europe PMC
+- URL: https://www.ebi.ac.uk/training/online/courses/europepmc-quick-tour/searching-and-visualising-data/
+- Region: International
+- Reading status: Online page checked 2026-12-15. Training page on the search portal, citations and articles. Direct About page unavailable. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-1 — How can I find journals and free full texts outside one database?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1203 - SciELO — Scientific Electronic Library Online
+- URL: https://www.scielo.org/en/
+- Region: International
+- Reading status: Online page checked 2026-12-15. Article search and journal collections. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-1 — How can I find journals and free full texts outside one database?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1204 - WHO research observatory — Literature databases
+- URL: https://www.who.int/observatories/global-observatory-on-health-research-and-development/resources/databases/databases-on-outputs-for-r-d
+- Region: International
+- Reading status: Online page checked 2026-12-15. Global Index Medicus directory entry. Direct index availability was not verified. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-1 — How can I find journals and free full texts outside one database?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1205 - National Library of Medicine — About MEDLINE
+- URL: https://www.nlm.nih.gov/medline/medline_overview.html
+- Region: International
+- Reading status: Online page checked 2026-12-15. Selection, indexing, relationship to PubMed. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-1 — How can I find journals and free full texts outside one database?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1206 - NCBI Bookshelf
+- URL: https://www.ncbi.nlm.nih.gov/books/
+- Region: International
+- Reading status: Online page checked 2026-12-15. Search, books and reports landing page. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-2 — Which medical reference fits the question?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1207 - MedlinePlus health topics
+- URL: https://medlineplus.gov/healthtopics.html
+- Region: International
+- Reading status: Online page checked 2026-12-15. NLM health topic directory only. No A.D.A.M. content. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-2 — Which medical reference fits the question?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1208 - NIDDK health information
+- URL: https://www.niddk.nih.gov/health-information
+- Region: International
+- Reading status: Online page checked 2026-12-15. Disease and organ system directory. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-2 — Which medical reference fits the question?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1209 - National Cancer Institute — PDQ cancer information
+- URL: https://www.cancer.gov/publications/pdq
+- Region: International
+- Reading status: Online page checked 2026-12-15. Summary types and audiences. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-2 — Which medical reference fits the question?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1210 - Wolters Kluwer — Facts and Comparisons interaction module
+- URL: https://www.wolterskluwer.com/en/solutions/uptodate/resources/facts-comparisons/drug-interactions
+- Region: International
+- Reading status: Online page checked 2026-12-15. Public product guide, scope of interaction types. No subscriber reports accessed. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-3 — When would licensed clinical sources change a review?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1211 - Elsevier — Embase
+- URL: https://shop.elsevier.com/embase
+- Region: International
+- Reading status: Online page checked 2026-12-15. Product and subscription metadata only. No database or article content used. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: Bibliographic pointer only for the access list. No clinical content used.
+- Checked: 2026-12-15
+- Active-use disposition: bibliographic_only (not a permission grant)
+
+### S1212 - Wolters Kluwer — UpToDate Pro
+- URL: https://www.wolterskluwer.com/en/solutions/uptodate/pro
+- Region: International
+- Reading status: Online page checked 2026-12-15. Public product description only. No clinical text accessed. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-3 — When would licensed clinical sources change a review?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1213 - MSD Manual professional edition
+- URL: https://www.msdmanuals.com/professional
+- Region: International
+- Reading status: Online page checked 2026-12-15. Directory only. No topic text incorporated. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Purpose: REF-2 — Which medical reference fits the question?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1214 - K-DPP nine-year follow-up, PMID 41997166
+- URL: https://pubmed.ncbi.nlm.nih.gov/41997166/
+- Region: India
+- Reading status: The Lancet Global Health, 2026, PMID 41997166. Read the publisher summary, methods, case definition, participant counts, main and fasting-only estimates and funding. Verified the article-specific licence link. Full journal PDF and participant flow unavailable in this review. No prespecification, attrition, missing-data or full supplement audit. https://www.sciencedirect.com/science/article/pii/S2214109X26000574
+- Purpose: PAPER-3 — Does a peer programme prevent type 2 diabetes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1215 - Thomas et al. Water softening for childhood eczema, SWET
+- URL: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000395
+- Region: UK
+- Reading status: PLOS Medicine 2011, 8, e1000395. Full text available. Selected sections read. Age, assessor blinding, SASSAD at 12 weeks, sensitivity analysis, unblinded reports and competing interests. Targeted critical reading. No independent reanalysis of raw data, complete supplement audit or systematic review.
+- Purpose: PAPER-1 — Does treating hard water improve childhood eczema?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1216 - Santer et al. Bath additives for childhood eczema, BATHE
+- URL: https://www.bmj.com/content/361/bmj.k1332
+- Region: UK
+- Reading status: BMJ 2018, 361, k1332. Full text available. Selected sections read. Publisher PDF via indexed link. Eligibility, 16-week POEM, secondary and subgroup results, interpretation. Targeted critical reading. No independent reanalysis of raw data, complete supplement audit or systematic review.
+- Purpose: PAPER-2 — Can results on bath additives be applied to leave-on emollients?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1217 - Thankappan et al. Kerala Diabetes Prevention Program, K-DPP
+- URL: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002575
+- Region: India
+- Reading status: PLOS Medicine 2018, 15, e1002575. Full text available. Selected sections read. Cluster design, eligibility, comparison, ascertainment and denominators, primary result, subgroups and interaction. Targeted critical reading. No independent reanalysis of raw data, complete supplement audit or systematic review.
+- Purpose: PAPER-3 — Does a peer programme prevent type 2 diabetes?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1218 - Ahmed et al. Conservative management or cholecystectomy, C-GALL
+- URL: https://www.bmj.com/content/383/bmj-2023-075383
+- Region: UK
+- Reading status: BMJ 2023, 383, 075383. Full text available. Selected sections read. Publisher PDF via indexed link. Eligibility, participant flow, treatment received, SF-36 pain, complications and condition-specific outcomes. Targeted critical reading. No independent reanalysis of raw data, complete supplement audit or systematic review.
+- Purpose: PAPER-4 — Does the C-GALL trial mean gallbladder surgery never helps?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1219 - Serbian rulebook on specialization and subspecialization of health workers and associates, article 2 (physicians)
+- URL: https://med.bg.ac.rs/wp-content/uploads/2017/07/Pravilnik-o-specijalizacijama-i-uzim-specijalizacijama.pdf
+- Region: Serbia
+- Reading status: Official Gazette of the Republic of Serbia 10/2013 through 93/2023, University of Belgrade Faculty of Medicine copy. Checked 2026-12-15. All specialty names in article 2, including 1a and 38a, excluding deleted item 2. Total 47. Physician specialties only. The university copy does not establish whether later amendments exist.
+- Purpose: Specialty coverage comparison, EU1
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1220 - France, order of 21 April 2017, annex I, article 1 (medical specialty diplomas)
+- URL: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047050746
+- Region: France
+- Reading status: Article in force since 2017-12-21, consolidated order updated 2026-09-01. Checked 2026-12-15. Full diploma list across sections I to III. 13 surgical, 30 medical and one biological discipline. Diplomas in specialized studies (DES) only. Shared curricula retain separate diploma names. Options and cross-specialty training excluded.
+- Purpose: Specialty coverage comparison, EU4
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1221 - France, order of 31 March 2011, article 1 (dental specialty diplomas)
+- URL: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000035882602
+- Region: France
+- Reading status: Article in force since 2017-10-27, consolidated order updated 2024-01-11. Checked 2026-12-15. All three dental specialty diploma names and the statement on shared oral surgery training. Oral surgery is a common medical and dental course. Its two routes are counted separately.
+- Purpose: Specialty coverage comparison, EU5
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1222 - General Medical Council, GMC approved postgraduate curricula (specialties)
+- URL: https://www.gmc-uk.org/education/standards-guidance-and-curricula/curricula
+- Region: United Kingdom
+- Reading status: Live index checked 2026-12-15. No revision date seen. All 65 specialty headings, including anaesthetics, which also appears in core training. The index is used for training scope only. Foundation and core programmes, dental lists and individual specialist registration excluded.
+- Purpose: Specialty coverage comparison, UK1
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1223 - Centers for Medicare & Medicaid Services, Medicare Claims Processing Manual, chapter 26, section 10.8.2, Physician Specialty Codes
+- URL: https://www.cms.gov/files/document/r13765cp.pdf
+- Region: United States
+- Reading status: Revision 13765 issued 2026-05-27, effective 2026-10-01, implemented 2026-10-05. Checked 2026-12-15. Compared all 87 entries in section 10.8.2. Retained 80 physician and dental categories including physician nutrition (F7). See exclusions in scope. US Medicare categories include practice roles and dentistry. Excluded chiropractic, optometry, podiatry, group practice, unknown specialty, marriage and family therapy and counseling (35, 41, 48, 70, 99, E1, E2). No board certification or coverage inferred.
+- Purpose: Specialty coverage comparison, US1
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1224 - CDC — What Counts as Physical Activity for Adults
+- URL: https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html
+- Region: United States
+- Reading status: Page dated 2023-12-06, checked 2026-12-15. Aerobic intensity, mixed-intensity arithmetic, strength days, sets and muscle groups. General planning guide, no personal training loads or fitness testing.
+- Purpose: MOVE-1, MOVE-3, MOVE-9 — How can a household add up a mixed week without double counting?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1225 - CDC — Adding Physical Activity as an Adult
+- URL: https://www.cdc.gov/physical-activity-basics/adding-adults/index.html
+- Region: United States
+- Reading status: Page dated 2025-12-04, checked 2026-12-15. Short bouts, setting goals, scheduling and tracking. Illustrative schedules below are original examples. No validated progression timetable.
+- Purpose: MOVE-1, MOVE-2 — How can a household add up a mixed week without double counting?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1226 - England — Physical activity guidelines for older adults
+- URL: https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+- Region: England
+- Reading status: Page dated 2024-08-15, checked 2026-12-15. Interrupting prolonged sitting, light household activity, strength and balance. Older adult examples. Do not equate every minute of housework with moderate aerobic activity.
+- Purpose: MOVE-2 — How can a mostly seated household start with chores and short walks?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1227 - England — Strength exercises
+- URL: https://www.nhs.uk/live-well/exercise/strength-exercises/
+- Region: England
+- Reading status: Page dated 2024-02-28, checked 2026-12-15. Stable chair, sit-to-stand, wall press-up and gradual repetition increases. Illustrations excluded. Suitability depends on balance, function and restrictions.
+- Purpose: MOVE-3 — What does a simple home strength plan need beyond walking?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1228 - CDC — Child Activity: An Overview
+- URL: https://www.cdc.gov/physical-activity-basics/guidelines/children.html
+- Region: United States
+- Reading status: Page dated 2025-12-04, checked 2026-12-15. Preschool play, US school-age daily activity and examples of aerobic, muscle and bone loading. US age bands and daily wording differ from the WHO weekly average.
+- Purpose: MOVE-6 — Can children and adults share a timetable and the same weekly goal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1229 - CDC — Pregnant & Postpartum Activity: An Overview
+- URL: https://www.cdc.gov/physical-activity-basics/guidelines/healthy-pregnant-or-postpartum-women.html
+- Region: United States
+- Reading status: Page dated 2025-12-04, checked 2026-12-15. Healthy pregnancy and first postpartum year, moderate activity, divided bouts and previous vigorous exercise. No clearance after delivery or complications.
+- Purpose: MOVE-7 — How can the weekly plan change during pregnancy or after birth?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1230 - England — Exercise in pregnancy
+- URL: https://www.nhs.uk/pregnancy/keeping-well/exercise/
+- Region: England
+- Reading status: Page dated 2026-09-24, checked 2026-12-15. Starting gently, reducing initial time and consulting maternity care for existing conditions. Pregnancy guidance. Does not specify individual postpartum return timing.
+- Purpose: MOVE-7 — How can the weekly plan change during pregnancy or after birth?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1231 - CDC — Overcoming Barriers to Physical Activity
+- URL: https://www.cdc.gov/physical-activity-basics/overcoming-barriers/
+- Region: United States
+- Reading status: Page dated 2025-02-05, checked 2026-12-15. Routine travel, limited time, social support, low-cost activities and bad weather options. Planning suggestions. No comparative price or adherence trial.
+- Purpose: SPORT-1, SPORT-3, SPORT-4, SPORT-7, MOVE-9 — How should I compare a gym, a pool and outdoor sports for general health?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1232 - Haugen et al. (2023) — Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance – a systematic review and meta-analysis
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/
+- Region: International
+- Reading status: BMC Sports Science, Medicine and Rehabilitation 2023, 15:103, doi 10.1186/s13102-023-00713-4, checked 2026-12-15. Methods, specificity of strength tests, direct comparisons and hypertrophy outcomes. PDF first page checked for licence. Thirteen studies covered through the meta-analysis. No separate review of all included trials. Only five studies assessed hypertrophy. No injury comparison.
+- Purpose: SPORT-2 — Are gym machines or free weights better for strength and muscle growth?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1233 - Aerenhouts and D’Hondt (2020) — Using Machines or Free Weights for Resistance Training in Novice Males? A Randomized Parallel Trial
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7662789/
+- Region: Belgium
+- Reading status: IJERPH 2020, 17:7848, doi 10.3390/ijerph17217848, checked 2026-12-15. Randomization and attrition in section 2.2, training arms, ten-week strength and functional outcomes. Small male novice sample, completer analysis. No equivalence conclusion, long-term function or injury rate. Separately inspected trial. Do not count as additional participants beyond the review without checking overlap.
+- Purpose: SPORT-2 — Are gym machines or free weights better for strength and muscle growth?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1234 - England — Get running with Couch to 5K
+- URL: https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/
+- Region: England
+- Reading status: Web guidance, revision date not visible in retrieved text, checked 2026-12-15. Beginner walk-run progression, recovery days and route planning. Illustrative public programme. No reproduced plan, media or promise of a particular distance or completion date.
+- Purpose: SPORT-4 — Should a brisk walker start running to improve fitness?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1235 - He, Lo and Chen (2024) — Effects of Stationary Bikes and Elliptical Machines on Knee Joint Kinematics during Exercise
+- URL: https://www.mdpi.com/1648-9144/60/3/498
+- Region: Taiwan
+- Reading status: Medicina 2024, 60:498, doi 10.3390/medicina60030498, checked 2026-12-15. Participants, machines, two cadences, knee torque results and discussion. Licence checked in article footer. Laboratory comparison in twelve healthy young men. No patient pain, long-term injury, calorie or cardiovascular outcome comparison.
+- Purpose: SPORT-5 — Which is easier on the knees, a stationary bike or an elliptical trainer?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1236 - CDC — About Physical Activity and Arthritis
+- URL: https://www.cdc.gov/arthritis/prevention/index.html
+- Region: United States
+- Reading status: Reviewed 2024-02-14, checked 2026-12-15. Joint-friendly options, gradual progression, joint pain and when to seek advice. General arthritis guidance. Suitability depends on the condition and functional ability.
+- Purpose: SPORT-5, SPORT-6 — Which is easier on the knees, a stationary bike or an elliptical trainer?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1237 - CDC — Swimming and Your Health
+- URL: https://www.cdc.gov/healthy-swimming/about/
+- Region: United States
+- Reading status: Page dated 2026-11-18, checked 2026-12-15. Arthritis, joint function and risks of recreational water exposure. Public overview. Does not compare identical programmes or establish suitability for unsupervised swimming.
+- Purpose: SPORT-6 — When could a pool be preferable to walking or cycling?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1238 - Watts et al. (2022) — Association of Leisure Time Physical Activity Types and Risks of All-Cause, Cardiovascular, and Cancer Mortality Among Older Adults
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9403775/
+- Region: United States
+- Reading status: JAMA Network Open 2022, doi 10.1001/jamanetworkopen.2022.28510, checked 2026-12-15. NIH-AARP cohort, questionnaire, sports categories, exposure comparison, hazards and confidence intervals. Self-reported activities and separate reference groups in older US adults. No randomized ranking or estimate of years gained.
+- Purpose: SPORT-9 — Do racquet sports extend life more than running, cycling or swimming?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1239 - England — Physical activity guidelines for adults aged 19 to 64
+- URL: https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
+- Region: England
+- Reading status: Page reviewed 22 May 2024, checked 2026-12-15. Endurance and strength goals, examples including football, cycling, doubles tennis and hiking. Adults aged 19 to 64. Activity labels alone do not measure an individual session.
+- Purpose: SPORT-7, SPORT-8 — Do singles and doubles tennis count the same?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1240 - England — How to warm up before exercising
+- URL: https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+- Region: England
+- Reading status: Page reviewed 24 June 2026, checked 2026-12-15. Warm-up, safety limits, symptoms, illness and recent injury. Written precautions only. No video, exercise sequence or prevention guarantee.
+- Purpose: SPORT-4, SPORT-8 — Should a brisk walker start running to improve fitness?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1241 - England — Knee pain
+- URL: https://www.nhs.uk/symptoms/knee-pain/
+- Region: England
+- Reading status: Page reviewed 21 December 2023, checked 2026-12-15. Urgent review for severe swelling, inability to bear weight, locking or instability. England advice. Clinicians must assess the cause and readiness to return.
+- Purpose: SPORT-8 — How does recreational football compare with walking after a long break?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1242 - England — What is ACL (anterior cruciate ligament) surgery?
+- URL: https://www.nhs.uk/tests-and-treatments/acl-anterior-cruciate-ligament-surgery/what-it-is/
+- Region: England
+- Reading status: Web guidance, revision date not visible in retrieved text, checked 2026-12-15. ACL injury mechanisms including rapid changes in direction or speed and twisting. General mechanism only. No sport-specific injury rate or treatment recommendation.
+- Purpose: SPORT-8 — How does recreational football compare with walking after a long break?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1243 - National Center for Complementary and Integrative Health — Yoga: Effectiveness and Safety
+- URL: https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety
+- Region: US
+- Reading status: Updated 2023-08, checked 2026-12-15. Practice variation, general wellness, stress, caution in pregnancy and older age, injury prevention, instructor and clinical consultation. Agency overview with heterogeneous programmes. No disease-specific effect sizes or claims of style superiority drawn from this source.
+- Purpose: YOGA-1, YOGA-3, YOGA-4, YOGA-7, MOVE-9 — How do I choose a yoga style for my goal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1244 - Jonathan Takahashi for Veterans Health Administration — An Introduction to Yoga for Whole Health
+- URL: https://www.va.gov/WHOLEHEALTH/veteran-handouts/docs/Yoga-508Final-9-4-2018.pdf
+- Region: US
+- Reading status: VA handout, 2018 file version, checked 2026-12-15. Pages 5 to 8, examples of class labels, pace, support, teacher selection and trial classes. Older orientation material. Style names vary. No clinical effects, instructor endorsement or credential requirement inferred.
+- Purpose: YOGA-1, YOGA-3 — How do I choose a yoga style for my goal?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1245 - CDC — How to Measure Physical Activity Intensity
+- URL: https://www.cdc.gov/physical-activity-basics/measuring/
+- Region: US
+- Reading status: 2025-12-04, checked 2026-12-15. Moderate intensity examples including active yoga, talk test and relative intensity. Practical approximation for aerobic effort only.
+- Purpose: YOGA-2 — Does an hour of yoga count as an hour of cardio or a strength session?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1246 - CDC — Adult Activity: An Overview
+- URL: https://www.cdc.gov/physical-activity-basics/guidelines/adults.html
+- Region: US
+- Reading status: 2023-12-20, checked 2026-12-15. Weekly activity equivalents and strength days covering all major muscle groups. US general adult targets. No individualized exercise clearance.
+- Purpose: YOGA-2 — Does an hour of yoga count as an hour of cardio or a strength session?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1247 - Tankha H et al. Effectiveness of Virtual Yoga for Chronic Low Back Pain: A Randomized Clinical Trial. JAMA Network Open. 2024;7(11):e2442339. doi:10.1001/jamanetworkopen.2024.42339
+- URL: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825746
+- Region: US
+- Reading status: Published 2024-11-01, article notes supplement correction 2025-02-05, checked 2026-12-15. Original report NCT05319691. Eligibility, randomization, adaptations, wait-list control, prespecified week 12 outcomes as described by authors, uncertainty, planning assumptions, attendance, missing data and adverse events. One health plan, open allocation to participants, self-report, unequal missing data and limited attendance. Registry history and supplements not independently audited.
+- Purpose: YOGA-4, YOGA-5 — How can I start at home if floor poses are difficult?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1248 - Singh B, Murphy A, Maher C, Smith AE. Time to form a habit. Healthcare 2024, 12, 2488. doi:10.3390/healthcare12232488
+- URL: https://www.mdpi.com/2227-9032/12/23/2488
+- Region: International / systematic review
+- Reading status: 2024-12-09, checked 2026-12-15. Adult study eligibility, risk of bias, section 3.3 timing estimates and section 3.4 pre-post habit scores. Search ended October 2023. Only four studies reported time estimates and definitions varied. Pre-post scores do not establish clinical effects.
+- Purpose: HAB-1, HAB-6 — How long does it take to form a healthy habit?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1249 - Stojanovic M, Grund A, Fries S. Context stability in habit building increases automaticity and goal attainment. Frontiers in Psychology 2022, 13, 883795. doi:10.3389/fpsyg.2022.883795
+- URL: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.883795/full
+- Region: Germany / behavioral research
+- Reading status: 2022-06-10, checked 2026-12-15. Context manipulation in student study routines, observational app data, measured automaticity and limitations. Mainly younger participants. The student task and app observations cannot demonstrate long-term clinical outcomes.
+- Purpose: HAB-2, HAB-6 — How can a routine survive a changing work schedule?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1250 - Peng S, Othman AT, Yuan F, Liang J. The effectiveness of planning interventions for improving physical activity in the general population. International Journal of Environmental Research and Public Health 2022, 19, 7337. doi:10.3390/ijerph19127337
+- URL: https://www.mdpi.com/1660-4601/19/12/7337
+- Region: International / systematic review
+- Reading status: 2022-06-15, checked 2026-12-15. Randomized planning studies, synthesis of 35 trials, heterogeneity and subgroup results by activity measurement. Activity measures were predominantly self-reported. Objective subgroup estimates are imprecise. No unique planning format established.
+- Purpose: HAB-3 — Does an if-then plan guarantee more physical activity?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1251 - Meslot C, Gauchet A, Allenet B, Francois O, Hagger MS. Theory-based interventions combining mental simulation and planning techniques to improve physical activity. Frontiers in Psychology 2016, 7, 1789. doi:10.3389/fpsyg.2016.01789
+- URL: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01789/full
+- Region: Behavioral research / two randomized trials
+- Reading status: 2016-11-16, checked 2026-12-15. Implementation intention prompt, trial comparisons, self-reported physical activity and fitness center attendance. Null findings in two settings do not establish equivalence or exclude benefits elsewhere. No causal inference about health outcomes.
+- Purpose: HAB-3 — Does an if-then plan guarantee more physical activity?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1252 - NIDDK — Changing Your Habits for Better Health
+- URL: https://www.niddk.nih.gov/health-information/diet-nutrition/changing-habits-better-health
+- Region: United States
+- Reading status: Reviewed November 2020, checked 2026-12-15. Planning, barriers, progress records, rewards, support and returning after setbacks. Practical public guidance. No claim that a specific tracker, reward or review interval improves health.
+- Purpose: HAB-1, HAB-2, HAB-3, HAB-4, HAB-5, HAB-6, HAB-7, MOVE-9 — How long does it take to form a healthy habit?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1253 - NIH News in Health — Creating Healthy Habits
+- URL: https://newsinhealth.nih.gov/2018/03/creating-healthy-habits
+- Region: United States
+- Reading status: March 2018, checked 2026-12-15. Triggers, planning for obstacles, changing surroundings, tracking and help with health barriers. Practical illustrations only. No causal estimate for any one suggestion.
+- Purpose: HAB-4, HAB-5, HAB-7, MOVE-9 — How can someone break an unwanted routine without losing the useful break?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1254 - NIH News in Health — Breaking Bad Habits
+- URL: https://newsinhealth.nih.gov/2012/01/breaking-bad-habits
+- Region: United States
+- Reading status: January 2012, checked 2026-12-15. Recognition of cues and practical substitution of a new routine for an unwanted one. Older educational account. Used only for substitution and cues. No mechanistic claim, addiction treatment or withdrawal advice.
+- Purpose: HAB-4 — How can someone break an unwanted routine without losing the useful break?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1255 - US FDA — As You Age: You and Your Medicines
+- URL: https://www.fda.gov/drugs/information-consumers-and-patients-drugs/you-age-you-and-your-medicines
+- Region: United States
+- Reading status: Web guidance, publication date not established, checked 2026-12-15. Remembering medicines, written schedules, questions for the pharmacist on food, timing, barriers and missed doses. General organizational guidance for older adults. No dose, packaging or timing rules for a specific drug.
+- Purpose: HAB-8 — How can reminders support medication adherence without introducing a dose error?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1256 - US FDA — Caring for Others: Tips for Medicines and Devices
+- URL: https://www.fda.gov/media/116205/download
+- Region: United States
+- Reading status: 2018 leaflet, checked 2026-12-15. Second page on medicine lists, reminders, safe storage and communication with the treating team. Caregiver education. A reminder cannot confirm a dose or establish that a device improves adherence.
+- Purpose: HAB-8 — How can reminders support medication adherence without introducing a dose error?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1257 - VA/DoD — Clinical Practice Guideline for the Management of Substance Use Disorders
+- URL: https://healthquality.va.gov/guidelines/mh/sud/VA-DoD-SUD-CPG_Final_for-508_v3.pdf
+- Region: US
+- Reading status: Version 5.0, August 2021, evidence through June 2020, checked 2026-12-15. Sidebar 6, printed page 28. Expert consensus on supervised inpatient care for previous withdrawal seizures, delirium tremens or concurrent withdrawal risk. Expert consensus for clinicians in the VA/DoD context. No self-scoring or independent admission rule. Check current local policy.
+- Purpose: QUIT-1 — Can someone quit alcohol and regular sleeping tablets together at home?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1258 - FDA — Boxed warning on safe use of benzodiazepines
+- URL: https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class
+- Region: US
+- Reading status: Safety communication 2020-09-23, checked 2026-12-15. Physical dependence during prescribed use, withdrawal seizures after rapid reduction, alcohol and opioid risks and individualised taper planning. Class-level warning. No diagnosis of addiction, individual risk estimate or taper schedule.
+- Purpose: QUIT-2 — Does withdrawal from a prescribed benzodiazepine establish addiction?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1259 - FDA — Benzodiazepine Drug Class, boxed warning update
+- URL: https://www.fda.gov/safety/medical-product-safety-information/benzodiazepine-drug-class-drug-safety-communication-boxed-warning-updated-improve-safe-use
+- Region: US
+- Reading status: Safety communication 2020-09-23, checked 2026-12-15. Patient emergency advice on breathing problems and seizures during benzodiazepine use or withdrawal. Companion summary of the same FDA warning, not independent evidence. Local emergency contacts vary.
+- Purpose: QUIT-2 — Does withdrawal from a prescribed benzodiazepine establish addiction?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1260 - MHRA — Stronger warnings for pain, anxiety and insomnia medicines
+- URL: https://www.gov.uk/government/news/mhra-strengthening-dependency-and-addiction-warnings-on-medicines-used-to-treat-pain-anxiety-and-insomnia
+- Region: UK
+- Reading status: Published 2026-01-08, checked 2026-12-15. New warnings for gabapentinoids, benzodiazepines and Z-drugs, advice against stopping without professional input and risks with opioids or alcohol. Regulatory announcement. Check the current local label and individual prescription. No assumption of identical withdrawal risks.
+- Purpose: QUIT-2 — Does withdrawal from a prescribed benzodiazepine establish addiction?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1261 - MHRA — Clozapine and other antipsychotics, monitoring blood concentrations for toxicity
+- URL: https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity
+- Region: UK
+- Reading status: Published 2020-08-26, checked 2026-12-15. Advice for clozapine concentration monitoring around quitting, switching to e-cigarettes and restarting smoking. Separate blood counts remain required. UK clinician guidance. No dose change, testing interval or universal inference for other antipsychotics.
+- Purpose: QUIT-3 — Why should the clozapine team know about switching from cigarettes to nicotine replacement?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1262 - NHS Specialist Pharmacy Service — Considering drug interactions with smoking
+- URL: https://sps.nhs.uk/articles/considering-drug-interactions-with-smoking/
+- Region: UK
+- Reading status: Updated 2023-11-08, checked 2026-12-15. Smoke-related enzyme induction, changes after starting, reducing or quitting cigarettes and distinction from nicotine replacement. Mechanism and direction of effect for susceptible medicines only. Check the specific product and clinical context.
+- Purpose: QUIT-3 — Why should the clozapine team know about switching from cigarettes to nicotine replacement?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1263 - CDC — How to Use Nicotine Patches
+- URL: https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/quit-smoking-medications/how-to-use-quit-smoking-medicines/how-to-use-a-nicotine-patch.html
+- Region: US
+- Reading status: Reviewed 2024-10-04, checked 2026-12-15. Smoking lapse during patch treatment, avoiding unsupervised extra patches and limits for pregnancy, age and other products. Adult cigarette cessation with an established patch plan. Not guidance for toxicity, continued dual use or other products.
+- Purpose: QUIT-4 — Does one cigarette mean a nicotine patch quit attempt has failed?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1264 - National Cancer Institute, Smokefree.gov — Smoking Relapse
+- URL: https://smokefree.gov/challenges-when-quitting/stick-with-it/get-back-on-track
+- Region: US
+- Reading status: Public page, date not shown, checked 2026-12-15. Using a lapse to identify triggers, returning to a quit attempt and recognising prior progress. Behavioural suggestions only. No evidence that a specific response guarantees abstinence.
+- Purpose: QUIT-4 — Does one cigarette mean a nicotine patch quit attempt has failed?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1265 - WHO — Addictive behaviours, gaming disorder
+- URL: https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+- Region: Global
+- Reading status: Questions and answers, 2020-10-22, checked 2026-12-15. Functional impact of gaming, impaired control, competing priorities, persistence despite consequences and usual duration. Public educational summary. No self-diagnosis, universal hour threshold or generalisation to all screen use.
+- Purpose: QUIT-5 — When does frequent gaming merit a professional assessment?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1266 - Central and North West London NHS Foundation Trust — National Centre for Gaming Disorders
+- URL: https://www.cnwl.nhs.uk/national-centre-gaming-disorders
+- Region: England
+- Reading status: Public service page, revision date not shown, checked 2026-12-15. Examples of impact on study, hobbies and relationships, and support for affected people and families. Illustrative service only. Intake requirements vary. The centre does not provide crisis interventions.
+- Purpose: QUIT-5 — When does frequent gaming merit a professional assessment?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1267 - NHS — Help for problems with gambling
+- URL: https://www.nhs.uk/live-well/addiction-support/gambling-addiction/
+- Region: England
+- Reading status: Reviewed 2023-12-08, due for review 2026-12-08, checked 2026-12-15. Protecting essential bills, debt help, social support and urgent mental health pathways. Review date passed. Practical support only, cross-checked blocking measures with 2026 regulator pages. No copied scoring tool or contact directory.
+- Purpose: QUIT-6 — What can reduce immediate gambling harm before a diagnosis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1268 - Gambling Commission — Self-exclusion
+- URL: https://www.gamblingcommission.gov.uk/public-and-players/page/self-exclusion
+- Region: Great Britain
+- Reading status: Updated 2026-03-27, checked 2026-12-15. Voluntary exclusion through single and multiple operators, access limits and additional support. Scope depends on operator, location and scheme. No guarantee of full protection or eligibility outside Great Britain.
+- Purpose: QUIT-6 — What can reduce immediate gambling harm before a diagnosis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1269 - Gambling Commission — Block gambling payments with your bank
+- URL: https://www.gamblingcommission.gov.uk/public-and-players/page/i-want-to-know-how-to-block-gambling-transactions
+- Region: Great Britain
+- Reading status: Updated 2026-10-16, checked 2026-12-15. Optional account or debit card limits for gambling payments and differing provider options. Bank functionality varies. No universal block, account action or financial product recommendation.
+- Purpose: QUIT-6 — What can reduce immediate gambling harm before a diagnosis?
+- Checked: 2026-12-15
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1270 - Pulmonary embolism
+- URL: https://www.nhs.uk/conditions/pulmonary-embolism/
+- Region: England
+- Reading status: NHS review 2026-10-15. Symptoms and immediate action including breathing and chest symptoms. Public guidance for urgency. Clinical assessment required.
+- Purpose: POST-5, SYS-23 — Which symptoms after cholecystectomy need more than a diet change?
+- Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)

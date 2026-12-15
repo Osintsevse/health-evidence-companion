@@ -1,6 +1,6 @@
 ---
 name: health-family-care
-description: Explain child and adolescent health, pregnancy and postpartum care, reproductive health, dental and eye concerns, urinary symptoms and injury rehabilitation. Use age-specific guidance for urgency and clinician preparation; no diagnosis, prescription, image clearance or replacement for clinical care.
+description: Explain child and adolescent health, pregnancy and postpartum care, reproductive health, dental and eye concerns, urinary symptoms and injury rehabilitation. Use age-specific guidance for urgency and clinician preparation; no diagnosis, prescription, image clearance or replacement for clinical care. Include adult urology, gynaecology, frailty, dementia and caregiver support. Include daily life with chronic illness, surgery and follow-up.
 ---
 
 # Family and life-stage health
@@ -50,3 +50,33 @@ For consequential explanations and contributions, read [source-grounded reasonin
 ## Find packaged knowledge
 
 Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+
+## Adult health and source checks
+
+Use the relevant question in [Adult urology](references/UROLOGY.md), [Gynaecology and cervical screening](references/GYNAECOLOGY.md), [Geriatrics and maintaining independence](references/GERIATRICS.md), [Dementia and Alzheimer disease](references/DEMENTIA.md), [Healthy ageing and prevention outcomes](references/HEALTHY_AGEING.md). Address immediate danger before research.
+
+For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+
+## Targeted questions
+
+For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+
+- [Cancer assessment and care](references/ONCOLOGY.md)
+- [Checking medicine combinations](references/DRUG_INTERACTIONS.md)
+- [Dental pain, injury and imaging](references/DENTISTRY.md)
+- [X-rays, CT and reports](references/IMAGING.md)
+- [Time-critical symptoms and injuries](references/URGENT_SIGNS.md)
+- [Safe home observations](references/SELF_CHECKS.md)
+- [Daily life with asthma, allergy or diabetes](references/LIVING_WITH_CONDITIONS.md)
+- [When conditions and treatments interact](references/MULTIMORBIDITY.md)
+- [Life after organ removal](references/AFTER_SURGERY.md)
+- [Map of operations and surgical sources](references/OPERATIONS.md)
+- [Before and after an operation](references/PERIOPERATIVE.md)
+- [Organ diseases and overlapping symptoms](references/ORGAN_SYSTEMS.md)
+- [Sexual health and time-sensitive prevention](references/SEXUAL_HEALTH.md)
+- [Skin diseases and changing lesions](references/DERMATOLOGY.md)
+- [Building an active week](references/WEEKLY_ACTIVITY.md)
+- [Choosing between exercise options](references/CHOOSING_ACTIVITIES.md)
+- [Choosing and practising yoga](references/YOGA.md)
+- [Building, changing and sustaining habits](references/HABITS.md)
+- [Harm reduction and dependence](references/HARMFUL_HABITS.md)

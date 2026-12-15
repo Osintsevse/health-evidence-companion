@@ -1,6 +1,6 @@
 # Nervous systems, psychiatric treatment, and cognitive decline
 
-Evidence checked 2026-10-09. General education for clinician preparation, not diagnosis, prescribing, medical clearance, or a replacement for urgent care. A clinician determines cause, treatment, and monitoring. Adult pathways predominate; childhood, pregnancy, frailty, and major illness require their own context.
+Initial review 2026-10-09. Lumipulse indications rechecked 2026-12-15. General education for clinician preparation, not diagnosis, prescribing, medical clearance, or a replacement for urgent care. A clinician determines cause, treatment, and monitoring. Adult pathways predominate; childhood, pregnancy, frailty, and major illness require their own context.
 
 ## Time course and danger
 
@@ -88,7 +88,7 @@ UK MHRA licensed lecanemab for a restricted early-Alzheimer's population with on
 
 ## Biomarkers, genetics, and novel therapies
 
-FDA-cleared Lumipulse G pTau217/beta-amyloid 1-42 plasma ratio aids amyloid-pathology identification in symptomatic adults aged at least 55 in specialty care. FDA explicitly says it is not for screening or standalone diagnosis. Results need clinical interpretation and may be positive, negative, or indeterminate. Accuracy in a cognitively impaired population cannot be transferred unchanged to healthy consumers. A different assay or laboratory-developed test is not authorized because it mentions the same analyte. The exact specimen, assay, intended purpose, and clinical setting matter. S428
+US Lumipulse G pTau217/beta-amyloid 1-42 plasma ratio (K242706). The May 2025 FDA announcement says 55 years and older. [S428](https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease) The formal indications (p. 4) and decision summary (section III) specify age 50 and older with signs and symptoms of cognitive decline in specialist care. Use the device documents for intended use. The assay helps identify amyloid pathology. It cannot independently diagnose Alzheimer disease or screen healthy adults. Check the precise specimen, assay, clinical context and current corrections. These indications do not transfer to other tests. [S998](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242706.pdf) [S974](https://www.accessdata.fda.gov/cdrh_docs/reviews/K242706.pdf) See [the indeterminate result example](DEMENTIA.md).
 
 A current FDA recall record describes specific Lumipulse beta-amyloid plasma calibrator lots associated with falsely elevated positive or indeterminate ratios. The correction called for reviewing affected results with medical directors and notifying relevant clinicians. This is lot/product-specific, not proof every biomarker or result is invalid. When the affected assay informs a major decision, ask the lab or ordering clinician whether the correction applies. Do not reinterpret the raw ratio, diagnose disease, or assume a result is unaffected without the laboratory's review. S429
 
@@ -131,7 +131,7 @@ For public knowledge upkeep, store only general original explanations and synthe
 - S415: [NIMH Understanding Psychosis](https://www.nimh.nih.gov/health/publications/understanding-psychosis). Web signs and assessment sections inspected
 - S25: [NICE NG222 Depression in adults](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations). Web assessment/preferences sections and targeted indexed monitoring/withdrawal inspected Bibliographic pointer only under current source-use policy; historical access is not active claim support.
 - S416: [NICE CG103 Delirium](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations). Indexed official sections inspected; direct fetch failed Bibliographic pointer only under current source-use policy; historical access is not active claim support.
-- S417: [NIA What Is Dementia?](https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis?services=81). Indexed subtype and assessment sections inspected; canonical direct fetch failed
+- S417: [NIA What Is Dementia?](https://www.nia.nih.gov/health/what-dementia-symptoms-types-and-diagnosis). Indexed subtype and assessment sections inspected; canonical direct fetch failed
 - S418: [NIA Memory Problems, Forgetfulness, and Aging](https://www.nia.nih.gov/health/memory-forgetfulness-and-aging-whats-normal-and-whats-not). Indexed MCI, aging and function sections inspected
 - S419: [NIA Cognitive Health and Older Adults](https://www.nia.nih.gov/health/brain-health/cognitive-health-and-older-adults). Indexed exercise, medication and engagement sections inspected
 - S420: [NIA Caring for Older Patients With Cognitive Impairment](https://www.nia.nih.gov/health/health-care-professionals-information/caring-older-patients-cognitive-impairment). Indexed care-partner/medicine review sections inspected
@@ -142,6 +142,8 @@ For public knowledge upkeep, store only general original explanations and synthe
 - S425: [KISUNLA EU product information](https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf). PDF 4.1-4.4 MRI, contraindications and trial table inspected
 - S426: [Original lecanemab report bibliography](https://www.nejm.org/doi/full/10.1056/NEJMoa2212948). NEJM source-use restriction applies; bibliographic/permission pointer only. Independent FDA label evidence is S422. Bibliographic pointer only under current source-use policy; historical access is not active claim support.
 - S427: [Sims et al. TRAILBLAZER-ALZ 2](https://jamanetwork.com/journals/jama/fullarticle/2807533). Publisher HTML accessible with guest link; original results, tables and limitations inspected
+- S974: [K242706 decision summary, section III and clinical study](https://www.accessdata.fda.gov/cdrh_docs/reviews/K242706.pdf). Selected pages and result categories.
+- S998: [K242706 indications for use](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242706.pdf). Pages 4 and 6.
 - S428: [FDA clears first Alzheimer blood test](https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease). Relevant full FDA paragraphs read
 - S429: [FDA Class 2 Lumipulse calibrator recall](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=217945). Product, lots, reason, actions inspected
 - S430: [MHRA lecanemab licensing](https://www.gov.uk/government/news/lecanemab-licensed-for-adult-patients-in-the-early-stages-of-alzheimers-disease). Official licensing announcement inspected

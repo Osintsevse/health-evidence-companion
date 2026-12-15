@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.13.0 - 2026-12-15
+
+- Add 36 adult health questions across eight areas with clinical navigation, direct sources, refresh triggers and fictional evaluation prompts.
+- Compare US Lumipulse indications with the conflicting press release and separate a Serbian screening pilot from the national programme.
+- Add an evidence verification guide, bilingual search aliases and offline tracing of medical source dependencies.
+- Compare medical and dental coverage across four national lists. Mark referral-only areas and gaps.
+- Expand organ, oncology, sexual health, skin, dental, imaging and medicine guidance. Add urgent signs and measurement limits.
+- Connect the operation map with preparation, complications, daily life after surgery and overlapping conditions.
+- Compare movement options, plan a household week and distinguish habit change from dependence and withdrawal.
+- Add open reference directories, article appraisals and an access list with reading limitations.
+
 ## 0.12.1 - 2026-11-25
 
 - Document local DICOM viewing, preparation of radiograph exports, and the limits of chat-based and specialist imaging AI.
