@@ -8089,7 +8089,7 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S1009 - DO-HEALTH, individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks
 - URL: https://pubmed.ncbi.nlm.nih.gov/39900648/
 - Region: Switzerland, selected trial sample
-- Reading status: Nature Aging, 2025, doi 10.1038/s43587-024-00793-y. Indexed PubMed abstract only. Post hoc sample, time, clocks and effect expression. Direct page reached a browser check. No complete article, interval, multiple-testing, harms or conflict review. No patient-outcome inference.
+- Reading status: Nature Aging, 3 February 2025, doi 10.1038/s43587-024-00793-y. Selected sections of the open publisher PDF. Checked the Swiss subgroup, timing, four clocks, multiplicity strategy, limitations, reporting summary and conflicts. Exploratory biomarker analysis. No independent audit of raw data, supplements, protocol, adverse events or survival. https://www.nature.com/articles/s43587-024-00793-y.pdf
 - Purpose: AGE-4 — Does a change in biological age on an epigenetic clock mean extra months of life?
 - Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
@@ -9728,8 +9728,8 @@ The clinical navigation extension has additional reading records in knowledge/cl
 
 ### S1214 - K-DPP nine-year follow-up, PMID 41997166
 - URL: https://pubmed.ncbi.nlm.nih.gov/41997166/
-- Region: International
-- Reading status: Online page checked 2026-12-15. Bibliographic lead from index. Direct PubMed access challenged. No results taken from it. Navigation only. No evaluation of the indexed content or guarantee of availability.
+- Region: India
+- Reading status: The Lancet Global Health, 2026, PMID 41997166. Read the publisher summary, methods, case definition, participant counts, main and fasting-only estimates and funding. Verified the article-specific licence link. Full journal PDF and participant flow unavailable in this review. No prespecification, attrition, missing-data or full supplement audit. https://www.sciencedirect.com/science/article/pii/S2214109X26000574
 - Purpose: PAPER-3 — Does a peer programme prevent type 2 diabetes?
 - Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)

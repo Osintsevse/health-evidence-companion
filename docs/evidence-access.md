@@ -18,14 +18,17 @@ Other worked readings are linked in the practical modules.
 
 The journal readings cover selected sections of each full report. Raw data and every supplement were outside scope. They do not establish clinical consensus. The [reading register](../knowledge/clinical/source-review.json) separates reading history, pointers, edition, access limits and terms. [The specialty comparison](specialty-coverage.md) uses administrative sources only for scope.
 
+## Follow-up access check
+
+Both studies below have open publication routes. The [DO-HEALTH article](https://www.nature.com/articles/s43587-024-00793-y.pdf) was available for targeted full-text checking after the initial abstract review. The [nine-year K-DPP report](https://www.sciencedirect.com/science/article/pii/S2214109X26000574) links to a CC BY 4.0 licence. Its publisher summary was available, but the journal PDF could not be retrieved here. A missing PDF in this review is not evidence that a subscription is needed.
+
 ## Specific material worth obtaining
 
 Priorities reflect the particular unanswered question. Check open access and institutional entitlements first. No additional subscription is required to use this package.
 
 | Priority | Missing item | What would help | Current limit and open fallback |
 |---|---|---|---|
-| 1 | [K-DPP, nine-year follow-up, PMID 41997166](https://pubmed.ncbi.nlm.nih.gov/41997166/) | Original licensed full text, supplement, participant flow, event definitions and attrition by group | Citation located. Direct PubMed retrieval encountered a browser check. Verify the article-specific licence and source policy before analysis. This may be openly available. Only the two-year report was used. |
-| 1 | [DO-HEALTH, PMID 39900648](https://pubmed.ncbi.nlm.nih.gov/39900648/) | Permitted full methods and supplement covering selection, prespecification, multiple clocks, effect intervals, adverse events and conflicts | Abstract-level reading in [healthy ageing](../knowledge/clinical/HEALTHY_AGEING.md). Avoid lifespan claims. |
+| 1 | [K-DPP, nine-year follow-up, PMID 41997166](https://pubmed.ncbi.nlm.nih.gov/41997166/) | Full PDF and supplement, especially participant flow, missing outcomes and the fasting-only analysis | The publisher summary reports 863 followed, while the two denominators total 841. See [both time points](../knowledge/clinical/JOURNAL_APPRAISAL.md). Reconcile the difference before interpreting attrition. |
 | 2 | [Facts and Comparisons interaction monographs](https://www.wolterskluwer.com/en/solutions/uptodate/resources/facts-comparisons/drug-interactions) or a comparable licensed drug database | An authorized interaction review for a precise drug pair, country, route, formulation, mechanism, evidence level and monitoring | Only public product documentation was checked. Start with local labels and safety notices, reconcile with a pharmacist. |
 | 2 | [Embase](https://shop.elsevier.com/embase) | Authorized search strategy, date and citation export for rare adverse events, device studies and conference abstracts missed by initial searches | Product information only. Start with PubMed, Europe PMC, trial registries and regulator safety reports. |
 | 3 | [UpToDate](https://www.wolterskluwer.com/en/solutions/uptodate/pro) or equivalent specialty review | Dated bibliographic leads for a disputed branch in perioperative or multimorbidity management | Product information only. Verify each recommendation against the national guideline, approved label and cited evidence. |

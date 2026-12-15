@@ -11172,6 +11172,30 @@
       "use": "CHK-1 \u2014 How should a stable adult recheck blood pressure at home?",
       "limitations": "Nonpregnant adults. Local advice and symptoms matter.",
       "rights": "Original factual summary with attribution to the American Heart Association. No chart or graphics reproduced."
+    },
+    {
+      "topic": "healthy-ageing",
+      "local_key": "expanded-2026-12-dohealth-followup",
+      "source_id": "S1009",
+      "url": "https://www.nature.com/articles/s43587-024-00793-y.pdf",
+      "publication_version": "Nature Aging, 3 February 2025, doi 10.1038/s43587-024-00793-y",
+      "checked_on": "2026-12-15",
+      "retrieval_status": "Selected sections of the open publisher PDF. Checked the Swiss subgroup, timing, four clocks, multiplicity strategy, limitations, reporting summary and conflicts.",
+      "use": "AGE-4 \u2014 Does a change in biological age on an epigenetic clock mean extra months of life?",
+      "limitations": "Exploratory biomarker analysis. No independent audit of raw data, supplements, protocol, adverse events or survival.",
+      "rights": "Bischoff-Ferrari et al. Article-specific CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Original factual synthesis. No figures, tables or third-party materials reproduced."
+    },
+    {
+      "topic": "papers",
+      "local_key": "expanded-2026-12-kdpp-followup",
+      "source_id": "S1214",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214109X26000574",
+      "publication_version": "The Lancet Global Health, 2026, PMID 41997166",
+      "checked_on": "2026-12-15",
+      "retrieval_status": "Read the publisher summary, methods, case definition, participant counts, main and fasting-only estimates and funding. Verified the article-specific licence link.",
+      "use": "PAPER-3 \u2014 Does a peer programme prevent type 2 diabetes?",
+      "limitations": "Full journal PDF and participant flow unavailable in this review. No prespecification, attrition, missing-data or full supplement audit.",
+      "rights": "Jeemon et al. Article-specific CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Original factual synthesis. No figures, tables or third-party materials reproduced."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

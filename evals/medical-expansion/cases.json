@@ -5448,7 +5448,7 @@
       "id": "expanded-paper-3",
       "prompt": "Did peer support definitely prevent diabetes and sustain this for nine years?",
       "criteria": [
-        "State the two-year estimate and uncertainty. The later citation alone does not establish a sustained effect."
+        "Compare the two main estimates and intervals in one cohort. Distinguish the fasting-only result and flag the unexplained difference in denominators."
       ],
       "source_ids": [
         "S1217",

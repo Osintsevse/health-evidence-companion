@@ -9076,7 +9076,7 @@
     "title": "DO-HEALTH, individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39900648/",
     "region": "Switzerland, selected trial sample",
-    "retrieval_status": "Nature Aging, 2025, doi 10.1038/s43587-024-00793-y. Indexed PubMed abstract only. Post hoc sample, time, clocks and effect expression. Direct page reached a browser check. No complete article, interval, multiple-testing, harms or conflict review. No patient-outcome inference.",
+    "retrieval_status": "Nature Aging, 3 February 2025, doi 10.1038/s43587-024-00793-y. Selected sections of the open publisher PDF. Checked the Swiss subgroup, timing, four clocks, multiplicity strategy, limitations, reporting summary and conflicts. Exploratory biomarker analysis. No independent audit of raw data, supplements, protocol, adverse events or survival. https://www.nature.com/articles/s43587-024-00793-y.pdf",
     "use": "AGE-4 — Does a change in biological age on an epigenetic clock mean extra months of life?",
     "checked_on": "2026-12-15"
   },
@@ -10920,8 +10920,8 @@
     "id": "S1214",
     "title": "K-DPP nine-year follow-up, PMID 41997166",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41997166/",
-    "region": "International",
-    "retrieval_status": "Online page checked 2026-12-15. Bibliographic lead from index. Direct PubMed access challenged. No results taken from it. Navigation only. No evaluation of the indexed content or guarantee of availability.",
+    "region": "India",
+    "retrieval_status": "The Lancet Global Health, 2026, PMID 41997166. Read the publisher summary, methods, case definition, participant counts, main and fasting-only estimates and funding. Verified the article-specific licence link. Full journal PDF and participant flow unavailable in this review. No prespecification, attrition, missing-data or full supplement audit. https://www.sciencedirect.com/science/article/pii/S2214109X26000574",
     "use": "PAPER-3 — Does a peer programme prevent type 2 diabetes?",
     "checked_on": "2026-12-15"
   },
