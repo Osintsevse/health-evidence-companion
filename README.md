@@ -6,7 +6,7 @@ Supports symptom reasoning, possible-diagnosis comparisons, checking self-diagno
 
 Selected [foundational concepts](knowledge/27_FOUNDATIONS_AND_LEARNING_INDEX.md) and [source-grounded reasoning](knowledge/39_GROUNDED_REASONING.md) distinguish mechanisms, measurements and outcome evidence. See the [dated reading and response-check report](docs/grounded-knowledge-review.md) for exact scope and remaining limits. The [broad learning map](knowledge/40_BROAD_HEALTH_LEARNING_MAP.md) preserves organ-system breadth and unfinished questions; [selected everyday-health notes](knowledge/41_EVERYDAY_HEALTH_NOTES.md) add bounded reflux, sleep, vision, scalp and bite material.
 
-The [learning programme](docs/learning-programme.md) defines question-level depth and review states. [Studied question cards](knowledge/42_STUDIED_QUESTIONS.md) add selected inference, GI and sleep explanations with remaining gaps.
+The [textbook workflow](docs/textbook-workflow.md) shows how to document an edition, verify scanned passages and prepare a question card. The [learning programme](docs/learning-programme.md) defines question-level depth and review states. [Studied question cards](knowledge/42_STUDIED_QUESTIONS.md) add selected inference, GI and sleep explanations with remaining gaps.
 
 The [everyday health and prevention index](knowledge/00_INDEX.md#everyday-health-and-prevention) covers sleep schedules, activity, diet, digestive symptoms, hair and scalp care, smoking and alcohol, and finding a doctor in Russia or Serbia. The [healthy longevity update](knowledge/longevity/50_RESEARCH_UPDATE.md) describes what recent human studies measured. [Review scope and corrections](docs/everyday-health-review-2026-11.md)
 

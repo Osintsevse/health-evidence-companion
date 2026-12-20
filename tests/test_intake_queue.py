@@ -48,6 +48,55 @@ class IntakeTests(unittest.TestCase):
         duplicate = self.root / 'renamed.json'; duplicate.write_bytes(self.source.read_bytes())
         self.assertEqual(queue.stage(self.q,duplicate,'synthetic-owner')['queue_id'],self.m['queue_id'])
         self.assertEqual(len(queue.inventory(self.q)['packages']),1)
+    def test_inventory_and_repeat_stage_reject_invalid_receipts(self):
+        receipt = self.commit()
+        path = self.q / 'receipts' / (self.m['queue_id'] + '.json')
+        for field, value in [('record_id', 'other-owner'), ('status', ' '),
+                             ('ledger_committed', 'false'), ('views_verified', 1),
+                             ('ui_verified', 'no'), ('view_data_verified', []),
+                             ('status', 'processed'), ('ledger_committed', False),
+                             ('status', 'ledger_verified_reader_data_verified_ui_pending')]:
+            with self.subTest(field=field):
+                queue.atomic_json(path, {**receipt, field: value})
+                with self.assertRaises(ValueError):
+                    queue.inventory(self.q)
+                with self.assertRaises(ValueError):
+                    queue.stage(self.q, self.source, 'synthetic-owner')
+                before = path.read_bytes()
+                with self.assertRaises(ValueError):
+                    self.commit()
+                with self.assertRaises(ValueError):
+                    accept.verify_views(self.q, self.m['queue_id'], self.root / 'unused.json', [])
+                self.assertEqual(path.read_bytes(), before)
+        self.assertEqual(self.count(), 1)
+    def test_inventory_detects_orphan_but_allows_separate_batch_receipts(self):
+        receipt = self.commit()
+        queue.atomic_json(self.q / 'receipts' / 'IMPORT-QUEUE-test.json', {})
+        self.assertEqual(len(queue.inventory(self.q)['packages']), 1)
+        (self.q / 'packages' / receipt['queue_id']).rename(self.root / 'unavailable')
+        with self.assertRaisesRegex(ValueError, 'without a matching package'):
+            queue.inventory(self.q)
+    def test_verified_external_receipt_survives_repeat_acceptance(self):
+        receipt = dict(self.commit(), status='processed', views_verified=True,
+                       view_data_verified=True, ui_verified=True)
+        queue.atomic_json(self.q / 'receipts' / (self.m['queue_id'] + '.json'), receipt)
+        self.assertEqual(self.commit(), receipt)
+        self.assertEqual(queue.inventory(self.q)['packages'][0]['status'], 'processed')
+    def test_inventory_requires_complete_queue_even_when_empty(self):
+        empty = queue.initialize(self.root / 'empty', 'synthetic-owner')
+        self.assertEqual(queue.inventory(empty), {'packages': [], 'incoming_files': []})
+        for name in ('packages', 'receipts', 'incoming', 'queue.json'):
+            with self.subTest(missing=name):
+                partial = queue.initialize(self.root / ('partial-' + name), 'synthetic-owner')
+                (partial / name).rename(partial / 'unavailable')
+                with self.assertRaises((ValueError, OSError)):
+                    queue.inventory(partial)
+                with self.assertRaises(ValueError):
+                    queue.stage(partial, self.source, 'synthetic-owner')
+                self.assertFalse((partial / name).exists())
+        queue.atomic_json(empty / 'queue.json', {})
+        with self.assertRaises(ValueError):
+            queue.inventory(empty)
     def test_owners_and_paths_checked(self):
         with self.assertRaises(ValueError): queue.stage(self.q,self.source,'other-owner')
         with self.assertRaises(ValueError): queue.package(self.q,'../escape')

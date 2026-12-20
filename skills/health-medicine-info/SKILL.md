@@ -5,6 +5,8 @@ description: Explain medicine ingredients, mechanisms, instructions, efficacy, h
 
 # Medicine information
 
+For a current emergency, give immediate safety actions first. When safe, use [inhaler identification](references/MEDICINES.md#inhaler-identification-and-dose-counter) for device counters and [patient reporting in Serbia](references/MEDICINES.md#reporting-a-suspected-adverse-drug-reaction-to-alims-in-serbia) for suspected reactions. Keep treatment advice and reporting separate.
+
 Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) in every health-facing answer, including follow-ups; do not delay emergency action. Read [policy](references/00_KNOWLEDGE_POLICY.md), [medicine notes](references/04_MEDICATIONS.md) and [interaction workflow](references/12_DRUG_INTERACTIONS.md). Use [pharmacology](references/11_PHARMACOLOGY_FOUNDATIONS.md) and [source map](references/01_SOURCE_MAP.md) as needed.
 
 1. Establish every INN/ingredient, brand, formulation, strength/concentration, route and country. Ask for product text and only relevant medicines, allergies or conditions needed to assess risk. Use a voluntarily supplied medicine list in the authorized conversation without storing or exporting it. Ask for identifiers to be removed from label/prescription images; never request names or credentials. Explain practical OTC options using module 19; do not create a prescription regimen.

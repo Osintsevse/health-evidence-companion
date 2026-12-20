@@ -44,6 +44,55 @@ class KnowledgeSearchTests(unittest.TestCase):
         self.assertNotIn('Follow-up', fetched['text'])
         self.assertFalse(fetched['truncated'])
 
+    def test_hearing_queries_reach_symptom_guidance_without_generic_sound_aliases(self):
+        # Exercise the shipped aliases against the actual hearing sections and a competing
+        # speech-related heading. These synthetic prompts test retrieval, not triage.
+        knowledge = Path(__file__).resolve().parents[1] / 'knowledge'
+        for note in ('search-aliases.json', 'clinical/SYMPTOMS.md', 'clinical/ORGAN_SYSTEMS.md'):
+            self.write(note, (knowledge / note).read_text(encoding='utf-8'))
+        self.write('43_SPEECH.md', '# Speech and stroke\nSudden speech changes.\n')
+        for query in (
+            '\u0432\u0447\u0435\u0440\u0430 \u0432\u043d\u0435\u0437\u0430\u043f\u043d\u043e \u043f\u0435\u0440\u0435\u0441\u0442\u0430\u043b \u0441\u043b\u044b\u0448\u0430\u0442\u044c \u043e\u0434\u043d\u0438\u043c \u0443\u0445\u043e\u043c',
+            '\u0432\u043d\u0435\u0437\u0430\u043f\u043d\u043e \u043f\u0440\u043e\u043f\u0430\u043b \u0441\u043b\u0443\u0445 \u043d\u0430 \u043e\u0434\u043d\u043e \u0443\u0445\u043e',
+            '\u043f\u0440\u0430\u0432\u043e\u0435 \u0443\u0445\u043e \u043d\u0435 \u0441\u043b\u044b\u0448\u0438\u0442',
+            '\u0440\u0435\u0437\u043a\u043e \u043e\u0433\u043b\u043e\u0445\u043b\u043e \u043b\u0435\u0432\u043e\u0435 \u0443\u0445\u043e',
+            'odjednom ne \u010dujem na jedno uvo',
+            '\u041e\u0434\u0458\u0435\u0434\u043d\u043e\u043c \u043d\u0435 \u0447\u0443\u0458\u0435\u043c \u043d\u0430 \u0458\u0435\u0434\u043d\u043e \u0443\u0432\u043e',
+            '\u0441 \u0432\u043e\u0437\u0440\u0430\u0441\u0442\u043e\u043c \u0441\u0442\u0430\u043b\u0430 \u0445\u0443\u0436\u0435 \u0441\u043b\u044b\u0448\u0430\u0442\u044c',
+            'sve slabije \u010dujem',
+            '\u0441\u043b\u0443\u0445 \u043c\u0438 \u0441\u043b\u0430\u0431\u0438',
+        ):
+            with self.subTest(query=query):
+                hit = searcher.search(self.root, query, limit=1)['results'][0]
+                self.assertEqual(hit['heading'], 'Sudden or progressive hearing loss')
+        for query in ('speech in noise', '\u043f\u043b\u043e\u0445\u043e \u0440\u0430\u0437\u0431\u0438\u0440\u0430\u044e \u0440\u0435\u0447\u044c \u0432 \u0448\u0443\u043c\u0435', 'te\u0161ko razumem govor u buci'):
+            with self.subTest(query=query):
+                hit = searcher.search(self.root, query, limit=1)['results'][0]
+                self.assertTrue(hit['heading'].startswith('SYS-17 '), hit['heading'])
+        for query in ('\u043d\u0435 \u0441\u043b\u044b\u0448\u0443 \u0441\u043e\u0431\u0435\u0441\u0435\u0434\u043d\u0438\u043a\u0430 \u043f\u043e \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0443', '\u0445\u043e\u0434\u044f\u0442 \u0441\u043b\u0443\u0445\u0438', 'ne \u010dujem sagovornika preko telefona'):
+            with self.subTest(query=query):
+                hits = searcher.search(self.root, query)['results']
+                self.assertFalse(any('hearing' in hit['heading'].lower() for hit in hits))
+
+    def test_safety_routes_in_the_installed_skills(self):
+        skills = Path(__file__).resolve().parents[1] / 'skills'
+        checks = [
+            ('health-first-aid', 'Suspected carbon monoxide poisoning or a CO alarm',
+             ('\u0443\u0433\u0430\u0440\u043d\u044b\u0439 \u0433\u0430\u0437', 'ugljen monoksid', 'CO detector is going off',
+              '\u043f\u0438\u0449\u0438\u0442 \u0434\u0430\u0442\u0447\u0438\u043a \u0421\u041e')),
+            ('health-medicine-info', 'Inhaler identification and dose counter',
+             ('\u0441\u0447\u0451\u0442\u0447\u0438\u043a \u0434\u043e\u0437', 'broja\u010d doza')),
+            ('health-medicine-info', 'Reporting a suspected adverse drug reaction to ALIMS in Serbia',
+             ('\u043a\u0443\u0434\u0430 \u0441\u043e\u043e\u0431\u0449\u0438\u0442\u044c \u043e \u043f\u043e\u0431\u043e\u0447\u043a\u0435 \u0432 \u0421\u0435\u0440\u0431\u0438\u0438', 'prijava ne\u017eeljene reakcije na lek')),
+            ('health-care-navigation', 'Traveling with medicines and medical equipment during a layover',
+             ('\u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0430 \u0432 \u0441\u0430\u043c\u043e\u043b\u0451\u0442\u0435', 'lekovi u avionu')),
+        ]
+        for skill, heading, queries in checks:
+            for query in queries:
+                with self.subTest(skill=skill, query=query):
+                    hits = searcher.search(skills / skill / 'references', query, limit=1)['results']
+                    self.assertEqual([hit['heading'] for hit in hits], [heading])
+
     def test_bounds_no_raw_fts_or_paths(self):
         for query in ['', 'a ' * 25, 'a' * 501]:
             with self.assertRaises(ValueError):

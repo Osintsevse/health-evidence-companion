@@ -10,7 +10,7 @@ import json
 import sqlite3
 from pathlib import Path
 from sqlite_snapshot import check_owner, fingerprint, current_fingerprint, snapshot
-from intake_queue import private, package, require, digest, atomic_json, now, read_json, lock
+from intake_queue import private, package, require, digest, atomic_json, now, read_json, read_receipt, lock
 
 CLINICAL = ['entry_id','import_id','recorded_at','record_status','supersedes_entry_id','source_kind','source_document_id','source_locator','source_text','event_date','event_date_precision','review_status','uncertainties','entry_kind','statement_raw','diagnostic_certainty_raw','clinician_raw','organization_raw','followup_raw','completion_status_raw','coding_system','code','coding_status']
 KINDS = {'owner_reported_symptom', 'owner_reported_history', 'family_history_report', 'record_reconciliation'}
@@ -94,9 +94,9 @@ def accept(queue, key, review_path, archive_root, db_path, system_root=None):
             require(c.execute('PRAGMA foreign_key_check').fetchone() is None, 'Foreign key check failed')
             check_owner(c,m['record_id'])
             prev = c.execute('SELECT * FROM imports WHERE import_id=?', (operation,)).fetchone()
-            if receipt_path.exists():
-                previous = read_json(receipt_path)
-                require(previous['review_sha256'] == review_sha, 'Completed review differs; use an explicit correction workflow')
+            previous = read_receipt(q, m)
+            if previous:
+                require(previous.get('review_sha256') == review_sha, 'Completed review differs; use an explicit correction workflow')
             if not prev:
                 with c:
                     c.execute('BEGIN')
@@ -158,10 +158,10 @@ def accept(queue, key, review_path, archive_root, db_path, system_root=None):
                    'db_sha256':digest(db.read_bytes()),'ledger_fingerprint':ledger_fingerprint,
                    'db_path':str(db),'views_verified':False,'view_data_verified':False,'ui_verified':False,
                    'cloud_status':'not_verified','status':'ledger_verified_views_pending','coverage_note':review['coverage_note']}
-        if receipt_path.exists():
-            old = read_json(receipt_path)
-            if old.get('view_data_verified') and old.get('ledger_fingerprint') == ledger_fingerprint:
-                return old
+        old = read_receipt(q, m)
+        require(old == previous, 'Receipt changed during acceptance; inspect before retrying')
+        if old.get('view_data_verified') and old.get('ledger_fingerprint') == ledger_fingerprint:
+            return old
         atomic_json(receipt_path, receipt)
         require(read_json(receipt_path) == receipt, 'Receipt readback failed')
         return receipt
@@ -174,9 +174,8 @@ def verify_views(queue, key, model_path, view_paths):
 
 def _verify_views(queue, key, model_path, view_paths):
     q, _, m, _ = package(queue, key)
-    p=q/'receipts'/(key+'.json'); r=read_json(p)
-    require(r['queue_id']==key and r['record_id']==m['record_id'] and
-            r['source_sha256']==m['source_sha256'] and r['ledger_committed'], 'Ledger receipt mismatch')
+    p=q/'receipts'/(key+'.json'); r=read_receipt(q, m)
+    require(r.get('ledger_committed') is True, 'Ledger receipt mismatch')
     model_path=private(model_path); model=read_json(model_path)
     db=private(r['db_path'])
     with snapshot(db,m['record_id']) as c:

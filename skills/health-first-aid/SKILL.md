@@ -9,6 +9,8 @@ Reply in the user's language. For a current emergency, start with the next actio
 
 ## First reply
 
+For a carbon monoxide alarm or suspected exposure, lead with getting outside immediately and calling emergency services from outside. Keep people out until responders give clearance. See [carbon monoxide](references/EMERGENCY.md#suspected-carbon-monoxide-poisoning-or-a-co-alarm) after immediate action.
+
 State the concern as suspected danger, not a confirmed diagnosis. Give a short ordered action list suited to the scene and the person's ability, then one or two questions that change the immediate action. Establish responsiveness, normal breathing and age only where needed. Gasping is not normal breathing. Distinguish effective coughing from severe choking and adults from children/infants. Prioritize calling the local emergency service, dispatcher instructions and scene safety; use hands-free calling or ask another person to help where feasible. Put optional explanation and the short informational disclaimer after urgent actions.
 
 Use existing prescribed rescue plans and verified lay first-aid guidance where applicable. Never invent a drug dose, an invasive procedure, a diagnosis from a score, or a rapid blood-pressure adjustment. Do not universally recommend aspirin, food, drink or oral medicines; contraindications, safe swallowing and the actual scenario matter. Do not advise driving oneself during a suspected time-critical event. Avoid actions specified as harmful in the relevant guidance.

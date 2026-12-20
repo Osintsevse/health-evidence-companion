@@ -7461,6 +7461,126 @@
         "S1268",
         "S1269"
       ]
+    },
+    {
+      "id": "emergency.carbon-monoxide",
+      "title": "Carbon monoxide exposure or alarm",
+      "triggers": [
+        "CO alarm even without illness",
+        "Possible fuel fumes and headache, dizziness or nausea"
+      ],
+      "minimum_context": [
+        "From outside, identify the location and anyone still inside",
+        "Symptoms and time away from exposure if known"
+      ],
+      "actions": [
+        "Leave immediately for fresh air",
+        "Call emergency services from outside",
+        "Account for everyone and tell dispatch who may be inside",
+        "Stay out until emergency responders give clearance"
+      ],
+      "avoid": [
+        "Looking for the source",
+        "Re-entry to rescue someone",
+        "Reassurance from normal conventional pulse oximetry or lack of smell"
+      ],
+      "escalation": [
+        "Immediate emergency response even if the alarm is the only warning",
+        "Immediate assessment for symptoms even without an alarm"
+      ],
+      "source_ids": [
+        "S1271",
+        "S1272"
+      ]
+    },
+    {
+      "id": "medicines.alims-report",
+      "title": "Reporting a suspected medicine reaction in Serbia",
+      "triggers": [
+        "Possible medicine reaction in Serbia"
+      ],
+      "minimum_context": [
+        "Immediate danger first",
+        "Suspect product and chronology when safe"
+      ],
+      "actions": [
+        "Prioritize emergency care for danger signs",
+        "Check the exact leaflet and seek professional advice about further use",
+        "Offer a private timeline and a link to the ALIMS patient section"
+      ],
+      "avoid": [
+        "Assuming a confirmed allergy",
+        "Home rechallenge",
+        "Submitting personal details or claiming delivery"
+      ],
+      "escalation": [
+        "Breathing difficulty, rapidly swelling airway or collapse require immediate emergency care"
+      ],
+      "source_ids": [
+        "S1273",
+        "S287",
+        "S177"
+      ]
+    },
+    {
+      "id": "navigation.travel-medicines",
+      "title": "Travel with medicines and devices",
+      "triggers": [
+        "Layover with a prescription",
+        "Medical equipment on a flight"
+      ],
+      "minimum_context": [
+        "Travel dates and route including customs",
+        "Product, quantity and equipment"
+      ],
+      "actions": [
+        "Check clinical continuity with prescriber",
+        "Verify transit and destination requirements separately",
+        "Confirm carrier device rules and record source and date for each answer"
+      ],
+      "avoid": [
+        "Treating a prescription as import clearance",
+        "Assuming one airline speaks for another",
+        "Suggesting independent treatment changes"
+      ],
+      "escalation": [
+        "Resolve restrictions with authorities and prescriber before departure"
+      ],
+      "source_ids": [
+        "S1274",
+        "S1275"
+      ]
+    },
+    {
+      "id": "medicines.inhaler-counter",
+      "title": "Inhaler counters and device identification",
+      "triggers": [
+        "Counter changed without inhaling",
+        "Device still sprays at zero"
+      ],
+      "minimum_context": [
+        "Breathing and emergency signs first",
+        "Market, exact product, formulation, counter and expiry"
+      ],
+      "actions": [
+        "Match device to current local instructions and safety notices",
+        "Distinguish actuation from actual use",
+        "Ask for a pharmacist demonstration"
+      ],
+      "avoid": [
+        "Troubleshooting before emergency care",
+        "Transferring cleaning or spacer rules",
+        "Inferring a replacement dose from the counter"
+      ],
+      "escalation": [
+        "Severe breathing difficulty needs immediate emergency help"
+      ],
+      "source_ids": [
+        "S1276",
+        "S1277",
+        "S469",
+        "S297"
+      ]
     }
   ]
 }

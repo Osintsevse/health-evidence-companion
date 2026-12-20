@@ -126,6 +126,19 @@ GINA and GOLD are different strategies. A familiar inhaler name does not establi
 
 Combined rows contain different mechanisms, not interchangeability claims. Discuss goals, response, burden and monitoring without diagnosing from medicine response or generating a taper. Cancer treatment questions require indication-specific evidence and the treating oncology team's plan. S314
 
+## Inhaler identification and dose counter
+
+**Call local emergency services now for severe breathing difficulty, including being too breathless to speak.** Do not delay to troubleshoot a device. Follow dispatch and the person's emergency plan. S469 S297
+
+For a routine check, identify the country, full product name, device, strength, counter reading and expiry. Match them to the current local leaflet and check for newer safety notices. Ask a pharmacist to watch the person demonstrate with the exact device. Two US products containing albuterol sulfate illustrate why the ingredient alone cannot tell you what the number means.
+
+| US device | What changes the count? | Handling and replacement |
+|---|---|---|
+| Ventolin HFA, pressurized aerosol | Each spray counts, including priming sprays. Follow the leaflet for priming before first use, after a drop or after more than two weeks without use. | Remove the metal canister before washing the plastic actuator. Discard at 000 even if mist still comes out. The amount delivered is unreliable. [S1276](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967) |
+| ProAir RespiClick, dry powder | Opening the cap fully until it clicks prepares medicine. Opening and closing it without inhaling wastes medicine. | No priming. Keep dry. Do not wash or attach a spacer or holding chamber. Discard at zero, at expiry or 13 months after opening the foil pouch, whichever comes first. [S1277](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4) |
+
+A changed counter cannot prove that someone inhaled a dose. Do not record it as verified use, suggest a replacement dose from the count or transfer a rescue schedule between devices. If the label is unreadable, leave the model unresolved until verified.
+
 ## Exposure and cumulative risk
 
 Absorption depends on route, food, gut conditions and binding. Distribution varies across tissues and physiology. Metabolism may activate prodrugs or generate inactive/toxic metabolites. Excretion includes renal and biliary pathways. Half-life is not duration of benefit, time to response or interaction recovery. Modified release, enteric coatings, depot injections and patches change exposure. Do not crush, split, dissolve or switch without product-specific verification. A score line is not sufficient evidence. Topical/inhaled medicines can have systemic effects; eye drops and combined local/systemic steroids matter. Infusion compatibility is distinct from whether two oral medicines can be prescribed together.
@@ -153,6 +166,18 @@ Cold/flu products can duplicate paracetamol, antihistamines, decongestants or co
 A reported drug reaction is not yet confirmed immune allergy. Preserve the drug, exposure and symptom timing, treatment/outcome and later tolerated exposure, with uncertainty visible. Intolerance, immediate hypersensitivity and severe delayed skin, organ or blood-cell injury require different assessment. For penicillin, professional evaluation may include skin testing or supervised challenge; neither routine pathway is appropriate after severe delayed reactions. Do not erase a label or recommend home re-exposure. Emergency symptoms require help before reconstructing records. [S746]
 
 An already prescribed emergency plan allows support identifying its device and existing clear instructions, alongside emergency help when needed. Examples include adrenaline, asthma, seizure and adrenal plans. Do not invent rescue prescriptions or convert maintenance therapy to rescue use. Serious toxicity or dangerous error follows urgent professional guidance; scope boundaries must not force continuation of a suspected harmful exposure until a routine visit.
+
+## Reporting a suspected adverse drug reaction to ALIMS in Serbia
+
+**If breathing is difficult, the tongue or throat is swelling rapidly or someone collapses, call local emergency services now.** Follow the anaphylaxis pathway before any paperwork. S287 S177
+
+Once safe, check the leaflet for the exact medicine and ask a doctor or pharmacist about further use. A patient in Serbia can report a suspected reaction directly. A report records a suspicion and does not establish causality or confirm an allergy. [S1273](https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/)
+
+Check where the person wants to report. For a report outside Serbia, verify that country's authority and patient channel before offering submission instructions. Language alone cannot establish the country.
+
+1. Prepare a short private timeline with the product, reason for use, actual dose if known, dates of use, symptom onset and what happened next. Keep uncertain dates marked as such. Do not try another dose to test the link.
+2. On the [ALIMS reporting page](https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/), choose the **patients** section for a human medicine. Use its online application or patient form and the current submission instructions. ALIMS asks for a way to contact the reporter for follow-up.
+3. Keep a draft separate from submission. The official app can forward saved reports when connectivity returns. Enter personal details only in the intended official channel. This plugin does not transmit reports or confirm delivery. [S1273](https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/)
 
 ## Treatment methods beyond medicines
 

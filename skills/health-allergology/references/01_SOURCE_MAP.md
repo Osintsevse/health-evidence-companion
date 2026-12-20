@@ -10181,3 +10181,59 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: POST-5, SYS-23 — Which symptoms after cholecystectomy need more than a diet change?
 - Checked: 2026-12-15
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1271 - US CPSC, Carbon Monoxide Questions and Answers
+- URL: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers
+- Region: US
+- Reading status: Undated public Q&A. Read fuel sources, symptoms, suspected exposure and alarm response. No exposure thresholds or building code advice.
+- Purpose: Getting outside, calling from safety and waiting for clearance.
+- Checked: 2026-12-20
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1272 - US CDC, Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather
+- URL: https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html
+- Region: US
+- Reading status: Reviewed 2026-08-21. Read recognition, vulnerable groups, exposure sources and diagnostic limitations including elapsed time and pulse oximetry. No treatment protocol or diagnostic accuracy estimate.
+- Purpose: Limits of ordinary oximetry and information for responders.
+- Checked: 2026-12-20
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1273 - ALIMS, Reporting adverse reactions to medicines
+- URL: https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/
+- Region: Serbia
+- Reading status: Page timestamp 2024-12-30. Read Serbian sections on spontaneous reports, patient steps, reporting channels, offline forwarding and useful details. Human medicines only. No form submission or test of delivery.
+- Purpose: How a patient in Serbia can report a suspected reaction.
+- Checked: 2026-12-20
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1274 - US CDC Yellow Book, Traveling with Prohibited or Restricted Medications
+- URL: https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html
+- Region: US guidance for international travel
+- Reading status: 2026 edition, 2025-04-23. Read government contacts, labelling, customs during layovers and transport guidance. No destination-specific legal determination.
+- Purpose: Check restrictions for the exact route.
+- Checked: 2026-12-20
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1275 - US CDC Yellow Book, Travelers with Chronic Illnesses
+- URL: https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html
+- Region: US guidance for international travel
+- Reading status: 2026 edition. Read pre-travel preparation and checklist including clinician letter, supplies, devices, travel delays and time zones. No individual fitness assessment, airline approval or dosing change.
+- Purpose: Prepare a clinical plan and check carrier requirements.
+- Checked: 2026-12-20
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1276 - GlaxoSmithKline, Ventolin HFA albuterol sulfate metered aerosol, US label via DailyMed
+- URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967
+- Region: US
+- Reading status: Instructions for Use revised April 2024. Read selected labelling sections 2.3, 16, 17 and device instructions on priming, cleaning, the spray count and disposal. No personal dose, effectiveness comparison or extrapolation to other devices.
+- Purpose: Distinguish aerosol counter readings from inhalation.
+- Checked: 2026-12-20
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1277 - Teva Respiratory, ProAir RespiClick albuterol sulfate metered powder, US label via DailyMed
+- URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4
+- Region: US
+- Reading status: Prescribing information revised September 2022, Instructions for Use revised September 2020. Read selected sections 2.3, 2.4, 17 and device instructions on cap movement, counter, handling and discard limits. No stock claim or recommendation to switch products.
+- Purpose: Distinguish dry powder loading from successful inhalation.
+- Checked: 2026-12-20
+- Active-use disposition: not_determined (not a permission grant)

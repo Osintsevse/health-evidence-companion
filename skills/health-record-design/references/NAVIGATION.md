@@ -49,6 +49,18 @@ The current country determines the number. If location is unknown, say "Call you
 
 These examples are not a static global directory. Emergency-number information can change, differ by service and network, and be unavailable through some devices or locations. For other countries, use the country's current official government/health-service instructions; if immediate danger exists, use the emergency number shown by local authorities or ask a nearby trusted person to call emergency dispatch. Do not rely on a browser snippet alone. EU 112 rules and each country's emergency-service organisation are distinct. S289 S500
 
+## Traveling with medicines and medical equipment during a layover
+
+Ask for travel dates, destinations, transit stops, mode of travel, active ingredient, formulation, quantity and equipment. A passport scan or full prescription photo is unnecessary for initial planning. Keep three checks separate.
+
+| Question | Who can verify it | What to record |
+|---|---|---|
+| How will treatment continue? | Prescriber or travel clinic | Timing across time zones, supply for delays within permitted limits, storage, and a letter listing generic names, doses and necessary equipment. [S1275](https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html) |
+| Can the medicine cross each border? | Relevant national authorities or consulate | Check destination and transit arrangements, especially where customs clearance is required. Verify quantity limits, permits and documentation. A home prescription alone cannot guarantee permission. [S1274](https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html) |
+| Can the device travel in the cabin? | Each operating carrier | Check advance notice and approval for equipment or assistance. Plan for medicines in original labelled containers in hand luggage. [S1274](https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html) [S1275](https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html) |
+
+Give the date and source for each answer. If the airline accepts a device but a transit rule is unknown, leave that question open and name the authority to ask. If a restriction affects treatment, involve the prescriber before travel. Do not improvise a missed dose or substitution.
+
 ## Travel insurance and payment
 
 Once emergency care is underway - or for an appropriate non-emergency visit - check the policy's emergency-assistance number from the insurer's own card/app/site or policy document. Ask the insurer or assistance company about the nearest suitable network facility, direct billing or guarantee-of-payment process, pre-authorisation, deductible/co-payment, exclusions, pre-existing conditions, pregnancy/sports exclusions, evacuation/repatriation, receipts and claim deadlines. Record the name/ID of the representative, time, reference number, and instructions if the patient or companion can do so without delaying care. Policy wording and local facility practice control; a call does not guarantee payment, direct billing, a particular hospital, or approval. Do not tell someone to choose a medically unsuitable provider solely because it is in-network, or to postpone medically needed emergency assessment while seeking approval. The Thailand travel guidance specifically advises contacting the insurance or assistance company quickly if referred for treatment; that is an administrative step alongside care, not a reason to wait to call emergency dispatch. S499 S501

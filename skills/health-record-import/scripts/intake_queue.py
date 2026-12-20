@@ -62,23 +62,45 @@ def initialize(queue, record_id):
     cfg = q / 'queue.json'
     # Serialize configuration/staging. Do not remove another writer's lock.
     with lock(q / '.queue.lock'):
-        try:
-            if cfg.exists():
-                require(read_json(cfg) == {'schema_version': 1, 'record_id': record_id}, 'Queue owner or schema mismatch')
-            else:
-                atomic_json(cfg, {'schema_version': 1, 'record_id': record_id})
-            for name in ('incoming', 'packages', 'receipts'):
-                (q / name).mkdir(exist_ok=True)
-        finally:
-            pass
+        components = [q / name for name in ('incoming', 'packages', 'receipts')]
+        if cfg.exists():
+            require(read_json(cfg) == {'schema_version': 1, 'record_id': record_id}, 'Queue owner or schema mismatch')
+            require(all(p.is_dir() for p in components), 'Incomplete queue; inspect before staging')
+        else:
+            # Allow a new inbox with files awaiting the first scan, but never
+            # assign an owner to pre-existing packages or receipts by inference.
+            require(not any(p.exists() for p in components[1:]), 'Missing queue configuration')
+            for p in components:
+                p.mkdir(exist_ok=True)
+            atomic_json(cfg, {'schema_version': 1, 'record_id': record_id})
     return q
 
-def reported_manifest(q, manifest):
+def read_receipt(q, manifest):
     receipt = q / 'receipts' / (manifest['queue_id'] + '.json')
-    if not receipt.exists():
+    try:
+        result = read_json(receipt)
+    except FileNotFoundError:
+        require(receipt.parent.is_dir(), 'Missing queue receipts directory')
+        return {}
+    require(isinstance(result, dict) and all(result.get(k) == manifest[k] for k in
+            ('queue_id', 'source_sha256', 'record_id')), 'Existing receipt binding mismatch')
+    require(isinstance(result.get('status'), str) and result['status'].strip(), 'Missing receipt status')
+    for key in ('ledger_committed', 'views_verified', 'view_data_verified', 'ui_verified'):
+        require(key not in result or isinstance(result[key], bool), 'Invalid receipt flag: ' + key)
+    if result['status'] == 'processed':
+        require(all(result.get(k) is True for k in
+                    ('ledger_committed', 'view_data_verified', 'ui_verified', 'views_verified')),
+                'Processed receipt lacks ledger, reader or UI verification')
+    if result['status'].startswith('ledger_verified'):
+        require(result.get('ledger_committed') is True, 'Ledger receipt lacks a committed ledger')
+    if result['status'] == 'ledger_verified_reader_data_verified_ui_pending':
+        require(result.get('view_data_verified') is True, 'Missing reader data verification')
+    return result
+
+def reported_manifest(q, manifest):
+    result = read_receipt(q, manifest)
+    if not result:
         return manifest
-    result = read_json(receipt)
-    require(result.get('queue_id') == manifest['queue_id'] and result.get('source_sha256') == manifest['source_sha256'] and result.get('record_id') == manifest['record_id'], 'Existing receipt binding mismatch')
     return {**manifest, 'status':result['status'], 'ledger_committed':bool(result.get('ledger_committed')), 'views_verified':bool(result.get('views_verified')), 'view_data_verified':bool(result.get('view_data_verified')), 'ui_verified':bool(result.get('ui_verified'))}
 
 def stage(queue, source, record_id, title=None):
@@ -134,15 +156,25 @@ def package(queue, key):
 
 def inventory(queue):
     q = private(queue)
+    config = read_json(q / 'queue.json')
+    require(isinstance(config, dict) and config.get('schema_version') == 1 and
+            isinstance(config.get('record_id'), str) and config['record_id'].strip(), 'Invalid queue configuration')
+    require((q / 'receipts').is_dir(), 'Missing queue receipts directory')
     result = []
-    for p in sorted((q / 'packages').glob('INTAKE-*')):
+    # Unlike glob, iterdir raises when the package directory cannot be read.
+    for p in sorted((q / 'packages').iterdir()):
+        if not p.name.upper().startswith('INTAKE-'):
+            continue
         _, _, m, _ = package(q, p.name)
-        receipt = q / 'receipts' / (p.name + '.json')
-        r = read_json(receipt) if receipt.exists() else {}
-        require(not r or (r.get('queue_id') == m['queue_id'] and r.get('source_sha256') == m['source_sha256']), 'Receipt binding mismatch')
+        r = read_receipt(q, m)
         result.append({'queue_id': m['queue_id'], 'source_title': m['source_title'],
                        'status': r.get('status', 'pending_review'), 'source_sha256': m['source_sha256'],
                        'ledger_committed': bool(r.get('ledger_committed')), 'views_verified': bool(r.get('views_verified')), 'view_data_verified': bool(r.get('view_data_verified')), 'ui_verified': bool(r.get('ui_verified'))})
+    expected = {item['queue_id'] + '.json' for item in result}
+    for path in (q / 'receipts').iterdir():
+        # Separate batch imports may also keep their receipts here.
+        if path.name.upper().startswith('INTAKE-') and path.suffix.lower() == '.json':
+            require(path.name in expected, 'Intake receipt without a matching package')
     return {'packages': result, 'incoming_files': [p.name for p in sorted((q / 'incoming').iterdir()) if p.is_file()]}
 
 def main():

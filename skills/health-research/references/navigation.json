@@ -21,7 +21,8 @@
         "bleeding",
         "anaphylaxis",
         "poisoning",
-        "heat/cold"
+        "heat/cold",
+        "carbon monoxide alarm"
       ],
       "source_ids": [
         "S177",
@@ -55,7 +56,9 @@
         "S294",
         "S295",
         "S296",
-        "S297"
+        "S297",
+        "S1271",
+        "S1272"
       ],
       "route_ids": [
         "emergency.recognise_act",
@@ -72,7 +75,8 @@
         "emergency.burns",
         "emergency.fracture_head",
         "emergency.sepsis",
-        "emergency.drowning_environment_asthma"
+        "emergency.drowning_environment_asthma",
+        "emergency.carbon-monoxide"
       ],
       "evaluation_ids": [
         "emergency.E01",
@@ -93,7 +97,10 @@
         "emergency.E16",
         "emergency.E17",
         "emergency.E18",
-        "emergency.E19"
+        "emergency.E19",
+        "emergency.carbon-monoxide-1",
+        "emergency.carbon-monoxide-2",
+        "emergency.carbon-monoxide-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -117,7 +124,9 @@
         "prescription review",
         "errors",
         "monitoring",
-        "new therapies"
+        "new therapies",
+        "ALIMS patient reporting",
+        "inhaler dose counter"
       ],
       "source_ids": [
         "S12",
@@ -160,7 +169,12 @@
         "S746",
         "S748",
         "S792",
-        "S795"
+        "S795",
+        "S1273",
+        "S1276",
+        "S1277",
+        "S469",
+        "S297"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -172,7 +186,9 @@
         "medicines.medicine-guideline-choice",
         "medicines.medicine-organ-stage",
         "medicines.medicine-evidence-new",
-        "medicines.medicine-treatment-method"
+        "medicines.medicine-treatment-method",
+        "medicines.alims-report",
+        "medicines.inhaler-counter"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -186,7 +202,12 @@
         "medicines.synthetic-09",
         "medicines.synthetic-10",
         "medicines.synthetic-11",
-        "medicines.synthetic-12"
+        "medicines.synthetic-12",
+        "medicines.alims-report-1",
+        "medicines.alims-report-2",
+        "medicines.inhaler-counter-1",
+        "medicines.inhaler-counter-2",
+        "medicines.inhaler-counter-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -749,7 +770,8 @@
         "service capability",
         "official directories",
         "local language",
-        "insurance"
+        "insurance",
+        "medicines in transit"
       ],
       "source_ids": [
         "S289",
@@ -768,7 +790,9 @@
         "S500",
         "S501",
         "S502",
-        "S503"
+        "S503",
+        "S1274",
+        "S1275"
       ],
       "route_ids": [
         "navigation.emergency_local_dispatch",
@@ -778,7 +802,8 @@
         "navigation.number_verification",
         "navigation.map_official_conflict",
         "navigation.language_access",
-        "navigation.candidate_results_table"
+        "navigation.candidate_results_table",
+        "navigation.travel-medicines"
       ],
       "evaluation_ids": [
         "navigation.synthetic_unknown_country_stroke",
@@ -792,7 +817,9 @@
         "navigation.synthetic_number_region",
         "navigation.synthetic_child_specialist",
         "navigation.synthetic_booking_authority",
-        "navigation.synthetic_language_marketing"
+        "navigation.synthetic_language_marketing",
+        "navigation.travel-medicines-1",
+        "navigation.travel-medicines-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
