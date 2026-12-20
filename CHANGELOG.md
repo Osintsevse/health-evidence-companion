@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.0 - 2026-12-20
+
+- Build `psyops-chatgpt-project.zip` from the Health psychology modules and source register. Include the two Project guides, license, privacy policy and terms.
+- Check the Project contents, language rule and release checksums. Keep source dates and private record permissions unchanged.
+- Route standalone PsyOps users to Health for updates and support.
+
 ## 0.14.1 - 2026-12-20
 
 - Shorten the README, setup guides and instructions for all 21 skills.

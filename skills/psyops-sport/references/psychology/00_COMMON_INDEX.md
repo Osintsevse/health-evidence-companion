@@ -1,12 +1,12 @@
 # PsyOps - common base
-Public version 0.1.1 · base 3.0 · 2026-10-08
+Original PsyOps edition 0.1.1 · base 3.0 · 2026-10-08. Health Evidence Companion maintains this material.
 
 Universal knowledge, methods, ethics, risks and original practices for psychological self-exploration of adults. There are no personal profiles, stories or links to personal journals in this block.
 
 ## How to use
 Describe the situation in ordinary words. The assistant selects the format and preliminary approach according to 16_AUTO_ROUTING.md without requiring the name of the method. For an overview of directions read 01_EVIDENCE_MAP.md and 15_MODERN_APPROACHES.md; for a joint conversation - 17–19; for cultural applicability - 22; for new data on AI - 09; for sports psychology and races - 23–25.
 
-The map has 25 positions: schools, families and protocols, and not a single rating. There are 102 sources in the registry, which does not mean 102 independent trials. There are 24 original cards, 8 new motorsport practices and a separate preventive pair template. The level of access actually read is indicated on each entry.
+The map has 25 positions: schools, families and protocols, and not a single rating. The current source register includes overlapping publications and other records. Its size cannot establish the number of independent trials. There are 24 original cards, 8 new motorsport practices and a separate preventive pair template. The level of access actually read is indicated on each entry.
 
 The PsyOps dialogue skill provides a stand-alone snapshot of the overall methodology. It doesn't require anyone else's profile and doesn't inherit anyone else's personal preferences. Materials can be expanded by checking sources and boundaries.
 
@@ -60,7 +60,11 @@ This is an advanced targeted review and work instructions, not a psychologist's 
 - [33 - Request and referral evaluation](33_ASSESSMENT_AND_REFERRAL.md)
 - [34 – Psychology learning map](34_PSYCHOLOGY_CURRICULUM.md)
 
-The previous QUALITY_REVIEW and CHANGELOG reports are historical. Current content audit: docs/AUDIT-2026-10-08.md in the repository. This is not a complete re-review of every publication or professional assessment. The general part contains only universal materials; personal records are kept separately.
+The previous QUALITY_REVIEW and CHANGELOG reports are historical. See the original audit in docs/psychology/AUDIT-2026-10-08.md in Health. This is not a complete re-review of every publication or professional assessment. The general part contains only universal materials; personal records are kept separately.
+
+## Social connection
+
+- [35 - Social connection](35_SOCIAL_CONNECTION.md)
 
 ## Everyday task support
 

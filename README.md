@@ -6,6 +6,10 @@ Ask about symptoms, medicines, test results or adult psychology in your own lang
 
 If you suspect an emergency, call local emergency services immediately. See [first aid](knowledge/clinical/EMERGENCY.md) and [urgent signs](knowledge/clinical/URGENT_SIGNS.md). This is an information tool. It cannot diagnose, prescribe, change treatment or replace clinical care. It is not intended for use as a medical device.
 
+## PsyOps for ChatGPT Projects
+
+For adult psychology only, [download the PsyOps Project ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) from Health 0.15.0 or later. Extract it and open `START_HERE.md`. The combined plugin already includes all six PsyOps skills. [Migration and privacy](docs/unification.md)
+
 ## Install or send to a friend
 
 Share the release ZIP above. GitHub's source archives are for contributors. Use the personal or workspace controls your host permits. If the host refuses installation, stop. For an existing PsyOps installation, follow the [migration guide](docs/unification.md). A release does not update installed copies.

@@ -105,12 +105,17 @@ class ReleaseTests(unittest.TestCase):
         names = [f'health-evidence-companion-{VERSION}.zip',
                  f'health-evidence-companion-{VERSION}-source.zip',
                  'health-evidence-companion.zip', 'SETUP.md', 'SETUP_PROMPT.txt']
-        for name in names:
+        platforms = ['health-evidence-companion-claude-skills.zip', 'PLATFORMS.md',
+                     'psyops-chatgpt-project.zip']
+        for name in names + platforms:
             (dest / name).write_bytes(b'synthetic plugin' if name in {names[0], names[2]}
                                      else ('synthetic ' + name).encode())
         self.hashes = {name: hashlib.sha256((dest / name).read_bytes()).hexdigest() for name in names}
-        (dest / 'SHA256SUMS.txt').write_text(''.join(f'{digest}  {name}\n' for name, digest in self.hashes.items()))
-        (dest / 'build-report.json').write_text(json.dumps({'version': VERSION, 'sha256': self.hashes}))
+        extra = {name: hashlib.sha256((dest / name).read_bytes()).hexdigest() for name in platforms}
+        sums = {**self.hashes, **extra}
+        (dest / 'SHA256SUMS.txt').write_text(''.join(f'{digest}  {name}\n' for name, digest in sums.items()))
+        (dest / 'build-report.json').write_text(json.dumps({
+            'version': VERSION, 'sha256': self.hashes, 'platform_sha256': extra}))
         self.env = {'GITHUB_REPOSITORY': REPO, 'GITHUB_EVENT_NAME': 'push',
                     'GITHUB_REF': 'refs/heads/main', 'GITHUB_SHA': HEAD}
 
@@ -125,7 +130,21 @@ class ReleaseTests(unittest.TestCase):
         hashes = expected_assets(self.root, VERSION)
         return {'name': name, 'state': state, 'digest': digest or 'sha256:' + hashes[name]}
 
-    def test_create_then_publish_only_after_all_seven_verified_assets(self):
+    def test_project_required_in_release_and_notes(self):
+        name = 'psyops-chatgpt-project.zip'
+        self.assertIn(name, expected_assets(self.root, VERSION))
+        self.assertIn(f'/download/{TAG}/{name}', notes(self.root, VERSION, HEAD))
+        (self.root / 'dist' / name).write_bytes(b'changed')
+        with self.assertRaisesRegex(ValueError, 'Platform asset differs'):
+            expected_assets(self.root, VERSION)
+        path = self.root / 'dist/build-report.json'
+        report = json.loads(path.read_text())
+        del report['platform_sha256'][name]
+        path.write_text(json.dumps(report))
+        with self.assertRaisesRegex(ValueError, 'Missing or unexpected platform'):
+            expected_assets(self.root, VERSION)
+
+    def test_create_then_publish_only_after_all_verified_assets(self):
         fake = FakeCommands(self.root)
         result = publish(self.root, self.env, fake)
         self.assertEqual(result['action'], 'create')
@@ -181,7 +200,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(publish(self.root, self.env, fake)['action'], 'resume')
         uploads = [Path(args[4]).name for args in fake.calls if args[:3] == ['gh', 'release', 'upload']]
         self.assertNotIn('SETUP.md', uploads)
-        self.assertEqual(len(uploads), 6)
+        self.assertEqual(len(uploads), len(expected_assets(self.root, VERSION)) - 1)
         self.assertEqual(fake.release['assets'][0], asset)
 
     def test_interrupted_upload_stays_draft_and_retry_fills_missing_assets(self):

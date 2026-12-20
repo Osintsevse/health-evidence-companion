@@ -1,21 +1,21 @@
-# Installation and sharing
+# PsyOps installation and sharing
+
+Health Evidence Companion maintains PsyOps. The old standalone plugin is deprecated.
 
 ## ChatGPT Project
 
-Download and extract the ChatGPT Project ZIP from Releases. Create a separate project, upload PROJECT_KNOWLEDGE.md and SOURCE_REGISTER.json, and copy PROJECT_INSTRUCTIONS.md into its instructions. START_HERE.md gives the steps. The materials are in English; conversation follows the user's language or explicit language preference. A GitHub URL alone does not install a plugin or create a Project.
+1. Download [psyops-chatgpt-project.zip](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) from a [Health release](https://github.com/Osintsevse/health-evidence-companion/releases) starting with 0.15.0. Extract the ZIP.
+2. Follow [START_HERE.md](../psyops-project/START_HERE.md). Upload `PROJECT_KNOWLEDGE.md` and `SOURCE_REGISTER.json` to a project.
+3. Copy [PROJECT_INSTRUCTIONS.md](../psyops-project/PROJECT_INSTRUCTIONS.md) into the project instructions. Check the version in the knowledge file. Replace all three together when updating.
 
-Share the general project files as needed. Add personal journals, results and private links only in a separate private context, with the owner's authorization. Written instructions do not create technical memory isolation: check the project and service settings separately. Do not promise automatic Google Drive access.
+Use the package only where your host permits it. The files are in English. Replies follow the user's language or stated preference. A GitHub link alone cannot create a project.
 
-Reference: [official Projects documentation](https://learn.chatgpt.com/docs/projects).
+Share only general files. Check permissions and memory settings. Keep personal journals, results and links separate. Instructions cannot isolate data or grant Drive access. See [Projects documentation](https://learn.chatgpt.com/docs/projects).
 
 ## Plugin and skills
 
-The plugin ZIP contains a manifest and six self-contained skills with references. Use the manual installation or upload route supported by your account, or a GitHub marketplace workflow. Availability depends on the environment and its policies. A GitHub release does not imply publication in OpenAI's public directory or automatic updates to an installed copy.
+For all six PsyOps skills, follow [Health setup](../quick-start.md) and [migration guidance](../unification.md). You can also install individual skills where supported. Verify your installation before disabling an older copy. The package requires no personal archive, paid provider, MCP server or API key. See [plugin packaging](https://developers.openai.com/plugins/build/plugins).
 
-The individual skill folders can also be used as Codex skills. They contain generated references and require no personal archive. The package adds no MCP server, API key, paid provider or hidden backend.
+## Maintenance
 
-Reference: [official plugin packaging documentation](https://developers.openai.com/plugins/build/plugins).
-
-## Updating
-
-Edit canonical knowledge and SKILL.md files in English. Preserve the user-language conversation rule. Synchronize references and the Project edition; check the explicit file allowlist, links, versions, blank forms and ZIP contents; then release a new version. Update manually installed copies separately. No background literature monitoring is configured.
+Edit the English modules and source register in `knowledge/psychology/`. Keep the user's language preference in both skills and Project instructions. Run `python scripts/sync_references.py`, then [validate, test and build](../../README.md). The build generates the Project ZIP and checksums in `dist/`. A release does not update installed copies or monitor new literature.

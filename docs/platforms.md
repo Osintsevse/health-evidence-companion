@@ -1,4 +1,10 @@
-# Use the same archive workflow in Codex and Claude
+# Health and PsyOps packages
+
+## PsyOps for ChatGPT Projects
+
+From Health 0.15.0, extract [psyops-chatgpt-project.zip](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) and follow `START_HERE.md`. Upload only `PROJECT_KNOWLEDGE.md` and `SOURCE_REGISTER.json`. Copy `PROJECT_INSTRUCTIONS.md` into the project instructions. The ZIP does not install a plugin or move private files.
+
+## Private archives in Codex and Claude
 
 Installation grants no account, file or Drive access. For private records, use a host that can access the files and destination you authorize. Local helpers require Python. Image previews can use Pillow. Use the host's PDF and spreadsheet tools where available. The optional Artifact Tool adapter may be unavailable in Claude.
 

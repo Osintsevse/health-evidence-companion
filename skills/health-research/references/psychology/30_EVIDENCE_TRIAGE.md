@@ -12,7 +12,7 @@
 | Not appraised | This knowledge base has not established a conclusion | Method proven or disproved |
 
 ## Found weaknesses
-Many source records only have access to an abstract, indexed excerpt, or bibliographic record. The mere presence of 102 source records does not mean 102 full-text examinations and independent tests. The 2026 audit retains the original dates and separately adds a log of the actual re-audit.
+Many source records only have access to an abstract, indexed excerpt, or bibliographic record. The original 2026 audit covered a register of 102 records. These included overlapping publications and partial readings. The 2026 audit retains the original dates and separately adds a log of the actual re-audit.
 
 24 T cards, 8 M cards, paired check-in, route selection and new educational cards - original designs. Their individual effectiveness has not been established. Confirmation of psychotherapy, a sport technique or other bot does not confirm our package. Historical response checks do not constitute clinical validation.
 

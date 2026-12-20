@@ -17,6 +17,10 @@ A host may omit files during import. We have not tested installation in a separa
 
 Where available, an admin can use **Admin > Plugins > Add > Import marketplace**. Enter `https://github.com/Osintsevse/health-evidence-companion` and leave the root path blank. The catalog is `.agents/plugins/marketplace.json`. Choose a release tag for a fixed version or `main` for supported sync. Review findings and assign roles. GitHub account access requires separate permission.
 
+## Psychology only
+
+For a ChatGPT Project, extract the [PsyOps Project ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) from Health 0.15.0 or later. Follow `START_HERE.md`. This option requires permission to use Projects for this purpose. Keep personal records out of shared projects.
+
 ## If plugin creation is unavailable
 
 Where permitted, use the relevant general modules, policies and source map as Project references. File limits and citation support vary. This does not install a plugin. For local skills or Claude, see [platform setup](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/platforms.md).

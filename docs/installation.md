@@ -8,6 +8,7 @@ Follow [manual quick setup](quick-start.md) and use the [setup prompt](setup-pro
 |---|---|
 | [Latest plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion.zip) | Install or share the latest release. The ZIP has `plugin.json` at its root. |
 | `health-evidence-companion-X.Y.Z.zip` | Pin a version from [GitHub Releases](https://github.com/Osintsevse/health-evidence-companion/releases). Its bytes match that release's stable ZIP. |
+| [PsyOps Project ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) | Set up an adult psychology Project with `START_HERE.md`. Available from Health 0.15.0. |
 | `SHA256SUMS.txt` and build report | Verify a download and inspect the build. |
 | `-source.zip` and GitHub source archives | Inspect or contribute code. |
 
