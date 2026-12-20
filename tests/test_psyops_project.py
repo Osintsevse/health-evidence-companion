@@ -41,12 +41,21 @@ class PsyOpsProjectTests(unittest.TestCase):
             self.assertIn(f'\n## Module {anchor}\n', text)
         self.assertIn("Respond in the user's current language", instructions)
         self.assertIn('Medical access excludes journals.', instructions)
+        policy = (ROOT / 'knowledge/clinical/source-use-policy.json').read_text(encoding='utf-8')
+        self.assertIn(policy.strip(), text)
+        self.assertIn("apply the Source-use policy in PROJECT_KNOWLEDGE.md", instructions)
+        self.assertRegex(text, r'(?m)^- .*\bS13\b.*nice-ai-licensing — bibliographic_pointer_only')
+        for sid in ('S10', 'S34'):
+            self.assertRegex(text, rf'(?m)^- .*\b{sid}\b.*cochrane-site-ai-restriction')
 
     def test_unlisted_files_excluded_and_bad_instructions_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             for subdir in ('docs/psyops-project', 'knowledge/psychology'):
                 shutil.copytree(ROOT / subdir, root / subdir)
+            policy = Path('knowledge/clinical/source-use-policy.json')
+            (root / policy).parent.mkdir()
+            shutil.copyfile(ROOT / policy, root / policy)
             for name in ('plugin.json', 'PRIVACY.md', 'TERMS.md', 'LICENSE'):
                 shutil.copyfile(ROOT / name, root / name)
             (root / 'knowledge/psychology/99_UNREVIEWED.md').write_text('Unreviewed synthetic note')

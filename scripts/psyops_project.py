@@ -2,6 +2,7 @@
 import json
 import re
 import zipfile
+from urllib.parse import urlparse
 
 from sync_references import PSYCHOLOGY_FILES
 from validate import privacy_check, require
@@ -11,12 +12,34 @@ MODULES = tuple(name for name in PSYCHOLOGY_FILES if re.fullmatch(r'\d{2}_[A-Z0-
 LANGUAGE_RULE = "Respond in the user's current language unless they request another."
 
 
+def source_policy(root, records):
+    raw = (root / 'knowledge/clinical/source-use-policy.json').read_text(encoding='utf-8')
+    rules = json.loads(raw)['rules']
+    require(rules, 'Missing source-use rules')
+    lines = ['## Source-use policy', '',
+             'These rules override historical classifications and register entries. '
+             'Check every URL. If no rule matches, permission remains unknown.', '']
+    for rule in rules:
+        suffix = rule['host_suffix']
+        ids = []
+        for record in records:
+            url = urlparse(record['url'])
+            host = url.hostname or ''
+            if (host == suffix or host.endswith('.' + suffix)) and url.path.startswith(rule['path_prefix']):
+                ids.append(record['id'])
+        if ids:
+            lines.append(f"- {', '.join(ids)} — {rule['id']} — {rule['action']}")
+    lines.extend(['', 'source-use-policy.json', '', '```json', raw.rstrip(), '```'])
+    return '\n'.join(lines)
+
+
 def project_files(root):
     folder = root / 'knowledge/psychology'
     guides = root / 'docs/psyops-project'
     version = json.loads((root / 'plugin.json').read_bytes())['version']
     register = (folder / 'sources.json').read_bytes()
-    count = len(json.loads(register)['sources'])
+    records = json.loads(register)['sources']
+    count = len(records)
     # Link to headings in the combined document. Only the register is uploaded separately.
     def link(match):
         label, target = match.groups()
@@ -34,7 +57,8 @@ def project_files(root):
         f'{len(MODULES)} modules and {count} psychology source records. '
         'References to sources.json mean SOURCE_REGISTER.json. '
         'Source IDs refer to psychology unless explicitly qualified. '
-        'Original review dates and reading limits apply.'
+        'Original review dates and reading limits apply.',
+        source_policy(root, records),
     ]
     for name in MODULES:
         text = (folder / name).read_text(encoding='utf-8').strip()
