@@ -1,6 +1,6 @@
 # Map of operations and surgical sources
 
-Use the table of contents below to find a patient guide. Each row links to a description or the relevant condition page. The comparison in [C-GALL](JOURNAL_APPRAISAL.md) shows why the procedure description alone cannot decide whether to operate. Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Each row links to a patient guide. As [C-GALL](JOURNAL_APPRAISAL.md) illustrates, a procedure description alone cannot establish whether surgery is needed. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — surgery, operation name, surgical access, indication, reconstruction, operative report.
 
@@ -25,7 +25,7 @@ Separate the structure involved, intended action and method of access, following
 
 ## OP-2 — Heart and circulation — What distinguishes bypass, a stent and a valve procedure?
 
-Patient navigation. The questions identify missing information and do not assume any procedure is necessary.
+Ask about missing details without assuming surgery is needed.
 
 | Operation or intervention | Ask the team | Patient reference |
 |---|---|---|
@@ -35,13 +35,13 @@ Patient navigation. The questions identify missing information and do not assume
 | Pacemaker implantation | What device, indication and follow-up checks? | [S1186](https://www.nhs.uk/tests-and-treatments/pacemaker-implantation/) |
 | Carotid endarterectomy | Which side, symptoms and stroke prevention plan? | [S1167](https://www.nhs.uk/tests-and-treatments/carotid-endarterectomy/) |
 
-**Limits.** The named examples do not share one risk profile. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the precise operative plan.
+**Limits.** Risks vary. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the exact plan.
 
-**Recheck.** Use the linked guide to find the accepted term, then check the current specialist guidance, population and local pathway for that operation.
+**Recheck.** Confirm the term in the guide, then verify current specialist guidance, patient group and local pathway.
 
 ## OP-3 — Brain, spine, airways and chest — Which approach and which function are involved?
 
-Patient navigation. The questions identify missing information and do not assume any procedure is necessary.
+Ask about missing details without assuming surgery is needed.
 
 | Operation or intervention | Ask the team | Patient reference |
 |---|---|---|
@@ -50,13 +50,13 @@ Patient navigation. The questions identify missing information and do not assume
 | Tracheostomy | Who will teach airway care and supply an emergency plan? | [S1189](https://www.nhs.uk/tests-and-treatments/tracheostomy/) |
 | Lung cancer resection | How much lung is involved and how will breathing reserve be assessed? | [S1194](https://www.nhs.uk/conditions/lung-cancer/treatment/) |
 
-**Limits.** The named examples do not share one risk profile. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the precise operative plan.
+**Limits.** Risks vary. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the exact plan.
 
-**Recheck.** Use the linked guide to find the accepted term, then check the current specialist guidance, population and local pathway for that operation.
+**Recheck.** Confirm the term in the guide, then verify current specialist guidance, patient group and local pathway.
 
 ## OP-4 — Abdominal and digestive surgery — Which digestive structures were removed or diverted?
 
-Patient navigation. The questions identify missing information and do not assume any procedure is necessary.
+Ask about missing details without assuming surgery is needed.
 
 | Operation or intervention | Ask the team | Patient reference |
 |---|---|---|
@@ -70,13 +70,13 @@ Patient navigation. The questions identify missing information and do not assume
 | Umbilical hernia repair | What changes with age and symptoms? | [S1190](https://www.nhs.uk/tests-and-treatments/umbilical-hernia-repair/) |
 | Splenectomy | What is the written fever and vaccine plan? | [S1074](https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/) |
 
-**Limits.** The named examples do not share one risk profile. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the precise operative plan.
+**Limits.** Risks vary. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the exact plan.
 
-**Recheck.** Use the linked guide to find the accepted term, then check the current specialist guidance, population and local pathway for that operation.
+**Recheck.** Confirm the term in the guide, then verify current specialist guidance, patient group and local pathway.
 
 ## OP-5 — Urinary, reproductive and obstetric procedures — Which tissue or reproductive function is affected?
 
-Patient navigation. The questions identify missing information and do not assume any procedure is necessary.
+Ask about missing details without assuming surgery is needed.
 
 | Operation or intervention | Ask the team | Patient reference |
 |---|---|---|
@@ -88,13 +88,13 @@ Patient navigation. The questions identify missing information and do not assume
 | Hysterectomy | Were the cervix, ovaries or tubes also removed? | [S1179](https://www.nhs.uk/tests-and-treatments/hysterectomy/) |
 | Caesarean delivery | What was the indication, urgency and future pregnancy plan? | [S1166](https://www.nhs.uk/tests-and-treatments/caesarean-section/) |
 
-**Limits.** The named examples do not share one risk profile. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the precise operative plan.
+**Limits.** Risks vary. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the exact plan.
 
-**Recheck.** Use the linked guide to find the accepted term, then check the current specialist guidance, population and local pathway for that operation.
+**Recheck.** Confirm the term in the guide, then verify current specialist guidance, patient group and local pathway.
 
 ## OP-6 — Bones, joints and limbs — What is being repaired or replaced?
 
-Patient navigation. The questions identify missing information and do not assume any procedure is necessary.
+Ask about missing details without assuming surgery is needed.
 
 | Operation or intervention | Ask the team | Patient reference |
 |---|---|---|
@@ -105,13 +105,13 @@ Patient navigation. The questions identify missing information and do not assume
 | Knee replacement | Partial or total and what mobility goals? | [S1181](https://www.nhs.uk/tests-and-treatments/knee-replacement/) |
 | Amputation | At what level and with which wound and rehabilitation support? | [S1160](https://www.nhs.uk/tests-and-treatments/amputation/) |
 
-**Limits.** The named examples do not share one risk profile. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the precise operative plan.
+**Limits.** Risks vary. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the exact plan.
 
-**Recheck.** Use the linked guide to find the accepted term, then check the current specialist guidance, population and local pathway for that operation.
+**Recheck.** Confirm the term in the guide, then verify current specialist guidance, patient group and local pathway.
 
 ## OP-7 — Eyes, ear-nose-throat and dental surgery — Which sensory or dental structures are involved?
 
-Patient navigation. The questions identify missing information and do not assume any procedure is necessary.
+Ask about missing details without assuming surgery is needed.
 
 | Operation or intervention | Ask the team | Patient reference |
 |---|---|---|
@@ -121,13 +121,13 @@ Patient navigation. The questions identify missing information and do not assume
 | Adenoidectomy | Are tonsils or ear procedures included? | [S1159](https://www.nhs.uk/tests-and-treatments/adenoidectomy/) |
 | Wisdom tooth extraction | Which tooth and how close are adjacent structures? | [S1187](https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/) |
 
-**Limits.** The named examples do not share one risk profile. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the precise operative plan.
+**Limits.** Risks vary. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the exact plan.
 
-**Recheck.** Use the linked guide to find the accepted term, then check the current specialist guidance, population and local pathway for that operation.
+**Recheck.** Confirm the term in the guide, then verify current specialist guidance, patient group and local pathway.
 
 ## OP-8 — Tissue sampling, cancer and transplantation — What happens to tissue, pathology and follow-up?
 
-Patient navigation. The questions identify missing information and do not assume any procedure is necessary.
+Ask about missing details without assuming surgery is needed.
 
 | Operation or intervention | Ask the team | Patient reference |
 |---|---|---|
@@ -136,13 +136,13 @@ Patient navigation. The questions identify missing information and do not assume
 | Thyroid surgery | How much gland remains and what tests will follow? | [S1078](https://www.nhs.uk/conditions/thyroid-cancer/treatment/) |
 | Kidney transplant | What donor pathway and lifelong transplant follow-up? | [S1137](https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/kidney-transplant) |
 
-**Limits.** The named examples do not share one risk profile. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the precise operative plan.
+**Limits.** Risks vary. Check [perioperative care](PERIOPERATIVE.md), [life after surgery](AFTER_SURGERY.md) and the exact plan.
 
-**Recheck.** Use the linked guide to find the accepted term, then check the current specialist guidance, population and local pathway for that operation.
+**Recheck.** Confirm the term in the guide, then verify current specialist guidance, patient group and local pathway.
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1196 — [WHO — International Classification of Health Interventions](https://www.who.int/standards/classifications/international-classification-of-health-interventions). Online page checked 2026-12-15. Three axes in the overview. Conceptual organization only. No codes, tables, mappings or endorsement.
 - S1198 — [NLM MedlinePlus — Surgery](https://medlineplus.gov/surgery.html). Online page checked 2026-12-15. NLM summary of purposes and settings of surgery. Only the NLM summary. Excludes linked third-party encyclopedia entries.

@@ -1,6 +1,6 @@
 # Older medicines and alternatives
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — generics, withdrawals, restrictions, therapeutic alternatives, monitoring.
 
@@ -46,7 +46,7 @@ The European Medicines Agency restricts fluoroquinolones for mild or moderate ba
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S78 — [FDA - Generic drugs Q&A](https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers). Agency Q&A, no revision date visible in retrieved text, checked 2026-12-15. Generic comparison, pharmaceutical equivalence, bioequivalence, inactive ingredients and tolerability. US approval standards only. Does not establish legal substitutability in another market or therapeutic equivalence of different active drugs.
 - S1032 — [England — Common questions about loratadine](https://www.nhs.uk/medicines/loratadine/common-questions-about-loratadine/). Page reviewed 2025-04-22, checked 2026-12-15. Comparison with chlorphenamine and other oral antihistamines, residual drowsiness, driving, advice on combinations. Public advice for symptom treatment. No individual switch or emergency allergy protocol.

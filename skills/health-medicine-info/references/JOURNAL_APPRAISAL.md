@@ -1,6 +1,6 @@
 # Reading clinical trials
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — water softeners, eczema bath additives, diabetes prevention, gallstones, effect estimates, trial limitations.
 
@@ -48,7 +48,7 @@ By 18 months, 25% in the conservative strategy and 67% allocated to surgery had 
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1215 — [Thomas et al. Water softening for childhood eczema, SWET](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000395). PLOS Medicine 2011, 8, e1000395. Full text available. Selected sections read. Age, assessor blinding, SASSAD at 12 weeks, sensitivity analysis, unblinded reports and competing interests. Targeted critical reading. No independent reanalysis of raw data, complete supplement audit or systematic review.
 - S1216 — [Santer et al. Bath additives for childhood eczema, BATHE](https://www.bmj.com/content/361/bmj.k1332). BMJ 2018, 361, k1332. Full text available. Selected sections read. Publisher PDF via indexed link. Eligibility, 16-week POEM, secondary and subgroup results, interpretation. Targeted critical reading. No independent reanalysis of raw data, complete supplement audit or systematic review.

@@ -5,38 +5,36 @@ description: Find a suitable medical service or hospital in the user's current c
 
 # Find an appropriate service
 
-For routine care in Russia or Serbia, use [the country guide](references/59_FINDING_CARE_RUSSIA_SERBIA.md) for official booking, referral, insurance and professional registers. Verify the particular city, provider and payer before promising an appointment or coverage.
+For routine care in Russia or Serbia, check [the country guide](references/59_FINDING_CARE_RUSSIA_SERBIA.md) for booking, referrals, insurance and professional registers. Verify the city, provider and payer before discussing availability or coverage.
 
-For pre-travel planning with medicines or equipment, [check each leg](references/NAVIGATION.md#traveling-with-medicines-and-medical-equipment-during-a-layover) with the prescriber, relevant authorities and carrier.
+Before travel with medicines or equipment, [check each leg](references/NAVIGATION.md#traveling-with-medicines-and-medical-equipment-during-a-layover) with the prescriber, authorities and carrier.
 
-Reply in the user's language. Read [care navigation](references/NAVIGATION.md). First distinguish a current time-critical emergency from urgent assessment, planned specialist care or routine prevention. If current danger is reported, use health-first-aid when available and emergency dispatch immediately; searching a network list or insurer approval must not delay needed care.
+Reply in the user's language. Use [care navigation](references/NAVIGATION.md) to distinguish emergencies, urgent assessment, planned specialty care and prevention. For immediate danger, call for emergency help first and use health-first-aid if available. Never delay for insurance or a network search.
 
-Ask for current country/city or approximate area, urgency and the needed service. Residence, nationality, tourist status and insurance membership do not establish current location. Minimize identifiers; no policy number or full medical history is needed for a general search.
+Ask for current country and city or approximate area, urgency and service. Never infer location from residence, citizenship, visitor status or insurance. A general search needs no policy number or full history.
 
-Use official emergency/health-system directories and the facility's own current information. Maps (Google, 2GIS, Yandex or local equivalents), local-language search and insurer assistance can discover candidates. Verify exact address, relevant emergency/specialty capability, current opening/intake, contact and transport; distinguish an outpatient clinic from a hospital with the required service. Ratings, language marketing and 'international' branding do not establish clinical capability.
+Use maps, local search and insurers to find candidates. Check official directories and facility information for address, emergency or specialty capability, current intake, hours, contact and transport. Distinguish clinics from equipped hospitals. Ratings, language claims and international branding cannot establish capability.
 
-Present a few candidates with observed evidence, the suitable care level, contact/location, uncertainties and the next confirmation step. For a time-critical event let the dispatcher determine transport/destination; do not direct self-transport or substitute an unverified nearer clinic. Do not fabricate live capacity, waiting time or guaranteed acceptance.
+List a few suitable services with supporting evidence, care level, contact, location and what to confirm. In emergencies, let dispatch choose transport and destination. Avoid self-transport or unverified alternatives. Never promise availability, wait times or admission.
 
-For travel insurance, inspect the actual policy/assistance instructions if supplied. Separate medical need, network membership, payment guarantee/preauthorization and reimbursement. Explain what to ask the assistance service and preserve receipts where requested; do not guarantee coverage or recommend delaying care to secure it. Contacting a provider, insurer or another person requires explicit user authorization and an available tool.
+For travel insurance, check the supplied policy or assistance instructions. Separate medical need, network status, payment guarantees, preauthorization and reimbursement. List questions and receipts to keep. Never guarantee coverage or delay care. Contact anyone only with explicit permission and an available tool.
 
-Use current official local numbers and language terms. State when the search supports a candidate only and whether telephone confirmation is needed. Do not claim a booking/call/referral occurred from a search result.
+Verify local numbers and terms. State when phone confirmation is needed. A search cannot establish that a call, booking or referral occurred.
 
-## Source-grounded inference
+## Assess the evidence
 
-For consequential claims about care services or insurance, read [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Match each claim to the current source and its actual scope; distinguish verified capability or availability from directory listings, marketing or inference, and state what remains unconfirmed.
+Apply [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Cite current evidence of capability, availability or coverage. Identify what listings and marketing leave unconfirmed.
 
-## Find packaged knowledge
+## Search the package
 
-Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+Follow [the knowledge search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.
 
-## Adult health and source checks
+## Adult health and evidence
 
-Use the relevant question in [Adult urology](references/UROLOGY.md), [Gynaecology and cervical screening](references/GYNAECOLOGY.md), [Geriatrics and maintaining independence](references/GERIATRICS.md), [Dementia and Alzheimer disease](references/DEMENTIA.md), [Sleep health and daytime alertness](references/SLEEP_HEALTH.md), [Immune function and recurrent infections](references/IMMUNE_HEALTH.md), [Nutrition evidence and diagnostic pitfalls](references/NUTRITION_EVIDENCE.md), [Healthy ageing and prevention outcomes](references/HEALTHY_AGEING.md). Address immediate danger before research.
+See [Adult urology](references/UROLOGY.md), [Gynaecology and cervical screening](references/GYNAECOLOGY.md), [Geriatrics and maintaining independence](references/GERIATRICS.md), [Dementia and Alzheimer disease](references/DEMENTIA.md), [Sleep health and daytime alertness](references/SLEEP_HEALTH.md), [Immune function and recurrent infections](references/IMMUNE_HEALTH.md), [Nutrition evidence and diagnostic pitfalls](references/NUTRITION_EVIDENCE.md), [Healthy ageing and prevention outcomes](references/HEALTHY_AGEING.md).
 
-For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+Address emergencies first. For other questions, open only the relevant section. Follow [source verification](references/VERIFY_EVIDENCE.md). Cite each key claim with its source, version, population, outcome and reading limits. Check current local guidance and conflicting evidence. Flag unverified claims. Separate observations from diagnoses and treatment decisions.
 
-## Targeted questions
-
-For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+## Related topics
 
 - [Map of operations and surgical sources](references/OPERATIONS.md)

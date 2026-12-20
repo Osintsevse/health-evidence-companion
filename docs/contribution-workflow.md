@@ -1,27 +1,27 @@
 # Ask the assistant to add a study
 
-GitHub calls a merge request a **pull request (PR)**. The maintainer is `@Osintsevse`; contributors and assistants never approve or merge their own proposals.
+The maintainer, `@Osintsevse`, reviews pull requests (PRs). Contributors and assistants never approve or merge their own proposals.
 
 ## Copyable requests
 
-- "Review this study [public DOI or URL]. Add an original evidence summary to Health Evidence Companion, update the source register and prepare a pull request for Osintsevse. Include limitations and whether it changes the existing conclusion. Do not merge."
-- "Add a general module about [topic], using current primary guidelines and original studies. Update related skills and tests and open a PR for the maintainer. Keep personal cases out."
-- "Correct [claim/source] using this guideline [URL/version]. Prepare a small PR with the changed conclusion and evidence."
+- “Review [public DOI or URL]. Add an original summary and source record, explain what changed and open a PR. Do not merge.”
+- “Add a guide to [topic] using current guidance and primary studies. Update skills and tests. Submit a PR.”
+- “Correct [claim] using [guideline and version]. Open a PR with the evidence.”
 
-These are explicit authorization to create the contribution branch/fork and submit its PR when the user's connected GitHub account has the necessary permissions. Asking only to explain or summarize a study is not authorization to publish it. Asking to add it authorizes preparation; ask whether to submit only when publication was not requested. Never ask for a token in chat.
+An explicit submission request permits a contribution branch or authorized fork. A request to explain a paper permits no publication. If asked only to add material, prepare it and confirm before submitting. Never request a token in chat.
 
 ## Assistant workflow
 
-1. Retrieve the canonical repository/default branch and applicable instructions. Locate related knowledge before editing; installed references are snapshots. Do not assume the user can write upstream.
-2. Inspect the actual study/guideline. Record DOI/URL, version/date, sections read, PICO, design, outcomes, absolute effects when supported, harms, uncertainty and applicability. Abstract-only access must be labeled; an unseen full text is not fully appraised. A positive study alone does not settle a disputed treatment claim.
-3. Write original English prose; preserve opposing evidence and existing useful material. Never include the user's story, documents, prescription or identifying metadata. Never copy a full article without rights.
-4. Edit canonical `knowledge/` files and `knowledge/sources.json`, preserving source IDs. If adding a module, update the index, applicable SKILL.md links and `scripts/sync_references.py` map. Run registry generation, reference synchronization, project validation, tests and build. Generated copies are not independent sources.
-5. Use a new contribution branch. With upstream write permission, push that branch, not main. Otherwise use an authorized fork and branch. Inspect base/head/repository before submitting; preserve unrelated changes. Never force-push, enable auto-merge or edit repository protection.
-6. Open a PR into `Osintsevse/health-evidence-companion` with the problem, changed conclusion, primary sources/reading limits, validation and unresolved questions. Request owner review when the tool supports it. Return the verified PR URL. Do not claim clinician review or approval.
-7. If GitHub tools, fork permissions or code execution are unavailable, provide a reviewable evidence card and PR draft or direct the user to the research-request issue form. State exactly which operations/checks were not done. Never claim a submitted PR, merged change or installed update without confirmation.
+1. Check the default branch, project instructions, related material and available GitHub permissions. Installed files may be older.
+2. Record the DOI or URL, date, version, sections read, design, population, intervention, comparator, outcomes, harms, uncertainty and applicability. Include absolute effects when supported. Label abstract-only access. Check conflicting findings before drawing conclusions.
+3. Write original English prose. Preserve relevant evidence and limitations. Exclude real cases, identifying metadata and protected text.
+4. Edit canonical files in `knowledge/` and the relevant source register. Keep IDs stable. For a new module, update the index, skill links and `scripts/sync_references.py`. Regenerate the catalog and references. Validate, test and build.
+5. Check the repository, base and contribution branch. Preserve unrelated work. Push only the contribution branch. Never force-push, enable auto-merge or change repository protection.
+6. Open the PR in [the repository](https://github.com/Osintsevse/health-evidence-companion). Describe the problem, conclusion, sources, reading limits, checks and open questions. Request maintainer review where supported and return the verified URL. Never claim clinical review or approval without confirmation.
+7. If access or tools are missing, provide an evidence card and draft or use [issues](https://github.com/Osintsevse/health-evidence-companion/issues/new/choose) for a general research request. List unfinished steps. Never report a submission, merge or installation without confirmation.
 
 ## Review and updates
 
-The maintainer accepts, requests changes or rejects the contribution. CI checks structure/privacy heuristics and packaging, not medical truth. CODEOWNERS identifies the reviewer; branch protection/rules must enforce approval separately. A submitted PR does not change the installed plugin. After reviewed changes are merged with a new manifest version, the release workflow publishes a ZIP and setup files; manually installed copies must be updated explicitly. Supported workspace GitHub sync has its own controls.
+CI checks structure, packaging and potential privacy problems. Clinical claims need substantive review. CODEOWNERS identifies reviewers. Branch rules enforce required approval when configured.
 
-Use [the repository](https://github.com/Osintsevse/health-evidence-companion) for proposals and [issues](https://github.com/Osintsevse/health-evidence-companion/issues/new/choose) when unable to submit code. Public issues accept only general questions and public research links.
+After a versioned merge, the release workflow publishes a ZIP and setup files. Personal copies need a manual update. Workspace sync has separate controls.

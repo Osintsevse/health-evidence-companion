@@ -1,6 +1,6 @@
 # Medicines, classes and treatment decisions
 
-Educational navigation atlas, checked 2026-10-09. This is an original foundational map, not an exhaustive formulary, complete contraindication list or individual prescription. Differences between ingredients, indications, formulations and markets matter. Existing clinician-prescribed emergency plans have a distinct pathway from independently initiating, stopping, substituting or titrating treatment.
+Checked 2026-10-09. Check the ingredient, indication, formulation and market. This guide offers neither a complete formulary nor every contraindication. Follow prescribed emergency plans separately. Do not independently prescribe, start, stop, switch or adjust treatment.
 
 ## Identity, action and evidence
 

@@ -1,6 +1,6 @@
 # Dementia and Alzheimer disease
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — memory, mild cognitive impairment, Alzheimer disease, amyloid blood tests, caregiving.
 
@@ -38,7 +38,7 @@ Ask which part the person wants help with and keep familiar, manageable steps in
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S793 — [NHS: Sudden confusion (delirium)](https://www.nhs.uk/symptoms/confusion/). England, reviewed 2024-05-28. Recognition, gradual versus sudden presentation, emergency advice, what to do while waiting and possible causes. Lay emergency advice in England. Does not determine the cause or provide a diagnostic instrument.
 - S972 — [National Institute on Aging, What Is Mild Cognitive Impairment?](https://www.nia.nih.gov/alzheimers/topics/mild-cognitive-impairment). US, undated in the retrieved version. Indexed agency page opened from search, sections on symptoms, independence, assessment and possible trajectories. Separate direct URL request failed. Conceptual distinctions only. No treatment claims, progression estimates or fixed follow-up intervals taken from this undated page.

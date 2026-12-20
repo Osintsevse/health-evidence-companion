@@ -1,6 +1,6 @@
 # Time-critical symptoms and injuries
 
-If this may be happening now, give the appropriate emergency action immediately. Do not wait for imaging, a complete checklist or research. See [first aid](EMERGENCY.md) for additional emergencies. Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+If an emergency may be happening now, give immediate actions before imaging, checklists or research. See [first aid](EMERGENCY.md) for other emergencies. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — stroke, heart attack, fracture, head injury, sepsis, emergency assessment.
 
@@ -76,7 +76,7 @@ Call 999 or go to A&E for suspected exposure to something harmful, even before s
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1048 — [CDC — Signs and Symptoms of Stroke](https://www.cdc.gov/stroke/signs-symptoms/index.html). Page dated 2026-05-19, checked 2026-12-15. Sudden vision and balance changes, facial and arm asymmetry, speech check, onset time, ambulance transport and TIA. Recognition only. US contact route and treatment windows are not universal. No copied graphic.
 - S275 — [Symptoms of a stroke](https://www.nhs.uk/conditions/stroke/symptoms/). Page reviewed 2024-09-12, checked 2026-12-15. Face, arm and speech symptoms, additional signs, transient symptoms, emergency response in the previous 24 hours and transport. England public advice. No time-based exclusion, stroke subtype or reperfusion eligibility.

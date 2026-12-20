@@ -1,6 +1,6 @@
 # Nervous systems, psychiatric treatment, and cognitive decline
 
-Initial review 2026-10-09. Lumipulse indications rechecked 2026-12-15. General education for clinician preparation, not diagnosis, prescribing, medical clearance, or a replacement for urgent care. A clinician determines cause, treatment, and monitoring. Adult pathways predominate; childhood, pregnancy, frailty, and major illness require their own context.
+Reviewed 2026-10-09. Lumipulse indications rechecked 2026-12-15. Use this adult guide to prepare for care. Children, pregnancy, frailty and major illness need separate consideration. Clinicians determine cause, treatment, clearance and monitoring. Never delay urgent care.
 
 ## Time course and danger
 

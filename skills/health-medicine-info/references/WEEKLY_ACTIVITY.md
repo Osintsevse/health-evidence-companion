@@ -1,6 +1,6 @@
 # Building an active week
 
-For a complete sample week see MOVE-9. For accessible starting points see MOVE-2 to MOVE-5. Prioritize symptoms in MOVE-8 before increasing exercise. Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+See MOVE-9 for a sample week and MOVE-2 to MOVE-5 for accessible options. Check MOVE-8 symptoms before increasing exercise. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — physical activity, moderate and vigorous minutes, household movement, strength, balance, recovery.
 
@@ -105,7 +105,7 @@ Count 90 + 30 + 30 = 150 moderate minutes and two strength days. Replace a misse
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S770 — [WHO Europe. Physical activity. 1 September 2021](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity). Page dated 2021-09-01, checked 2026-12-15. Age bands, weekly adult ranges, older adult multicomponent exercise, chronic conditions, disability, pregnancy and early years. WHO recommendation summary. Population targets differ from individual prescriptions. No appraisal of underlying trial tables.
 - S1224 — [CDC — What Counts as Physical Activity for Adults](https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html). Page dated 2023-12-06, checked 2026-12-15. Aerobic intensity, mixed-intensity arithmetic, strength days, sets and muscle groups. General planning guide, no personal training loads or fitness testing.

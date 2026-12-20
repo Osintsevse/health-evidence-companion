@@ -1,6 +1,6 @@
 # Nutrition evidence and diagnostic pitfalls
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — food substitutions, saturated fat, blood pressure, residential nutrition, celiac testing.
 
@@ -56,7 +56,7 @@ A negative tissue transglutaminase IgA (tTG-IgA) test can miss celiac disease in
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S984 — [World Health Organization. WHO updates guidelines on fats and carbohydrates](https://www.who.int/news/item/17-07-2023-who-updates-guidelines-on-fats-and-carbohydrates). Global guidance summary, 2023-07-17. Read the official summary on fat quality, foods contributing saturated fat and suggested replacement nutrients. Population guidance. The full guideline chapter was inaccessible. No independent appraisal of underlying reviews or assignment of recommendation grades.
 - S985 — [Zong et al. Intake of individual saturated fatty acids and risk of coronary heart disease in US men and women](https://www.bmj.com/content/355/bmj.i5796). US cohorts. BMJ 355, i5796, 2016-11-23. DOI 10.1136/bmj.i5796. Read cohort selection, diet updates, coronary endpoint ascertainment, substitution model, pooled estimates, limitations, funding and conflicts. Diet questionnaires, residual confounding and correlated nutrients limit causal inference. NIH funded. Authors disclosed Unilever employment or fellowship support and other industry links. No supplements or individual data reviewed.

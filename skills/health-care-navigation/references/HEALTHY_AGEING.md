@@ -1,6 +1,6 @@
 # Healthy ageing and prevention outcomes
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — mobility, serious injury, cognitive rehabilitation, epigenetic clocks, screening follow-up.
 
@@ -56,7 +56,7 @@ Over three years, the authors reported small differences favouring omega-3 on th
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S970 — [US Preventive Services Task Force, Falls Prevention in Community-Dwelling Older Adults: Interventions](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions). US, final recommendation 2024-06-04. Recommendation summary, net benefit, practice considerations and supporting evidence on study scope, benefits and harms of exercise and multifactorial interventions. Community settings and increased fall risk. Trials confined to specific disease management, such as moderate to severe neurocognitive disorders, were excluded. Individual trials were not independently reviewed.
 - S989 — [Gill et al. Effect of structured physical activity on prevention of serious fall injuries in adults aged 70–89: randomized clinical trial (LIFE Study)](https://www.bmj.com/content/352/bmj.i245). United States. BMJ 352, i245, 2016-02-03. DOI 10.1136/bmj.i245. Read eligibility, intervention, injury adjudication, statistical power, time to first serious injury, subgroup analyses, limitations, funding and disclosures. NIH-supported trial. A prespecified secondary outcome, with limited power for modest effects. No independent review of the mobility paper, appendices or every safety endpoint.

@@ -1,6 +1,6 @@
 # Chronic disease and multimorbidity navigation
 
-Public educational module; targeted source-support repair 17 October 2026, with older reading history retained. This supports understanding, measurement, safety routing and clinician preparation; it does not diagnose, prescribe or establish an individual treatment target. Acute emergencies override routine monitoring. Children, pregnancy, dialysis and transplantation require dedicated pathways. Health-facing responses need a short disclaimer without delaying urgent action.
+Selected source checks updated 17 October 2026. Earlier reading dates stand. Address emergencies before routine monitoring. Children, pregnancy, dialysis and transplantation need separate pathways. Explain measurements and prepare questions for clinicians without diagnosing, prescribing or setting individual targets. Include a brief disclaimer in every health response. Give urgent actions first.
 
 ## Start with the decision
 

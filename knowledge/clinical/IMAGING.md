@@ -1,6 +1,6 @@
 # X-rays, CT and reports
 
-Start with the exact report, modality, date, views, clinical question and comparison study. Separate report quotations, observations, inferences and missing information. Do not infer the result of a complete CT series from selected images. Triage acute symptoms before requesting files. Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Triage acute symptoms before requesting files. Check the exact report, modality, date, views, clinical question and comparison study. Separate quotes, observations, inferences and gaps. Selected images cannot establish a full CT result. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — radiology, X-ray, CT, projection, windows, contrast, radiation, report.
 
@@ -56,7 +56,7 @@ CT uses X-rays even without contrast. [S1046](https://www.fda.gov/radiation-emit
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1041 — [FDA — What is Computed Tomography?](https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-computed-tomography). Web edition, review date not visible, checked 2026-12-15. Conventional X-ray images, computed tomography and how a CT system works, including projection, acquisition from multiple angles and slice reconstruction. Basic physics. No scanner settings, acquisition counts, dose estimates or diagnostic accuracy claims.
 - S1045 — [RadiologyInfo.org — Chest X-ray (Radiography)](https://www.radiologyinfo.org/en/info/chestrad). Page reviewed 2024-09-27, checked 2026-12-15. Image formation, typical projections, mobility constraints, motion blur, radiologist review and limits of a chest radiograph. Chest-specific example. No assumption that two views are always obtained or that a film excludes a pulmonary embolism.

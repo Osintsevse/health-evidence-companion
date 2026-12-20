@@ -1,6 +1,6 @@
 # Harm reduction and dependence
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — smoking, alcohol withdrawal, sedative dependence, gaming, gambling, lapse.
 
@@ -66,7 +66,7 @@ Protect essential payments first, seek debt support and tell a trusted person if
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S870 — [NHS, Alcohol-use disorder](https://www.nhs.uk/conditions/alcohol-use-disorder/). Reviewed 2026-04-24, checked 2026-12-15. Symptoms after reducing alcohol, medical advice before stopping, severe withdrawal and emergency transport. Public recognition and routing only. No prediction of individual risk or home detoxification schedule.
 - S1257 — [VA/DoD — Clinical Practice Guideline for the Management of Substance Use Disorders](https://healthquality.va.gov/guidelines/mh/sud/VA-DoD-SUD-CPG_Final_for-508_v3.pdf). Version 5.0, August 2021, evidence through June 2020, checked 2026-12-15. Sidebar 6, printed page 28. Expert consensus on supervised inpatient care for previous withdrawal seizures, delirium tremens or concurrent withdrawal risk. Expert consensus for clinicians in the VA/DoD context. No self-scoring or independent admission rule. Check current local policy.

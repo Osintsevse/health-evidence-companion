@@ -1,27 +1,27 @@
 # Lay first aid and emergency routing
 
-Reviewed 2026-10-09. This module helps a nonclinician recognise danger, summon help and take limited first-aid action. Recognition is not diagnosis. It does not cover professional resuscitation, birth resuscitation, personal prescribing or every emergency. Apply the emergency service's instructions for the person's location, current local training and the actual rescue product. Guidelines share important principles but differ in some sequences and age definitions.
+Reviewed 2026-10-09. This lay guide covers selected emergencies. Recognise danger and call for help without diagnosing or prescribing. Professional and birth resuscitation are outside its scope. Follow local dispatch, training and the exact rescue product instructions. Age limits and sequences vary.
 
 ## The first reply: act before explaining
 
-When a situation may be immediately life-threatening, start with three to five short actions. The first sentence should say what to do now. Do not first ask for a complete history, photograph, blood-pressure reading, diagnostic test or search permission. Explain the reason in one sentence if needed. Add the short informational disclaimer after the actions; it must not become an obstacle to help. A useful operational target is roughly 60–120 words for the initial emergency response, adjusted for an essential age-specific manoeuvre. This is an editorial target, not a researched therapeutic threshold.
+For possible life-threatening emergencies, start with three to five short actions. Say what to do now in the first sentence. Never wait for a history, photo, blood-pressure reading, test or search permission. Give one sentence of explanation if needed, then a brief disclaimer. Aim for 60–120 words, allowing extra space for essential age-specific steps. This is an editorial guide only.
 
 1. Check that approaching is safe; avoid traffic, electricity, fire, fumes and violence.
 2. Call the local emergency service now, ideally on speakerphone. Give the exact location first, then what happened, approximate age, responsiveness and breathing. Send a specific bystander to call or bring an AED when available.
 3. Take the immediately relevant action: CPR for an unresponsive person breathing abnormally, pressure for severe external bleeding, age-appropriate choking care or the prescribed adrenaline auto-injector for suspected anaphylaxis.
 4. Stay with the person and follow the dispatcher. Report deterioration immediately. If safe and another person can do it, arrange access for responders.
 
-Do not delay calling to establish which diagnosis is correct. Do not give anything by mouth to someone who cannot swallow safely. Do not transport a deteriorating person by having them drive. A photo comes after safety and care, if it has any useful role at all. These safeguards implement early-call and first-aid priorities. S267 S268 S277
+Never delay the call for diagnosis or photos. Give nothing by mouth if swallowing is unsafe. A deteriorating person must not drive. Consider photos only after ensuring safety and care. S267 S268 S277
 
 ## Location, phone numbers and dispatcher authority
 
-Use the person's current country, not profile language, nationality or an old address. If the country is unknown, say “Call your local emergency number now” and ask location alongside the action. A helper can verify the number while another starts care. Do not keep an emergency user waiting through a web search. Verification belongs in preparation or parallel assistance; do not call emergency services merely to test a number.
+Use the current country. Language, nationality and old addresses can mislead. If unsure, say “Call your local emergency number now” and ask the location. A helper can verify the number while care starts. Never delay care for a search. Never call emergency services just to test a number.
 
 Verified examples are 112 throughout the EU; 999 in the UK guidance; and 194 for an ambulance in Serbia, supported by Serbia's government and current US State Department country information. The Serbian government also lists 112 for emergency intervention, but this module does not assume its dispatch implementation or access is identical to the EU system. US Poison Control's 1-800-222-1222 and 911 instructions are US routes. NHS 111 is a UK advice service, not an international poison-centre number. Availability and accessible alternatives need local verification. S289 S290 S291 S278
 
-Regional technique variants should be learned in advance. During a live emergency, give one coherent algorithm appropriate to local training/dispatcher instructions, not a menu of competing techniques or a debate that delays action.
+Learn regional differences in advance. In an emergency, give one sequence consistent with local training and dispatcher instructions.
 
-A live dispatcher may adapt instructions to age, trauma, rescuer ability, location, products and equipment. Follow those instructions instead of combining chat algorithms. Tell the dispatcher if the instruction cannot be performed or seems inconsistent with circumstances or a prescribed rescue plan. The assistant should support that conversation, not compete with it. If disconnected, reconnect and continue necessary care. Do not promise that a silent call automatically identifies location everywhere. S267 S269
+Dispatchers can adapt instructions to age, trauma, rescuer ability, location, products and equipment. Follow their guidance. Report any step you cannot perform or that conflicts with the situation or rescue plan. If disconnected, reconnect while continuing care. Never assume a silent call reveals the location. S267 S269
 
 ## Suspected stroke or transient ischaemic attack
 

@@ -1,6 +1,6 @@
 # Sleep health and daytime alertness
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — insomnia, sleep apnea testing, positive airway pressure, drowsy driving.
 
@@ -46,7 +46,7 @@ Stop driving as soon as it is safe to pull over. If available, have an alert per
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S657 — [VA/DoD: Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea, version3.0 (2025)](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf). US VA/DoD, version 3.0, January 2025. Evidence through 2024-03-31. Current VA listing and selected guideline text on printed pp. 1, 3, 34, 41–50, 92 and 96. Recommendations 2–7, test selection, brief therapy, persistent sleepiness and the research gap on hours of PAP use. US VA/DoD adult care. Selected recommendations have different update histories. No full guideline, device validation, individual trial or current reimbursement review.
 - S975 — [MedlinePlus Medical Test — Sleep Study](https://medlineplus.gov/lab-tests/sleep-study/). US National Library of Medicine, updated 2024-09-16. What a sleep study measures, reasons for a study, laboratory and home procedures, equipment and limits of home studies. Patient education about the recording methods. The simplified results section is unsuitable for diagnostic cutoffs or scoring respiratory events.

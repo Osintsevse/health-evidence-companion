@@ -366,6 +366,58 @@
       "reviewed_on": "2026-11-25",
       "review_kind": "author_read_canonical_navigation_section",
       "reason": "The reviewed index section now also lists modules 53\u201356 and ends at the new everyday health heading. It still answers the same question about where to find studied packets."
+    },
+    {
+      "case_id": "search-candidate-004",
+      "previous": {
+        "path": "knowledge/00_INDEX.md",
+        "heading": "Expanded clinical navigation",
+        "line": 77,
+        "line_end": 85,
+        "text_sha256": "9a12b213147c76165b28442810f7b6a1b2c5141a70c707776bca98b287043bdd",
+        "relevance": 3,
+        "justification": "The section names the clinical index and expanded routes.",
+        "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
+      },
+      "current": {
+        "path": "knowledge/00_INDEX.md",
+        "heading": "Expanded clinical navigation",
+        "line": 77,
+        "line_end": 85,
+        "text_sha256": "5a2a8fd801f73dac1fe27ef5af6c42900dabb4a7fa9b0cb7de1ec75620269b7e",
+        "relevance": 3,
+        "justification": "The section names the clinical index and expanded routes.",
+        "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
+      },
+      "reviewed_on": "2026-12-20",
+      "review_kind": "author_read_canonical_section",
+      "reason": "Removed stale counts. The section still links the clinical index. Relevance unchanged."
+    },
+    {
+      "case_id": "search-candidate-005",
+      "previous": {
+        "path": "knowledge/00_INDEX.md",
+        "heading": "Studied question packets",
+        "line": 85,
+        "line_end": 114,
+        "text_sha256": "9b38446fb185a6d52db865bff3555fba8a08c1bf2e2608abbccaf1db69affed7",
+        "relevance": 3,
+        "justification": "The section lists studied question packets.",
+        "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
+      },
+      "current": {
+        "path": "knowledge/00_INDEX.md",
+        "heading": "Studied question packets",
+        "line": 85,
+        "line_end": 115,
+        "text_sha256": "4b2040d2d4e40edf578c7af7cedce32d70d242bf2f2d8bb8b9fa53bfaf4bf485",
+        "relevance": 3,
+        "justification": "The section lists studied question packets.",
+        "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
+      },
+      "reviewed_on": "2026-12-20",
+      "review_kind": "author_read_canonical_section",
+      "reason": "Grouped the study links and shortened their descriptions. The section still lists the same packets. Relevance unchanged."
     }
   ]
 }

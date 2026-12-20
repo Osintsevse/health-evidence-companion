@@ -1,6 +1,6 @@
 # Before and after an operation
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — anaesthesia, preparation, medication review, complications, transfusion, intensive care, transplant.
 
@@ -96,7 +96,7 @@ Infection remains possible years after transplant because immune suppression con
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1130 — [England — Before surgery](https://www.nhs.uk/tests-and-treatments/having-surgery/preparation/). Page reviewed 2024-07-09, checked 2026-12-15. Preoperative assessment, fasting, insulin disclosure, medicines, supplements, transport and new illness. Local procedure instructions govern fasting and medication decisions. No generic hold interval.
 - S1131 — [England — General anaesthetic](https://www.nhs.uk/tests-and-treatments/general-anaesthesia/). Page reviewed 2024-11-29, checked 2026-12-15. Pre-assessment and prior reactions, discharge supervision, activities and judgment after anaesthesia. General anaesthesia only. Local instructions and procedure-specific restrictions can be stricter.

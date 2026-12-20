@@ -1,6 +1,6 @@
 # Ageing, function, rehabilitation and massage
 
-Checked 2026-10-09. This public educational module helps people describe functional problems, recognise changes requiring assessment and prepare shared decisions. It does not diagnose frailty, clear a fracture, authorise exercise after surgery or replace a rehabilitation professional. A person's needs and goals determine the discussion; chronological age alone does not determine what treatment they deserve. The selected urology, reproductive, hair and nail topics also apply outside later life.
+Checked 2026-10-09. Discuss function, warning signs and shared decisions based on needs and goals, never age alone. This guide cannot diagnose frailty, exclude a fracture, clear postoperative exercise or replace professional rehabilitation. The urology, reproductive, hair and nail topics also apply to younger people.
 
 ## Start with the person's life
 

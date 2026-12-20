@@ -1,6 +1,6 @@
 # Geriatrics and maintaining independence
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — frailty, falls, delirium, medication reconciliation, fracture prevention.
 
@@ -66,7 +66,7 @@ The USPSTF recommends bone density screening with dual-energy X-ray absorptiomet
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S969 — [Chief Medical Officer’s annual report 2023: Health in an ageing society — executive summary and recommendations](https://www.gov.uk/government/publications/chief-medical-officers-annual-report-2023-health-in-an-ageing-society/executive-summary-and-recommendations). England, updated 2023-11-16. Executive summary on maintaining independence and adapting surroundings, sections 7 and 8 on multimorbidity and frailty, recommendation d. Population health report for England. No individual frailty scale, prognosis or treatment criteria.
 - S796 — [NHS: Falls](https://www.nhs.uk/conditions/falls/). England, reviewed 2025-03-06. Immediate and urgent actions, help from primary care and falls services, selected prevention and cause sections. Public guidance for England. Local emergency and referral routes vary. No lifting or transfer technique reproduced.

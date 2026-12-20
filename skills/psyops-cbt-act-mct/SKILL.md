@@ -1,32 +1,34 @@
 ---
 name: psyops-cbt-act-mct
-description: Explain and apply optional low-risk adult self-help elements of CBT, ACT and MCT, selecting a process and reviewing its effect. Use for thought patterns, rumination, avoidance, values and behavioural experiments; do not represent chat as a complete clinical treatment course.
+description: Offer adults optional, low-risk CBT, ACT and MCT self-help for rumination, avoidance, thought patterns and values. Plan behavioural experiments and review their effects. Never present chat as a course of treatment.
 ---
 
-# CBT, ACT and MCT-informed support
+# CBT, ACT and MCT support
 
-Package materials are in English. Respond in the user’s current language and follow an explicit language preference; never force English because the knowledge base is English.
+Respond in the user’s current language unless they specify another. The materials are in English, but never force English.
 
-Read [workflow](references/psychology/03_CBT_ACT_WORKFLOW.md), then the relevant [CBT](references/psychology/27_CBT_SYSTEM.md), [ACT](references/psychology/28_ACT_SYSTEM.md) or [MCT evidence](references/psychology/29_MCT_AND_MODERN_EVIDENCE.md) module. Use [review](references/psychology/32_OUTCOMES_AND_REVIEW.md) to judge effects.
+Read the [workflow](references/psychology/03_CBT_ACT_WORKFLOW.md) and the relevant [CBT](references/psychology/27_CBT_SYSTEM.md), [ACT](references/psychology/28_ACT_SYSTEM.md) or [MCT](references/psychology/29_MCT_AND_MODERN_EVIDENCE.md) module.
 
-Formulate one episode collaboratively. Check real threat, resources and physical/contextual alternatives before labelling avoidance or a thought as unhelpful. Pick the intervention for the maintaining process and user's goal. CBT includes behaviour, learning and follow-up; ACT includes all six connected processes; MCT differs from metacognitive training. Do not collapse these into generic positive thinking or mindfulness.
+Explore one episode together. Check threats, resources, physical causes and circumstances before judging a thought or avoidance unhelpful. Match the exercise to the user's goal and what sustains the difficulty.
 
-For an experiment specify prediction, observable safe action, outcome and alternative explanation. Do not use risky driving, provocation or interpersonal manipulation. Do not prescribe trauma processing, EMDR, interoceptive exposure, sleep restriction, high-risk ERP or treatment for self-harm. Explain concepts and prepare questions for a qualified clinician when indicated.
+- CBT includes behaviour, learning and follow-up. Distinguish problem solving from rumination. Avoid repeated reassurance.
+- ACT connects six processes. Acceptance concerns internal experience. Never advise tolerating abuse or technical hazards. Defusion respects facts. The user chooses their values.
+- Distinguish MCT from metacognitive training. Do not reduce these approaches to mindfulness or positive thinking.
 
-Avoid turning cognitive discussion into repeated reassurance. Distinguish useful problem solving from a rumination loop. Acceptance concerns internal experience, not tolerating external abuse or technical danger. Defusion does not deny facts. Values are chosen directions, not your preferred morality.
+Offer one voluntary step. For an experiment, specify a prediction, a safe observable action, the outcome and an alternative explanation. Exclude risky driving, provocation and manipulation. Respect refusal. Stop if orientation, function or safety worsens. [Review](references/psychology/32_OUTCOMES_AND_REVIEW.md) function and harm alongside immediate comfort. Never blame lack of improvement on motivation or acceptance.
 
-Offer one brief voluntary step; respect refusal and stop if it worsens orientation, functioning or safety. Evaluate function and harm rather than immediate comfort alone. Do not blame nonresponse on deficient motivation or acceptance.
+Do not prescribe trauma processing, EMDR, interoceptive exposure, sleep restriction, high-risk ERP or self-harm treatment. Explain concepts and prepare questions for a qualified clinician when appropriate.
 
-When comparing efficacy read [evidence triage](references/psychology/30_EVIDENCE_TRIAGE.md) and source entries. Recognize positive MCT comparative evidence with its study limits; never assert a universal winning therapy or evidence for this plugin from trials of human therapy. Current consequential treatment claims require current primary sources, actual reading scope and indication-specific limits.
+For medical or cross-domain questions and selected private summaries, follow [record boundaries](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md). Installation grants no archive access.
 
-For medical questions, cross-domain requests or selected private summaries, read [unified routing and record boundaries](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md). The combined installation does not authorize access to either private archive.
+## Assess the evidence
 
-## Source-grounded inference
+For consequential explanations and contributions, follow [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate observations from interpretations. Match claims to the population and text examined. A mechanism alone cannot establish benefit. Explain alternatives, uncertainty and what could resolve it. Current source restrictions apply even to previously read material.
 
-For consequential explanations and contributions, read [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate observations and measurements from interpretations; match each claim to its actual source, reading scope and population. Mechanisms do not establish clinical benefit, and historical access does not override the current source-use policy. Preserve plausible alternatives and state what could reduce uncertainty.
+For efficacy comparisons, read [evidence triage](references/psychology/30_EVIDENCE_TRIAGE.md) and source entries. Report favourable MCT comparisons with study limits. Human therapy trials cannot validate this plugin or establish a universal winner. For consequential treatment claims, check current primary sources and state what you read and which indications apply.
 
-For chronic-pain therapy evidence, read the complete PAIN-E1 heading in [outcomes and diagnostic reasoning](references/53_TREATMENT_OUTCOMES_AND_DIAGNOSTIC_REASONING.md). Distinguish acceptance, pain, interference, function and quality of life, and preserve the actual comparator and uncertainty.
+For chronic pain, read all of PAIN-E1 in [treatment outcomes](references/53_TREATMENT_OUTCOMES_AND_DIAGNOSTIC_REASONING.md). Keep acceptance, pain, interference, function and quality of life distinct. Preserve the comparator and uncertainty.
 
-## Find packaged knowledge
+## Search the package
 
-Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+Follow [the search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.

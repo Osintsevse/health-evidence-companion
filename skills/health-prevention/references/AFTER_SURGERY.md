@@ -1,6 +1,6 @@
 # Life after organ removal
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — appendectomy, cholecystectomy, adhesions, asplenia, solitary kidney, stomach and thyroid surgery.
 
@@ -96,7 +96,7 @@ Confirm whether the surgeon removed one lobe or the whole gland. Total thyroidec
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1068 — [England — Appendicitis](https://www.nhs.uk/conditions/appendicitis/). Page reviewed 2024-08-09, checked 2026-12-15. Urgent and emergency symptoms, home recovery, wound infection, activity, abscess, adhesions and stump appendicitis. Recovery varies with technique, perforation and complications. England care routes.
 - S1071 — [NIDDK — Treatment for appendicitis](https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/treatment). Reviewed July 2021, checked 2026-12-15. Open versus laparoscopic surgery, complications and expected lifestyle after recovery. Older public education for uncomplicated recovery. Do not extrapolate to bowel resection or use for a fixed activity timetable.

@@ -1,6 +1,6 @@
 # Symptom and specialty decision-entry navigation
 
-Checked 2026-10-09. Original public educational content. This supports care navigation and discussion with a clinician; it does not diagnose, prescribe or clear an injury. Danger recognition identifies a reason to obtain assessment, not a confirmed disease.
+Checked 2026-10-09. Use danger signs to seek assessment. This guide helps prepare clinician questions but cannot diagnose, prescribe or clear an injury.
 
 ## How to use these cards
 

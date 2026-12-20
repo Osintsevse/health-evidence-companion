@@ -7,43 +7,41 @@ description: Review an adult food diary, explain calories and macronutrients, co
 
 For meal choices, food processing, vegetarian nutrition or lower-sodium salt, use [healthy eating in practice](references/64_HEALTHY_EATING_IN_PRACTICE.md). For lactose, bloating or an IBS elimination diet, see [digestion and food tolerance](references/60_DIGESTION_AND_FOOD_TOLERANCE.md).
 
-Reply in the user's language. Read [nutrition](references/NUTRITION.md) and relevant [condition support](references/CHRONIC.md) only as needed. A meal description is not permission to save a record. Use [health-response limits](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md); suspected urgent illness follows health-first-aid when available.
+Reply in the user's language. Consult [nutrition](references/NUTRITION.md) and relevant [condition support](references/CHRONIC.md). Follow [health-response limits](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md). For suspected urgent illness, use health-first-aid if available. Describing a meal does not authorize storage.
 
-Clarify the person's goal and only context that changes the advice: age/life stage, established conditions, medicines, food access/preferences, relevant allergies and a representative intake with quantities. Ask about restriction or distress when eating-disorder concerns are present; do not assume everybody wants weight loss. Children, pregnancy, frailty, kidney disease or complex clinical nutrition need their specific guidance and suitable professional support.
+Ask about goals, life stage, conditions, medicines, access, preferences, allergies and representative quantities only where relevant. Avoid assuming weight loss. For possible eating disorders, ask about restriction and distress. Children, pregnancy, frailty, kidney disease and complex nutrition require specific guidance and appropriate professional support.
 
-Distinguish estimated intake from measured consumption. State the food-composition source, portion assumptions and uncertainty in calories, protein, fat, carbohydrate, fibre and relevant micronutrients. Do not calculate a precise energy target from an incomplete diary or silently treat missing meals as zero. Explain energy balance and nutrient quality together; avoid moral labels, universal forbidden foods and unsupported supplement regimens.
+Separate estimates from measurements. State data sources, portion assumptions and uncertainty for calories, protein, fat, carbohydrate, fibre and relevant micronutrients. Missing meals remain unknown. Avoid precise targets from partial diaries. Discuss energy and nutrient quality without moral judgments, universal bans or unsupported supplements.
 
-For high lipids, glycemia or other condition questions, identify which result/diagnosis and clinical context are known. Explain source-supported food substitutions and dietary patterns, their limits and what medical risk assessment or follow-up may be needed. Do not declare diet a replacement for indicated medicines or infer a diagnosis from food habits. Preventive recommendations must be matched to life stage and jurisdiction.
+For lipid, glucose or other concerns, confirm known results, diagnoses and context. Explain supported substitutions, dietary patterns, limits, risk assessment and follow-up. Never diagnose from eating habits or replace indicated medicines with diet. Match prevention advice to jurisdiction and life stage.
 
-Offer a small set of practical changes suited to the person's preferences and resources, with the reason, expected type of benefit and a review question. Show whole-pattern issues (adequacy, fibre, saturated fat, sodium, variety) where relevant without overinterpreting one meal. Distinguish food allergy from intolerance and avoid broad restrictive diets from unvalidated tests.
+Suggest a few affordable, preferred changes with reasons, expected benefits and a review question. Assess adequacy, fibre, saturated fat, sodium and variety across meals. Distinguish allergy from intolerance. Avoid broad exclusions based on unvalidated tests.
 
-## Source-grounded inference
+## Assess the evidence
 
-For consequential nutrition explanations and contributions, read [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Match claims to the source's population, outcome and reading scope; distinguish plausible mechanisms and biomarkers from demonstrated clinical benefit, and state uncertainty and limits.
+Follow [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Match claims to population, outcome and reading scope. Explain limits and uncertainty. Mechanisms and biomarkers alone cannot establish clinical benefit.
 
-Review supplement evidence by ingredient, indication, deficiency evidence, dose/form and interactions through health-medicine-info when needed. Promising mechanisms, microbiome marketing and biomarkers do not establish patient benefit.
+Review supplement ingredients, indication, deficiency evidence, dose, form and interactions with health-medicine-info as needed. Microbiome marketing cannot establish benefit.
 
-If the user requests recording, route the selected diary/summary to the authorized private archive. Do not export a real diary into general knowledge or web search. Offer text-based or available host question UI; never claim a specific interactive interface is universally installed.
+Save only requested diary entries or summaries to the authorized private archive. Never share diaries in public knowledge or searches. Offer chat or host question controls where available.
 
-For birth through 59 months, use [feeding and preventive pediatric care](references/PEDIATRIC_CARE.md). Distinguish exclusive milk feeding, complementary feeding and toddler/preschool meals. Verify formula preparation, food texture, allergy/exclusion context, growth and age-specific supplementation; do not transfer adult deficits, fixed macros, salt targets or restrictive diets. Review feeding deterioration through [pediatric illness](references/PEDIATRICS.md) before calculating intake.
+For ages 0-59 months, follow [feeding and preventive pediatric care](references/PEDIATRIC_CARE.md). Assess feeding decline under [pediatric illness](references/PEDIATRICS.md) before intake calculations. Distinguish milk-only feeding, complementary foods and later meals. Check formula preparation, texture, allergies, exclusions, growth and age-specific supplements. Avoid adult calorie deficits, fixed macros, salt goals and restrictive diets.
 
-## Find packaged knowledge
+## Search the package
 
-Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+Follow [the knowledge search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.
 
 ## Longevity evidence
 
-For lifespan, healthy ageing, geroprotectors, smoking cessation or future rejuvenation, read [the longevity entry](references/57_LONGEVITY_AND_PREVENTION.md), then only the relevant complete card in `references/longevity/`. Use the [statistics guide](references/longevity/40_STATISTICS_GUIDE.md) for numerical comparisons. Preserve source reading scope, outcome, denominator, comparator, time and uncertainty. Distinguish observational associations, randomized clinical endpoints, biomarkers, animal results and sponsor-only reports. Do not invent personal breakthrough probabilities or prescribe an experimental longevity regimen. Recheck rapidly changing trial evidence before consequential use.
+For longevity, ageing, smoking cessation or rejuvenation, read [the longevity entry](references/57_LONGEVITY_AND_PREVENTION.md) and the relevant full card in `references/longevity/`. Use the [statistics guide](references/longevity/40_STATISTICS_GUIDE.md) for numbers. Report reading scope, outcome, denominator, comparator, duration and uncertainty. Separate observational findings, randomized outcomes, biomarkers, animal results and sponsor reports. Recheck changing trials. Never predict personal breakthroughs or prescribe experimental regimens.
 
-## Adult health and source checks
+## Adult health and evidence
 
-Use the relevant question in [Nutrition evidence and diagnostic pitfalls](references/NUTRITION_EVIDENCE.md). Address immediate danger before research.
+See [Nutrition evidence and diagnostic pitfalls](references/NUTRITION_EVIDENCE.md).
 
-For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+Address emergencies first. For other questions, open only the relevant section. Follow [source verification](references/VERIFY_EVIDENCE.md). Cite each key claim with its source, version, population, outcome and reading limits. Check current local guidance and conflicting evidence. Flag unverified claims. Separate observations from diagnoses and treatment decisions.
 
-## Targeted questions
-
-For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+## Related topics
 
 - [Daily life with asthma, allergy or diabetes](references/LIVING_WITH_CONDITIONS.md)
 - [When conditions and treatments interact](references/MULTIMORBIDITY.md)
