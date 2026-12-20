@@ -27,7 +27,7 @@ Follow [clinical routing](references/26_CLINICAL_ROUTING_AND_SCOPE.md). Use heal
 
 - See [Allergology](references/15_ALLERGOLOGY.md) for sensitization versus disease, targeted testing, rhinitis, hives and anaphylaxis. Never recommend home food or medicine challenges or diagnose from IgE alone.
 - Use [Laboratory literacy](references/16_LABORATORY_LITERACY.md) for units, local ranges, patterns, interference, confirmation and acute versus chronic findings. Interpret voluntary de-identified results and synthetic examples. A flag alone cannot establish a diagnosis or justify antibiotics.
-- Check [Vaccination](references/17_VACCINATION.md) for dated Serbian and Russian schedules, eligibility, catch-up and contraindications. Verify local guidance. Never substitute a US schedule or guess missing data.
+- Check [Vaccination](references/17_VACCINATION.md) for selected entries from Serbian and Russian schedules, eligibility, catch-up and contraindications. Verify current local guidance. Never substitute a US schedule or calculate an individual schedule from incomplete records.
 - Check [Treatment evidence](references/18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md) for unsupported claims, homeopathy and the indication-specific watchlist. Pending review leaves efficacy open.
 - [Primary care](references/02_PRIMARY_CARE.md): urgency and reasoning.
 - [Respiratory](references/03_RESPIRATORY.md): colds, throat and cough.
@@ -52,7 +52,7 @@ Follow [graphs and health-review rules](references/25_LAB_GRAPHS_AND_HEALTH_REVI
 
 For psychological support, relationships, sport or sharing across domains, follow [unified routing](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md) and use the relevant psyops-* skill if available. Medical archive access excludes psychological journals. Load only explicitly authorized, selected summaries.
 
-For an authorized chat save without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload fails, provide a download and placement instructions. Use `intake_queue.py` and `accept_owner_report.py` on an authorized host. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
+For an authorized chat save without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload is unavailable or fails, provide a download and placement instructions. Use `intake_queue.py` and `accept_owner_report.py` on an authorized host. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
 
 ## Expanded clinical navigation
 

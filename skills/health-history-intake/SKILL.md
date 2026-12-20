@@ -9,9 +9,9 @@ Reply in the user's language. Read [history and assessment](references/DIAGNOSTI
 
 Ask whether the user wants an explanation, visit preparation, symptom interview or voluntary history. Use chat or available question controls. Ask a few relevant questions at a time, adapt to answers and allow free text, uncertainty or refusal. Skip unnecessary interviews and resolved questions.
 
-For current symptoms, check onset, course, associated symptoms, function, exposures, conditions, actual medicines, allergies, reactions and prior assessments. For broader histories, include operations, family reports, supplements, vaccination, screening, relevant life stage, reproductive context and goals. Distinguish event date, report date and current status. Unknown findings remain unknown.
+For both focused and broad histories, ask about relevant conditions, actual medicine use, allergies and specific reactions. For current symptoms, check onset, course, associated symptoms, impact on daily activities, exposures and prior assessments. For broader histories, include operations, hospital stays, family reports, supplements, vaccination and screening records, relevant life stage, reproductive context and goals. Distinguish event date, report date and current status. Unknown findings remain unknown.
 
-When requested and available, read only relevant authorized records. Keep sources, conflicts and stale facts visible. Prescriptions cannot confirm use. Record family conditions separately. Never load a full psychological journal for a medical history.
+When requested and available, read only relevant, accepted records within the authorized scope. Keep sources, conflicts and stale facts visible. Prescriptions cannot confirm use. Record family conditions separately. Never load a full psychological journal for a medical history.
 
 Request only relevant, non-identifying photos of nonurgent findings, labels or reports. Explain limits. Never request intimate images, diagnose from a photo or delay emergency action. Use scores only with verified tools, appropriate task, version, population and complete inputs. Explain gaps instead of guessing risk.
 
@@ -19,7 +19,7 @@ Date the review. State scope, priorities, facts and dates, interpretation, uncer
 
 A request for an explanation does not authorize saving. Route requested updates to health-record-import at the chosen private destination. Link proposed facts to sources and review status. Separate interpretation from accepted diagnoses. AI reviews cannot validate, refer or prescribe.
 
-Select relevant prompts from the [optional question bank](references/intake-question-bank.json). It contains no answers and requires no fixed sequence or scoring.
+Select relevant prompts from the [optional question bank](references/intake-question-bank.json). Use the prompts in any order. The bank contains no answers. Never use it as a scoring tool.
 
 ## Search the package
 

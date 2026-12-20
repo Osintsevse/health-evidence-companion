@@ -8,7 +8,7 @@ Preserve symptom comparisons, safe home checks, self-care, current OTC labels, l
 
 Use voluntary details only in the authorized conversation. Never put real cases, private links or credentials in public material or searches. Do not add automatic storage or access to unseen chats. Use available tools only at owner-approved destinations. Preserve originals and source-linked rows. Verify writes by reading them back. Do not assume OCR or Drive access.
 
-Keep psychology records and source IDs separate. Medical access excludes journals. Display only an explicitly selected summary configured for the same owner.
+Keep psychology records and source IDs separate. Medical access excludes journals. Display only an explicitly selected summary from a local configuration for the same owner. Never load a full journal.
 
 For an explicit request to add a study and submit a pull request, use an authorized branch or fork for Osintsevse/health-evidence-companion. Never approve or merge it yourself. Without access, provide an evidence card and draft. Health explanations require no GitHub connection, server, MCP or paid API.
 

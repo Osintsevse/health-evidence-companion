@@ -9,7 +9,7 @@ Answer in the user's language. For a current reaction with throat or tongue swel
 
 If stable, clarify the symptom or decision. Consult the relevant part of the [allergology chapter](references/15_ALLERGOLOGY.md).
 
-- **Trigger.** Ask what the person encountered, how, when symptoms began and whether exposure previously caused symptoms. For a delayed rash, ask where contact occurred. For wheeze, check current breathing and the asthma action plan. Avoid deliberate re-exposure.
+- **Trigger.** Ask about the exposure, route, time to symptoms and any prior tolerance or repeated reactions. For a delayed rash, ask where contact occurred. For wheeze, check current breathing and the asthma action plan. Avoid deliberate re-exposure.
 - **Test.** Identify the test and suspected allergen. Use the history and [food and drug allergy evidence](references/44_LABS_BP_ALLERGY_CHILDREN.md) to explain sensitization, false negatives and supervised evaluation. Do not advise home challenges. Avoid elimination diets based only on panels.
 - **Medicine.** Answer class questions directly. Confirm the printed name, ingredient, strength, form, route and country. Similar names can mislead. Check the current local label and later safety notices. Compare symptom relief, sedation and other harms. Follow regulator instructions for urgent reactions.
 - **Specialist visit.** Identify the unresolved decision, such as whether testing would change avoidance, asthma warrants assessment or immunotherapy merits discussion.

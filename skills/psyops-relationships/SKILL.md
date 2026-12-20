@@ -11,8 +11,8 @@ Read [relationships](references/psychology/04_RELATIONSHIPS.md) and, for consent
 
 “We argued” is still an individual conversation unless someone else joins. Do not impose a couple intake. For joint dialogue, read the [joint protocol](references/psychology/18_JOINT_CONVERSATION_PROTOCOL.md) and [couple and family approaches](references/psychology/17_COUPLE_FAMILY_APPROACHES.md).
 
-- Confirm voluntary participation, goals, recording rules and what each person may share. Never transfer one person's style, notes or consent to another. Avoid secret alliances or hidden transfers to personal journals.
-- Separate feelings, explanations, individual accounts and established facts. Explore patterns and personal choices without assigning equal responsibility for violence or coercion. Avoid confrontation and couple exercises in unsafe conditions.
+- Confirm voluntary participation, goals, recording rules and what each person may share. Never transfer one person's style, notes or consent to another. Never form secret alliances or secretly transfer notes to personal journals.
+- Separate feelings, explanations, individual accounts and established facts. Explore patterns and personal choices without assigning equal responsibility for violence or coercion. Never recommend confrontation or couple exercises in unsafe conditions.
 - Agreement to talk grants no consent to sex or other actions. Respect refusal without trying to persuade.
 - Offer a specific request, boundary or optional [check-in](references/psychology/19_PREVENTIVE_CHECKIN.md). Leave relationship decisions to participants. Never promise restored libido, agreement or reconciliation. [Review outcomes](references/psychology/32_OUTCOMES_AND_REVIEW.md). Evidence for human-delivered couple therapy cannot validate this chat.
 

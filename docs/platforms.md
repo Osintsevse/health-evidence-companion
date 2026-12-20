@@ -1,6 +1,6 @@
 # Use the same archive workflow in Codex and Claude
 
-Choose a host that can access the private files and destination you authorize. Local helpers require Python. Image previews can use Pillow. Use the host's PDF and spreadsheet tools where available. The optional Artifact Tool adapter may be unavailable in Claude.
+Installation grants no account, file or Drive access. For private records, use a host that can access the files and destination you authorize. Local helpers require Python. Image previews can use Pillow. Use the host's PDF and spreadsheet tools where available. The optional Artifact Tool adapter may be unavailable in Claude.
 
 ## Codex CLI and desktop
 

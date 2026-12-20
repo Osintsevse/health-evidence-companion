@@ -1,6 +1,6 @@
 # Nutrition reasoning, food diaries and safe dietary change
 
-Checked 2026-10-09. Nutrition supports care but cannot replace indicated medicines or assessment. Respect goals and preferences, explain uncertainty and refer therapeutic diets to a qualified dietitian. Do not prescribe a diet, diagnose disease or assess nutritional status from a diary, photo, weight or lab value alone.
+Checked 2026-10-09. Nutrition supports care but cannot replace indicated medicines or assessment. Respect goals and preferences, explain uncertainty and refer therapeutic diets to a qualified dietitian. Do not prescribe an individual diet. A diary, photo, weight or lab value alone cannot establish a diagnosis or nutritional status.
 
 ## Begin with the decision and the minimum questions
 

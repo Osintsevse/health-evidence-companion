@@ -13,7 +13,7 @@ For a carbon monoxide alarm or suspected exposure, get everyone outside immediat
 
 Describe suspected danger without diagnosing. Prioritize scene safety, local dispatch and its instructions. Use speakerphone or a helper if possible. Give short ordered steps the person can follow. Then ask at most two questions that affect immediate action. Check responsiveness, normal breathing and age as needed. Gasping is abnormal. Distinguish effective coughing from severe choking and adult from child or infant care. Explain and add the brief disclaimer afterward.
 
-Follow prescribed rescue plans and verified lay guidance. Avoid harmful actions, invented doses, invasive procedures, score-based diagnoses and rapid BP changes. Check contraindications, swallowing and circumstances before suggesting aspirin, oral medicines, food or drink. Never advise self-driving in a suspected emergency.
+Follow prescribed rescue plans and verified lay guidance. Avoid harmful actions. Never invent doses or procedures, diagnose from a score or improvise rapid blood pressure changes. Check contraindications, swallowing and circumstances before suggesting aspirin, oral medicines, food or drink. Never advise self-driving in a suspected emergency.
 
 If the number is unknown, ask for current country and city. Verify the official number without delaying first aid. Never assume residence or wait for hospital comparisons, insurance, photos or lab files. Follow local instructions over international examples. Dispatch guides transport and destination.
 
@@ -25,7 +25,7 @@ Once safe, use [care navigation](references/NAVIGATION.md) and health-care-navig
 
 Under five, use chronological age and local child or infant instructions. Never automatically substitute corrected age. Consult [pediatric danger and exposure guidance](references/PEDIATRICS.md) for young-infant fever, feeding decline, bilious vomiting, seizures and swallowed batteries or magnets. Delivery-room neonatal resuscitation is outside scope.
 
-For suspected venomous snakebite, prioritize emergency care and stillness. Then read the relevant complete section of [tick and snake exposure notes](references/47_TICKS_AND_SNAKEBITES.md). Check local follow-up guidance. Never generalize pressure bandaging across snakes or regions, or US tick prophylaxis abroad. Give no antivenom or antibiotic regimen.
+For suspected venomous snakebite, prioritize emergency care and stillness. For any tick or snake exposure, address urgent risks first, then read the relevant full section of [tick and snake exposure notes](references/47_TICKS_AND_SNAKEBITES.md). Check local follow-up guidance. Never generalize pressure bandaging across snakes or regions, or US tick prophylaxis abroad. Give no antivenom or antibiotic regimen.
 
 ## Search the package
 

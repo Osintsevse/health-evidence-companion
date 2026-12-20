@@ -9,13 +9,13 @@ Reply in the user's language. Apply [response limits and the short disclaimer](r
 
 Describe owner-controlled storage for summaries, physical episodes, psychiatric monitoring, medicine history, reactions, allergies, vaccines, investigations, originals, uncertainties and corrections. Psychotherapy may need separate permissions. This package provides no storage, consent controls, encryption or automatic updates.
 
-Distinguish event and recording dates, reports and inferences, unknown and explicitly absent findings, prescriptions and use, reactions and allergies. Preserve date precision and units. Empty lists cannot establish absence. Old orders cannot establish current use.
+Distinguish event and recording dates, reported facts, documented facts and inferences, unknown and explicitly absent findings, prescriptions and use, reactions and allergies. Preserve date precision and units. Empty lists cannot establish absence. Old orders cannot establish current use.
 
 Use [blank summary](references/templates/patient_card.template.md), [blank archive](references/templates/patient_record.template.json), [blank medicine entry](references/templates/medication_entry.template.json) and [blank episode](references/templates/episode_entry.template.json). Keep public forms blank. These JSON templates draw on FHIR but lack FHIR validation and official chart status.
 
 For Drive archives, read [document/history workflow](references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md) and the [row contract](references/archive_tables.json). Reuse existing folders. Separate originals, import snapshots and receipts, one accepted ledger and derived views. Distinguish prescriptions from confirmed use. List required host tools and connections.
 
-Route real record tasks to health-record-import with authorized sources, destination and private tools. Public repository limits allow authorized private work. Verify explicit recipients before sharing. A folder alone cannot secure records. Never claim unseen-chat access or background updates.
+Use health-record-import and authorized private tools for real records. Require the owner's explicit permission for the sources and destination. Public repository limits allow authorized private work. Verify explicit recipients before sharing. A folder alone cannot secure records. Never claim unseen-chat access or background updates.
 
 Use only explicitly synthetic examples. Exclude records, de-identified cases and completed forms from source, PRs and releases.
 
@@ -39,7 +39,7 @@ Follow [provider intake](references/33_GENETIC_PROVIDER_IMPORT.md). Keep provide
 
 For psychological support, relationships, sport or sharing across domains, follow [unified routing](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md) and use the relevant psyops-* skill if available. Medical archive access excludes psychological journals. Load only explicitly authorized, selected summaries.
 
-For an authorized chat save without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload fails, provide a download and placement instructions. Use `intake_queue.py` and `accept_owner_report.py` on an authorized host. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
+For an authorized chat save without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload is unavailable or fails, provide a download and placement instructions. Use `intake_queue.py` and `accept_owner_report.py` on an authorized host. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
 
 ## History and assessment structure
 

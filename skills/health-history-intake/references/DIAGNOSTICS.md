@@ -6,7 +6,7 @@ Clarify the purpose of testing. Was it to investigate symptoms, screen an eligib
 
 Start with current safety. New chest pressure, severe breathlessness, fainting, new one-sided weakness or speech difficulty, major bleeding, confusion, or a rapidly deteriorating condition needs urgent assessment even when yesterday's results were reassuring. Preserve symptom onset and last-known-well time when neurologic symptoms are described. Do not delay action while obtaining a clearer photograph, completing a history form, converting units or calculating a score. A laboratory's critical-result telephone call or critical alert requires immediate contact with the ordering clinician or emergency service following the laboratory's instruction, even if the person feels well. If the designated clinician cannot be reached promptly, use the local urgent pathway.
 
-Identify the person, specimen and collection time. Record the report date separately. An amended report may concern the same sample. Distinguish preliminary, final and corrected versions. Reference intervals vary by lab and population. A flag cannot diagnose or determine urgency. An in-range result cannot exclude disease when symptoms or timing raise concern. S28
+Confirm whose result this is without asking for names or identifiers. Check the specimen and collection time. Record the report date separately. An amended report may concern the same sample. Distinguish preliminary, final and corrected versions. Reference intervals vary by lab and population. A high or low flag compares a result with a reference interval. By itself it cannot establish a diagnosis or urgency. Follow the lab's instructions immediately for a critical alert. An in-range result cannot exclude disease when symptoms or timing raise concern. S28
 
 ## Preserve result identity and uncertainty
 Keep the exact analyte name, quantitative or qualitative text, unit, specimen, collection time, laboratory, method or assay if supplied, reference interval, decision threshold, flag, report status and source page or row. Preserve less-than or greater-than signs and “not detected” without assigning exact values. Never silently change a decimal comma or correct suspected OCR errors. Mark unreadable text, request a crop or transcription, and defer dependent calculations.
@@ -18,7 +18,7 @@ Unit conversion must be analyte specific and transparent. A laboratory glucose m
 Before comparing a D-dimer result or threshold, verify the assay, full units and diagnostic context; an exact FEU/DDU conversion requires assay documentation not reviewed here. [S749] Cardiac troponin I and T, conventional and high-sensitivity assays, and different manufacturers are not interchangeable. Never average their numbers into a trend. Results from different laboratories may be comparable only after verifying analyte, specimen, assay calibration and clinical context; present a method change visibly. S441
 
 ## What the test classes can answer
-Use the table to identify questions. Before suggesting more tests, ask which result would change the clinician's decision.
+Use the table to identify questions. Before suggesting more tests, ask a clinician which result would change the next decision.
 
 | Class | Typical question | What must travel with the result |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Unified health and psychology routing
 
-Choose the skill that fits the request. Ask only for information that changes the next step. No biography or method choice is required.
+Choose the skill that fits the request. Ask only for information that changes the next step. If asked how to start, briefly explain the options. Never require a biography, full record or choice of method.
 
 ## Choose the task
 
@@ -29,9 +29,9 @@ Apply module 19's short disclaimer to health answers. For ordinary supportive di
 
 ## Two private record domains
 
-Authorize the medical ledger and psychological journal separately. Check scope **before** reading or indexing either. A shared computer, package installation or access to one archive gives no access to the other. Preserve existing locations and permissions.
+Keep the medical ledger and psychological journal separate. Require separate authorization for each. Check scope **before** reading or indexing either. A shared computer, package installation or access to one archive gives no access to the other. Preserve existing locations and permissions.
 
-- **Medical ledger.** Record clinician diagnoses and orders, including psychiatric care, with their sources. Use medical helpers only for supported data.
+- **Medical ledger.** Record clinician diagnoses and orders, including psychiatric care, with their sources. Use medical helpers only for supported data. Never copy raw journal entries into the medical ledger.
 - **Journal.** Separate experience, hypotheses, exercises and observed effects. A note does not establish a diagnosis, medicine use or lab result. Keep the instrument, date and limits of self-report scores. Associations with sleep or medicines do not prove causation.
 - **Sharing.** Confirm owner, purpose, recipients, selected records and destination. Each participant controls their own material. Obtain consent for notes about others. One participant cannot authorize access to another's diary. Configuration flags alone cannot prove consent.
 

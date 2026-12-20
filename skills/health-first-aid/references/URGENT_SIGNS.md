@@ -1,6 +1,6 @@
 # Time-critical symptoms and injuries
 
-For possible emergencies, give immediate actions before imaging, checklists or research. See [first aid](EMERGENCY.md) for other emergencies. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
+If an emergency may be happening now, give immediate actions before imaging, checklists or research. See [first aid](EMERGENCY.md) for other emergencies. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — stroke, heart attack, fracture, head injury, sepsis, emergency assessment.
 

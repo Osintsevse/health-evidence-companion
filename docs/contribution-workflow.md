@@ -17,8 +17,8 @@ An explicit submission request permits a contribution branch or authorized fork.
 3. Write original English prose. Preserve relevant evidence and limitations. Exclude real cases, identifying metadata and protected text.
 4. Edit canonical files in `knowledge/` and the relevant source register. Keep IDs stable. For a new module, update the index, skill links and `scripts/sync_references.py`. Regenerate the catalog and references. Validate, test and build.
 5. Check the repository, base and contribution branch. Preserve unrelated work. Push only the contribution branch. Never force-push, enable auto-merge or change repository protection.
-6. Open the PR in [the repository](https://github.com/Osintsevse/health-evidence-companion). Describe the problem, conclusion, sources, reading limits, checks and open questions. Request maintainer review where supported and return the verified URL.
-7. If access or tools are missing, provide an evidence card and draft or use [issues](https://github.com/Osintsevse/health-evidence-companion/issues/new/choose) for a general research request. List unfinished steps.
+6. Open the PR in [the repository](https://github.com/Osintsevse/health-evidence-companion). Describe the problem, conclusion, sources, reading limits, checks and open questions. Request maintainer review where supported and return the verified URL. Never claim clinical review or approval without confirmation.
+7. If access or tools are missing, provide an evidence card and draft or use [issues](https://github.com/Osintsevse/health-evidence-companion/issues/new/choose) for a general research request. List unfinished steps. Never report a submission, merge or installation without confirmation.
 
 ## Review and updates
 

@@ -15,7 +15,7 @@ Never delay the call for diagnosis or photos. Give nothing by mouth if swallowin
 
 ## Location, phone numbers and dispatcher authority
 
-Use the current country. Language, nationality and old addresses can mislead. If unsure, say “Call your local emergency number now” and ask the location. A helper can verify the number while care starts. Never delay care for a search or call to test a number.
+Use the current country. Language, nationality and old addresses can mislead. If unsure, say “Call your local emergency number now” and ask the location. A helper can verify the number while care starts. Never delay care for a search. Never call emergency services just to test a number.
 
 Verified examples are 112 throughout the EU; 999 in the UK guidance; and 194 for an ambulance in Serbia, supported by Serbia's government and current US State Department country information. The Serbian government also lists 112 for emergency intervention, but this module does not assume its dispatch implementation or access is identical to the EU system. US Poison Control's 1-800-222-1222 and 911 instructions are US routes. NHS 111 is a UK advice service, not an international poison-centre number. Availability and accessible alternatives need local verification. S289 S290 S291 S278
 

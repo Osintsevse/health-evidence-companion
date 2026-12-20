@@ -40,6 +40,8 @@ Each hit shows a canonical path, headings, section or chunk ID, parent, lines an
 
 Snippets contain up to 500 characters with offsets and line ranges. Use `fetch` with a known section ID for up to 20,000 characters per call. If `truncated` is true, continue from `next_offset`. Check the returned range and total length. Chunks preserve lines, so a long line can exceed the preferred size. Read the parent for context. Its citations may support other parts of the section.
 
+Pass the search result’s `content_sha256` to `fetch SECTION_ID --expected-sha256 HASH` to reject a changed section. Otherwise compare hashes before reusing a location.
+
 Hits show up to three source summaries with counts, truncation flags, URLs, reading scope, dates, limits and matching policies when available. Use `source QUALIFIED_ID` for a full record. Respect `evidence_status=not_appraised_by_search` and `permission_inferred=false`.
 
 ## Source and privacy boundaries

@@ -14,7 +14,7 @@ The release workflow validates, tests and builds reviewed versions on `main`. It
 
 ## Health and privacy limits
 
-Module 19 covers symptom questions, safe observations, self-care, verified labels and the required short disclaimer. The plugin cannot diagnose, prescribe or give medical clearance. It has no clinical device validation.
+Module 19 covers adult symptom questions, safe observations, self-care, verified labels and the required short disclaimer. The plugin cannot diagnose, prescribe or give medical clearance. It has no clinical device validation.
 
 Use only necessary details in authorized conversations. Store records separately with the owner's permission. Never include real cases in public files. The plugin sends no clinical data automatically. New integrations require explicit scope, rights, consent, security and host review.
 

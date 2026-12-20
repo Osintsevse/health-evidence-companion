@@ -23,11 +23,13 @@ Limit each operation to the agreed records and destination. Reuse standing permi
 
 Follow [the full workflow](../knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md). Inspect each page, dates, units and row alignment. Preserve the received bytes. Stage source-linked facts, flag unclear fields and verify saved rows and the import receipt before reporting success. Identical bytes can share a source. A new scan or repeated value alone does not prove a duplicate event.
 
-The Sheet holds Documents, Observations, ClinicalEntries, MedicationOrders, MedicationUseEvents, Corrections and Imports. JSON snapshots preserve extraction versions. Derived charts and summaries need source row IDs and an as-of date.
+For a new Drive archive, the Sheet is the authoritative ledger. It holds Documents, Observations, ClinicalEntries, MedicationOrders, MedicationUseEvents, Corrections and Imports. JSON snapshots preserve extraction versions. Derived charts and summaries need source row IDs and an as-of date.
 
 ## Local or other storage
 
-Use the same contract with private UTF-8 files or a database outside the repository. The offline helper validates extracted bundles and stages CSV. It performs no OCR or Drive upload. CSV and JSON do not coordinate concurrent writes. FHIR compatibility requires separate mapping and validation.
+Use the same contract with private UTF-8 files or a database outside the repository. Keep the owner's chosen destination until they explicitly select another. Before using cloud storage, verify durable retrieval, access, export and versioning. Never assume chat attachments will persist.
+
+The offline helper validates extracted bundles and stages CSV. It performs no OCR or Drive upload. CSV and JSON do not coordinate concurrent writes. FHIR compatibility requires separate mapping and validation.
 
 ## Maintain an existing archive
 

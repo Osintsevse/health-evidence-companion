@@ -1,6 +1,6 @@
 # Chronic disease and multimorbidity navigation
 
-Selected source checks updated 17 October 2026. Earlier reading dates stand. Address emergencies before routine monitoring. Children, pregnancy, dialysis and transplantation need separate pathways. Explain measurements and prepare questions for clinicians without diagnosing, prescribing or setting individual targets. Give a brief disclaimer after urgent action.
+Selected source checks updated 17 October 2026. Earlier reading dates stand. Address emergencies before routine monitoring. Children, pregnancy, dialysis and transplantation need separate pathways. Explain measurements and prepare questions for clinicians without diagnosing, prescribing or setting individual targets. Include a brief disclaimer in every health response. Give urgent actions first.
 
 ## Start with the decision
 
