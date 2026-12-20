@@ -1,6 +1,6 @@
 # Broad health learning map
 
-Reviewed 2026-10-17. This is a continuing curriculum and coverage map. Priority topics change study order; they do not exclude other organ systems, everyday questions, life stages or psychological knowledge. Inclusion is not a claim of completed reading or clinically validated answers.
+Reviewed 2026-10-17. This is a continuing curriculum and coverage map. Priority sets the reading order. Inclusion alone says nothing about completed reading or clinical validity.
 
 ## Keep three layers connected
 
@@ -12,7 +12,7 @@ The foundations index, clinical index and specialty/life-stage routing remain th
 
 ## Coverage and next questions
 
-Clinical filenames below are under knowledge/clinical/ in the repository and flattened into relevant health skill references. Psychological skills do not contain every clinical module: route medical assessment to an available health skill or retrieve appropriate primary guidance. Modules 40 and 41 are bundled with the twelve source-grounded entrypoints.
+Clinical filenames below are under knowledge/clinical/ in the repository and flattened into relevant health skill references. Psychological skills do not contain every clinical module: route medical assessment to an available health skill or retrieve appropriate primary guidance. Use modules 40 and 41 together.
 
 | Family | Available material and scope | Next study unit and limit |
 |---|---|---|
@@ -55,16 +55,13 @@ Bibliography, indexing, section reading, reviewed note, bundled reference and ob
 
 ## Question-level depth follow-up
 
-The initial deeper cards are in [studied questions](42_STUDIED_QUESTIONS.md): confidence intervals, p-values/practical importance, adult recurrent heartburn, diagnostic-test purposes, insomnia/CBT-I, sleep/function, learning/transfer, laboratory identity, BP measurement, neck/shoulder context, massage, convergence and scalp symptoms. Selected VA/DoD2025 sections now extend the older sleep overview; module 43 adds selected apnea-testing recommendations and their limits. These notes do not complete either full guideline or cognitive-outcome appraisal. The public learning programme defines an initial 38-question breadth/depth audit. Coverage not separately checked remains open.
+The initial audit covers 38 questions. Check each card's reading limits and review status. The selected 2025 VA/DoD sections extend earlier sleep notes. They do not cover the full guideline or settle cognitive outcomes.
 
-The [extended question packet](43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md) adds F3,F4,S3,A1,A2,D1,D2,EN1,EN2, each with selected-reading and depth limits. See the programme/review for current check status; presence is not a completed specialty.
-
-The [laboratory/BP/allergy/child-care cards](44_LABS_BP_ALLERGY_CHILDREN.md) and [psychological method/outcome cards](45_PSYCHOLOGICAL_METHODS_AND_OUTCOMES.md) extend selected study; their reading scopes, gaps and current check states remain separate from completed specialty training.
-
-For supervised penicillin-assessment follow-up read AR3 in [the allergy packet](44_LABS_BP_ALLERGY_CHILDREN.md). For diagnostic probability versus pathway validation/severity, and acceptance versus comparative pain outcomes, read DX-E1/PAIN-E1 in [treatment outcomes and diagnostic reasoning](53_TREATMENT_OUTCOMES_AND_DIAGNOSTIC_REASONING.md). These three applied additions preserve exact reading, population and remaining-evidence limits.
-
-Cycle013 adds STAT-F5 fitted-average/model/range reasoning, plus SLEEP-D2 and HAEM-D1 in [models, strategies and iron markers](54_MODELS_STRATEGIES_AND_IRON_MARKERS.md). These deepen existing sleep and laboratory coverage rather than treating those families as previously absent. Exact reading, correction and evidence limits remain explicit.
-
-Cycle014 adds integrated fluid/perfusion physiology, a specimen/population-specific microbial finding and routine gestational CBC explanation in [packet55](55_VOLUME_INFECTION_AND_PREGNANCY.md). Current depth is the exact selected question, not every organ mechanism, pathogen, pregnancy or postpartum stage.
-
-Cycle015 adds source-grounded bilirubin processing/test purpose, older-child/adolescent maturation and adult social constructs in [bilirubin and pubertal development](56_BILIRUBIN_AND_PUBERTAL_DEVELOPMENT.md) and [social connection](psychology/35_SOCIAL_CONNECTION.md). These representative questions improve thinner branches; they do not establish whole-domain coverage or personal diagnostic accuracy.
+- [Initial questions](42_STUDIED_QUESTIONS.md) cover statistical inference, reflux and tests, insomnia and CBT-I, sleep and function, learning transfer, lab identity, blood pressure, pain, massage, convergence and scalp symptoms.
+- [Further questions](43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md) cover F3, F4, S3, A1, A2, D1, D2, EN1 and EN2, including apnea testing.
+- [Lab results, blood pressure, allergy and child care](44_LABS_BP_ALLERGY_CHILDREN.md) includes AR3 on supervised penicillin follow-up.
+- [Psychological methods](45_PSYCHOLOGICAL_METHODS_AND_OUTCOMES.md) separate symptoms, function and harms.
+- [Diagnosis and treatment](53_TREATMENT_OUTCOMES_AND_DIAGNOSTIC_REASONING.md) distinguish probability, severity and pathway validation (DX-E1) and compare acceptance with pain outcomes (PAIN-E1).
+- Cycle 013 covers fitted averages and model limits (STAT-F5) and [sleep strategies and iron markers](54_MODELS_STRATEGIES_AND_IRON_MARKERS.md) (SLEEP-D2, HAEM-D1).
+- Cycle 014 covers [perfusion, microbial findings and gestational blood counts](55_VOLUME_INFECTION_AND_PREGNANCY.md). Check specimen, population and pregnancy stage.
+- Cycle 015 covers [bilirubin tests and pubertal development](56_BILIRUBIN_AND_PUBERTAL_DEVELOPMENT.md) and [adult social connection](psychology/35_SOCIAL_CONNECTION.md).

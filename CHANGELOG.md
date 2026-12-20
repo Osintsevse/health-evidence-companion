@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.1 - 2026-12-20
+
+- Shorten the README, setup guides and instructions for all 21 skills.
+- Clarify when to escalate urgent symptoms and how to check permission for private records.
+- Trim repeated introductions and source notes in clinical chapters. Correct the installation checklist and download instructions.
+
 ## 0.14.0 - 2026-12-20
 
 - Explain what to do when a carbon monoxide alarm sounds and why a normal fingertip reading can mislead.

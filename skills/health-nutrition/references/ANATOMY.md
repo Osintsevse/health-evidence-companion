@@ -1,6 +1,6 @@
 # Anatomy, physiology and disease-navigation atlas
 
-Public educational navigation; reviewed 2026-10-09. This atlas connects a question to the correct topic and identifies missing context. It is neither a diagnostic engine nor a treatment protocol. Anatomy does not establish clinical validation, and a list of organs is not an instruction to image or screen every organ. Physiology describes interacting processes; a plausible mechanism is insufficient evidence that a treatment works. Investigations and treatment choices require the relevant disease-specific guidance.
+Reviewed 2026-10-09. Use this atlas to find the relevant topic and missing context. It cannot diagnose, prescribe or validate clinical decisions. An organ list does not justify routine imaging or screening. A plausible mechanism cannot prove benefit. Check disease-specific guidance for tests and treatment.
 
 ## Start with location, time and function
 

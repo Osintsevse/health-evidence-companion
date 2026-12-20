@@ -1,6 +1,6 @@
 # Cranial ultrasound and ventricular enlargement in young children
 
-Checked 2026-11-25. This module supports explanation of written postnatal cranial ultrasound reports and preparation for pediatric review from infancy through the preschool years. It addresses ventricular size, suspected hydrocephalus, and possible raised intracranial pressure (ICP). The child's clinician interprets images, determines the cause, and selects tests or treatment. Use [fontanel and head-growth guidance](FONTANELS.md) for closure, skull shape and measurements.
+Checked 2026-11-25. Explain written postnatal cranial ultrasound reports from infancy through preschool, including ventricular size, suspected hydrocephalus and possible raised intracranial pressure (ICP). The clinician interprets images, assesses causes and chooses tests or treatment. See [fontanel and head-growth guidance](FONTANELS.md) for closure, skull shape and measurements.
 
 ## Respond to current symptoms first
 

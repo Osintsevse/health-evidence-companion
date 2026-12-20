@@ -1,6 +1,6 @@
 # Sexual health and time-sensitive prevention
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — STI testing, sexual exposure, PEP, testing windows, contraception, pelvic pain.
 
@@ -66,7 +66,7 @@ Get emergency help for severe or worsening pelvic pain, heavy bleeding with pain
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1103 — [England — HIV and AIDS](https://www.nhs.uk/conditions/hiv-and-aids/). Page reviewed 09 July 2025, checked 2026-12-15. Urgent access in England, HIV testing, repeat and confirmation routes, distinction between PEP and PrEP. England access pathways may differ elsewhere. No extrapolation of risk across exposure types.
 - S1102 — [CDC — Antiretroviral postexposure prophylaxis after nonoccupational exposure to HIV, US recommendations 2025](https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm). MMWR Recommendations and Reports 74(1), 2025-05-08, checked 2026-12-15. Summary, indications, timing, care after 72 hours and HIV testing after antiretroviral exposure. Selected sections of US guidance for nonoccupational exposure. No individual eligibility, regimen or occupational protocol.

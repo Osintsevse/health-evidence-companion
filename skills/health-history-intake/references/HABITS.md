@@ -1,6 +1,6 @@
 # Building, changing and sustaining habits
 
-Start with one behaviour, one reliable cue and a fallback. For possible dependence or withdrawal, use [harm reduction](HARMFUL_HABITS.md) first. Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Start with one behaviour, one reliable cue and a fallback. For possible dependence or withdrawal, use [harm reduction](HARMFUL_HABITS.md) first. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — habits, automaticity, cues, repetition, barriers, recovery from lapses.
 
@@ -86,7 +86,7 @@ Request a written schedule covering the exact medicine, timing, food instruction
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1248 — [Singh B, Murphy A, Maher C, Smith AE. Time to form a habit. Healthcare 2024, 12, 2488. doi:10.3390/healthcare12232488](https://www.mdpi.com/2227-9032/12/23/2488). 2024-12-09, checked 2026-12-15. Adult study eligibility, risk of bias, section 3.3 timing estimates and section 3.4 pre-post habit scores. Search ended October 2023. Only four studies reported time estimates and definitions varied. Pre-post scores do not establish clinical effects.
 - S1252 — [NIDDK — Changing Your Habits for Better Health](https://www.niddk.nih.gov/health-information/diet-nutrition/changing-habits-better-health). Reviewed November 2020, checked 2026-12-15. Planning, barriers, progress records, rewards, support and returning after setbacks. Practical public guidance. No claim that a specific tracker, reward or review interval improves health.

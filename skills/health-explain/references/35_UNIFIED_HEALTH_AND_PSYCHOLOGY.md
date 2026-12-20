@@ -1,44 +1,46 @@
 # Unified health and psychology routing
 
-One Health Evidence Companion package includes medical education and the adult psychology skills formerly distributed as PsyOps. Select references for the current request; importing a larger library is not model training or a professional qualification.
+Choose the skill that fits the request. Ask only for information that changes the next step. No biography or method choice is required.
 
 ## Choose the task
 
 | Request | Route |
 |---|---|
-| Current suspected life-threatening emergency | health-first-aid: immediate actions before research, then explanation |
-| Physical symptoms and tests | health-explain; health-family-care for children, pregnancy and reproductive contexts |
+| Current suspected life-threatening emergency | health-first-aid. Act before research or explanation |
+| Physical symptoms and tests | health-explain — health-family-care for children, pregnancy and reproductive contexts |
 | Food diary, calories/macros and practical diet review | health-nutrition |
 | Find suitable local care or travel/insurance assistance | health-care-navigation, after immediate emergency actions |
-| Voluntary history interview and dated health summary | health-history-intake; persistence uses separately authorized private-record workflow |
+| Voluntary history interview and dated health summary | health-history-intake — persistence uses separately authorized private-record workflow |
 | Medicine ingredients, interactions or label checks | health-medicine-info |
-| Psychiatric diagnosis concepts, medication monitoring or clinician preparation | health-mental-health; use current primary clinical sources |
+| Psychiatric diagnosis concepts, medication monitoring or clinician preparation | health-mental-health — use current primary clinical sources |
 | Adult emotions, meaning, everyday difficulties and supportive reflection | psyops-dialogue |
 | Optional structured CBT, ACT or MCT self-help | psyops-cbt-act-mct |
 | Relationships, boundaries or an actually shared conversation | psyops-relationships |
-| Sport performance and preparation | psyops-sport; physical injury or clearance questions use the medical route |
+| Sport performance and preparation | psyops-sport — physical injury or clearance questions use the medical route |
 | Medical studies and clinical guidance | health-research |
 | Psychology/sport evidence and psychological method comparisons | psyops-research |
-| Private medical archive, imports, history and graphs | health-record-import; design-only requests use health-record-design |
+| Private medical archive, imports, history and graphs | health-record-import — design-only requests use health-record-design |
 | Owner-authorized psychological notes | psyops-private-records |
 | General public knowledge contributions in either domain | health-contribute, with domain-specific evidence appraisal |
 
-The six psyops-* skill names remain stable. Psychological support coverage is adult-only unless a separately reviewed child pathway applies. General pediatric medical coverage does not establish child psychotherapy competence. Joint conversations retain each person's scope and consent; one participant cannot authorize reading another person's diary. Follow the relevant risk/referral guidance before an exercise when clinical safety is affected. Do not infer a psychological cause from an unexplained bodily symptom, nor diagnose from a diary or questionnaire.
+Use psychological support with adults unless a separately reviewed child pathway applies. Pediatric guidance does not qualify the assistant to provide child psychotherapy. Check risk and referral needs before exercises. Never assume a physical symptom has a psychological cause or diagnose from a journal or questionnaire.
 
-When the user asks simply to get started, briefly explain the relevant routes and respond to their actual request. Do not demand a method choice, biography or entire record. Read the minimum needed topic references. Medical symptom, medicine, test and treatment answers use module 19's informational disclaimer; ordinary supportive dialogue follows the psychological boundary guidance without repetitive medical boilerplate. No skill conveys licensure or validated AI treatment.
+Apply module 19's short disclaimer to health answers. For ordinary supportive dialogue, follow the psychology guidance without repeating medical boilerplate. No skill confers a license or validates AI therapy.
 
 ## Two private record domains
 
-Keep the configured medical ledger and psychological journal separate. Installing the combined package, authorizing one archive, or using a common computer does not authorize the other archive. Reuse an existing authorized destination and permissions; do not migrate personal files merely because the plugins were combined. Shared indexing must honor domain scope before reading private content, not retrieve everything and hide it after retrieval.
+Authorize the medical ledger and psychological journal separately. Check scope **before** reading or indexing either. A shared computer, package installation or access to one archive gives no access to the other. Preserve existing locations and permissions.
 
-A medical record may contain a clinician's psychiatric diagnoses or medication orders under the usual medical provenance rules. A psychological note distinguishes reported experience, a working hypothesis, a practice and its observed effect. It does not automatically become a diagnosis, medication event or laboratory observation. Quantitative self-report scales require their original instrument, date and interpretation limits; correlations with sleep or medicines do not establish causation.
+- **Medical ledger.** Record clinician diagnoses and orders, including psychiatric care, with their sources. Use medical helpers only for supported data.
+- **Journal.** Separate experience, hypotheses, exercises and observed effects. A note does not establish a diagnosis, medicine use or lab result. Keep the instrument, date and limits of self-report scores. Associations with sleep or medicines do not prove causation.
+- **Sharing.** Confirm owner, purpose, recipients, selected records and destination. Each participant controls their own material. Obtain consent for notes about others. One participant cannot authorize access to another's diary. Configuration flags alone cannot prove consent.
 
-For a shared view or clinician handoff, resolve owner, purpose, recipients, exact selected records and destination. Produce the smallest useful owner-selected summary. Sharing a summary does not expose the source diary or authorize future summaries. Preserve the source privately and version corrections. Relationship notes involving other people require their relevant consent and scope. Permission flags in a JSON file describe a workflow choice; they are not independent proof of human authorization.
+Share only the smallest useful summary the owner selects. Keep the original and correction history private. Sharing one summary grants no access to the diary or future summaries.
 
-The optional Psychology sidebar loads only a deliberately configured summary projection. It never discovers or reads a full psychological journal automatically. A combined HTML file includes everything embedded in it even when tabs are collapsed. Export the medical-only view by omitting the psychology extension, or export an explicitly selected psychological summary for the intended recipient. Separate tabs and namespaces are not encryption or access control. The chosen storage service and model host retain their own controls; the plugin adds no author backend or telemetry.
+The optional Psychology sidebar loads a configured summary only. A collapsed tab leaves its contents in the HTML file. Omit the psychology extension for medical-only exports. Tabs and separate identifiers provide no encryption or access control. Host and storage permissions still apply. The plugin adds no publisher backend or telemetry.
 
 ## Public source namespaces and reuse
 
-Medical source records remain in sources.json with their original S IDs. Psychology records remain in psychology/sources.json with their original S IDs and richer historical access/limitations metadata. S01 in one domain is not S01 in the other. The generated source-catalog.json uses medical:S01 and psychology:S01; repeated URLs are explicitly linked without merging distinct reading dates or claims. The import provenance inventory records original file hashes and the upstream snapshot. Transfer is not a fresh review of the papers.
+Use `medical:S01` for `sources.json` and `psychology:S01` for `psychology/sources.json`. The same number can identify different sources. The generated `source-catalog.json` links repeated URLs while preserving separate dates, claims and limitations. Import hashes identify the original snapshot. They do not establish a fresh review.
 
-Use the bundled source_review.py offline planner for one or both domains. It does not visit sources, schedule work, update reading dates or claim clinical review. Reuse the existing medical parsing, genetic, chart and save helpers for their supported schemas. Their output formats do not imply that raw psychological notes can be placed in the medical ledger. General reusable mechanics belong in the plugin; actual owners, private paths, diary contents and shared summaries remain outside the public checkout.
+Use `source_review.py` to plan offline rechecks for either or both domains. It never visits sources, changes dates or schedules work. Keep real identities, paths, notes and shared summaries out of the public repository.

@@ -1,6 +1,6 @@
 # Dental pain, injury and imaging
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — dentistry, dental trauma, gum disease, dental swelling, cone beam CT.
 
@@ -56,7 +56,7 @@ Ask which question the dentist cannot answer from the examination, existing imag
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1035 — [England — Toothache](https://www.nhs.uk/symptoms/toothache/). Page reviewed 2024-07-01, checked 2026-12-15. Dental review triggers, emergency signs, comfort measures while awaiting care and common causes. Public triage advice. Duration alone cannot establish cause or safety. No medicine selection or dosing.
 - S170 — [NHS - Dental abscess, reviewed 2026-03-18](https://www.nhs.uk/conditions/dental-abscess/). Page reviewed 2026-03-18, checked 2026-12-15. Symptoms, urgent dental care, indications for emergency assessment, drainage and treatment of the affected tooth. Examples of danger signs. No antibiotic indications, dosing or procedural instructions.

@@ -1,6 +1,6 @@
 # Organ diseases and overlapping symptoms
 
-Start with [anatomy and function](ANATOMY.md) or [a symptom](SYMPTOMS.md). For related pathways see [cancer](ONCOLOGY.md), [skin](DERMATOLOGY.md), [urinary](UROLOGY.md), [pelvic](GYNAECOLOGY.md), [oral health](DENTISTRY.md), [connections between conditions](MULTIMORBIDITY.md) and [living after surgery](AFTER_SURGERY.md). Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Start with [anatomy and function](ANATOMY.md) or [a symptom](SYMPTOMS.md). For related pathways see [cancer](ONCOLOGY.md), [skin](DERMATOLOGY.md), [urinary](UROLOGY.md), [pelvic](GYNAECOLOGY.md), [oral health](DENTISTRY.md), [connections between conditions](MULTIMORBIDITY.md) and [living after surgery](AFTER_SURGERY.md). Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — heart, lungs, liver, pancreas, bowel, kidneys, thyroid, brain, nerves, eyes, ears, joints, blood, systemic disease.
 
@@ -271,7 +271,7 @@ A positive antinuclear antibody test can occur in healthy people. Clinicians com
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S797 — [NHS: Heart failure](https://www.nhs.uk/conditions/heart-failure/). Page reviewed 26 June 2026, checked 2026-12-15. Symptoms, emergency and urgent pathways, heart and lung tests, regular weighing and cardiac rehabilitation. Public guidance for England. No personalized weight threshold, fluid prescription or medication adjustment.
 - S1080 — [England — Angina](https://www.nhs.uk/conditions/angina/). Page reviewed 18 March 2025, checked 2026-12-15. Triggers, coronary causes, urgent and emergency symptoms, prescribed plan and prevention. England patient guidance. Symptoms cannot distinguish unstable angina from infarction at home.

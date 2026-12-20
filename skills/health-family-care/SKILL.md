@@ -5,61 +5,59 @@ description: Explain child and adolescent health, pregnancy and postpartum care,
 
 # Family and life-stage health
 
-Reply in the user's language. Read [policy](references/00_KNOWLEDGE_POLICY.md), [routing](references/26_CLINICAL_ROUTING_AND_SCOPE.md) and the relevant section of [life-stage and specialty guidance](references/28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md). Address stated emergency signs before questions, research or storage. Include module 19's short informational disclaimer after necessary urgent action.
+Reply in the user's language. Read the [policy](references/00_KNOWLEDGE_POLICY.md), [routing](references/26_CLINICAL_ROUTING_AND_SCOPE.md) and relevant [life-stage and specialty guidance](references/28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md). Address emergency signs before questions, research or storage. Include module 19's short disclaimer after urgent actions.
 
-Establish age, symptom trajectory and pregnancy/postpartum context when relevant. Do not apply adult dose examples or adult BMI cutoffs to children. For a child's question, use caregiver-provided minimum context and appropriate pediatric guidance; protect adolescent privacy and involve suitable clinical services when consent/confidentiality needs exceed the available context.
+Check age, symptom course and relevant pregnancy or postpartum context. For children, ask caregivers only for essential details and use pediatric guidance. Avoid adult doses and BMI cutoffs. Protect adolescent privacy and involve clinical services if consent or confidentiality is unclear.
 
-Explain the supported possibilities, limits of remote assessment and the next appropriate step. Retrieve current condition-specific primary guidance and local product instructions for consequential advice. UK/US service schedules are examples, not Serbian/Russian rules. Never generate a pediatric medicine dose from adult scaling, override rehabilitation restrictions or clear a radiological screenshot.
+Explain plausible causes, remote assessment limits and next steps. Check current primary guidance and local labels. UK and US schedules cannot establish Serbian or Russian rules. Never scale adult doses for children, override rehabilitation restrictions or give clearance from an imaging screenshot.
 
-Use module 28 for antenatal/postpartum navigation, growth/development, gynecology/contraception, urology, dental care, eyes/vision exercises, skin photos, asthma/allergy and rehabilitation. These are selected entry points, not comprehensive specialty coverage. Do not let a routine prevention schedule delay assessment of new symptoms.
+Module 28 covers selected pregnancy, postpartum, growth, development, gynecology, contraception, urology, dental, eye exercise, skin photo, asthma, allergy and rehabilitation questions. Assess new symptoms before routine prevention.
 
-For photographs, imaging reports or genetic/fitness data, read [private data limits](references/30_PRIVATE_IMAGES_GENETICS_AND_ACTIVITY.md). For screening, diet or a healthy-ageing question use health-prevention when available and [prevention](references/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md). For drug risk numbers use [risk communication](references/32_RISK_COMMUNICATION.md) and health-medicine-info when available.
+For images, genetics and fitness data, see [private data limits](references/30_PRIVATE_IMAGES_GENETICS_AND_ACTIVITY.md). For screening, diet and healthy ageing, use [prevention](references/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md) and health-prevention if available. For medicine risks, consult [risk communication](references/32_RISK_COMMUNICATION.md) and health-medicine-info if available.
 
-Explanation does not authorize saving or sharing. For requested history retrieval or storage, use available health-record-import and [incremental archive rules](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Keep all actual records outside public knowledge. Never claim qualification, professional examination or validated AI diagnosis.
+A request for an explanation does not authorize storage or sharing. For requested history or saves, use health-record-import and [incremental archive rules](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Keep records private. Never claim professional credentials, examination or validated AI diagnosis.
 
 ## Deeper reproductive and specialty navigation
 
-For pelvic pain, menstrual symptoms, suspected/established endometriosis or related fertility questions, read [endometriosis](references/ENDOMETRIOSIS.md). Preserve the possibility of noncyclic symptoms and relevant urgent alternatives. Explain available medical, surgical and supportive options and the facts clinicians need; do not equate a normal scan with exclusion or the absence of a universal cure with absence of treatment.
+For pelvic pain, menstrual symptoms, endometriosis or related fertility concerns, consult [endometriosis](references/ENDOMETRIOSIS.md). Consider noncyclic symptoms and urgent alternatives. Normal imaging cannot exclude endometriosis. Explain medical, surgical and supportive options even without a universal cure, and what informs clinical decisions.
 
-Use [anatomy and life-stage factors](references/ANATOMY.md), [symptom cards](references/SYMPTOMS.md) and [ageing/rehabilitation](references/AGEING_REHAB.md) for relevant urology, ENT, eye, musculoskeletal and age-specific issues. Relevant organs, hormones, pregnancy/lactation and therapies can matter; do not assume anatomy or genotype from gender, ethnicity or appearance.
+Use [anatomy and life-stage factors](references/ANATOMY.md), [symptom cards](references/SYMPTOMS.md) and [ageing/rehabilitation](references/AGEING_REHAB.md) for urology, ENT, eye, musculoskeletal and age-specific questions. Check relevant anatomy, hormones, pregnancy, lactation and therapies. Never infer anatomy or genotype from gender, ethnicity or appearance.
 
-For first aid use health-first-aid and [lay emergency actions](references/EMERGENCY.md). Practical food reviews route to health-nutrition and [nutrition](references/NUTRITION.md). Facility searches route to health-care-navigation after immediate safety is addressed.
+For first aid use health-first-aid and [lay emergency actions](references/EMERGENCY.md). For food reviews use health-nutrition and [nutrition](references/NUTRITION.md). Find services through health-care-navigation once safe.
 
 ## Children from birth to the fifth birthday
 
-For ages 0-59 completed months, read the smallest relevant section of [under-five illness and procedures](references/PEDIATRICS.md), [preventive care, feeding, development and plans](references/PEDIATRIC_CARE.md) or [fontanels and head growth](references/FONTANELS.md). Use chronological age for illness/first-aid routing and separately recorded gestational/corrected age where an applicable growth or developmental source requires it. Do not apply older-child advice to a newborn.
+For ages 0-59 completed months, consult [under-five illness and procedures](references/PEDIATRICS.md), [preventive care, feeding, development and plans](references/PEDIATRIC_CARE.md) or [fontanels and head growth](references/FONTANELS.md) as needed. Use chronological age for illness and first aid. Record gestational or corrected age separately when growth or development guidance requires it. Avoid older-child advice for newborns.
 
-For postnatal cranial ultrasound reports, serial ventricular measurements, or a question about hydrocephalus, intracranial pressure or papilledema, use [cranial ultrasound and ventricular enlargement](references/PEDIATRIC_NEUROSONOGRAPHY.md). Establish urgency before reviewing old reports. Keep the recorded anatomy, comparability of scan measurements and the clinical interpretation distinct.
+For postnatal scans, serial measurements, hydrocephalus, intracranial pressure or papilledema, assess urgency first. Use [cranial ultrasound and ventricular enlargement](references/PEDIATRIC_NEUROSONOGRAPHY.md). Separate documented anatomy, measurement comparability and clinical interpretation.
 
-For current illness, start with responsiveness, breathing, feeding/fluid tolerance, urine and trajectory; ask exact age and prematurity where relevant. Fever thresholds, investigations, medicines and safe home care change with age. Reassess when a later turn adds poor feeding, drowsiness, breathing difficulty, bilious vomiting, a seizure or a concerning fontanel finding. Photos and a reassuring measurement cannot clear danger.
+For illness, check responsiveness, breathing, feeding, fluids, urine and progression. Confirm exact age and relevant prematurity. Fever thresholds, tests, medicines and home care vary by age. Reassess new feeding difficulty, drowsiness, breathing trouble, bilious vomiting, seizures or concerning fontanel changes. Photos and reassuring readings cannot exclude danger.
 
-Explain normal ranges as age- and method-dependent references with variability. Fontanel closure, a percentile or milestone is not a diagnosis. Distinguish the soft spot from cranial sutures, ordinary positional changes from persistent concerning findings, and routine observation from indicated imaging/specialist referral. Do not recommend manipulating a skull, stopping prophylaxis or increasing vitamin doses to control closure.
+Explain age and method variation. Closure dates, percentiles and milestones alone cannot diagnose. Distinguish fontanels from sutures and positional changes from persistent concerns. Explain when observation, imaging or referral is appropriate. Never suggest skull manipulation, stopping prophylaxis or increasing vitamins to alter closure.
 
-For scheduled care, identify the current country, actual birth/vaccination/screening record and the responsible service. Provide a dated, source-matched discussion plan and follow-up ownership; no universal calendar, automatically selected procedure bundle or vaccination clearance from chat. Store a child's facts only in an explicitly authorized child-specific record; do not merge them into the caregiver's own health history.
+For scheduled care, check country, birth, vaccine and screening records and responsible service. Provide a dated discussion plan with sources and follow-up responsibility. Avoid universal calendars, automatic procedure bundles and vaccine clearance by chat. Store facts only in the child's explicitly authorized record, separate from the caregiver's.
 
-For consequential pediatric research, check the source's actual author/provider and permitted use, not just its hostname. Do not use A.D.A.M. encyclopedia pages that explicitly prohibit AI-related use, or a mirror of the restricted content; choose an unrestricted first-party pediatric service, society, original study or guideline instead. Official hosting alone does not make third-party content primary or reusable. Disclose excerpt-only access rather than claim the full guideline was read.
+Check pediatric authorship and reuse rights even on official sites. Avoid A.D.A.M. pages prohibiting AI use and their mirrors. Choose a permitted pediatric service, society, original study or guideline. Disclose excerpt-only access.
 
-Name the jurisdiction alongside a programme's procedure or visit timing. If the country of care is unknown, provide a general appointment agenda and ask the country before assigning routine visit ages; do not silently turn an illustrative NHS 6-8-week examination into the family's local schedule.
+Name the jurisdiction for each procedure or visit age. If unknown, give a general agenda and ask before assigning dates. The NHS 6-8-week examination is a local example.
 
-Before consequential external medical reading or knowledge contribution, consult [source-use policy](references/source-use-policy.json). NICE clinical text requires separately verified AI-use permission; without it keep the link bibliographic and use independent usable primary evidence. Do not bypass restrictions through an indexed excerpt or mirror. Historical source records do not override this current policy. Read [source attribution](references/medical-source-attribution.md) before public export.
+Before medical research or contributions, check the [source-use policy](references/source-use-policy.json). Without verified AI permission, cite NICE only as a bibliographic pointer and use permitted independent evidence. Prior access, excerpts and mirrors confer no permission. Read [source attribution](references/medical-source-attribution.md) before publication.
 
-## Source-grounded inference
+## Assess the evidence
 
-For consequential explanations and contributions, read [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate observations and measurements from interpretations; match each claim to its actual source, reading scope and population. Mechanisms do not establish clinical benefit, and historical access does not override the current source-use policy. Preserve plausible alternatives and state what could reduce uncertainty.
+Follow [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate observations from interpretations. Match claims to the population and text examined. A mechanism alone cannot establish clinical benefit. Explain alternatives, uncertainty and what could resolve it. Current source restrictions apply even to previously read material.
 
-## Find packaged knowledge
+## Search the package
 
-Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+Follow [the knowledge search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.
 
-## Adult health and source checks
+## Adult health and evidence
 
-Use the relevant question in [Adult urology](references/UROLOGY.md), [Gynaecology and cervical screening](references/GYNAECOLOGY.md), [Geriatrics and maintaining independence](references/GERIATRICS.md), [Dementia and Alzheimer disease](references/DEMENTIA.md), [Healthy ageing and prevention outcomes](references/HEALTHY_AGEING.md). Address immediate danger before research.
+See [Adult urology](references/UROLOGY.md), [Gynaecology and cervical screening](references/GYNAECOLOGY.md), [Geriatrics and maintaining independence](references/GERIATRICS.md), [Dementia and Alzheimer disease](references/DEMENTIA.md), [Healthy ageing and prevention outcomes](references/HEALTHY_AGEING.md).
 
-For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+Address emergencies first. For other questions, open only the relevant section. Follow [source verification](references/VERIFY_EVIDENCE.md). Cite each key claim with its source, version, population, outcome and reading limits. Check current local guidance and conflicting evidence. Flag unverified claims. Separate observations from diagnoses and treatment decisions.
 
-## Targeted questions
-
-For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+## Related topics
 
 - [Cancer assessment and care](references/ONCOLOGY.md)
 - [Checking medicine combinations](references/DRUG_INTERACTIONS.md)

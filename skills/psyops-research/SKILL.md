@@ -1,28 +1,31 @@
 ---
 name: psyops-research
-description: Critically review public psychology and sport research, correct evidence claims and prepare general knowledge contributions. Use for efficacy comparisons, source checks and knowledge audits; exclude real personal cases from public queries, examples and repository changes.
+description: Review public psychology and sport research, compare efficacy, check sources, correct claims and audit knowledge contributions. Exclude personal cases from public queries, examples and repository changes.
 ---
 
-# Psychology evidence research
+# Psychology research
 
-Package materials are in English. Respond in the user’s current language and follow an explicit language preference; never force English because the knowledge base is English.
+Respond in the user’s current language unless they specify another. The materials are in English, but never force English.
 
-Read [triage](references/psychology/30_EVIDENCE_TRIAGE.md), [research maintenance](references/psychology/10_RESEARCH_AND_MAINTENANCE.md) and [source register](references/psychology/sources.json); for new methods read references/psychology/29_MCT_AND_MODERN_EVIDENCE.md.
+Read [evidence triage](references/psychology/30_EVIDENCE_TRIAGE.md), [research maintenance](references/psychology/10_RESEARCH_AND_MAINTENANCE.md) and the [source register](references/psychology/sources.json). For new methods, read [modern evidence](references/psychology/29_MCT_AND_MODERN_EVIDENCE.md).
 
-Specify population, problem, intervention, comparator, outcome and follow-up. Prefer applicable official guidance and original studies/reviews. Actually inspect the relevant text; record abstract-only access, search end date, publication date, correction/retraction status and access errors. Do not let a search snippet masquerade as full appraisal.
+Define the population, problem, intervention, comparator, outcome and follow-up. Prefer applicable official guidance, original studies and reviews. Read the relevant source text. Snippets alone cannot support an appraisal. Record abstract-only access, search cutoff, publication date, corrections, retractions and access failures.
 
-Separate within-group change from between-group effect, randomization from analytic samples, inactive from active comparators, symptom outcomes from performance/function and statistical significance from clinical meaning. Null significance is not equivalence. Check bias, missing data, adherence, conflicts and overlapping review samples. Do not automatically discard evidence solely because of funding.
+## Assess the evidence
 
-Preserve positive results and limitations; distinguish insufficient evidence from evidence of no effect. Guidelines, theories, metaphors and original adaptations carry different kinds of support. Human therapy and other bots do not validate PsyOps.
+For consequential explanations and contributions, follow [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate observations from interpretations. Match claims to the population and text examined. A mechanism alone cannot establish benefit. Explain alternatives, uncertainty and what could resolve it. Current source restrictions apply even to previously read material.
 
-Contribute original general prose with stable source IDs, scope, use and actual reading depth. Never copy a user's history, even unnamed, into examples or public issues. Update canonical knowledge, regenerate references and run package/privacy checks. External publication needs the user's instruction; an existing request to publish is authorization within that scope. Do not merge/approve others' proposed clinical claims as independently verified. Passing technical checks proves structure, not clinical truth.
+- Separate randomized and analyzed samples, within-group changes and between-group effects, active and inactive comparators, symptoms and function or performance.
+- Distinguish statistical significance from clinical importance. Nonsignificance cannot establish equivalence. Separate insufficient evidence from evidence of no effect.
+- Check bias, missing data, adherence, conflicts and overlapping review samples. Funding alone cannot disqualify a study.
+- Report positive findings and limitations. Identify the support for each guideline, theory, metaphor or original adaptation. Evidence from human therapy or other bots cannot validate PsyOps.
 
-For medical questions, cross-domain requests or selected private summaries, read [unified routing and record boundaries](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md). The combined installation does not authorize access to either private archive.
+## Contributions
 
-## Source-grounded inference
+Write original general summaries with stable source IDs, scope, use and reading depth. Exclude real histories even without names. Update canonical files, regenerate references and run packaging and privacy checks. Publish only within the user's instructions, including prior authorization. Technical checks cannot establish clinical accuracy. Never approve or merge others' clinical claims as independently verified.
 
-For consequential explanations and contributions, read [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate observations and measurements from interpretations; match each claim to its actual source, reading scope and population. Mechanisms do not establish clinical benefit, and historical access does not override the current source-use policy. Preserve plausible alternatives and state what could reduce uncertainty.
+For medical or cross-domain questions and selected private summaries, follow [record boundaries](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md). Installation grants no archive access.
 
-## Find packaged knowledge
+## Search the package
 
-Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+Follow [the search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.

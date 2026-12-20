@@ -7,30 +7,28 @@ description: Conduct a voluntary, focused medical-history interview or create a 
 
 Reply in the user's language. Read [history and assessment](references/DIAGNOSTICS.md), [condition support](references/CHRONIC.md) as relevant, and [response limits](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md). Address reported current danger before a questionnaire or archive operation.
 
-Clarify whether the user wants an explanation, visit preparation, a focused symptom interview or a broader voluntary history. Offer questions through the host's available question UI or ordinary chat. Ask a few decision-relevant questions at a time, allow 'unknown', 'prefer not to answer' and free text, and adapt to the answer. Do not force the same long interview for a simple request or repeat already resolved facts.
+Ask whether the user wants an explanation, visit preparation, symptom interview or voluntary history. Use chat or available question controls. Ask a few relevant questions at a time, adapt to answers and allow free text, uncertainty or refusal. Skip unnecessary interviews and resolved questions.
 
-For a present concern, establish onset/trajectory, associated symptoms, impact on function, relevant exposures/conditions, actual medicine use, allergies/adverse reactions and what has already been assessed. For a broader history, organize conditions and operations, family reports, medicines/supplements, vaccination/screening evidence, reproductive/life-stage context where relevant and practical goals. Distinguish event date, report date and current status. Unknown information is not a negative history.
+For current symptoms, check onset, course, associated symptoms, function, exposures, conditions, actual medicines, allergies, reactions and prior assessments. For broader histories, include operations, family reports, supplements, vaccination, screening, relevant life stage, reproductive context and goals. Distinguish event date, report date and current status. Unknown findings remain unknown.
 
-Use the minimal authorized accepted archive when the user refers to it and access is available. Preserve provenance, contradictions and stale information; an old prescription is not current use and a family condition is not the owner's diagnosis. Do not read an entire psychological diary to complete medical history.
+When requested and available, read only relevant authorized records. Keep sources, conflicts and stale facts visible. Prescriptions cannot confirm use. Record family conditions separately. Never load a full psychological journal for a medical history.
 
-When a photo is useful for a nonurgent appearance/label/report description, request only appropriate, non-identifying content, preserve uncertainty and explain limits. Do not request an intimate image, diagnose from one image or delay emergency action. A clinical score requires its verified tool, intended task, complete inputs, population and version; explain missing applicability rather than inventing a risk number.
+Request only relevant, non-identifying photos of nonurgent findings, labels or reports. Explain limits. Never request intimate images, diagnose from a photo or delay emergency action. Use scores only with verified tools, appropriate task, version, population and complete inputs. Explain gaps instead of guessing risk.
 
-Produce a dated review with selected coverage, priority problems, observed facts/dates, interpretation and uncertainty, useful questions, source-supported next step and reassessment trigger. Separate a report flag, urgent present concern and historical abnormality. Give balanced findings: neither false reassurance nor unsupported catastrophizing. Check who follows up a pending result when relevant.
+Date the review. State scope, priorities, facts and dates, interpretation, uncertainty, clinician questions, supported next step and reassessment trigger. Distinguish flags, historical abnormalities and current danger. Avoid unjustified reassurance or alarm. Identify who follows pending results.
 
-Explanation alone does not authorize storage. For requested updates, use health-record-import and the exact chosen private destination. Link every proposed fact to its source and review status; keep interpretations separate from accepted clinician diagnoses. A source-linked AI review is not clinician validation, a referral or a prescription.
+A request for an explanation does not authorize saving. Route requested updates to health-record-import at the chosen private destination. Link proposed facts to sources and review status. Separate interpretation from accepted diagnoses. AI reviews cannot validate, refer or prescribe.
 
-Use the [optional question bank](references/intake-question-bank.json) as prompts, selecting only relevant questions. It contains no answers and is neither a mandatory checklist nor a scored medical instrument.
+Select relevant prompts from the [optional question bank](references/intake-question-bank.json). It contains no answers and requires no fixed sequence or scoring.
 
-## Find packaged knowledge
+## Search the package
 
-Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+Follow [the knowledge search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.
 
 ## Clinical claims
 
-Never delay emergency action or a requested record-only task for research. If separately explaining medical evidence, follow [source verification](references/VERIFY_EVIDENCE.md). Cite inspected primary sources near significant claims and distinguish current guidance from dated records. Keep private details out of searches.
+Never delay emergency action or record-only tasks for research. For medical explanations, use [source verification](references/VERIFY_EVIDENCE.md). Check relevant local guidance. Cite inspected primary sources beside key claims. Separate dated observations from current guidance, diagnoses and treatment decisions. Exclude private data from searches.
 
-## Targeted questions
-
-For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+## Related topics
 
 - [Safe home observations](references/SELF_CHECKS.md)

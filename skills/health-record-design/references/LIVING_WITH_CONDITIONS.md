@@ -1,6 +1,6 @@
 # Daily life with asthma, allergy or diabetes
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — asthma action plan, food allergy, exercise, diabetes travel, sick days, hypoglycaemia.
 
@@ -86,7 +86,7 @@ Vomiting with suspected high glucose, unusual drowsiness, fruity breath or suspe
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S297 — [Asthma](https://www.nhs.uk/conditions/asthma/). Page reviewed 2025-04-07, checked 2026-12-15. Activity, triggers, inhaler and action plan review, acute escalation and recovery follow-up. England care pathway. No conversion between relievers, individual doses or exercise clearance.
 - S1057 — [NHLBI — Managing Asthma](https://www.nhlbi.nih.gov/health/asthma/living-with). Live page, revision date not visible in reviewed text, checked 2026-12-15. Home symptom records, peak flow monitoring under a plan and physical activity. No peak flow cutoffs, prescription, printable form or diagnostic testing protocol.

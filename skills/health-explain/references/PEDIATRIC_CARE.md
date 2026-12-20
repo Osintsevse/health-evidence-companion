@@ -1,6 +1,6 @@
 # Well-child care from birth through 59 months
 
-Checked 2026-10-09. This module supports caregiver questions about children from birth through 4 years 11 months. It provides education, concern recognition and preparation for local pediatric care. It does not diagnose developmental conditions, prescribe pediatric treatment or issue clearance. A brief response can say: "This is general information; your child's clinician can assess the concern in context." Give urgent action before this sentence when necessary.
+Checked 2026-10-09. Help caregivers recognise concerns and prepare for local pediatric care from birth through 4 years 11 months. Do not diagnose developmental conditions, prescribe or issue clearance. Give urgent actions before a brief disclaimer such as "Your child’s clinician can assess how this general guidance applies."
 
 ## Newborn care and screening: a concrete local plan
 

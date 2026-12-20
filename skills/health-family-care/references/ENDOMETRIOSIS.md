@@ -1,6 +1,6 @@
 # Endometriosis: diagnosis, treatment choices, fertility and emerging evidence
 
-Original review: 9 October 2026. Selected diagnostic, analgesia, surgical-purpose, adolescent and follow-up passages rechecked against ESHRE on 17 October 2026; other topics retain their recorded reading dates. This is general education and a clinician-discussion resource. It is not a diagnostic instrument, prescription, medical clearance or substitute for clinical care. Treatment selection requires the person's anatomy, symptoms, pregnancy intentions, other conditions, medicines and local product information.
+Reviewed 9 October 2026. Selected passages on diagnosis, analgesia, surgical goals, adolescents and follow-up rechecked against ESHRE on 17 October 2026. Other review dates stand. Use this guide for clinician discussions only. It cannot diagnose, prescribe, provide clearance or replace care. Treatment depends on anatomy, symptoms, pregnancy plans, other conditions, medicines and local product information.
 
 ## What treatment can achieve
 

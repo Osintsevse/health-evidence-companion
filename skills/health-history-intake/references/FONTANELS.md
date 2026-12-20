@@ -1,6 +1,6 @@
 # Fontanelles, skull shape and head growth: birth to under five
 
-Checked 2026-10-09. General education, urgency recognition and preparation for pediatric assessment. This module does not diagnose craniosynostosis, dehydration, meningitis, rickets or abnormal intracranial pressure, interpret infant images independently, or prescribe supplements. Apply the repository's brief informational disclaimer and local emergency pathway. A normal-looking soft spot, photograph or circumference cannot provide medical clearance.
+Checked 2026-10-09. Use the local emergency pathway and brief informational disclaimer. A normal-looking soft spot, photo or circumference cannot establish safety. Prepare for pediatric assessment without independently interpreting images, prescribing supplements or diagnosing craniosynostosis, dehydration, meningitis, rickets or abnormal intracranial pressure.
 
 ## First establish urgency
 

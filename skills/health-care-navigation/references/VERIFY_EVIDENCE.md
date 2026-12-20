@@ -1,6 +1,6 @@
 # Finding, checking and extending medical evidence
 
-Use this procedure for a new question, a challenged claim or an update. Immediate danger takes priority. The eight adult modules cover selected questions. A missing topic, failed fetch or search with no hits leaves an open question. Never upload identifying details or private records to a search service. Apply the source-use policy before reading and preserve each work's rights.
+Address immediate danger first. For new, disputed or updated claims, check source policy and rights before reading. The eight adult modules cover selected questions. Missing topics, failed requests and empty results leave questions open. Never upload identifiers or private records to search services.
 
 ## Decide what would settle the question
 

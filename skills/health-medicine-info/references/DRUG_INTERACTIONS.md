@@ -1,6 +1,6 @@
 # Checking medicine combinations
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — drug interactions, ingredient duplication, food interactions, sedation, medicine compatibility.
 
@@ -56,7 +56,7 @@ Call local emergency services immediately for possible opioid overdose, especial
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S995 — [Council on Family Health, National Consumers League and FDA. Drug Interactions. What You Should Know](https://www.fda.gov/drugs/resources-drugs/drug-interactions-what-you-should-know). Public guidance, no revision date visible in retrieved text, checked 2026-12-15. Types of interactions, OTC label sections, questions for pharmacists, dietary supplements and herbals. General checklist only. No individual compatibility decision or comprehensive interaction engine.
 - S1034 — [England — Taking clarithromycin with other medicines and herbal supplements](https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/). Page reviewed 2026-03-25, checked 2026-12-15. Clarithromycin, statins, herbal remedies, consultation with a pharmacist or physician and label checks. Examples of medicines needing review. Co-listing alone does not establish a contraindication or its severity.

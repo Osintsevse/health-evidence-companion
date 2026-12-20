@@ -76,7 +76,7 @@ For exposure history, targeted tests or allergy medicines, use health-allergolog
 
 ## Expanded clinical navigation
 
-Start with [CLINICAL_INDEX](clinical/CLINICAL_INDEX.md), then read the smallest relevant section of fifteen topic modules. The graph links topics, skills, source IDs, 189 reference routes and 214 synthetic behavioural fixtures. Exact source access, jurisdiction, reading depth, limitations and rights are in `clinical/source-review.json`; the adaptive question bank contains prompts only. New skills cover lay first aid, nutrition, current-location care search and voluntary history intake. All source and fixture counts are metadata, not clinical validation.
+Use the [clinical index](clinical/CLINICAL_INDEX.md) to find routes, skills, sources and synthetic examples for first aid, nutrition, local care and history taking. For jurisdiction, reading depth, access and rights, see `clinical/source-review.json`. The question bank contains prompts only. Counts do not measure clinical validity.
 
 Detailed birth-through-59-month navigation: [well-child care and local plans](clinical/PEDIATRIC_CARE.md), [illness and procedures](clinical/PEDIATRICS.md), and [fontanelles/skull/head growth](clinical/FONTANELS.md). Chronological age governs routing; prematurity correction is specific to the chart or developmental question.
 
@@ -88,22 +88,23 @@ Detailed birth-through-59-month navigation: [well-child care and local plans](cl
 - [Methods, GI, sleep and other first studied questions](42_STUDIED_QUESTIONS.md).
 - [Evidence, sleep, ageing, dementia and endometriosis questions](43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md).
 
-Read only the relevant complete section; publication and indexing are not whole-source study or clinical validation.
+- [Lab results, blood pressure, allergy and child care](44_LABS_BP_ALLERGY_CHILDREN.md).
+- [Psychological methods and outcomes](45_PSYCHOLOGICAL_METHODS_AND_OUTCOMES.md).
 
-The [laboratory/BP/allergy/child-care cards](44_LABS_BP_ALLERGY_CHILDREN.md) and [psychological method/outcome cards](45_PSYCHOLOGICAL_METHODS_AND_OUTCOMES.md) extend selected study; their reading scopes, gaps and current check states remain separate from completed specialty training.
+Read each relevant section in full. Check the sources, scope and gaps. Indexing alone cannot establish clinical validity.
 
 - [Movement, device safety, vision and scalp products](46_EXERCISE_VISION_AND_SCALP.md).
 - [Tick and snake exposures](47_TICKS_AND_SNAKEBITES.md), including the unresolved difference in official tick-removal advice.
 
-- [Cellular, renal and measurement foundations](48_CELLULAR_AND_RENAL_FOUNDATIONS.md): selected broader study with source conflicts and explicit depth limits.
+- [Cellular, renal and measurement foundations](48_CELLULAR_AND_RENAL_FOUNDATIONS.md): source conflicts and reading limits.
 
-- [Inflammation, energy and headache foundations](49_INFLAMMATION_ENERGY_AND_HEADACHE.md): selected processes, inference limits and symptom-assessment context. Paired-measurement methods are in **evidence methods**.
+- [Inflammation, energy and headache foundations](49_INFLAMMATION_ENERGY_AND_HEADACHE.md): see **evidence methods** for paired measurements.
 
 - [Measurement, kinetic-model and transfer study](50_MEASUREMENTS_MODELS_AND_TRANSFER.md): selected oxygen/acid-base, glucose-regulation, PK-model and cognitive-trial questions.
 
 - [Methods, populations and follow-up](51_METHODS_POPULATIONS_AND_FOLLOWUP.md): GI test purpose, selected endometriosis extension appraisal and chart-specific growth interpretation.
 
-- [Detection, programme outcomes and attention tasks](52_DETECTION_OUTCOMES_AND_ATTENTION.md): selected hypertension evidence and adult sport-task appraisal; sampling models are in evidence methods.
+- [Detection, programme outcomes and attention tasks](52_DETECTION_OUTCOMES_AND_ATTENTION.md): hypertension screening and attention tasks in adult sport. See **evidence methods** for sampling models.
 
 - [Treatment outcomes and diagnostic reasoning](53_TREATMENT_OUTCOMES_AND_DIAGNOSTIC_REASONING.md)
 - [Models, strategies and iron markers](54_MODELS_STRATEGIES_AND_IRON_MARKERS.md)

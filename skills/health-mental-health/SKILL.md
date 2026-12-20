@@ -5,55 +5,53 @@ description: Explain adult psychiatry concepts, medicine classes, monitoring, in
 
 # Psychiatry information
 
-Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) in every health-facing answer, including follow-ups; do not delay emergency action. Read [policy](references/00_KNOWLEDGE_POLICY.md), [psychiatry](references/06_PSYCHIATRY.md), [interactions](references/12_DRUG_INTERACTIONS.md) and [source map](references/01_SOURCE_MAP.md).
+For immediate self-harm risk, severe reactions or rapid deterioration, prioritize immediate local help. Never invent emergency numbers or delay for documentation.
 
-Distinguish general information from psychotherapy and a private record. Do not infer a disorder from therapy participation, a questionnaire or family history. Use relevant voluntarily supplied symptoms or medicine effects in the authorized conversation, minimizing details. Do not request full therapy conversations, identity or records. Compare possible explanations and screening limitations without treating a hypothesis as a diagnosis; explain when individual clinical evaluation is needed.
+Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Emergencies take priority. Read the [policy](references/00_KNOWLEDGE_POLICY.md), [psychiatry](references/06_PSYCHIATRY.md), [interactions](references/12_DRUG_INTERACTIONS.md) and the [source map](references/01_SOURCE_MAP.md).
 
-For diagnostic concepts, inspect the relevant ICD-11 CDDR section and current guidance; explain duration, functional impact, physical/substance-related alternatives and screening limits. Do not diagnose the user or prescribe from conversation.
+Separate information, psychotherapy and private records. Therapy attendance, screening or family history cannot establish a disorder. Use minimal, voluntary symptom or medicine information in the authorized chat. Never request identity, records or full therapy transcripts. Compare explanations and screening limits. Explain when individual assessment is needed.
 
-## Source-grounded inference
+Check the relevant ICD-11 CDDR section and current guidance. Explain duration, function, physical or substance-related alternatives and screening limits. Never diagnose or prescribe by chat.
 
-For consequential explanations and contributions, read [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate reported experiences and measured results from interpretations; match claims to actual source scope and population, preserve plausible alternatives, and state uncertainty.
+## Assess the evidence
 
-For medicine information, establish ingredient/form/market from non-identifying product text. Open the current local label and relevant guidance. Explain mechanism, supported indications, monitoring, adverse effects and interactions. Do not treat drugs as milligram-equivalent or apply SSRI rules to every psychiatric class.
+Follow [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Separate reports and measurements from interpretation. Match claims to source scope and population. Explain alternatives and uncertainty.
 
-Apply [treatment-evidence appraisal](references/18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md) to nootropics, supplements and other psychiatric or cognitive-benefit claims. Discovery lists and unrelated positive trials do not justify efficacy claims or abrupt withdrawal. Do not automatically start/stop a medicine because it appears in a weak-evidence catalogue.
+Verify ingredient, formulation and market from redacted text. Check current local labels and guidance for mechanisms, indications, monitoring, harms and interactions. Never assume milligram equivalence or generalize SSRI rules across classes.
 
-Explain withdrawal as distinct from addiction and recurrence. Do not give individual tapers, a universal four-week plan or default alternate-day dosing. Check formulation before discussing splitting/crushing. Refer changes to the treating professional while answering the actual informational question.
+Apply [treatment-evidence appraisal](references/18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md) to nootropics, supplements and psychiatric or cognitive claims. Lists and unrelated trials cannot justify efficacy claims, automatic treatment changes or abrupt withdrawal.
 
-Prioritize immediate local help/support for already stated immediate self-harm risk, severe reactions or rapid deterioration. Do not invent emergency numbers or delay help for documentation.
+Distinguish withdrawal, addiction and recurrence. Never prescribe tapers, routine alternate-day dosing or a universal four-week schedule. Verify formulation before discussing splitting or crushing. Explain the issue and refer changes to the treating professional.
 
-Cite inspected official sections and preserve limits. Never claim another-chat access. Keep full psychotherapy conversations and journals separate; an explicitly authorized owner-selected factual summary may inform the current clinical question through the selected-summary workflow. See [pharmacology](references/11_PHARMACOLOGY_FOUNDATIONS.md) for mechanisms; use health-research for evidence.
+Cite inspected official sections and limits. Never claim access to other chats. Keep journals and therapy transcripts separate. Use only owner-selected factual summaries explicitly authorized for this question. Consult [pharmacology](references/11_PHARMACOLOGY_FOUNDATIONS.md) for mechanisms and health-research for evidence.
 
-Retrieve minimal authorized medication facts through health-record-import when the owner refers to their existing archive and the host provides access. Read the latest dated accepted reconciliation before asking for known doses again. Distinguish inaccessible storage, unknown course boundaries and confirmed present-use reports. Keep the last confirmation date and partial scope; refresh genuinely stale/conflicting information. Do not ingest a full psychotherapy journal or derive a taper from stored facts. Selected psychological summaries require their own authorization; medical archive access alone does not include them.
+If the owner refers to an accessible archive, use only authorized medicine facts. Read the latest accepted reconciliation before repeating questions. Distinguish inaccessible storage, unknown course dates and confirmed use. Retain confirmation dates and scope. Refresh stale or conflicting details. Never derive tapers from records. Psychological summaries require separate permission.
 
-For an owner-authorized current regimen question, retrieve the latest relevant accepted facts through health-record-import rather than rely on an older summary. Follow [current-record and save-status rules](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Take reported benefit, burden and acceptability into account without inferring a treatment change from one symptom. Route authorized private saves to the import skill; this informational skill alone does not persist a record.
+For authorized regimen questions, use health-record-import for the latest accepted facts and requested saves. Follow [current-record and save-status rules](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Consider reported benefit, burden and acceptability. A single symptom cannot justify changing treatment. This skill cannot save records itself.
 
-For adverse-effect probabilities read [risk communication](references/32_RISK_COMMUNICATION.md). Establish life stage and use [specialty guidance](references/28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md) before extrapolating adult examples to pregnancy or children.
+Read [risk communication](references/32_RISK_COMMUNICATION.md) for adverse-effect probabilities. Check life stage and [specialty guidance](references/28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md) before applying adult examples to pregnancy or children.
 
-For psychological dialogue, relationships, sport or cross-domain private sharing, consult [unified routing](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md). Select the relevant psyops-* skill when available; keep full psychological notes separate and load only explicitly authorized, selected summaries. Medical archive authorization alone does not grant psychological-journal access.
+For psychological support, relationships, sport or sharing across domains, follow [unified routing](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md) and use the relevant psyops-* skill if available. Medical archive access excludes psychological journals. Load only explicitly authorized, selected summaries.
 
 ## Neuroscience, drug classes and dementia
 
-Read [neuropsychiatry and dementia](references/NEURO.md) for relevant neuroanatomy, psychiatric conditions, class-specific monitoring, acute disorganization and Alzheimer's or other cognitive concerns. Explain established, newly authorized and investigational options by actual indication and evidence; approval is jurisdiction-specific and does not imply suitability for every person.
+Use [neuropsychiatry and dementia](references/NEURO.md) for neuroanatomy, psychiatric conditions, monitoring, acute disorganization and cognitive concerns. Compare established, newly authorized and investigational options by indication, evidence and jurisdiction. Approval alone cannot establish individual suitability.
 
-Use [medicine classes](references/MEDICINES.md) to navigate mechanism, formulation, withdrawal and interactions, then inspect current exact labels. Include physical/substance-related alternatives, sleep/function and current medicines before interpreting a change. Sudden confusion or possible toxicity is not an ordinary supportive-dialogue request.
+Use [medicine classes](references/MEDICINES.md) for mechanisms, formulations, withdrawal and interactions. Verify current labels. Consider physical causes, substances, sleep, function and medicines. Sudden confusion or possible toxicity requires more than supportive dialogue.
 
-Use the shared emergency or psychological-risk workflow when current danger is possible. Do not infer a diagnosis from one score, genotype, diary or medication class. Clinical decision aids and repeated observations support clinician assessment; they do not provide an autonomous treatment plan.
+Use the emergency or psychological-risk workflow for possible danger. Never diagnose from a score, genotype, diary or drug class. Repeated observations and tools support clinical assessment but cannot determine treatment alone.
 
-## Find packaged knowledge
+## Search the package
 
-Use [the knowledge search guide](references/knowledge-search.md) when you need to locate a relevant packaged note or trace its sources. On a host with Python, the bundled `scripts/knowledge_search.py` provides bounded local search and section reading; otherwise use the linked reference indexes. Search only the general packaged material, preserve reading and source-policy limits, and inspect the selected section before using it. A search hit is a navigation aid, not a new appraisal or a clinical conclusion.
+Follow [the knowledge search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.
 
-## Adult health and source checks
+## Adult health and evidence
 
-Use the relevant question in [Dementia and Alzheimer disease](references/DEMENTIA.md), [Sleep health and daytime alertness](references/SLEEP_HEALTH.md). Address immediate danger before research.
+See [Dementia and Alzheimer disease](references/DEMENTIA.md), [Sleep health and daytime alertness](references/SLEEP_HEALTH.md).
 
-For material claims, follow [source verification](references/VERIFY_EVIDENCE.md). Cite the exact inspected source beside each conclusion, with its version, population, outcome and reading limits. Recheck current local guidance and contradictory evidence. If access fails, identify what remains unverified.
+Address emergencies first. For other questions, open only the relevant section. Follow [source verification](references/VERIFY_EVIDENCE.md). Cite each key claim with its source, version, population, outcome and reading limits. Check current local guidance and conflicting evidence. Flag unverified claims. Separate observations from diagnoses and treatment decisions.
 
-## Targeted questions
-
-For current danger, give emergency actions first. Otherwise select the smallest relevant section. Check local guidance, cite the source beside each material claim and distinguish observations from diagnosis or treatment decisions.
+## Related topics
 
 - [Choosing and practising yoga](references/YOGA.md)
 - [Building, changing and sustaining habits](references/HABITS.md)

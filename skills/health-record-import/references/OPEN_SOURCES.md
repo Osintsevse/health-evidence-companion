@@ -1,6 +1,6 @@
 # Open journals and medical references
 
-For worked examples, read [trial appraisals](JOURNAL_APPRAISAL.md). This directory is a starting point for expansion. It is not a census of journals. Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+For worked examples, read [trial appraisals](JOURNAL_APPRAISAL.md). This directory covers selected journals. Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — journal directories, reference books, regional indexes, article access, corrections, preprints, subscriptions.
 
@@ -117,7 +117,7 @@ For complex combinations, a licensed interaction monograph can help check mechan
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1140 — [Dermatology Practical & Conceptual — About the Journal](https://www.dpcj.org/index.php/dpc/about). Live site, section as retrieved, checked 2026-12-15. Scope, public access to research articles and external peer review. Journal policies. A specific article still requires an individual design and rights check.
 - S1141 — [Acta Dermato-Venereologica — About the Journal](https://medicaljournalssweden.se/actadv/about). Live site, section as retrieved, checked 2026-12-15. Open access, dermatology and venereology topics, research articles and short communications. Public editorial overview. No claim that every item represents comparative evidence.

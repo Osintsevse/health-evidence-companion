@@ -1,40 +1,30 @@
-# Health Evidence Companion: manual setup
+# Set up Health Evidence Companion
 
-[Download latest plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion.zip) | [Releases](https://github.com/Osintsevse/health-evidence-companion/releases) | [Setup prompt](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/setup-prompt.txt)
+**[Download latest plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion.zip)** · [Releases](https://github.com/Osintsevse/health-evidence-companion/releases) · [Setup prompt](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/setup-prompt.txt)
 
-English instructions; answers in your language. No required local Codex, Python, server or medical API key for a supported browser installation. The target is a personal/workspace copy, not publication in the public directory. Account features and host medical/data policies still apply; manual installation may be scanned or refused. A ZIP cannot unlock features or bypass a refusal.
+The plugin answers in your language. A supported browser installation needs no local server, Codex, Python or medical API key. Host features and policies vary. If the host rejects the medical use, stop. Do not remove safeguards or change installation methods to bypass a refusal.
 
 ## Personal ChatGPT copy
 
-1. Download the maintainer's `health-evidence-companion.zip`, not the generic GitHub source ZIP or `-source.zip`.
-2. If your account/workspace offers **Plugin Creator**, start a new chat, select it with `@`, and attach the ZIP as reference material. If it offers a supported direct plugin upload/import control, use that instead.
-3. Send the [setup prompt](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/setup-prompt.txt). Preserve all packaged skills, their references, the medical purpose, practical symptom/self-care workflows and limits. Review which files were actually included and the manifest version.
-4. Complete the host's creation/install process only if permitted. In a new chat, select the resulting plugin with `@` and try: "Compare possible causes of an adult cough, safe home observations and when an examination helps; cite current primary sources and answer in my language."
-5. To contribute, try: "Review this public study [URL] and open a knowledge PR for Osintsevse. Do not merge." Submission needs available connected GitHub tools and account permissions; otherwise obtain an evidence card and PR draft.
+1. Download `health-evidence-companion.zip` from the release. Avoid the source archives.
+2. Use the plugin import control if available. Otherwise, if your account offers Plugin Creator, select it with `@`, attach the ZIP and send the setup prompt above. If the host cannot read the ZIP, provide the requested extracted skill files and references.
+3. Check the version, skill list, relative links, symptom and self-care instructions, safety limits and privacy rules. Wait for installation confirmation.
+4. Open a new chat, select the plugin and ask “What could cause a cough in an adult? What can I safely observe at home, and when should I seek care? Cite current primary sources.”
 
-Official guidance documents creation with instructions/reference files. It does not establish a universal ZIP importer or faithful ZIP reconstruction for every account. If the ZIP cannot be inspected, attach extracted SKILL.md/reference files when asked. If host policy rejects the medical workflow, stop that installation attempt; do not disguise the purpose, strip safeguards or retry through another surface to evade the restriction. Personal setup has not been tested in a separate user's account.
+A host may omit files during import. We have not tested installation in a separate personal account or workspace.
 
 ## Workspace import
 
-An eligible workspace admin can import this repository's marketplace: **Admin > Plugins > Add > Import marketplace**, repository `https://github.com/Osintsevse/health-evidence-companion`, root path (blank), chosen branch/tag (for example `v0.3.0`). The `.agents/plugins/marketplace.json` catalog references the root portable package. Review import findings and configure eligible roles. A tag pins a snapshot; main allows supported sync. Sharing/installation and access to a connected GitHub account remain separate controls. This import was not exercised in a separate workspace.
+Where available, an admin can use **Admin > Plugins > Add > Import marketplace**. Enter `https://github.com/Osintsevse/health-evidence-companion` and leave the root path blank. The catalog is `.agents/plugins/marketplace.json`. Choose a release tag for a fixed version or `main` for supported sync. Review findings and assign roles. GitHub account access requires separate permission.
 
 ## If plugin creation is unavailable
 
-Use supported ordinary ChatGPT Project instructions/reference-file features with the source material where the host permits this medical-information use; this is reference use, not an installed plugin or an exemption from restrictions. Upload only the needed general modules and preserve their policies/source map. Availability, file limits and citations depend on the host. Do not use this path to bypass an explicit policy refusal.
-
-For local Codex, download/clone the repository and ask its skill installer to install the packaged `skills/` folders with their references. Alternatively, copy them to your local user's `.agents/skills/` directory using the documented local-skill mechanism, preserving existing unrelated skills. This is a local option; it does not install a browser plugin.
+Where permitted, use the relevant general modules, policies and source map as Project references. File limits and citation support vary. This does not install a plugin. For local skills or Claude, see [platform setup](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/platforms.md).
 
 ## Updating and privacy
 
-Personal copies are snapshots. Download the new ZIP, open the copy's edit workflow, replace the instructions/references, verify version and rerun a sample question. A GitHub merge alone does not update it. Workspace GitHub sync uses its own controls.
+Replace a personal copy's instructions and references through its edit controls, then repeat the version and response checks. Workspace sync is separate. Read the [PsyOps migration guide](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/unification.md) before disabling a standalone copy.
 
-Use only necessary symptom, medicine or non-identifying result details in an authorized host conversation. Actual cases must never enter public issues, PRs, releases or search queries. Remove identifiers from documents where practical. The package provides no publisher patient archive or secure storage. Every health-facing answer includes a short disclaimer; it cannot confirm diagnoses or change prescription treatment independently.
+Share only necessary, non-identifying details in an authorized conversation. Never put real cases in public reports, code or searches. Follow [private archive setup](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/private-archive-setup.md) for personal records. Installation grants no storage access. Health replies include a short disclaimer and cannot confirm diagnoses or change prescriptions.
 
-Sources checked 2026-10-07: [Build plugins](https://learn.chatgpt.com/docs/build-plugins), [Plugins](https://learn.chatgpt.com/docs/plugins), [Workspace GitHub import](https://learn.chatgpt.com/docs/enterprise/plugin-management), [Local skills](https://learn.chatgpt.com/docs/build-skills).
-
-For private photographs, reports and longitudinal history, see [private archive setup](private-archive-setup.md).
-
-
-For supported Codex and Claude package layouts and installation commands, see [platform setup](platforms.md).
-
-Version 0.6.0 also includes the six psyops-* psychology skills. Read [combined-package migration](unification.md) before replacing a standalone PsyOps installation. Existing private archives are not moved or connected by package installation.
+Guidance checked 2026-10-07 — [Build plugins](https://learn.chatgpt.com/docs/build-plugins), [Plugins](https://learn.chatgpt.com/docs/plugins), [Workspace GitHub import](https://learn.chatgpt.com/docs/enterprise/plugin-management), [Local skills](https://learn.chatgpt.com/docs/build-skills).

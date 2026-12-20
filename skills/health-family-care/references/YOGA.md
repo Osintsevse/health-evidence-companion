@@ -1,6 +1,6 @@
 # Choosing and practising yoga
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — yoga, class selection, modifications, chronic back pain, hot yoga.
 
@@ -76,7 +76,7 @@ Sprains and strains can occur. Beginners should skip headstands, shoulder stands
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1244 — [Jonathan Takahashi for Veterans Health Administration — An Introduction to Yoga for Whole Health](https://www.va.gov/WHOLEHEALTH/veteran-handouts/docs/Yoga-508Final-9-4-2018.pdf). VA handout, 2018 file version, checked 2026-12-15. Pages 5 to 8, examples of class labels, pace, support, teacher selection and trial classes. Older orientation material. Style names vary. No clinical effects, instructor endorsement or credential requirement inferred.
 - S1243 — [National Center for Complementary and Integrative Health — Yoga: Effectiveness and Safety](https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety). Updated 2023-08, checked 2026-12-15. Practice variation, general wellness, stress, caution in pregnancy and older age, injury prevention, instructor and clinical consultation. Agency overview with heterogeneous programmes. No disease-specific effect sizes or claims of style superiority drawn from this source.

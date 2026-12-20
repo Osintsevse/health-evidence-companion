@@ -1,6 +1,6 @@
 # When conditions and treatments interact
 
-Start with what changed. For each condition list the goal, current treatment, shared measurements, danger signs and conflicts with other instructions. Agree who coordinates review, what to monitor, and when. See [daily routines](LIVING_WITH_CONDITIONS.md), [organ questions](ORGAN_SYSTEMS.md) and [medication interactions](DRUG_INTERACTIONS.md). Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Start with what changed. For each condition list the goal, current treatment, shared measurements, danger signs and conflicts with other instructions. Agree who coordinates review, what to monitor, and when. See [daily routines](LIVING_WITH_CONDITIONS.md), [organ questions](ORGAN_SYSTEMS.md) and [medication interactions](DRUG_INTERACTIONS.md). Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — multimorbidity, asthma and allergy, steroids and glucose, kidney and heart disease, diabetes complications.
 
@@ -66,7 +66,7 @@ Aspirin, ibuprofen and some medicines used for heart problems such as beta block
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S333 — [Food allergy](https://www.nhs.uk/conditions/food-allergy/). Page reviewed 2026-08-20, checked 2026-12-15. Label checks, dining, air travel, emergency medicines, severe reactions. Local products and authorizations vary. No allergy challenge or elimination protocol.
 - S177 — [NHS - Anaphylaxis](https://www.nhs.uk/conditions/anaphylaxis/). Page reviewed 2023-06-21, checked 2026-12-15. Respiratory and throat signs with or without rash, adrenaline auto-injector, ambulance and positioning. Older page. Check current emergency guidance and the prescribed device. Injector instructions do not transfer to nasal sprays.

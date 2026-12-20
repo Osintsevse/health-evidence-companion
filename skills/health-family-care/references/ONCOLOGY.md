@@ -1,6 +1,6 @@
 # Cancer assessment and care
 
-Check urgent treatment complications before interpreting test results. For evidence of new indications see [emerging therapies](EMERGING_THERAPIES.md). Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Check urgent treatment complications before interpreting test results. For evidence of new indications see [emerging therapies](EMERGING_THERAPIES.md). Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — oncology, screening, biopsy, stage and grade, biomarkers, fever on chemotherapy, palliative care.
 
@@ -66,7 +66,7 @@ Palliative care can start while treatment to control or cure cancer continues. I
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S286 — [Sepsis](https://www.nhs.uk/conditions/sepsis/). Reviewed 2026-05-14, checked 2026-12-15. Immediate assessment for new confusion or very fast breathing in the setting of infection and risk with chemotherapy. England emergency pathway. Use the local emergency number elsewhere. No home sepsis exclusion.
 - S1014 — [National Cancer Institute — Infection and Neutropenia during Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/infection). Reviewed 2020-01-23, checked 2026-12-15. Infection alarms, 38 degrees Celsius example, urgency, contacting the cancer team and fever medicines masking illness. Urgent oncology education. This is not a case definition or permission to wait for a threshold.

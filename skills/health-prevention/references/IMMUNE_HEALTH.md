@@ -1,6 +1,6 @@
 # Immune function and recurrent infections
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — immunodeficiency, recurrent infection, immunoglobulins, zinc and supplements.
 
@@ -36,7 +36,7 @@ An infection and the time of the blood draw can affect serum zinc. Review diet, 
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S979 — [CDC — About Primary Immunodeficiency (PI)](https://www.cdc.gov/primary-immunodeficiency/about/). US CDC, dated 2026-04-20. What it is, age of recognition, signs and symptoms, referral and family health history. Public health overview across ages. The examples lack sensitivity, specificity and a validated threshold for referral.
 - S980 — [CDC — Altered Immunocompetence](https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html). US CDC, page dated 2024-06-26, identifies guidance as of 2023-08-01. Updates and General Principles only for the distinction between primary and acquired conditions, medication effects, quantitative antibodies, specific antibodies and cellular measures. Vaccination context and expert consensus incorporating older IDSA guidance. Used for concepts only. No current vaccine schedule, diagnostic workup or treatment decision inferred.

@@ -1,6 +1,6 @@
 # Adult urology
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — urinary retention, visible blood in urine, kidney infection, acute scrotal pain, UTI prevention.
 
@@ -66,7 +66,7 @@ A double-blind UK trial randomly allocated 598 women to daily D-mannose or place
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S169 — [NIDDK - Symptoms and Causes of Urinary Retention, reviewed 2019-12](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes). Page reviewed 2019-12. Acute and chronic patterns, when to seek help, obstruction, weak contraction and surgery. US public education. Older review. No postoperative waiting period or management protocol.
 - S964 — [NIDDK — Diagnosis of Urinary Retention](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/diagnosis). Page reviewed 2019-12. History, examination, postvoid residual urine measurement, lab tests and uroflowmetry. US public education. Older review. No universal residual threshold or test sequence.

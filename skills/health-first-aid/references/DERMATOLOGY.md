@@ -1,6 +1,6 @@
 # Skin diseases and changing lesions
 
-For fever with a rapidly spreading rash, airway symptoms, severe illness or a painful blistering eruption, address danger first. Never delay help for a photograph. For eczema research on water and bath additives see [trial appraisals](JOURNAL_APPRAISAL.md). Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+For fever with a rapidly spreading rash, airway symptoms, severe illness or a painful blistering eruption, address danger first. Never delay help for a photograph. For eczema research on water and bath additives see [trial appraisals](JOURNAL_APPRAISAL.md). Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — rash, eczema, contact dermatitis, psoriasis, acne, rosacea, hives, skin infection, melanoma.
 
@@ -172,7 +172,7 @@ Sunburn, tanning beds, numerous moles and immune suppression can raise melanoma 
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S488 — [Stevens-Johnson syndrome - NHS](https://www.nhs.uk/conditions/stevens-johnson-syndrome/). Page reviewed 2026-03-04, checked 2026-12-15. Rash after medicines or infection, mucosal injury, blistering, emergency hospital care and future avoidance. Severe reaction recognition only. No automated attribution to a drug.
 - S1116 — [England — Angioedema](https://www.nhs.uk/conditions/angioedema/). Page reviewed 2026-08-25, checked 2026-12-15. Emergency and urgent features, association with hives, allergic and non-allergic causes. Do not infer mechanism or select treatment from appearance.

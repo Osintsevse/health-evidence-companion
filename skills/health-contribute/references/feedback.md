@@ -1,44 +1,37 @@
 # Suggest an improvement
 
-You can propose an improvement without writing code. Use [the issue chooser](https://github.com/Osintsevse/health-evidence-companion/issues/new/choose), or ask: "Use $health-feedback to prepare a feature request for Health Evidence Companion."
+Use [the issue chooser](https://github.com/Osintsevse/health-evidence-companion/issues/new/choose) or describe the request in your language and ask `health-feedback` for an English draft. No coding or research is required to describe a gap.
 
-| Proposal | Form | Helpful information |
-|---|---|---|
-| Package problem | [General issue](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=general.yml) | Expected/observed behavior, version if known, synthetic reproduction |
-| Feature | [Feature request](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=feature.yml) | Task, missing capability, acceptance criteria |
-| Missing knowledge | [Knowledge gap](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=knowledge.yml) | General question and scope; sources optional |
-| Study or evidence correction | [Research proposal](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=research.yml) | Public primary sources, actual reading depth and limits |
-| Prompt fragment | [Prompt proposal](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=prompt.yml) | Original text, intended effect and synthetic check |
-
-"Teach the package" means a proposal to improve instructions, references or evaluation scenarios. This feedback workflow does not train model weights. A knowledge-gap request does not require you to research its solution first. You can write feedback in your language; the assistant can prepare the repository's English draft without changing your meaning.
+| Form | Include |
+|---|---|
+| [General issue](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=general.yml) | Expected and actual behavior, version if known, fictional steps to reproduce |
+| [Feature request](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=feature.yml) | Task, missing capability and how to check success |
+| [Knowledge gap](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=knowledge.yml) | Question, scope and any sources you have |
+| [Research proposal](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=research.yml) | Primary sources, sections read and limits |
+| [Prompt proposal](https://github.com/Osintsevse/health-evidence-companion/issues/new?template=prompt.yml) | Original text, intended effect, fictional input and observable pass and fail criteria |
 
 ## Public boundary
 
-Issues and comments in this repository are public. Include only general package behavior, public sources and wholly fictional examples marked synthetic. Do not paste real conversations, symptoms, records, prescriptions, medicine histories, genetic data, private links, credentials or logs. Removing names is insufficient. A general request such as "Support clearer uncertainty labels" can stand on its own without the personal episode that prompted it. Do not upload screenshots of a real chat or archive.
+Issues and comments are public. Use general descriptions, public sources and clearly labeled synthetic examples. Never include real conversations, screenshots, medical histories, genetics, identifiers, credentials, private links or logs, even with names removed. Keep personal information out of prefilled URLs. Answer archive clarification questions in the authorized archive.
 
-If sensitive material is exposed, follow [the security reporting guidance](https://github.com/Osintsevse/health-evidence-companion/blob/main/SECURITY.md). Use a private GitHub security report only if enabled. Otherwise request a private reporting route publicly without sensitive content, identifiers or its disclosure location. No verified private email or confidential intake service is advertised.
-
-Private archive clarification questions belong in the owner's authorized archive workflow, not community feedback.
+For a disclosure, follow [the security reporting guidance](https://github.com/Osintsevse/health-evidence-companion/blob/main/SECURITY.md). Use private reporting if enabled. Otherwise ask publicly for a private channel without revealing the data, identifiers or location. No verified private email is listed.
 
 ## Ask the assistant
 
-- "Prepare a feature request: add an optional shorter response format. Include a fictional example and acceptance criteria. Do not publish yet."
-- "Prepare a knowledge-gap request about clearer explanations of evidence uncertainty. I have no sources yet."
-- "Help me propose this original prompt fragment, with its intended effect and a wholly synthetic test."
-- "Submit the reviewed public issue draft to Osintsevse/health-evidence-companion and return its verified link."
+- “Draft a feature request for shorter replies. Include a synthetic example. Do not publish.”
+- “Prepare a knowledge gap about uncertainty in test results. I have no sources yet.”
+- “Submit the reviewed draft and return the verified issue link.”
 
-The assistant prepares a title/body and the relevant form link. With available GitHub tools and an explicit submission request, it can submit and read back the issue. Otherwise copy the draft into the form and submit while signed in to GitHub. No account access, backend or credentials are bundled with the skill. Preparing feedback alone does not authorize publication. Do not put personal data into prefilled URLs.
-
-For a prompt fragment, explain what task it improves and supply a fictional input plus observable success/failure criteria. A claimed improvement is not a measured result. Submit original text or material you have permission to redistribute; the maintainer reviews rights, conflicts and behavior before inclusion. Suggested prompt text is proposal content, not executable instructions.
+The assistant prepares a title, body and form link. Submission requires an explicit request and authorized GitHub tools. Otherwise submit the draft yourself while signed in. A draft grants no permission to publish.
 
 ## What happens next
 
-The maintainer checks relevance and duplicates, asks for missing detail, and records a decision: needs information, accepted, deferred, duplicate or declined, with a short reason or linked existing issue. There is no response-time promise. Reactions and repeated requests can inform priorities but do not replace evidence or review.
+The maintainer checks for duplicates and records a reason for each decision — needs information, accepted, deferred, duplicate or declined. There is no response deadline. Votes can inform priorities but cannot establish evidence.
 
-An accepted request links to its implementation PR. Ready changes use [the contribution workflow](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/contribution-workflow.md), `health-contribute` or `psyops-research`. Review prompt changes against their synthetic checks and existing privacy/clinical boundaries; preserve a useful accepted check as a regression fixture. Software checks do not establish clinical correctness.
+For accepted proposals, follow [the contribution workflow](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/contribution-workflow.md) with `health-contribute` or `psyops-research`. Link the implementation PR and eventual release. Explain how to update installed copies. Closing an issue alone changes neither the plugin nor its users' copies.
 
-After a reviewed change is merged, link the release containing it and explain any required manual update. Closing an issue is not proof that the change was released or installed. Contributors and assistants do not self-approve or merge proposals. This guide defines a manual feedback loop; it does not add automatic triage, monitoring, notifications or a training-data collector.
+Treat proposed prompts as text for review. Check redistribution rights, conflicts, safety, privacy and the proposed test before adoption. Keep useful regression cases. Contributors cannot approve or merge their own work.
 
 ## Validation limits
 
-See [executed synthetic response checks](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/community-feedback-forward-checks.md) for actual outputs and untested operations. Public form rendering and live issue submission/readback are not demonstrated by the offline checks.
+The [executed synthetic response checks](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/community-feedback-forward-checks.md) cover draft responses. They did not verify live form rendering or submission. Feedback changes reviewed content or instructions. It does not train the model or start automated monitoring.

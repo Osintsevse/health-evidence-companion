@@ -1,6 +1,6 @@
 # Emerging therapies and trial evidence
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — clinical trials, accelerated approval, tumor response, gene therapy, ctDNA.
 
@@ -56,7 +56,7 @@ On the FDA product page, STN 125787 lists ages two and up and STN 125785 lists a
 
 ## Sources and reading limits
 
-Use these links to check the scope. The source review register records sections read, dates, rights and limitations. A directory or product page establishes no clinical effect.
+Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.
 
 - S1016 — [National Cancer Institute — How Do Clinical Trials Work?](https://www.cancer.gov/research/participate/clinical-trials/how-trials-work). Updated 2024-11-08, checked 2026-12-15. Typical aims of early and comparative phases, randomization, adverse effects and treatment assignment. Common oncology designs. Verify each protocol, including atypical and combined phases.
 - S1019 — [US FDA — Project Confirm](https://www.fda.gov/about-fda/oncology-center-excellence/project-confirm). Live FDA overview, checked 2026-12-15. Oncology status lists, accelerated approval basis, response endpoint and confirmatory requirements and outcomes. US regulatory process. Recheck the indication and current label for a specific drug.

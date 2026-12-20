@@ -1,6 +1,6 @@
 # Gynaecology and cervical screening
 
-Selected questions reviewed 15 December 2026. Start with immediate safety and the relevant population. Recheck local guidance for decisions. Follow [the source verification guide](VERIFY_EVIDENCE.md) for a new claim.
+Selected questions reviewed 15 December 2026. Check immediate risks, population and current local guidance. [Verify new claims](VERIFY_EVIDENCE.md).
 
 **Topics** — pelvic pain, pregnancy bleeding, endometriosis, postmenopausal bleeding, cervical HPV testing.
 
@@ -46,7 +46,7 @@ The national overview describes cervical cytology (Pap testing) for women aged 2
 
 ## Sources and reading limits
 
-The links beside claims point to the source records below. Check the original population, method and endpoint before applying a result. The source review register preserves separate reading dates and rights.
+Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.
 
 - S968 — [England — Endometriosis](https://www.nhs.uk/conditions/endometriosis/). Page reviewed 2024-08-27. Bowel and bladder involvement, symptom patterns, functional impact, assessment, alternatives and possible referral. England. Public education. No inference about scan sensitivity, disease stage or fertility outcomes.
 - S368 — [NHS: Pelvic pain](https://www.nhs.uk/symptoms/pelvic-pain/). Page reviewed 2025-11-24. Causes, recurrent pain, urgent and immediate action sections including pregnancy. England. Symptom-based routing. Cannot establish the site of a pregnancy or the cause of pain.
