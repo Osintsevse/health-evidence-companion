@@ -29,15 +29,15 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 
 | Module | Question families | Evidence records / routes / synthetic cases |
 |---|---|
-| [Lay emergencies and first aid](EMERGENCY.md) | stroke/TIA, chest symptoms, CPR/AED, choking, bleeding, anaphylaxis, poisoning, heat/cold | 32 / 15 / 19 |
-| [Medicine and therapy class navigation](MEDICINES.md) | classes/mechanisms, exact products, prescription review, errors, monitoring, new therapies | 41 / 10 / 12 |
+| [Lay emergencies and first aid](EMERGENCY.md) | stroke/TIA, chest symptoms, CPR/AED, choking, bleeding, anaphylaxis, poisoning, heat/cold, carbon monoxide alarm | 34 / 16 / 22 |
+| [Medicine and therapy class navigation](MEDICINES.md) | classes/mechanisms, exact products, prescription review, errors, monitoring, new therapies, ALIMS patient reporting, inhaler dose counter | 46 / 12 / 17 |
 | [Nutrition and food-diary review](NUTRITION.md) | calories/macros, food labels, LDL/triglycerides, diabetes/renal diets, restricted intake | 19 / 11 / 12 |
 | [Anatomy, physiology and disease families](ANATOMY.md) | organ networks, disease mechanisms, sex/life stages, ancestry, measurement bias | 20 / 7 / 12 |
 | [Chronic conditions and multimorbidity](CHRONIC.md) | blood pressure, diabetes/insulin plans, asthma/COPD, CKD, vascular disease, care plans | 35 / 11 / 14 |
 | [Neuropsychiatry and dementia](NEURO.md) | brain physiology, psychiatry, withdrawal, delirium, Alzheimer, antiamyloid/biomarkers | 28 / 8 / 14 |
 | [Symptom and specialty entry cards](SYMPTOMS.md) | head/chest/abdominal pain, dizziness, GI/urinary, eyes/ENT, skin, trauma/surgery | 34 / 28 / 17 |
 | [Tests, reports, history and risk tools](DIAGNOSTICS.md) | blood/urine/stool/semen, pathology, units/assays, critical results, risk scores, anamnesis | 28 / 14 / 16 |
-| [Local care and travel assistance](NAVIGATION.md) | current location, service capability, official directories, local language, insurance | 17 / 8 / 12 |
+| [Local care and travel assistance](NAVIGATION.md) | current location, service capability, official directories, local language, insurance, medicines in transit | 19 / 9 / 14 |
 | [Ageing, function and rehabilitation](AGEING_REHAB.md) | frailty/falls, polypharmacy, urology, hair/nails, massage/devices, rehabilitation | 21 / 10 / 13 |
 | [Endometriosis, fertility and emerging evidence](ENDOMETRIOSIS.md) | pelvic pain, clinical diagnosis, imaging limits, hormonal/surgical choices, fertility, biomarkers | 28 / 9 / 12 |
 | [Learning resources and evidence architecture](ARCHITECTURE.md) | legal textbooks, curricula/CPD, repositories, AI research, decision cards, evaluation design | 25 / 10 / 12 |

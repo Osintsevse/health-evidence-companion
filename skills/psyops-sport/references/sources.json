@@ -11428,5 +11428,68 @@
     "retrieval_status": "NHS review 2026-10-15. Symptoms and immediate action including breathing and chest symptoms. Public guidance for urgency. Clinical assessment required.",
     "use": "POST-5, SYS-23 — Which symptoms after cholecystectomy need more than a diet change?",
     "checked_on": "2026-12-15"
+  },
+  {
+    "id": "S1271",
+    "title": "US CPSC, Carbon Monoxide Questions and Answers",
+    "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+    "region": "US",
+    "retrieval_status": "Undated public Q&A. Read fuel sources, symptoms, suspected exposure and alarm response. No exposure thresholds or building code advice.",
+    "use": "Getting outside, calling from safety and waiting for clearance.",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "S1272",
+    "title": "US CDC, Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather",
+    "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+    "region": "US",
+    "retrieval_status": "Reviewed 2026-08-21. Read recognition, vulnerable groups, exposure sources and diagnostic limitations including elapsed time and pulse oximetry. No treatment protocol or diagnostic accuracy estimate.",
+    "use": "Limits of ordinary oximetry and information for responders.",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "S1273",
+    "title": "ALIMS, Reporting adverse reactions to medicines",
+    "url": "https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/",
+    "region": "Serbia",
+    "retrieval_status": "Page timestamp 2024-12-30. Read Serbian sections on spontaneous reports, patient steps, reporting channels, offline forwarding and useful details. Human medicines only. No form submission or test of delivery.",
+    "use": "How a patient in Serbia can report a suspected reaction.",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "S1274",
+    "title": "US CDC Yellow Book, Traveling with Prohibited or Restricted Medications",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html",
+    "region": "US guidance for international travel",
+    "retrieval_status": "2026 edition, 2025-04-23. Read government contacts, labelling, customs during layovers and transport guidance. No destination-specific legal determination.",
+    "use": "Check restrictions for the exact route.",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "S1275",
+    "title": "US CDC Yellow Book, Travelers with Chronic Illnesses",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html",
+    "region": "US guidance for international travel",
+    "retrieval_status": "2026 edition. Read pre-travel preparation and checklist including clinician letter, supplies, devices, travel delays and time zones. No individual fitness assessment, airline approval or dosing change.",
+    "use": "Prepare a clinical plan and check carrier requirements.",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "S1276",
+    "title": "GlaxoSmithKline, Ventolin HFA albuterol sulfate metered aerosol, US label via DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967",
+    "region": "US",
+    "retrieval_status": "Instructions for Use revised April 2024. Read selected labelling sections 2.3, 16, 17 and device instructions on priming, cleaning, the spray count and disposal. No personal dose, effectiveness comparison or extrapolation to other devices.",
+    "use": "Distinguish aerosol counter readings from inhalation.",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "S1277",
+    "title": "Teva Respiratory, ProAir RespiClick albuterol sulfate metered powder, US label via DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4",
+    "region": "US",
+    "retrieval_status": "Prescribing information revised September 2022, Instructions for Use revised September 2020. Read selected sections 2.3, 2.4, 17 and device instructions on cap movement, counter, handling and discard limits. No stock claim or recommendation to switch products.",
+    "use": "Distinguish dry powder loading from successful inhalation.",
+    "checked_on": "2026-12-20"
   }
 ]

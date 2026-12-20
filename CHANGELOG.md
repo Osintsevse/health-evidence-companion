@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.14.0 - 2026-12-20
+
+- Explain what to do when a carbon monoxide alarm sounds and why a normal fingertip reading can mislead.
+- Compare two US inhaler counters, link patients in Serbia to ALIMS reporting and separate medical planning from border and carrier checks during travel.
+- Improve Russian and Serbian discovery of hearing loss and everyday safety topics.
+- Reject mismatched intake receipts and report missing queue components instead of implying an empty inbox.
+- Add a textbook workflow for edition checks, reading scope and original teaching cards.
+
 ## 0.13.0 - 2026-12-15
 
 - Add 36 adult health questions across eight areas with clinical navigation, direct sources, refresh triggers and fictional evaluation prompts.

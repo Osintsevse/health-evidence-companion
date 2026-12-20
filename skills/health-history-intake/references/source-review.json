@@ -11196,6 +11196,90 @@
       "use": "PAPER-3 \u2014 Does a peer programme prevent type 2 diabetes?",
       "limitations": "Full journal PDF and participant flow unavailable in this review. No prespecification, attrition, missing-data or full supplement audit.",
       "rights": "Jeemon et al. Article-specific CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Original factual synthesis. No figures, tables or third-party materials reproduced."
+    },
+    {
+      "topic": "emergency",
+      "local_key": "co-alarm",
+      "source_id": "S1271",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+      "publication_version": "Undated public Q&A",
+      "checked_on": "2026-12-20",
+      "retrieval_status": "Read fuel sources, symptoms, suspected exposure and alarm response.",
+      "use": "Getting outside, calling from safety and waiting for clearance.",
+      "limitations": "No exposure thresholds or building code advice.",
+      "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
+    },
+    {
+      "topic": "emergency",
+      "local_key": "co-recognition",
+      "source_id": "S1272",
+      "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+      "publication_version": "Reviewed 2026-08-21",
+      "checked_on": "2026-12-20",
+      "retrieval_status": "Read recognition, vulnerable groups, exposure sources and diagnostic limitations including elapsed time and pulse oximetry.",
+      "use": "Limits of ordinary oximetry and information for responders.",
+      "limitations": "No treatment protocol or diagnostic accuracy estimate.",
+      "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "alims-patient-report",
+      "source_id": "S1273",
+      "url": "https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/",
+      "publication_version": "Page timestamp 2024-12-30",
+      "checked_on": "2026-12-20",
+      "retrieval_status": "Read Serbian sections on spontaneous reports, patient steps, reporting channels, offline forwarding and useful details.",
+      "use": "How a patient in Serbia can report a suspected reaction.",
+      "limitations": "Human medicines only. No form submission or test of delivery.",
+      "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
+    },
+    {
+      "topic": "navigation",
+      "local_key": "travel-restricted",
+      "source_id": "S1274",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html",
+      "publication_version": "2026 edition, 2025-04-23",
+      "checked_on": "2026-12-20",
+      "retrieval_status": "Read government contacts, labelling, customs during layovers and transport guidance.",
+      "use": "Check restrictions for the exact route.",
+      "limitations": "No destination-specific legal determination.",
+      "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
+    },
+    {
+      "topic": "navigation",
+      "local_key": "travel-chronic",
+      "source_id": "S1275",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html",
+      "publication_version": "2026 edition",
+      "checked_on": "2026-12-20",
+      "retrieval_status": "Read pre-travel preparation and checklist including clinician letter, supplies, devices, travel delays and time zones.",
+      "use": "Prepare a clinical plan and check carrier requirements.",
+      "limitations": "No individual fitness assessment, airline approval or dosing change.",
+      "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "ventolin-hfa-counter",
+      "source_id": "S1276",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967",
+      "publication_version": "Instructions for Use revised April 2024",
+      "checked_on": "2026-12-20",
+      "retrieval_status": "Read selected labelling sections 2.3, 16, 17 and device instructions on priming, cleaning, the spray count and disposal.",
+      "use": "Distinguish aerosol counter readings from inhalation.",
+      "limitations": "No personal dose, effectiveness comparison or extrapolation to other devices.",
+      "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "respiclick-counter",
+      "source_id": "S1277",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4",
+      "publication_version": "Prescribing information revised September 2022, Instructions for Use revised September 2020",
+      "checked_on": "2026-12-20",
+      "retrieval_status": "Read selected sections 2.3, 2.4, 17 and device instructions on cap movement, counter, handling and discard limits.",
+      "use": "Distinguish dry powder loading from successful inhalation.",
+      "limitations": "No stock claim or recommendation to switch products.",
+      "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

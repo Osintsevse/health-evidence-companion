@@ -61,6 +61,7 @@ docs/knowledge-search-review.md
 docs/knowledge-search.md
 docs/laboratory-identity-review.md
 docs/learning-programme.md
+docs/textbook-workflow.md
 docs/longevity-bibliography.md
 docs/longevity-review-2026-10-18.md
 docs/longevity-study-plan.md

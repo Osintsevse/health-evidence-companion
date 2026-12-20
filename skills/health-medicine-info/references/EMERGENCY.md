@@ -91,6 +91,12 @@ For possible opioid overdose, call and support breathing/CPR; give available nal
 
 Move from fumes to fresh air only if safe; do not enter a contaminated enclosed space without specialist rescue equipment. Chemical eye/skin exposure needs prompt irrigation and poison guidance. US Poison Control advises at least 15–20 minutes for eyes and 15 minutes for skin. Oral advice differs: NHS advises no food/drink; US Poison Control allows a small amount of water/milk in certain caustic exposures only when alert and able to swallow. Do not universalise dilution: obtain substance-specific advice. Never give anything orally with impaired consciousness, convulsions or unsafe swallowing. S278 S277
 
+## Suspected carbon monoxide poisoning or a CO alarm
+
+**Get outside into fresh air immediately. Call local emergency services from outside.** Alert others as you leave. Act on a CO alarm even if everyone feels well. Do not stop to find the source. Count people outside, tell dispatch who might still be inside and stay out until emergency responders clear the building. Anyone with symptoms needs immediate medical assessment even if no alarm sounded. [S1271](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers)
+
+Think of carbon monoxide when several people in the same space develop headache, dizziness or nausea, especially near a fuel-burning heater or generator. A single person can also be affected. CO has no smell. A normal reading on an ordinary fingertip pulse oximeter cannot rule out CO poisoning. Tell responders about infants, possible pregnancy and when people left the site. Time away affects blood testing. [S1272](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html) [S1271](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers)
+
 ## Hypoglycaemia: swallowing is decisive
 
 First actions for someone awake and swallowing safely: **Give fast-acting glucose under the established diabetes plan; check glucose if readily available without delaying treatment.** Adult first-aid guidance uses 15–20 g glucose. Recheck in 10–15 minutes and repeat if still low under the plan; use the plan's longer-acting food after recovery. Get help if not improving. S281 S293

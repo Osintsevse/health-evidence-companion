@@ -10,3 +10,5 @@ __pycache__/
 patient-data/
 private-records/
 query-logs/
+/local-library/
+/torr_downloaded/
