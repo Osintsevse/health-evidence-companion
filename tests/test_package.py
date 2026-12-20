@@ -128,6 +128,7 @@ class PackageTests(unittest.TestCase):
         a = build(self.root, Path(self.temp.name) / 'a')
         b = build(self.root, Path(self.temp.name) / 'b')
         self.assertEqual(a['sha256'], b['sha256'])
+        self.assertEqual(a['platform_sha256'], b['platform_sha256'])
 
     def test_runtime_archive_excludes_developer_code(self):
         report = build(self.root)

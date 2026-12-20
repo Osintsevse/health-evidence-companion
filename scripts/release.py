@@ -57,8 +57,9 @@ def expected_assets(root, version):
     if report['version'] != version:
         raise ValueError('Build report and manifest version differ')
     platform_hashes=report.get('platform_sha256',{})
-    if platform_hashes and set(platform_hashes)!={'health-evidence-companion-claude-skills.zip','PLATFORMS.md'}:
-        raise ValueError('Unexpected platform assets')
+    if set(platform_hashes) != {'health-evidence-companion-claude-skills.zip', 'PLATFORMS.md',
+                                'psyops-chatgpt-project.zip'}:
+        raise ValueError('Missing or unexpected platform assets')
     names+=list(platform_hashes)
     hashes = {name: hashlib.sha256((root / 'dist' / name).read_bytes()).hexdigest()
               for name in names}
@@ -134,6 +135,7 @@ def notes(root, version, head):
         raise ValueError('Missing changelog section for the release version')
     url = f'https://github.com/{REPO}/releases/download/v{version}'
     return (f'Download the [plugin ZIP]({url}/health-evidence-companion.zip). '
+            f'For psychology only, download [PsyOps for ChatGPT Projects]({url}/psyops-chatgpt-project.zip). '
             f'Read [browser setup]({url}/SETUP.md) and the '
             f'[copy-and-paste setup prompt]({url}/SETUP_PROMPT.txt).\n\n'
             'The versioned plugin ZIP has the same bytes as the stable download. '

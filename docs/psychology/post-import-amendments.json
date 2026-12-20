@@ -92,10 +92,10 @@
     {
       "path": "knowledge/psychology/00_COMMON_INDEX.md",
       "original_import_sha256": "5b83a264dd9814e87f8312f620fa908f583d065c089b15a74c15109a02206f15",
-      "current_sha256": "851b58045552972170ac63048562b6862f4579b55c9ac230a51c47f8dea38d31",
-      "date": "2026-10-29",
-      "reason": " Add selected Dorofeev task-support sources or navigation; retain original import fingerprint and all prior evidence limits.",
-      "review_document": "docs/psychology/dorofeev-task-support-review.md"
+      "current_sha256": "40ccf45c279c90ca48b0437653166e5db7b08d6df20d01984bd82f6e494ef93b",
+      "date": "2026-12-20",
+      "reason": "Retain the task-support links, add social connection and distinguish the original edition from the current Health source register and audit location.",
+      "review_document": "docs/unification.md"
     },
     {
       "path": "knowledge/psychology/16_AUTO_ROUTING.md",
@@ -112,6 +112,22 @@
       "date": "2026-10-29",
       "reason": " Add selected Dorofeev task-support sources or navigation; retain original import fingerprint and all prior evidence limits.",
       "review_document": "docs/psychology/dorofeev-task-support-review.md"
+    },
+    {
+      "path": "knowledge/psychology/30_EVIDENCE_TRIAGE.md",
+      "original_import_sha256": "194c384b566fbab7894e38966b6f4d5cd37426d9e66f746f0ac8cc0e5c0dc3d5",
+      "current_sha256": "ec3205892d15a34971b29e7b82c07f04dbfbc5597c1455c9975264150b4bceef",
+      "date": "2026-12-20",
+      "reason": "Clarify that 102 records describes the historical register. Preserve reading limits.",
+      "review_document": "docs/unification.md"
+    },
+    {
+      "path": "docs/psychology/DISTRIBUTION.md",
+      "original_import_sha256": "fe1cb97d49019f746aa7d3b2dddc23207c067e510f2476e9c33d50db125fa85f",
+      "current_sha256": "aca8fbce4640e1a224ea48c26ae963057df4f75d71c65cc21a54d2ff95041cf1",
+      "date": "2026-12-20",
+      "reason": "Replace standalone installation paths with the Health plugin and psychology Project release instructions.",
+      "review_document": "docs/unification.md"
     }
   ]
 }

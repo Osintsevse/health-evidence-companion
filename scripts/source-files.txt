@@ -88,6 +88,8 @@ docs/psychology/evidence-rechecks-2026-10-08.json
 docs/psychology/import-provenance.json
 docs/psychology/post-import-amendments.json
 docs/psychology/source-link-check-2026-10-08.json
+docs/psyops-project/PROJECT_INSTRUCTIONS.md
+docs/psyops-project/START_HERE.md
 docs/publication.md
 docs/quick-start.md
 docs/research/drugbank-connector.md
@@ -325,6 +327,7 @@ scripts/configure_github.py
 scripts/evaluate_knowledge_search.py
 scripts/generate_archive_templates.py
 scripts/knowledge_search.py
+scripts/psyops_project.py
 scripts/release.py
 scripts/source-files.txt
 scripts/source_catalog.py
@@ -2212,6 +2215,7 @@ tests/test_package.py
 tests/test_platforms.py
 tests/test_psychology_records.py
 tests/test_record_tools.py
+tests/test_psyops_project.py
 tests/test_release.py
 tests/test_snapshot_safety.py
 tests/test_source_citations.py
