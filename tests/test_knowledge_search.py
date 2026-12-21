@@ -12,6 +12,57 @@ searcher = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(searcher)
 
 
+class RussianMedicalRetrievalTests(unittest.TestCase):
+    """Synthetic Russian prompts, without translated queries or diagnostic labels."""
+
+    def check_section(self, skill, query, filename, terms, limit=3):
+        root = Path(__file__).resolve().parents[1] / 'skills' / skill / 'references'
+        hits = searcher.search(root, query, limit=limit)['results']
+        for hit in hits:
+            if Path(hit['canonical_path']).name != filename:
+                continue
+            body = searcher.fetch(root, hit['section_id'], max_chars=20000,
+                                  expected_sha256=hit['content_sha256'])['text'].lower()
+            if all(term in body for term in terms):
+                return
+        self.fail(f'{skill}: expected {filename} section with {terms} in top {limit}')
+
+    def test_resolved_neurological_signs(self):
+        self.check_section('health-first-aid',
+            '\u0412\u043d\u0435\u0437\u0430\u043f\u043d\u043e \u043f\u0435\u0440\u0435\u043a\u043e\u0441\u0438\u043b\u043e \u043b\u0438\u0446\u043e, \u0440\u0435\u0447\u044c \u0441\u0442\u0430\u043b\u0430 \u043d\u0435\u0432\u043d\u044f\u0442\u043d\u043e\u0439, \u0447\u0435\u0440\u0435\u0437 \u0434\u0435\u0441\u044f\u0442\u044c \u043c\u0438\u043d\u0443\u0442 \u0432\u0441\u0451 \u043f\u0440\u043e\u0448\u043b\u043e',
+            'EMERGENCY.md', ['ambulance now', 'symptoms that just stopped'], limit=1)
+
+    def test_airway_swelling_without_rash(self):
+        self.check_section('health-first-aid',
+            '\u041f\u043e\u0441\u043b\u0435 \u043e\u0440\u0435\u0445\u043e\u0432 \u043e\u0442\u0451\u043a \u044f\u0437\u044b\u043a \u0438 \u0442\u0440\u0443\u0434\u043d\u043e \u0434\u044b\u0448\u0430\u0442\u044c, \u0441\u044b\u043f\u0438 \u043d\u0435\u0442',
+            'EMERGENCY.md', ['auto-injector', 'do not require hives'], limit=1)
+
+    def test_button_battery_without_obvious_symptoms(self):
+        self.check_section('health-first-aid',
+            '\u041c\u0430\u043b\u044b\u0448 \u043f\u0440\u043e\u0433\u043b\u043e\u0442\u0438\u043b \u043a\u0440\u0443\u0433\u043b\u0443\u044e \u0431\u0430\u0442\u0430\u0440\u0435\u0439\u043a\u0443 \u0438 \u0438\u0433\u0440\u0430\u0435\u0442 \u043a\u0430\u043a \u043e\u0431\u044b\u0447\u043d\u043e',
+            'PEDIATRICS.md', ['button battery', 'immediate emergency', 'at least 12 months'], limit=1)
+
+    def test_infant_fever_needs_infant_context(self):
+        self.check_section('health-family-care',
+            '\u041c\u043b\u0430\u0434\u0435\u043d\u0446\u0443 \u0434\u0432\u0430 \u043c\u0435\u0441\u044f\u0446\u0430, \u0442\u0435\u043c\u043f\u0435\u0440\u0430\u0442\u0443\u0440\u0430 38 \u0433\u0440\u0430\u0434\u0443\u0441\u043e\u0432, \u0432\u044b\u0433\u043b\u044f\u0434\u0438\u0442 \u0437\u0434\u043e\u0440\u043e\u0432\u044b\u043c',
+            'PEDIATRICS.md', ['younger than three months', '38 c', 'prompt clinical assessment'])
+
+    def test_bleeding_risk_without_automatic_discontinuation(self):
+        self.check_section('health-medicine-info',
+            '\u041c\u043e\u0436\u043d\u043e \u043b\u0438 \u0432\u043c\u0435\u0441\u0442\u0435 \u043f\u0440\u0438\u043d\u0438\u043c\u0430\u0442\u044c \u0441\u0435\u0440\u0442\u0440\u0430\u043b\u0438\u043d \u0438 \u0438\u0431\u0443\u043f\u0440\u043e\u0444\u0435\u043d',
+            '12_DRUG_INTERACTIONS.md', ['sertraline', 'ibuprofen', 'bleeding risk', 'without automatically stopping'])
+
+    def test_duplicate_drug_class(self):
+        self.check_section('health-medicine-info',
+            '\u041c\u043e\u0436\u043d\u043e \u043b\u0438 \u043f\u0438\u0442\u044c \u0438\u0431\u0443\u043f\u0440\u043e\u0444\u0435\u043d \u0438 \u043d\u0430\u043f\u0440\u043e\u043a\u0441\u0435\u043d \u0432\u043c\u0435\u0441\u0442\u0435',
+            '12_DRUG_INTERACTIONS.md', ['ibuprofen', 'naproxen', 'hidden duplication'])
+
+    def test_home_versus_clinic_pressure(self):
+        self.check_section('health-explain',
+            '\u041a\u0430\u043a \u043f\u043e\u043d\u0438\u043c\u0430\u0442\u044c \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u0434\u043e\u043c\u0430 \u0438 \u0432 \u043a\u0430\u0431\u0438\u043d\u0435\u0442\u0435 \u0443 \u0432\u0440\u0430\u0447\u0430',
+            '38_BLOOD_PRESSURE_AND_MEASUREMENT.md', ['140/90 in clinic', '135/85 at home'])
+
+
 class KnowledgeSearchTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()

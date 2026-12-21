@@ -2,6 +2,7 @@
 
 ## 0.16.0 - 2026-12-21
 
+- Improve Russian search for urgent symptoms, swallowed batteries, infant fever, medicine combinations and home versus clinic blood pressure.
 - Start with a repository link. Follow guided setup with or without a private archive. Update a personal ChatGPT copy manually.
 - Opt in to occasional GitHub release checks during ordinary use on hosts with web access and durable preferences. No background job or automatic installation.
 - Clarify inbox processing, vaccination and measurement histories, offline HTML checks and scoped PDF export.
