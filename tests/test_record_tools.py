@@ -241,5 +241,24 @@ class ArchiveChecks(unittest.TestCase):
             self.assertEqual((output / 'observations.csv').read_bytes(), before)
 
 
+class LedgerRoutingTests(unittest.TestCase):
+    def test_archive_entry_points_preserve_existing_ledgers(self):
+        for skill in ('health-record-import', 'health-record-design', 'health-explain'):
+            folder = ROOT / 'skills' / skill
+            guide = (folder / 'SKILL.md').read_text('utf8')
+            self.assertIn('references/FILE_LEDGER.md', guide)
+            self.assertNotIn('Prefer one native Google Sheets ledger', guide)
+            module = (folder / 'references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md').read_text('utf8')
+            self.assertIn('default to [file-ledger-v1]', module)
+            self.assertIn('Never infer a new archive from a failed lookup', module)
+            self.assertIn('Never migrate during a routine save', module)
+            self.assertIn('existing archive', module)
+
+    def test_blank_binding_never_initializes_storage(self):
+        form = json.loads((ROOT / 'knowledge/templates/archive_config.template.json').read_text('utf8'))
+        for field in ('storage_backend', 'authoritative_ledger', 'ledger_format', 'ledger_file_id'):
+            self.assertIsNone(form[field])
+
+
 if __name__ == '__main__':
     unittest.main()

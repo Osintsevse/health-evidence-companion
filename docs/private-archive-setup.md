@@ -4,8 +4,8 @@ Use `health-record-import` with storage the owner authorizes. The plugin supplie
 
 ## Initial setup
 
-1. Verify the owner, folder ID, parent folders and effective permissions. Keep the existing layout and ledger, including SQLite where configured. Store IDs and schema version in a private copy of `archive_config.template.json`.
-2. Separate originals, immutable import snapshots and receipts, reader views and dated backups. For a new Drive archive, create one native Google Sheet using the contract's tabs and columns. Verify its location.
+1. Verify the owner, folder ID, parent folders and effective permissions. Read the selected configuration first. Preserve its layout and ledger, including SQLite or Sheets, until an explicitly authorized migration is verified. Store IDs and schema version in a private copy of `archive_config.template.json`.
+2. Separate originals, immutable import snapshots and receipts, reader views and dated backups. Only for authorized new setup with no existing ledger, default to [file-ledger-v1](../knowledge/FILE_LEDGER.md) on Drive or local storage. Bind the private manifest in `archive-config.json` and verify its location. Use SQLite or Sheets when selected instead.
 3. Check that the host can preserve originals, write structured data and read it back. Finding a folder proves none of these capabilities.
 4. Use one writer unless a tested lock or conditional write protects the archive. Back up before migration. Keep earlier entries and unknown values. Never silently convert the older `patient_record.template.json` 1.0 summary into a longitudinal database.
 
@@ -23,7 +23,7 @@ Limit each operation to the agreed records and destination. Reuse standing permi
 
 Follow [the full workflow](../knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md). Inspect each page, dates, units and row alignment. Preserve the received bytes. Stage source-linked facts, flag unclear fields and verify saved rows and the import receipt before reporting success. Identical bytes can share a source. A new scan or repeated value alone does not prove a duplicate event.
 
-For a new Drive archive, the Sheet is the authoritative ledger. It holds Documents, Observations, ClinicalEntries, MedicationOrders, MedicationUseEvents, Corrections and Imports. JSON snapshots preserve extraction versions. Derived charts and summaries need source row IDs and an as-of date.
+The configured ledger holds Documents, Observations, ClinicalEntries, MedicationOrders, MedicationUseEvents, Corrections and Imports. For file-ledger-v1, accepted history consists of the immutable base and accepted JSON events. Each operation adds a file. Extraction snapshots preserve versions separately. Rebuild the search index after changes. Derived charts and summaries need source row IDs and an as-of date.
 
 ## Local or other storage
 
@@ -39,4 +39,4 @@ For optional sync planning, run `scripts/plan_archive_sync.py` with `--root`, `-
 
 ## External chats and pending intake
 
-Use [private intake queues](../knowledge/36_PRIVATE_INTAKE_QUEUE.md) if a chat can save a file but lacks safe ledger access. An authorized reviewer must check the source and verify the ledger and reader separately. Keep real records and private links out of public files and tests.
+Direct cloud commits require the same permission, validation, single-writer control, complete listing, create-only publication and readback as local commits. Use [private intake queues](../knowledge/36_PRIVATE_INTAKE_QUEUE.md) if a chat can save a file but lacks safe ledger access. An authorized reviewer must check the source and verify the ledger and reader separately. Keep real records and private links out of public files and tests.

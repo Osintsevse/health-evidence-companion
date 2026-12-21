@@ -13,18 +13,18 @@ Emergencies precede archiving and research. Reply in the user's language. Apply 
 | --- | --- |
 | Design | Explain [blank forms](references/templates/README.md) without requesting documents. |
 | Import or update | Check Destination, identity and authorization, then follow the write checks below. Use only supplied or explicitly selected private sources and destinations. |
-| History or charts | Check archive settings, then Charts and historical questions. Without SQL follow Read history without SQL in module 20. Verify committed rows and relevant originals. Cite private IDs and pages or rows. Never infer current use from old orders or rely on imagined memory. |
+| History or charts | Check archive settings, then Charts and historical questions. Read module 20, Read history without SQL, for JSON and SQLite projections. Verify committed rows and relevant originals. Cite private IDs and pages or rows. Never infer current use from old orders or rely on imagined memory. |
 | Status, correction or recovery | Check the operation in module 24 before any retry. |
 
 ## Before staging or writing
 
-Verify owner, destination IDs and permission. Read the selected archive configuration first and confirm the authoritative ledger. Reuse configured SQLite, Sheets or other accepted storage even on Drive. If existing settings are missing, inaccessible or inconsistent, pause ledger writes and resolve the target. Never migrate or create a parallel ledger during import. Prefer one native Google Sheets ledger only for a confirmed new Drive archive without a chosen ledger.
+Verify owner, destination IDs and permission. Read the selected archive configuration first and confirm the authoritative ledger. Reuse configured JSON, SQLite, Sheets or other accepted storage even on Drive. If existing settings are missing, inaccessible or inconsistent, pause ledger writes and resolve the target. Never migrate or create a parallel ledger during import. Only for authorized new setup without a chosen ledger, default to [file-ledger-v1](references/FILE_LEDGER.md).
 
 Use available authorized host tools. This skill supplies no connector, OCR, storage or background processing. Reuse standing permission only for specified records and destination. Ask only for missing essentials. Keep IDs, configuration and temporary files private. Preserve sharing settings and resolve unintended recipients before upload. Explanation grants no storage permission. Drive access excludes new OCR providers, private web queries, publication and sharing.
 
 ## Small saves, status and recovery
 
-Follow [module 24](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Reuse the ledger and operation. Commit and verify only changes, refresh affected views and report supplements, acceptance and refresh separately. On request save accessible transcripts and state coverage. Generate everything only at setup or rebuild.
+Follow [module 24](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Reuse the ledger and operation. For file-ledger-v1 allow direct local or cloud commits only with complete listing, one writer, conflict checks, create-only publication and readback. Otherwise use module 36. Commit and verify only changes, refresh affected views and report supplements, acceptance and refresh separately. On request save accessible transcripts and state coverage. Generate everything only at setup or rebuild.
 
 The [local planner](scripts/plan_archive_sync.py) only proposes changes. Keep paths, state and output private. Reconcile remote versions and uncertain results before writing. It cannot upload, validate remotely or lock.
 
@@ -36,7 +36,7 @@ Transcribe source-linked observations, clinical entries and prescriptions. Check
 
 Use the [row contract](references/archive_tables.json) for writes. Follow exact bundle keys, columns and enums. Include all columns, use null for unknowns and remove blank markers. MedicationOrders require `actual_use_status: "unknown"`. Record explicit non-initiation separately as `not_started`. For `needs_review` or `unreadable` rows, including unverified typed entries, retain raw tokens and leave `numeric_value` and `comparator` null. Assign verified values only after source inspection or explicit user confirmation. Mark partial examples as incomplete.
 
-Check duplicates and row IDs. Journal private operation IDs, save or reuse originals, stage rows, write literal text in bounded ranges and verify source files and material values by readback. Follow module 20. Never retry blindly, hide partial failures, execute document formulas, overwrite silently or allow uncoordinated writers. Retain review status for uncertain rows.
+Check duplicates and row IDs. Journal private operation IDs, save or reuse originals, stage rows, use literal text (bounded ranges for Sheets) and verify source files and material values by readback. Follow module 20. Never retry blindly, hide partial failures, execute document formulas, overwrite silently or allow uncoordinated writers. Retain review status for uncertain rows.
 
 After readback, report counts and verified links for originals, facts, unresolved fields, duplicates, reused sources and failures. If storage or original bytes are unavailable, return the proposed extraction privately and identify unsaved items. Never silently change destination.
 

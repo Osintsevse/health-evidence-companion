@@ -10,8 +10,8 @@ Reply in the user's language. Apply [response limits and the short disclaimer](r
 ## Select storage
 
 - Existing archive → read settings first. Reuse the authorized ledger. Never migrate on access failure.
-- New, occasional single-writer records → consider versioned structured snapshots with a journal and verified backups. For repeated imports, corrections or joins prefer transactions. For Drive follow [module 20](references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md).
-- Reader lacks SQL → use module 20's dated private index and selected pages. Keep one ledger. State required tools and connections.
+- Authorized new setup → default to [file-ledger-v1](references/FILE_LEDGER.md) unless another backend is selected. SQLite is optional for transactions or joins. Use verified backups. Follow [module 20](references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md).
+- Reader lacks SQL → check index freshness against the ledger before reading selected pages. Follow module 20 for the configured backend. Keep one ledger. State required tools and connections.
 - Real private work → health-record-import with explicit source and destination permission. Verify recipients before sharing. Folder placement cannot guarantee privacy. No automatic access, updates, encryption or unseen chat history.
 
 ## Preserve meaning
@@ -40,7 +40,7 @@ Follow [provider intake](references/33_GENETIC_PROVIDER_IMPORT.md). Keep provide
 
 For psychological support, relationships, sport or sharing across domains, follow [unified routing](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md) and use the relevant psyops-* skill if available. Medical archive access excludes psychological journals. Load only explicitly authorized, selected summaries.
 
-For an authorized chat save without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload is unavailable or fails, provide a download and placement instructions. Use `intake_queue.py` and `accept_owner_report.py` on an authorized host. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
+For authorized chat saves check the configured ledger first. For [file-ledger-v1](references/FILE_LEDGER.md) verify direct commit capabilities. Without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload is unavailable or fails, provide a download and placement instructions. Use `intake_queue.py` on an authorized host. Reserve `accept_owner_report.py` for configured SQLite. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
 
 ## History and assessment structure
 

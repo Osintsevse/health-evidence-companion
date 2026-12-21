@@ -33,6 +33,7 @@ def expected_templates(root=ROOT):
     forms['archive_config.template.json'] = {
         'is_blank_template': True, 'schema_version': '1.0', 'record_id': None,
         'storage_backend': None, 'root_folder_id': None, 'ledger_file_id': None,
+        'ledger_format': None, 'authoritative_ledger': None,
         'folder_ids': dict.fromkeys(['originals', 'imports', 'derived', 'backups']),
         'owner_context': None, 'destination_authorization': None,
         'access_checked_at': None, 'last_verified_at': None, 'writer_policy': None,

@@ -18,6 +18,13 @@ Use this procedure in a checkout. Installed skills contain generated copies. Pat
 - Before shortening, compare old and new decisions on the same synthetic inputs. Preserve urgency, timing, age, pregnancy, exclusions, units, dose and formulation, negation, uncertainty, source limits and permissions. Preserve unknown versus absent, plan versus completion and one event versus a full history.
 - Compare changed canonical word counts separately from generated copies. Explain growth by naming the new decision or evidence. Remove duplication before cutting qualifications. Never shorten to a quota.
 
+## Maintain archive behavior
+
+- For private operations verify scope and owner first. Read the selected archive's private AGENTS.md and archive-config.json. Stop on conflicting bindings. Never treat a missing file, connector failure or stale index as an empty archive.
+- For authorized new archives default to [file-ledger-v1](knowledge/FILE_LEDGER.md). Keep existing JSON, SQLite, Sheets or other ledgers until an explicit migration passes backup, identity, completeness and readback checks. After cutover record the time, old snapshot status, active paths and recovery procedure privately. Never update a retired snapshot.
+- Keep one accepted history. Append immutable events with stable IDs, source locators and explicit corrections. Rebuild indexes and pages from committed facts. Preserve original files, raw labels and previous versions. Dictionary aliases aid discovery only. Keep local aliases private.
+- Maintain storage decisions in modules 20, 21 and 24 and test the installed skills. Exercise retries, stale indexes and unavailable writers. Keep public note search and its disposable SQLite FTS index separate from private history.
+
 ## Record evidence
 
 Check `knowledge/clinical/source-use-policy.json` and actual provider terms before reading, indexing or redistributing. Never bypass restrictions with snippets or mirrors. Use independent permitted evidence. Verify current primary guidance, the exact local product label where relevant, conflicting evidence and dates. Apply modules 18 and 39 and `knowledge/EVIDENCE_METHODS.md`.
