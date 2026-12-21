@@ -5,6 +5,7 @@ import json
 import os
 import re
 import subprocess
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -109,11 +110,18 @@ def superseded(tag, releases):
 
 
 def retain_previous_releases(tag, command=run):
-    releases = list_releases(command)
-    if superseded(tag, releases):
-        return
-    latest = command(['gh', 'api', f'repos/{REPO}/releases/latest', '--jq', '.tag_name']).stdout.strip()
-    if latest != tag:
+    # GitHub can still report the previous latest tag just after publication.
+    for delay in (0, 2, 4, 8, 16, 30):
+        if delay:
+            print(f'Latest is still {latest}, rechecking in {delay}s before cleanup.')
+            time.sleep(delay)
+        releases = list_releases(command)
+        if superseded(tag, releases):
+            return
+        latest = command(['gh', 'api', f'repos/{REPO}/releases/latest', '--jq', '.tag_name']).stdout.strip()
+        if latest == tag:
+            break
+    else:
         raise ValueError(f'Expected {tag} as the latest release before removing older releases')
     current_version = stable_version(tag)
     old_ids = [release['id'] for version, release in published_stable(releases)
