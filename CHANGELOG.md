@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.1 - 2026-12-21
+
+- Add a 47-item medical history form and guided interview with branching, pause and resume, answer review and scoped private record handoff.
+
 ## 0.17.0 - 2026-12-21
 
 - Trace longevity statistics by source and claim ID. Check reviewed comparisons against the corresponding notes and source metadata.

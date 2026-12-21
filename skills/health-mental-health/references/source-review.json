@@ -11280,6 +11280,18 @@
       "use": "Distinguish dry powder loading from successful inhalation.",
       "limitations": "No stock claim or recommendation to switch products.",
       "rights": "Source linked for verification. Original factual notes only. No third-party material reproduced or reuse licence assumed."
+    },
+    {
+      "topic": "emergency",
+      "local_key": "history-emergency-stop",
+      "source_id": "S1278",
+      "url": "https://www.va.gov/lexington-health-care/programs/telehealth-urgent-care/",
+      "publication_version": "Updated June 4, 2026",
+      "checked_on": "2026-12-21",
+      "retrieval_status": "Read the life-threatening symptoms section, including breathing difficulty and uncontrolled bleeding.",
+      "use": "Interrupt history intake for immediate emergency help.",
+      "limitations": "US VA guidance for Veterans. The questionnaire uses local emergency services instead of US numbers. No VA access rules or exhaustive triage criteria inferred.",
+      "rights": "Checked https://department.va.gov/copyright-policy/ on 2026-12-21. VA policy covers government-produced materials. Original factual summary and link only. No third-party permissions assumed."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

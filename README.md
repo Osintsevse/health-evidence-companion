@@ -52,7 +52,7 @@ Ask a question directly. For example, “What could explain these symptoms, what
 | `health-prevention` | Screening, healthy ageing, shared decisions and accurate insurance information |
 | `health-nutrition` | Food diaries, nutrient estimates and diet quality |
 | `health-care-navigation` | Local services, travel and insurance assistance |
-| `health-history-intake` | Optional focused questions and dated summaries |
+| `health-history-intake` | [Full history form](docs/history-questionnaire.md), [guided interview](docs/history-interview.md), updates and optional private import |
 | `health-record-design` | Blank forms, source tracking and medicine reconciliation |
 | `health-record-import` | Authorized imports, corrections, history and charts |
 | `health-research` | Guidelines, studies and systematic reviews |
