@@ -44,7 +44,7 @@ Put `--root` and `--index` before the command. Choose the checkout root or the i
 
 - Use up to 24 tokens and 500 characters per query. Split longer questions. Keep essential qualifiers and omit personal details. Set `--limit` from 1 to 20.
 - Curated phrases include English, Russian and Serbian. Russian suffix matching applies only to known aliases. Related terms help navigation and do not establish equivalent diagnoses or treatments.
-- The helper removes URL text and common question words. It ranks up to 400 lexical candidates using concept coverage, headings and BM25. Original notes take priority over indexes and bibliographies unless requested.
+- The helper removes URL text and common question words. It ranks up to 400 lexical candidates using concept coverage, headings and BM25. When pain has another search concept, even an unknown location, the helper excludes matches on pain alone before combining lists. A query may return no hits. Other qualifiers or translations can still match without the location. Confirm the site in the passage before use. Original notes take priority over indexes and bibliographies unless requested.
 - Inspect unmatched concepts. If nothing useful appears, try synonyms, a topic index or an authorized primary source. An empty result cannot rule out a condition.
 
 Each hit shows a canonical path, headings, section or chunk ID, parent, lines and SHA-256 of the LF-normalized text. Heading changes or repeated headings can change IDs. The parser ignores headings inside code fences.
