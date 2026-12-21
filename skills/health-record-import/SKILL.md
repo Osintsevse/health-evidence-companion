@@ -24,7 +24,7 @@ Use available authorized host tools. This skill supplies no connector, OCR, stor
 
 ## Small saves, status and recovery
 
-Follow [module 24](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Reuse the ledger and operation. Commit and verify only changes, refresh affected views and report supplements, acceptance and refresh separately. State transcript coverage when requested. Generate everything only at setup or rebuild.
+Follow [module 24](references/24_INCREMENTAL_ARCHIVE_SAVES.md). Reuse the ledger and operation. Commit and verify only changes, refresh affected views and report supplements, acceptance and refresh separately. On request save accessible transcripts and state coverage. Generate everything only at setup or rebuild.
 
 The [local planner](scripts/plan_archive_sync.py) only proposes changes. Keep paths, state and output private. Reconcile remote versions and uncertain results before writing. It cannot upload, validate remotely or lock.
 
@@ -50,7 +50,7 @@ Separate accepted facts, stale or unknown status and new interpretations. Check 
 
 Use the owner's layout and ledger. Keep outputs private and verify each separately. Local tools require host runtimes. They cannot connect accounts, publish, schedule or interpret clinical data.
 
-- For inbox, vaccines, measurements or HTML/PDF exports use [module 21](references/21_READABLE_ARCHIVE_VIEWS.md), Select views and Generate privately. Choose [SQLite views](scripts/generate_views.py), [offline HTML](assets/archive-view.html), [Artifact Tool labs](scripts/build_labs.mjs) or host spreadsheet tools for native Sheets.
+- For inbox, vaccines, measurements or HTML/PDF exports use [module 21](references/21_READABLE_ARCHIVE_VIEWS.md). Resolve scope and map existing paths first. For inbox follow Route intake within the selected scope. For exports follow Select views and Generate privately. Always follow Verify and resume. Choose [SQLite views](scripts/generate_views.py), [offline HTML](assets/archive-view.html), [Artifact Tool labs](scripts/build_labs.mjs) or host spreadsheet tools for native Sheets.
 - For handwritten or childhood records follow module 20's historical checklist. Account for every page. Never infer dates, doses or current status. Keep unresolved details and [offline previews](scripts/document_previews.py) for feedback. Verify checksums, link originals separately and use Pillow with an explicit private originals folder for thumbnails. Never publish scans.
 - For [lab identity and feedback](references/22_LAB_IDENTITY_AND_FEEDBACK.md) preserve raw rows, check multilingual names, specimen, property and units. [Display aliases](scripts/lab_identity.py) suggest groups and exact decimal conversions only. They cannot establish comparability, fully parse UCUM, map LOINC or interpret results. Leave unknown codes unresolved.
 - For full archives or medication histories use [module 23](references/23_MEDICATION_TIMELINES_AND_ARCHIVE_DEFAULTS.md) for reader and system layout, linked sources, [timeline](scripts/medication_timeline.py), durations, topics and uncertainty. Reconcile all medicines. Preserve unknown dates, doses and gaps. Bundle [annotations](scripts/medication_chart.py), [code](assets/medication_chart_ui.mjs) and [styles](assets/medication_chart.css) with private generator, template and configuration. [Dated reconciliation](scripts/medication_reconciliation.py) reads committed data without inferring use or writing facts.

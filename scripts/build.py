@@ -5,17 +5,18 @@ import shutil
 import zipfile
 from pathlib import Path
 
-from build_platforms import build_platforms
+from build_platforms import build_platforms, upload_bytes
 from validate import ROOT, plugin_files, source_files, validate, validate_zip
 
 
-def archive(root, files, target, prefix=''):
+def archive(root, files, target, prefix='', *, upload=False):
     with zipfile.ZipFile(target, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for rel in sorted(files):
             item = zipfile.ZipInfo(prefix + rel.as_posix(), date_time=(2026, 1, 1, 0, 0, 0))
             item.compress_type = zipfile.ZIP_DEFLATED
             item.external_attr = 0o100644 << 16
-            z.writestr(item, (root / rel).read_bytes())
+            data = upload_bytes(root, rel) if upload else (root / rel).read_bytes()
+            z.writestr(item, data, compresslevel=9)
 
 
 def build(root=ROOT, output=None):
@@ -25,7 +26,7 @@ def build(root=ROOT, output=None):
     base = f"health-evidence-companion-{report['version']}"
     plugin = dest / 'health-evidence-companion-chatgpt-plugin.zip'
     source = dest / (base + '-source.zip')
-    archive(root, plugin_files(root), plugin)
+    archive(root, plugin_files(root), plugin, upload=True)
     validate_zip(plugin)
     archive(root, source_files(root), source, prefix='health-evidence-companion/')
     setup = dest / 'SETUP.md'

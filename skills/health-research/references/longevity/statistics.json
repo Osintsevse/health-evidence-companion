@@ -56,6 +56,7 @@
         }
       ],
       "caution": "Different smoking histories and cessation-age groups; no randomized effect of a cessation programme or causal absolute benefit.",
+      "source_location": "Figure 1, overall estimates versus never smoking, plus the Results paragraph on age at quitting",
       "source_id": "medical:S767"
     },
     {
@@ -94,6 +95,7 @@
         }
       ],
       "caution": "Self-reported leisure activity and residual confounding; no causal head-to-head superiority or absolute treatment benefit inferred.",
+      "source_location": "Table 2, all-cause mortality, model 3, activity group columns versus insufficient activity",
       "source_id": "medical:S769"
     },
     {

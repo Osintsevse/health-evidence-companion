@@ -1,0 +1,18 @@
+{
+  "schema": "statistical-claim-review-v1",
+  "scope": "Selected locations only. No reassessment of the full studies, permissions or clinical applicability.",
+  "reviews": [
+    {
+      "source_id": "medical:S767",
+      "location_checked_on": "2026-12-21",
+      "scope": "Figure 1, overall estimates versus never smoking, plus the Results paragraph on age at quitting",
+      "sha256": "c55828800049a34fbfe862dca48c4061fa11db00c98ea5f62c34b62ca8b27d4f"
+    },
+    {
+      "source_id": "medical:S769",
+      "location_checked_on": "2026-12-21",
+      "scope": "Table 2, all-cause mortality, model 3, activity group columns versus insufficient activity",
+      "sha256": "710a36e6e473f6cd879cf8ae99da38028313360cb13fd508d36d389604c72ef2"
+    }
+  ]
+}
