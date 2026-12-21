@@ -1,4 +1,4 @@
-"""Publish a checked main snapshot and retain its latest stable release."""
+"""Publish a checked main snapshot without removing previous releases."""
 import argparse
 import hashlib
 import json
@@ -108,22 +108,6 @@ def superseded(tag, releases):
     return False
 
 
-def retain_previous_releases(tag, command=run):
-    releases = list_releases(command)
-    if superseded(tag, releases):
-        return
-    latest = command(['gh', 'api', f'repos/{REPO}/releases/latest', '--jq', '.tag_name']).stdout.strip()
-    if latest != tag:
-        raise ValueError(f'Expected {tag} as the latest release before removing older releases')
-    current_version = stable_version(tag)
-    old_ids = [release['id'] for version, release in published_stable(releases)
-               if version < current_version]
-    if any(type(release_id) is not int or release_id <= 0 for release_id in old_ids):
-        raise ValueError('GitHub did not return valid release IDs for retention')
-    for release_id in old_ids:
-        command(['gh', 'api', '--method', 'DELETE', f'repos/{REPO}/releases/{release_id}'])
-
-
 def notes(root, version, head):
     text = (root / 'CHANGELOG.md').read_text(encoding='utf-8')
     match = re.search(r'^## ' + re.escape(version) + r' [-\u2013\u2014] [^\n]*\n(.*?)(?=^## |\Z)',
@@ -225,13 +209,13 @@ def publish(root=ROOT, env=None, command=None):
     published = json.loads(command(['gh', 'api', '--method', 'PATCH',
                                     f'repos/{REPO}/releases/{draft["id"]}',
                                     '-F', 'draft=false', '-f', 'make_latest=legacy']).stdout)
-    if published['draft']:
+    if published['draft'] or published['tag_name'] != tag or published['prerelease']:
         raise ValueError('GitHub did not confirm publication')
     print(published['html_url'])
     if env.get('GITHUB_STEP_SUMMARY'):
         with Path(env['GITHUB_STEP_SUMMARY']).open('a') as summary:
             summary.write(f'Published [{tag}]({published["html_url"]}).\n\n'
-                          f'[Download latest ChatGPT plugin ZIP](https://github.com/{REPO}/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip).\n')
+                          f'[Download {tag} ChatGPT plugin ZIP](https://github.com/{REPO}/releases/download/{tag}/health-evidence-companion-chatgpt-plugin.zip).\n')
     return {'action': action, 'tag': tag, 'url': published['html_url']}
 
 
@@ -243,8 +227,9 @@ def main():
         print('No changes made. GitHub Actions uses --execute after main validation/build.')
         return
     result = publish()
-    if result['action'] != 'superseded':
-        retain_previous_releases(result['tag'])
+    if result['action'] != 'superseded' and os.environ.get('GITHUB_OUTPUT'):
+        with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as output:
+            output.write(f"tag={result['tag']}\n")
 
 
 if __name__ == '__main__':

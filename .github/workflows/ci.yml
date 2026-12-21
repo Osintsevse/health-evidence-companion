@@ -26,3 +26,34 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Test optional adapter offline without provider requests
         run: python3 -m unittest discover -s examples/drugbank -v
+
+  browser-and-previews:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install isolated browser and image test dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/images"
+          "$RUNNER_TEMP/images/bin/python" -m pip install --only-binary=:all: Pillow==12.2.0
+          npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-audit --no-fund playwright@1.56.1
+          "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Require offline browser and image checks without skips
+        env:
+          BP_BROWSER_NODE: node
+          BP_PLAYWRIGHT_MODULE: ${{ runner.temp }}/browser/node_modules/playwright
+        run: |
+          "$RUNNER_TEMP/images/bin/python" - <<'PY'
+          import sys
+          import unittest
+          sys.path.insert(0, 'tests')
+          suite = unittest.defaultTestLoader.loadTestsFromNames([
+              'test_blood_pressure_browser.BloodPressureBrowserTests.test_complete_offline_bp_view',
+              'test_document_previews.PreviewTests.test_image_offline_and_immutable',
+          ])
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          if result.testsRun != 2 or result.skipped or not result.wasSuccessful():
+              raise SystemExit('Both browser and image checks must run and pass')
+          PY

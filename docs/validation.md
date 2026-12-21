@@ -1,5 +1,11 @@
 # Validation status
 
+## Release history and integration checks
+
+Publication retains prior releases and their downloads. A separate read-only job retries the GitHub latest pointer. If it warns, use the versioned link in the publication summary and inspect the latest pointer before taking manual action. The publisher never performs cleanup. Any removal needs a separate maintainer decision.
+
+The browser-and-previews CI job installs test dependencies outside the checkout. Both synthetic checks must run without skips. The standard-library suite still supports local runs without a browser or Pillow.
+
 Initial edition: 2026-10-06. This document distinguishes file checks, workflow evaluation and clinical/platform review.
 
 ## Version 0.9.4 worktree-safe source scan, 2026-11-24
