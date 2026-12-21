@@ -154,7 +154,7 @@ LONGEVITY_FILES = ['knowledge/57_LONGEVITY_AND_PREVENTION.md'] + [
     'knowledge/longevity/' + name for name in [
         '00_READING_PLAN.md', '10_PREVENTION_EVIDENCE.md',
         '20_GEROSCIENCE_EVIDENCE.md', '30_RADICAL_EXTENSION_EVIDENCE.md',
-        '40_STATISTICS_GUIDE.md', '50_RESEARCH_UPDATE.md', '60_FUNCTION_AND_COGNITION.md', 'evidence-ledger.json', 'statistics.json']]
+        '40_STATISTICS_GUIDE.md', '50_RESEARCH_UPDATE.md', '60_FUNCTION_AND_COGNITION.md', 'claim-review.json', 'evidence-ledger.json', 'statistics.json']]
 for _skill in LONGEVITY_SKILLS:
     MAP[_skill] = list(dict.fromkeys(MAP[_skill] + LONGEVITY_FILES))
 

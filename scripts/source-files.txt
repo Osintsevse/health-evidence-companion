@@ -579,6 +579,7 @@ skills/health-contribute/references/longevity/30_RADICAL_EXTENSION_EVIDENCE.md
 skills/health-contribute/references/longevity/40_STATISTICS_GUIDE.md
 skills/health-contribute/references/longevity/50_RESEARCH_UPDATE.md
 skills/health-contribute/references/longevity/60_FUNCTION_AND_COGNITION.md
+skills/health-contribute/references/longevity/claim-review.json
 skills/health-contribute/references/longevity/evidence-ledger.json
 skills/health-contribute/references/longevity/statistics.json
 skills/health-contribute/references/medical-source-attribution.md
@@ -730,6 +731,7 @@ skills/health-explain/references/longevity/30_RADICAL_EXTENSION_EVIDENCE.md
 skills/health-explain/references/longevity/40_STATISTICS_GUIDE.md
 skills/health-explain/references/longevity/50_RESEARCH_UPDATE.md
 skills/health-explain/references/longevity/60_FUNCTION_AND_COGNITION.md
+skills/health-explain/references/longevity/claim-review.json
 skills/health-explain/references/longevity/evidence-ledger.json
 skills/health-explain/references/longevity/statistics.json
 skills/health-explain/references/medical-source-attribution.md
@@ -1315,6 +1317,7 @@ skills/health-nutrition/references/longevity/30_RADICAL_EXTENSION_EVIDENCE.md
 skills/health-nutrition/references/longevity/40_STATISTICS_GUIDE.md
 skills/health-nutrition/references/longevity/50_RESEARCH_UPDATE.md
 skills/health-nutrition/references/longevity/60_FUNCTION_AND_COGNITION.md
+skills/health-nutrition/references/longevity/claim-review.json
 skills/health-nutrition/references/longevity/evidence-ledger.json
 skills/health-nutrition/references/longevity/statistics.json
 skills/health-nutrition/references/medical-source-attribution.md
@@ -1435,6 +1438,7 @@ skills/health-prevention/references/longevity/30_RADICAL_EXTENSION_EVIDENCE.md
 skills/health-prevention/references/longevity/40_STATISTICS_GUIDE.md
 skills/health-prevention/references/longevity/50_RESEARCH_UPDATE.md
 skills/health-prevention/references/longevity/60_FUNCTION_AND_COGNITION.md
+skills/health-prevention/references/longevity/claim-review.json
 skills/health-prevention/references/longevity/evidence-ledger.json
 skills/health-prevention/references/longevity/statistics.json
 skills/health-prevention/references/medical-source-attribution.md
@@ -1675,6 +1679,7 @@ skills/health-record-import/scripts/medication_chart.py
 skills/health-record-import/scripts/medication_reconciliation.py
 skills/health-record-import/scripts/medication_timeline.py
 skills/health-record-import/scripts/plan_archive_sync.py
+skills/health-record-import/scripts/portable_facts.py
 skills/health-record-import/scripts/psychology_records.py
 skills/health-record-import/scripts/record_feedback.py
 skills/health-record-import/scripts/sqlite_snapshot.py
@@ -1790,6 +1795,7 @@ skills/health-research/references/longevity/30_RADICAL_EXTENSION_EVIDENCE.md
 skills/health-research/references/longevity/40_STATISTICS_GUIDE.md
 skills/health-research/references/longevity/50_RESEARCH_UPDATE.md
 skills/health-research/references/longevity/60_FUNCTION_AND_COGNITION.md
+skills/health-research/references/longevity/claim-review.json
 skills/health-research/references/longevity/evidence-ledger.json
 skills/health-research/references/longevity/statistics.json
 skills/health-research/references/medical-source-attribution.md
@@ -2244,6 +2250,7 @@ tests/test_medication_reconciliation.py
 tests/test_medication_timeline.py
 tests/test_package.py
 tests/test_platforms.py
+tests/test_portable_facts.py
 tests/test_psychology_records.py
 tests/test_record_tools.py
 tests/test_release.py

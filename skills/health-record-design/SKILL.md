@@ -7,17 +7,18 @@ description: Design private medical archives and blank forms for source-linked l
 
 Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Emergencies take priority. Read the [policy](references/00_KNOWLEDGE_POLICY.md), [universal rules](references/14_PATIENT_RECORD_RULES.md) and [template guide](references/templates/README.md). Explain or provide blank forms without requesting identity, birth dates, results, medication lists or private links.
 
-Describe owner-controlled storage for summaries, physical episodes, psychiatric monitoring, medicine history, reactions, allergies, vaccines, investigations, originals, uncertainties and corrections. Psychotherapy may need separate permissions. This package provides no storage, consent controls, encryption or automatic updates.
+## Select storage
 
-Distinguish event and recording dates, reported facts, documented facts and inferences, unknown and explicitly absent findings, prescriptions and use, reactions and allergies. Preserve date precision and units. Empty lists cannot establish absence. Old orders cannot establish current use.
+- Existing archive → read settings first. Reuse the authorized ledger. Never migrate on access failure.
+- New, occasional single-writer records → consider versioned structured snapshots with a journal and verified backups. For repeated imports, corrections or joins prefer transactions. For Drive follow [module 20](references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md).
+- Reader lacks SQL → use module 20's dated private index and selected pages. Keep one ledger. State required tools and connections.
+- Real private work → health-record-import with explicit source and destination permission. Verify recipients before sharing. Folder placement cannot guarantee privacy. No automatic access, updates, encryption or unseen chat history.
 
-Use [blank summary](references/templates/patient_card.template.md), [blank archive](references/templates/patient_record.template.json), [blank medicine entry](references/templates/medication_entry.template.json) and [blank episode](references/templates/episode_entry.template.json). Keep public forms blank. These JSON templates draw on FHIR but lack FHIR validation and official chart status.
+## Preserve meaning
 
-For Drive archives, read [document/history workflow](references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md) and the [row contract](references/archive_tables.json). Reuse existing folders. Separate originals, import snapshots and receipts, one accepted ledger and derived views. Distinguish prescriptions from confirmed use. List required host tools and connections.
+Keep originals, snapshots, receipts, ledger and derived views distinct. Follow the [row contract](references/archive_tables.json). Separate event and recording dates, reports, documents and inference, unknown and negative findings, orders and actual use, reactions and allergies. Retain precision, units and corrections. Empty lists cannot prove absence. Past orders cannot establish present use.
 
-Use health-record-import and authorized private tools for real records. Require the owner's explicit permission for the sources and destination. Public repository limits allow authorized private work. Verify explicit recipients before sharing. A folder alone cannot secure records. Never claim unseen-chat access or background updates.
-
-Use only explicitly synthetic examples. Exclude records, de-identified cases and completed forms from source, PRs and releases.
+Cover summaries, physical episodes, psychiatric monitoring, medicines, reactions, vaccines, investigations and uncertainty. Psychotherapy may require separate permission. Use blank [summary](references/templates/patient_card.template.md), [archive](references/templates/patient_record.template.json), [medicine](references/templates/medication_entry.template.json) and [episode](references/templates/episode_entry.template.json) forms. FHIR-inspired JSON is unvalidated and unofficial. Use only synthetic examples. Exclude even de-identified cases and completed forms from source, PRs and releases.
 
 ## Readable archive views
 

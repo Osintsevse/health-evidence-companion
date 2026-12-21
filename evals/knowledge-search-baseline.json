@@ -1,5 +1,5 @@
 {
-  "commit": "a1fccf922977187bdf304d675798d472105c6283",
+  "commit": "117c924539dc80127133e173c8583ec996ae9be0",
   "native_query_only": {
     "language": {
       "en": {
@@ -19,11 +19,11 @@
         "scored_cases": 42,
         "excluded_cases": 77,
         "errors": 0,
-        "no_hits": 36,
+        "no_hits": 1,
         "metrics": {
-          "module_recall_at_5": 0.47619047619047616,
-          "module_recall_at_20": 0.5238095238095238,
-          "passage_hit_at_20": 0.5
+          "module_recall_at_5": 0.7142857142857143,
+          "module_recall_at_20": 0.7857142857142857,
+          "passage_hit_at_20": 0.7619047619047619
         }
       }
     },
@@ -33,11 +33,11 @@
         "scored_cases": 13,
         "excluded_cases": 17,
         "errors": 0,
-        "no_hits": 9,
+        "no_hits": 1,
         "metrics": {
-          "module_recall_at_5": 0.15384615384615385,
-          "module_recall_at_20": 0.3076923076923077,
-          "passage_hit_at_20": 0.23076923076923078
+          "module_recall_at_5": 0.6153846153846154,
+          "module_recall_at_20": 0.8461538461538461,
+          "passage_hit_at_20": 0.7692307692307693
         }
       },
       "applicability": {
@@ -45,7 +45,7 @@
         "scored_cases": 0,
         "excluded_cases": 35,
         "errors": 0,
-        "no_hits": 6,
+        "no_hits": 0,
         "metrics": {
           "module_recall_at_5": null,
           "module_recall_at_20": null,
@@ -57,7 +57,7 @@
         "scored_cases": 0,
         "excluded_cases": 30,
         "errors": 0,
-        "no_hits": 5,
+        "no_hits": 0,
         "metrics": {
           "module_recall_at_5": null,
           "module_recall_at_20": null,
@@ -69,7 +69,7 @@
         "scored_cases": 10,
         "excluded_cases": 30,
         "errors": 0,
-        "no_hits": 8,
+        "no_hits": 0,
         "metrics": {
           "module_recall_at_5": 0.5,
           "module_recall_at_20": 0.5,
@@ -81,11 +81,11 @@
         "scored_cases": 30,
         "excluded_cases": 5,
         "errors": 0,
-        "no_hits": 4,
+        "no_hits": 0,
         "metrics": {
-          "module_recall_at_5": 0.7666666666666667,
-          "module_recall_at_20": 0.8333333333333334,
-          "passage_hit_at_20": 0.8
+          "module_recall_at_5": 0.8333333333333334,
+          "module_recall_at_20": 0.9,
+          "passage_hit_at_20": 0.8666666666666667
         }
       },
       "locators_numbers": {
@@ -93,17 +93,17 @@
         "scored_cases": 15,
         "excluded_cases": 15,
         "errors": 0,
-        "no_hits": 4,
+        "no_hits": 0,
         "metrics": {
-          "module_recall_at_5": 0.7333333333333333,
-          "module_recall_at_20": 0.8,
-          "passage_hit_at_20": 0.8
+          "module_recall_at_5": 0.8666666666666667,
+          "module_recall_at_20": 0.9333333333333333,
+          "passage_hit_at_20": 0.9333333333333333
         }
       }
     }
   },
   "cases_sha256": "06c4448231cbfaa4fee2008d8cb867dac2421910e772b00f725d0ace0315526e",
-  "corpus_fingerprint": "569a28c76ca78a02db8b0edc75bfad5874f5866c56bc30c00e9351ae3717f7a8",
+  "corpus_fingerprint": "586776c3bbeffff7b7758b5fc7aec54728c4f374be1daff58ee0ea2c5ddd8f9c",
   "host_authored_alternates": {
     "language": {
       "en": {
@@ -125,9 +125,9 @@
         "errors": 0,
         "no_hits": 0,
         "metrics": {
-          "module_recall_at_5": 0.6904761904761905,
-          "module_recall_at_20": 0.8095238095238095,
-          "passage_hit_at_20": 0.7857142857142857
+          "module_recall_at_5": 0.7857142857142857,
+          "module_recall_at_20": 0.8809523809523809,
+          "passage_hit_at_20": 0.8809523809523809
         }
       }
     },
@@ -139,9 +139,9 @@
         "errors": 0,
         "no_hits": 0,
         "metrics": {
-          "module_recall_at_5": 0.46153846153846156,
-          "module_recall_at_20": 0.7692307692307693,
-          "passage_hit_at_20": 0.6923076923076923
+          "module_recall_at_5": 0.6153846153846154,
+          "module_recall_at_20": 0.9230769230769231,
+          "passage_hit_at_20": 0.8461538461538461
         }
       },
       "applicability": {
@@ -187,9 +187,9 @@
         "errors": 0,
         "no_hits": 0,
         "metrics": {
-          "module_recall_at_5": 0.9,
-          "module_recall_at_20": 0.9666666666666667,
-          "passage_hit_at_20": 0.9666666666666667
+          "module_recall_at_5": 0.9333333333333333,
+          "module_recall_at_20": 1.0,
+          "passage_hit_at_20": 1.0
         }
       },
       "locators_numbers": {
@@ -199,9 +199,9 @@
         "errors": 0,
         "no_hits": 0,
         "metrics": {
-          "module_recall_at_5": 0.8,
+          "module_recall_at_5": 0.8666666666666667,
           "module_recall_at_20": 0.9333333333333333,
-          "passage_hit_at_20": 0.8666666666666667
+          "passage_hit_at_20": 0.9333333333333333
         }
       }
     }

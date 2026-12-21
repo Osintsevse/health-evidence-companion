@@ -81,6 +81,88 @@ class KnowledgeSearchTests(unittest.TestCase):
     def save(self, name, data):
         (self.root / name).write_text(json.dumps(data), encoding='utf-8')
 
+    def test_catalog_search_uses_only_bibliographic_metadata(self):
+        root = Path(__file__).resolve().parents[1]
+        for sid, queries in (
+            ('medical:S99', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043d\u0430 HbA1c', 'A1C test', 'analiza na HbA1c', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043d\u0430 HbA1c')),
+            ('medical:S100', ('\u0444\u0435\u0440\u0440\u0438\u0442\u0438\u043d \u0412\u041e\u0417', 'WHO ferritin', 'SZO feritin', '\u0421\u0417\u041e \u0444\u0435\u0440\u0438\u0442\u0438\u043d')),
+            ('medical:S439', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043d\u0430 \u0436\u0435\u043b\u0435\u0437\u043e', 'iron tests', 'analiza gvo\u017e\u0111a', 'analiza gvozdja', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u0433\u0432\u043e\u0436\u0452\u0430')),
+            ('medical:S719', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043a\u0440\u043e\u0432\u0438 \u043d\u0430 \u043d\u0430\u0442\u0440\u0438\u0439', 'sodium blood test', 'analiza krvi na natrijum',
+                              '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043a\u0440\u0432\u0438 \u043d\u0430 \u043d\u0430\u0442\u0440\u0438\u0458\u0443\u043c')),
+            ('medical:S759', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043d\u0430 \u0422\u0422\u0413', 'TSH test', 'analiza na TSH', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043d\u0430 \u0422\u0421\u0425')),
+            ('medical:S761', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043a\u0440\u043e\u0432\u0438 \u043d\u0430 \u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d', 'analiza krvi na bilirubin', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043a\u0440\u0432\u0438 \u043d\u0430 \u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d')),
+            ('medical:S981', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043a\u0440\u043e\u0432\u0438 \u043d\u0430 \u0438\u043c\u043c\u0443\u043d\u043e\u0433\u043b\u043e\u0431\u0443\u043b\u0438\u043d\u044b', 'analiza imunoglobulina', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u0438\u043c\u0443\u043d\u043e\u0433\u043b\u043e\u0431\u0443\u043b\u0438\u043d\u0430')),
+            ('medical:S472', ('\u043a\u0440\u043e\u0432\u044c \u0432 \u043c\u043e\u0447\u0435', 'blood in urine', 'krv u mokra\u0107i', 'krv u mokraci', '\u043a\u0440\u0432 \u0443 \u043c\u043e\u043a\u0440\u0430\u045b\u0438')),
+            ('medical:S965', ('\u0433\u0435\u043c\u0430\u0442\u0443\u0440\u0438\u044f', 'haematuria', 'hematurija', '\u0445\u0435\u043c\u0430\u0442\u0443\u0440\u0438\u0458\u0430')),
+            ('medical:S1054', ('\u0432\u044b\u0441\u043e\u043a\u043e\u0435 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 NHLBI', 'NHLBI visok pritisak', 'NHLBI \u0432\u0438\u0441\u043e\u043a \u043f\u0440\u0438\u0442\u0438\u0441\u0430\u043a')),
+            ('medical:S391', ('\u043d\u0438\u0437\u043a\u043e\u0435 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 NHS', 'NHS low blood pressure', 'NHS nizak pritisak', 'NHS \u043d\u0438\u0437\u0430\u043a \u043f\u0440\u0438\u0442\u0438\u0441\u0430\u043a')),
+            ('medical:S640', ('\u043c\u043e\u043d\u0438\u0442\u043e\u0440\u0438\u043d\u0433 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0434\u043e\u043c\u0430', 'home blood pressure monitoring', 'ku\u0107no pra\u0107enje pritiska',
+                              'kucno pracenje pritiska', '\u043a\u0443\u045b\u043d\u043e \u043f\u0440\u0430\u045b\u0435\u045a\u0435 \u043f\u0440\u0438\u0442\u0438\u0441\u043a\u0430')),
+            ('medical:S129', ('FHIR \u043d\u0430\u0431\u043b\u044e\u0434\u0435\u043d\u0438\u0435', 'FHIR Observation', 'FHIR opservacija', 'FHIR \u043e\u043f\u0441\u0435\u0440\u0432\u0430\u0446\u0438\u0458\u0430')),
+            ('medical:S87', ('FHIR \u043f\u0440\u043e\u0438\u0441\u0445\u043e\u0436\u0434\u0435\u043d\u0438\u0435', 'FHIR provenance', 'FHIR poreklo', 'FHIR \u043f\u043e\u0440\u0435\u043a\u043b\u043e')),
+            ('medical:S76', ('\u0440\u0435\u0435\u0441\u0442\u0440 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442\u043e\u0432 \u0421\u0435\u0440\u0431\u0438\u0438', 'Serbian medicines registry',
+                             'registar lekova Srbije', '\u0440\u0435\u0433\u0438\u0441\u0442\u0430\u0440 \u043b\u0435\u043a\u043e\u0432\u0430 \u0421\u0440\u0431\u0438\u0458\u0435')),
+            ('medical:S138', ('\u0442\u0438\u043f\u044b \u0448\u043a\u0430\u043b LOINC', 'LOINC scale types', 'LOINC vrste skala', 'LOINC \u0432\u0440\u0441\u0442\u0435 \u0441\u043a\u0430\u043b\u0430')),
+            ('medical:S139', ('\u043c\u0435\u0442\u043e\u0434 LOINC', 'LOINC method')),
+            ('medical:S160', ('\u0441\u043d\u0438\u0436\u0435\u043d\u043d\u0430\u044f \u043f\u0435\u043d\u0435\u0442\u0440\u0430\u043d\u0442\u043d\u043e\u0441\u0442\u044c', 'reduced penetrance', 'smanjena penetrantnost',
+                              '\u0441\u043c\u0430\u045a\u0435\u043d\u0430 \u043f\u0435\u043d\u0435\u0442\u0440\u0430\u043d\u0442\u043d\u043e\u0441\u0442', 'variable expressivity')),
+        ):
+            for query in queries:
+                with self.subTest(query=query):
+                    result = searcher.search_sources(root, query, limit=1)
+                    self.assertEqual(result['results'][0]['qualified_id'], sid)
+                    self.assertFalse(result['external_content_fetched'])
+                    self.assertFalse(result['results'][0]['permission_inferred'])
+        for query in ('LOINC imaginary-marker-123456', 'medical:S999999', 'the',
+                      '\u0430\u043d\u0430\u043b\u0438\u0437 \u043c\u043e\u0447\u0438 \u043d\u0430 \u043d\u0430\u0442\u0440\u0438\u0439', 'analiza urina na bilirubin', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043a\u0440\u0432\u0438 \u043d\u0430 xyz123',
+                      'sodium blood Na bilirubin', 'test Na bilirubin', 'WHO ferritin Na', '\u043d\u0438\u0437\u043a\u043e\u0435 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 NHLBI', 'FHIR \u043d\u0430\u0431\u043b\u044e\u0434\u0435\u043d\u0438\u0435 xyz123'):
+            self.assertEqual(searcher.search_sources(root, query)['results'], [])
+        self.assertEqual(searcher.search_sources(root, 'medical:S12', domain='psychology')['results'], [])
+        self.assertEqual(searcher.search_sources(root, 'psychology:S12')['results'][0]['qualified_id'], 'psychology:S12')
+        self.assertTrue(searcher.search_sources(root, 'LOINC', limit=1)['truncated'])
+        for query, limit, domain in [('S12', 1, 'all'), ('x', 21, 'all'), ('x', 0, 'all'),
+                                     ('x', 1, 'private'), ('x ' * 25, 1, 'all'), ('x' * 501, 1, 'all')]:
+            with self.assertRaises(ValueError):
+                searcher.search_sources(root, query, limit, domain)
+
+    def test_catalog_namespace_and_permissions_survive_skill_install(self):
+        root = Path(__file__).resolve().parents[1]
+        for folder in [root] + [root / 'skills' / skill / 'references' for skill in
+                               ('health-medicine-info', 'health-research', 'health-family-care')]:
+            for query, expected in [('WHO ICD classification and terminology', 'medical:S01'),
+                                    ('APA evidence based practice psychology', 'psychology:S01'),
+                                    ('registar lekova Srbije', 'medical:S76')]:
+                result = searcher.search_sources(folder, query)['results'][0]
+                self.assertEqual(result['qualified_id'], expected)
+                self.assertFalse(result['permission_inferred'])
+            held = searcher.search_sources(folder, 'NICE NG222', domain='psychology')['results']
+            self.assertIn('psychology:S03', [r['qualified_id'] for r in held])
+            self.assertTrue(all(r['rights_status'] == 'restricted' and r['rights_rules']
+                                and not r['permission_inferred'] for r in held))
+
+    def test_catalog_search_combines_current_policy_and_record_holds(self):
+        (self.root / 'references').mkdir()
+        self.save('references/source-catalog.json', {'records': [
+            {'qualified_id': 'medical:S10', 'title': 'Notes', 'active_use': 'not_determined',
+             'url': 'https://sub.restricted.example/held/page'},
+            {'qualified_id': 'medical:S11', 'title': 'Notes', 'active_use': 'rights_metadata_only',
+             'url': 'https://elsewhere.example/', 'source_use_rule_ids': ['rule', 'legacy']},
+            {'qualified_id': 'medical:S12', 'title': 'Notes', 'active_use': 'not_determined',
+             'url': 'https://restricted.example/other', 'purpose': 'unlisted'},
+        ]})
+        self.save('references/source-use-policy.json', {'rules': [
+            {'id': 'rule', 'host_suffix': 'restricted.example', 'path_prefix': '/held/',
+             'action': 'exclude', 'limits': 'No reuse'}]})
+        first, second, last = searcher.search_sources(self.root / 'references', 'notes')['results']
+        self.assertEqual(first['rights_status'], 'restricted')
+        self.assertEqual(first['rights_rules'][0]['action'], 'exclude')
+        self.assertEqual(second['active_use'], 'rights_metadata_only')
+        self.assertEqual(second['rights_rules'][0]['limits'], 'No reuse')
+        self.assertEqual(second['unresolved_rule_ids'], ['legacy'])
+        self.assertEqual(last['rights_status'], 'unknown')
+        self.assertFalse(last['permission_inferred'])
+        self.assertEqual(searcher.search_sources(self.root / 'references', 'unlisted')['results'], [])
+
     def test_aliases_fences_exact_locator_and_provenance(self):
         result = searcher.search(self.root, '\u0434\u0435\u0442\u0441\u043a\u0430\u044f \u0430\u0441\u0442\u043c\u0430')['results'][0]
         self.assertEqual(result['heading'], 'Asthma')
@@ -337,6 +419,69 @@ class KnowledgeSearchTests(unittest.TestCase):
         result=searcher.search(self.root,'asthma')['results'][0]
         self.assertEqual(result['sources'][0]['active_use'],'bibliographic_only')
         self.assertFalse(result['sources'][0]['permission_inferred'])
+
+class PublicationRightsTests(unittest.TestCase):
+    root = Path(__file__).resolve().parents[1]
+
+    def test_only_documented_operations_in_checkout_and_skill(self):
+        for root in (self.root, self.root/'skills/health-research/references'):
+            for op in searcher.USE_OPERATIONS:
+                result = searcher.check_use(root, 'medical:S777', op)
+                self.assertEqual(result['status'], 'conditional' if op in ('quote', 'redistribute') else 'unknown')
+                self.assertFalse(result['permission_inferred'])
+                self.assertFalse(result['external_content_fetched'])
+            self.assertEqual(searcher.check_use(root, 'medical:S07', 'ai_input')['status'], 'policy_hold')
+            with self.assertRaises(ValueError):
+                searcher.check_use(root, 'S777', 'quote')
+            with self.assertRaises(ValueError):
+                searcher.check_use(root, 'medical:S777', 'other')
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.folder = Path(tmp.name)
+        src = self.root/'knowledge'
+        self.policy = json.loads((src/'clinical/source-use-policy.json').read_text('utf8'))
+        self.row = next(r for r in json.loads((src/'source-catalog.json').read_text('utf8'))['records']
+                        if r['qualified_id'] == 'medical:S777')
+        self.review = self.policy['publication_reviews'][0]
+
+    def run_check(self, operation):
+        (self.folder/'source-catalog.json').write_text(json.dumps({'records':[self.row]}), encoding='utf8')
+        (self.folder/'source-use-policy.json').write_text(json.dumps(self.policy), encoding='utf8')
+        return searcher.check_use(self.folder, 'medical:S777', operation)
+
+    def test_rule_precedence_and_host_boundaries(self):
+        self.row['url'] = self.review['url'] = 'https://www.childrenscolorado.org./example'
+        self.assertEqual(self.run_check('index_text')['status'], 'prohibited')
+        self.assertEqual(self.run_check('quote')['status'], 'policy_hold')
+        self.row['url'] = self.review['url'] = 'https://notchildrenscolorado.org/example'
+        self.assertEqual(self.run_check('index_text')['status'], 'unknown')
+        self.row['source_use_rule_ids'] = ['missing-rule']
+        self.assertEqual(self.run_check('quote')['status'], 'policy_hold')
+
+    def test_encyclopedia_paths_only(self):
+        for path in ('ency/', 'spanish/ency/', 'about/'):
+            self.row['url'] = self.review['url'] = 'https://medlineplus.gov/' + path
+            self.assertEqual(self.run_check('ai_input')['status'],
+                             'unknown' if path == 'about/' else 'policy_hold')
+
+    def test_missing_stale_or_ambiguous_reviews(self):
+        self.row['title'] += ' changed'
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+        self.row['title'] = self.review['title']
+        self.review['operations'].append(self.review['operations'][0])
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+        self.review['operations'].pop()
+        self.review['basis_urls'] = []
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+        self.policy['rules'] = []
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+
 
 if __name__ == '__main__':
     unittest.main()

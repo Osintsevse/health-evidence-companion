@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.18.0 - 2026-12-21
+
+- Add an optional private in-memory JSON index for reading selected history without SQL.
+- Check publication use by operation, with evidence, conditions and conservative defaults.
+- Search public source metadata separately from clinical notes and inspect source restrictions.
+- Trace prevention and selected geroscience comparisons by topic, claim or source and withhold stale or blocked records.
+- Distinguish different participant counts reported by the USPSTF evidence summary and recommendation for pooled all-cause mortality. Scope follow-up to that outcome.
+- Shorten entry instructions for medicines, family care and research.
+
 ## 0.17.1 - 2026-12-21
 
 - Add a 47-item medical history form and guided interview with branching, pause and resume, answer review and scoped private record handoff.

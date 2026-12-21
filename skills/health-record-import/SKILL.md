@@ -13,7 +13,7 @@ Emergencies precede archiving and research. Reply in the user's language. Apply 
 | --- | --- |
 | Design | Explain [blank forms](references/templates/README.md) without requesting documents. |
 | Import or update | Check Destination, identity and authorization, then follow the write checks below. Use only supplied or explicitly selected private sources and destinations. |
-| History or charts | Read Charts and historical questions. Check committed rows and relevant originals. Cite private IDs and pages or rows. Never infer current use from old orders or rely on imagined memory. |
+| History or charts | Check archive settings, then Charts and historical questions. Without SQL follow Read history without SQL in module 20. Verify committed rows and relevant originals. Cite private IDs and pages or rows. Never infer current use from old orders or rely on imagined memory. |
 | Status, correction or recovery | Check the operation in module 24 before any retry. |
 
 ## Before staging or writing

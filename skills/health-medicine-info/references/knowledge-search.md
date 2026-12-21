@@ -17,6 +17,12 @@ Example: record a dose with `health-record-import` (21). Assess schedule complet
 
 Use Python 3.11+ with SQLite FTS5. The helper runs offline with the standard library. Without Python, open `knowledge-search-map.json` in the skill's references and follow the matching `local_path`, or use a topic index. Say which method you used.
 
+## Source discovery
+
+Use `sources` for a registry, publication or bibliography. Use `search` for an explanation in project notes. Use `source` with an exact qualified ID to inspect one record. Without Python, find its qualified ID in source-catalog.json and check source-use-policy.json. Keep medical and psychology IDs separate.
+
+Pass short public terms, optionally a country, author or title. Russian and Serbian aliases cover selected concepts only. All significant terms must match title or region, or an editorial purpose anchored by a title match outside known holds. Retry a miss with another faithful public phrase. A source title, partial read or match in the purpose field establishes neither support nor rights. Check the original provider and scope before reuse. Treat restricted results as pointers only. Missing policy or unknown rights do not grant permission.
+
 ## Commands
 
 Run these commands from the repository or a skill folder. A skill searches only its own references. A checkout searches canonical notes and excludes duplicate skill copies, blank forms and generated bibliographies.
@@ -25,7 +31,11 @@ Run these commands from the repository or a skill folder. A skill searches only 
 python -X utf8 scripts/knowledge_search.py search "child asthma" --limit 5
 python -X utf8 scripts/knowledge_search.py search "confidence interval" --limit 5
 python -X utf8 scripts/knowledge_search.py fetch SECTION_ID --max-chars 12000
+python -X utf8 scripts/knowledge_search.py sources "registar lekova Srbije" --domain medical --limit 3
 python -X utf8 scripts/knowledge_search.py source psychology:S104
+python -X utf8 scripts/knowledge_search.py claims --topic medicines
+python -X utf8 scripts/knowledge_search.py claims --id prevention.statin_primary_prevention_mortality
+python -X utf8 scripts/knowledge_search.py rights medical:S777 quote
 python -X utf8 scripts/knowledge_search.py status
 ```
 
@@ -39,6 +49,16 @@ python -X utf8 scripts/knowledge_search.py --index /local/cache/notes.sqlite sea
 ```
 
 Put `--root` and `--index` before the command. Choose the checkout root or the installed `references/` directory containing the generated map. After changes to notes, vocabulary, catalog, policy or indexing, run `build` again. The helper refuses unrelated databases. It closes the temporary database before replacing a recognized cache.
+
+## Check proposed use before processing a publication
+
+Use `rights QUALIFIED_ID OPERATION` on the actual work and edition. Operations cover a URL pointer (`link`), verbatim excerpts (`quote`), keeping a copy (`store_text`), compiling external text into a corpus (`index_text`), supplying it to a model (`ai_input`) and sharing copies (`redistribute`). Check every applicable operation. This is local guidance, with no network enforcement.
+
+- `prohibited` → stop that operation. `policy_hold` → project restriction or unresolved rule. Keep permitted historical metadata only. Never bypass through mirrors.
+- `conditional` → verify current terms, edition, material, jurisdiction and every requirement before use. Check separately credited content separately.
+- `unknown`, `review_required`, missing policy or error → inspect primary terms first or choose an independently usable source. Never infer a ban or a grant.
+
+Without code, read `source-use-policy.json`. Match rule IDs, hostname and path, then qualified ID, exact URL, title and catalog date in `publication_reviews`. A prohibition wins over a hold, which wins over a conditional review. Never generalize across editions, sites or operations. Update evidence links, terms locator, scope, version and review date when conditions change. An unchanged URL alone cannot prove unchanged terms.
 
 ## Query and result limits
 
@@ -72,3 +92,5 @@ Technical references — [SQLite FTS5](https://www.sqlite.org/fts5.html) and [Ag
 ## Trace a statistical claim
 
 Run `python scripts/knowledge_search.py source medical:S769 --claims` to list affected longevity records. Use the qualified ID and claim ID to find the panel and exposure in `longevity/statistics.json`. Check the stated source location, design, population, comparator, interval and caution together. Consult `longevity/evidence-ledger.json` for reading depth and rights. A missing locator, unavailable packet or empty list leaves support unresolved. Verify permission separately and respect policy holds. The lookup covers this packet only.
+
+Reviewed prevention and geroscience comparisons link to clinical topic IDs. Check `has_disagreement` and each conflicting field before quoting a number. Source lookup includes conflicting sources. A pinned location means the reviewed inputs match. It does not imply independent appraisal. Withhold a stale or blocked result. An unverified location requires separate review. Without Python, follow claim-review.json by topic or claim ID and verify the linked section, statistics and sources manually.
