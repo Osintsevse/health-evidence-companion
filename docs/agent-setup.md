@@ -11,9 +11,11 @@ Identify the host and whether the plugin is already installed. Ask only if uncle
 ## Personal ChatGPT on the web
 
 1. Share the [latest plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip) from [GitHub Releases](https://github.com/Osintsevse/health-evidence-companion/releases/latest). Preserve the ZIP. Skip GitHub source archives and the Claude bundle. This project does not distribute through the public ChatGPT store.
-2. Where available, open Plugins near the upper left. Choose Add from archive, select the ZIP and confirm. For an update open Plugins → Installed → Health Evidence Companion → Edit, replace the archive and save. Preserve custom edits first. Never touch medical files during an update.
+2. In ChatGPT web, use the available path in the user's language. Labels may vary.
+   - Install: Plugins → Add from archive. Select the ZIP and confirm.
+   - Update: Preserve custom edits first. Plugins → Manage → Health Evidence Companion → View details → … → Edit → … → Upload new version. Use the menu beside Settings, then the top-right editor menu. Select the plugin ZIP and wait for “New version uploaded” → View plugin. Never touch medical files during an update.
 3. If labels differ, ask what controls are visible. Use the [supported alternatives](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/quick-start.md) only if allowed. Do not request credentials or screenshots of private chats.
-4. Check Installed and enabled status, version and skill availability. Compare with the downloaded release. State any checks you cannot perform. In a fresh chat select the plugin and ask “What can I do without a medical record?” Confirm the response offers information without requiring personal data. A ZIP download or a plausible answer alone does not prove installation.
+4. Check installed and enabled status, version and skill availability. Compare with the downloaded release. State any checks you cannot perform. In a fresh chat select the plugin and ask “What can I do without a medical record?” Confirm the response offers information without requiring personal data. A ZIP download or a plausible answer alone does not prove installation.
 
 ## Offer an optional record
 

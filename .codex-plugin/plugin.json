@@ -1,6 +1,6 @@
 {
   "name": "health-evidence-companion",
-  "version": "0.16.0",
+  "version": "0.16.1",
   "description": "Evidence-based medical and adult psychological education with separate private-record workflows.",
   "author": {
     "name": "Osintsevse",
@@ -55,7 +55,7 @@
       },
       "onboardingSkill": "./skills/health-explain/SKILL.md",
       "publication": {
-        "release_notes": "Version 0.16.0 adds guided setup, optional release checks, private archive workflows and knowledge maintenance instructions."
+        "release_notes": "Version 0.16.1 clarifies both ChatGPT menus and the upload confirmation for manual plugin updates."
       }
     }
   }

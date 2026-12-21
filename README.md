@@ -19,7 +19,7 @@ The Health plugin already includes all six PsyOps skills. [Migration and privacy
 This plugin is distributed through GitHub, outside the public ChatGPT store. Download the latest **ChatGPT plugin ZIP** above and keep it zipped.
 
 - **Install** in ChatGPT on the web under **Plugins → Add from archive**. Select the ZIP and confirm.
-- **Update** under **Plugins → Installed → Health Evidence Companion → Edit**. Upload the new ZIP, save and check the version in a new chat.
+- **[Update](docs/quick-start.md#updating-and-privacy)** via **Plugins → Manage → Health Evidence Companion → View details → … → Edit → … → Upload new version**. Select the latest plugin ZIP, wait for confirmation and verify the version in a new chat.
 
 Controls vary by account. See [quick setup](docs/quick-start.md) for alternatives, optional update notices and a first test. Stop if your host refuses this use. Personal updates are manual.
 
