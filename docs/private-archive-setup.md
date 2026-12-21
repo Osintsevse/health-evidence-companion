@@ -1,7 +1,5 @@
 # Start a private medical history
 
-Follow the [inbox, vaccination, measurement and HTML/PDF checklist](../knowledge/21_READABLE_ARCHIVE_VIEWS.md#from-inbox-to-html-and-pdf) for a complete update or a scoped report.
-
 Use `health-record-import` with storage the owner authorizes. The plugin supplies [blank forms](../knowledge/templates/README.md) and a [table contract](../knowledge/archive_tables.json). It cannot connect an account or save records by itself.
 
 ## Initial setup

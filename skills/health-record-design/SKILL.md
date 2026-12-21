@@ -21,9 +21,7 @@ Use only explicitly synthetic examples. Exclude records, de-identified cases and
 
 ## Readable archive views
 
-Follow [readable-view rules](references/21_READABLE_ARCHIVE_VIEWS.md) for dashboards, vaccine and lab tables, folder layout and repeatable exports. Preserve the accepted ledger, history, raw values, uncertainty and permissions. Keep outputs and settings private. Save generation rules and scripts with the archive. Verify each view. A snapshot cannot correct records or establish current health.
-
-For any archive task, load the [agent procedure for inbox, vaccination, measurements and HTML/PDF](references/21_READABLE_ARCHIVE_VIEWS.md#from-inbox-to-html-and-pdf) before acting. Resolve the existing layout, select the authorized adapter and return separate verification results.
+Use the [archive workflow](references/21_READABLE_ARCHIVE_VIEWS.md) for inbox processing, vaccines, measurements and HTML/PDF exports. Reuse the authorized layout and ledger. Verify each output separately.
 
 ## Laboratory identity and clarification
 
