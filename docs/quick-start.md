@@ -1,12 +1,12 @@
 # Set up Health Evidence Companion
 
-**[Download latest plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion.zip)** · [Releases](https://github.com/Osintsevse/health-evidence-companion/releases) · [Setup prompt](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/setup-prompt.txt)
+**[Download latest ChatGPT plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip)** · [Releases](https://github.com/Osintsevse/health-evidence-companion/releases) · [Setup prompt](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/setup-prompt.txt)
 
 The plugin answers in your language. A supported browser installation needs no local server, Codex, Python or medical API key. Host features and policies vary. If the host rejects the medical use, stop. Do not remove safeguards or change installation methods to bypass a refusal.
 
 ## Personal ChatGPT copy
 
-1. Download `health-evidence-companion.zip` from the release. Avoid the source archives.
+1. Download `health-evidence-companion-chatgpt-plugin.zip` from the release. Avoid the source archives.
 2. Use the plugin import control if available. Otherwise, if your account offers Plugin Creator, select it with `@`, attach the ZIP and send the setup prompt above. If the host cannot read the ZIP, provide the requested extracted skill files and references.
 3. Check the version, skill list, relative links, symptom and self-care instructions, safety limits and privacy rules. Wait for installation confirmation.
 4. Open a new chat, select the plugin and ask “What could cause a cough in an adult? What can I safely observe at home, and when should I seek care? Cite current primary sources.”
@@ -16,10 +16,6 @@ A host may omit files during import. We have not tested installation in a separa
 ## Workspace import
 
 Where available, an admin can use **Admin > Plugins > Add > Import marketplace**. Enter `https://github.com/Osintsevse/health-evidence-companion` and leave the root path blank. The catalog is `.agents/plugins/marketplace.json`. Choose a release tag for a fixed version or `main` for supported sync. Review findings and assign roles. GitHub account access requires separate permission.
-
-## Psychology only
-
-For a ChatGPT Project, extract the [PsyOps Project ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) from Health 0.15.0 or later. Follow `START_HERE.md`. This option requires permission to use Projects for this purpose. Keep personal records out of shared projects.
 
 ## If plugin creation is unavailable
 

@@ -29,7 +29,7 @@ class PackageTests(unittest.TestCase):
 
     def rewrite_plugin(self, name, replacement=None):
         report = build(self.root)
-        source = self.root / 'dist' / f"health-evidence-companion-{report['version']}.zip"
+        source = self.root / 'dist' / 'health-evidence-companion-chatgpt-plugin.zip'
         target = Path(self.temp.name) / 'modified.zip'
         with zipfile.ZipFile(source) as original, zipfile.ZipFile(target, 'w') as modified:
             for member in original.infolist():
@@ -108,7 +108,7 @@ class PackageTests(unittest.TestCase):
 
     def test_extra_code_in_runtime_archive_is_rejected(self):
         report = build(self.root)
-        archive = self.root / 'dist' / f"health-evidence-companion-{report['version']}.zip"
+        archive = self.root / 'dist' / 'health-evidence-companion-chatgpt-plugin.zip'
         with zipfile.ZipFile(archive, 'a') as modified:
             modified.writestr('assets/local.py', '# Wholly synthetic unexpected runtime code.\n')
         with self.assertRaisesRegex(ValueError, 'Unexpected archive member'):
@@ -132,16 +132,19 @@ class PackageTests(unittest.TestCase):
 
     def test_runtime_archive_excludes_developer_code(self):
         report = build(self.root)
-        stable = self.root / 'dist/health-evidence-companion.zip'
+        stable = self.root / 'dist/health-evidence-companion-chatgpt-plugin.zip'
         versioned = self.root / f"dist/health-evidence-companion-{report['version']}.zip"
-        self.assertEqual(stable.read_bytes(), versioned.read_bytes())
+        self.assertTrue(stable.is_file())
+        self.assertFalse(versioned.exists())
+        self.assertFalse((self.root / 'dist/psyops-chatgpt-project.zip').exists())
         self.assertEqual((self.root / 'dist/SETUP.md').read_bytes(),
                          (self.root / 'docs/quick-start.md').read_bytes())
         self.assertEqual((self.root / 'dist/SETUP_PROMPT.txt').read_bytes(),
                          (self.root / 'docs/setup-prompt.txt').read_bytes())
-        with zipfile.ZipFile(self.root / f"dist/health-evidence-companion-{report['version']}.zip") as z:
+        with zipfile.ZipFile(stable) as z:
             names = z.namelist()
             self.assertIn('plugin.json', names)
+            self.assertEqual(sum(n.startswith('skills/psyops-') and n.endswith('/SKILL.md') for n in names), 6)
             self.assertFalse(any(n.startswith(('examples/', 'scripts/', '.github/', 'tests/')) for n in names))
             self.assertTrue(any(n.endswith('14_PATIENT_RECORD_RULES.md') for n in names))
 
