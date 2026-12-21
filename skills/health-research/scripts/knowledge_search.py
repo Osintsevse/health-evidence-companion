@@ -475,6 +475,60 @@ def fetch(root, section_id, offset=0, max_chars=12000, index_path=None, expected
         conn.close()
 
 
+def claim_rows(stats):
+    """Use authored keys only. Missing locators stay explicit."""
+    for panel in stats['prevention_panels']:
+        key = 'prevention.' + panel['id']
+        if 'values' in panel:
+            context = {k: v for k, v in panel.items() if k != 'values'}
+            for value in panel['values']:
+                labels = [value[k] for k in ('exposure', 'model', 'population_stratum') if k in value]
+                if len(labels) != 1 or not labels[0]:
+                    raise ValueError('Missing or ambiguous claim key: ' + key)
+                yield key + '.' + labels[0], {**context, 'value': value}
+        else:
+            yield key, panel
+    for record in stats['geroscience_records']:
+        yield record['record_id'], record
+    yield 'mouse.remaining_vs_total', stats['mouse_denominator_example']
+
+
+def claim_links(root, qualified_id, catalog):
+    """Resolve source impact within one optional packet. No clinical approval."""
+    folder = root / 'knowledge' if (root / 'knowledge').is_dir() else root
+    packet = folder / 'longevity'
+    stats = _json(packet / 'statistics.json', None)
+    if stats is None:
+        return {'scope': 'packet_unavailable', 'links': []}
+    ledger = _json(packet / 'evidence-ledger.json', {})['records']
+    readings = {r['source_id']: r for r in ledger}
+    if len(readings) != len(ledger):
+        raise ValueError('Ambiguous evidence ledger')
+    sources = {s['qualified_id']: s for s in catalog['records']}
+    links = []
+    for key, record in claim_rows(stats):
+        sid = record['source_id']
+        if qualified_id is not None and sid != qualified_id:
+            continue
+        if sid not in sources or sid not in readings:
+            raise ValueError('Unresolved source for ' + key)
+        source, reading = sources[sid], readings[sid]
+        if source['url'] != reading['url']:
+            raise ValueError('Source URL differs from ledger: ' + sid)
+        held = source['active_use'] != 'not_determined'
+        location = record.get('source_location')
+        links.append({'claim_id': key, 'source_id': sid, 'source_url': source['url'], 'version': reading['title'],
+                      'catalog_date': source['checked_on'], 'catalog_scope': source['reading_status'],
+                      'source_location': location, 'checked_on': reading['checked_on'],
+                      'reading_scope': reading['reading_scope'], 'rights': reading['rights'],
+                      'active_use': source['active_use'], 'permission_inferred': False,
+                      'review_status': reading['review_status'],
+                      'status': 'policy_hold' if held else 'locator_missing' if not location else 'locator_recorded',
+                      'record': None if held else record})
+    return {'scope': 'longevity/statistics.json only', 'links': links,
+            'display_rules': stats['display_rules']}
+
+
 def lookup_source(root, qualified_id):
     if not re.fullmatch(r'(?:medical|psychology):S\d{2,}', qualified_id):
         raise ValueError('Use an explicit medical:Sxx or psychology:Sxx source ID')
@@ -517,6 +571,7 @@ def main(argv=None):
     get.add_argument('--expected-sha256')
     source = sub.add_parser('source')
     source.add_argument('qualified_id')
+    source.add_argument('--claims', action='store_true', help='Include statistical claim links in the longevity packet')
     args = parser.parse_args(argv)
     root = args.root or discover_root()
     try:
@@ -526,6 +581,8 @@ def main(argv=None):
             result = fetch(root, args.section_id, args.offset, args.max_chars, args.index, args.expected_sha256)
         elif args.command == 'source':
             result = lookup_source(root, args.qualified_id)
+            if args.claims:
+                result['claims'] = claim_links(root, args.qualified_id, {'records': [result['source']]})
         else:
             result = (build_index if args.command == 'build' else status)(root, args.index)
         print(json.dumps(result, ensure_ascii=False, indent=2))

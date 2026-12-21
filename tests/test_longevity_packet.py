@@ -84,6 +84,45 @@ class LongevityPacketTests(unittest.TestCase):
                 self.assertEqual((refs/paths[canonical]).read_bytes(),(ROOT/canonical).read_bytes())
             self.assertTrue((refs/'longevity/statistics.json').is_file())
 
+    def test_qualified_source_links_and_unresolved_locators(self):
+        script = ROOT / 'skills/health-prevention/scripts/knowledge_search.py'
+        def lookup(sid):
+            output = subprocess.check_output([sys.executable, str(script), 'source', sid, '--claims'])
+            return json.loads(output)['claims']['links']
+        activity = lookup('medical:S769')
+        self.assertEqual(len(activity), 3)
+        self.assertEqual(len({row['claim_id'] for row in activity}), 3)
+        self.assertTrue(all('Table 2' in row['source_location'] and
+                            row['record']['caution'] and not row['permission_inferred'] for row in activity))
+        unresolved = lookup('medical:S774')
+        self.assertEqual(len(unresolved), 2)
+        self.assertTrue(all(r['status'] == 'locator_missing' for r in unresolved))
+        self.assertEqual(lookup('psychology:S01'), [])
+
+    def test_changed_comparison_and_policy_hold(self):
+        import tempfile
+        import shutil
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        self.addCleanup(sys.path.pop, 0)
+        from validate import validate_claims
+        from knowledge_search import claim_links
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(ROOT / 'knowledge/longevity', root / 'knowledge/longevity')
+            shutil.copyfile(ROOT / 'knowledge/source-catalog.json', root / 'knowledge/source-catalog.json')
+            validate_claims(root)
+            stats = root / 'knowledge/longevity/statistics.json'
+            data = json.loads(stats.read_text(encoding='utf-8'))
+            data['prevention_panels'][0]['reference'] = 'synthetic_changed_comparator'
+            stats.write_text(json.dumps(data), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'Review changed claim links'):
+                validate_claims(root)
+            catalog = json.loads((root / 'knowledge/source-catalog.json').read_text(encoding='utf-8'))
+            next(r for r in catalog['records'] if r['qualified_id'] == 'medical:S767')['active_use'] = 'bibliographic_only'
+            rows = claim_links(root, 'medical:S767', catalog)['links']
+            self.assertEqual(len(rows), 5)
+            self.assertTrue(all(r['status'] == 'policy_hold' and r['record'] is None for r in rows))
+
     def test_installed_search_retrieves_drug_and_cessation_cards(self):
         skill=ROOT/'skills/health-prevention'
         queries=[('rapamycin RAPA', '20_GEROSCIENCE_EVIDENCE.md'),

@@ -67,6 +67,17 @@ class PackageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Unexpected source file'):
             build(self.root)
 
+    def test_compact_registry_preserves_records_and_source_bytes(self):
+        from build_platforms import upload_bytes
+        rel = Path('skills/health-explain/references/source-catalog.json')
+        raw = (self.root / rel).read_bytes()
+        packed = upload_bytes(self.root, rel)
+        self.assertLess(len(packed), len(raw))
+        self.assertEqual(json.loads(packed), json.loads(raw))
+        self.assertEqual((self.root / rel).read_bytes(), raw)
+        self.assertEqual(len([line for line in packed.splitlines() if b'"qualified_id"' in line]),
+                         len(json.loads(raw)['records']))
+
     def test_source_archive_matches_reviewed_manifest(self):
         report = build(self.root)
         with zipfile.ZipFile(self.root / 'dist' / f"health-evidence-companion-{report['version']}-source.zip") as archive:

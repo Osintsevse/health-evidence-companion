@@ -260,6 +260,7 @@ knowledge/longevity/30_RADICAL_EXTENSION_EVIDENCE.md
 knowledge/longevity/40_STATISTICS_GUIDE.md
 knowledge/longevity/50_RESEARCH_UPDATE.md
 knowledge/longevity/60_FUNCTION_AND_COGNITION.md
+knowledge/longevity/claim-review.json
 knowledge/longevity/evidence-ledger.json
 knowledge/longevity/statistics.json
 knowledge/psychology/00_COMMON_INDEX.md

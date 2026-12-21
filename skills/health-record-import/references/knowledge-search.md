@@ -68,3 +68,7 @@ Compare ranking or alias changes on the same corpus, labels and retrieval budget
 Only reviewed passage labels count toward relevance scores. The source distribution includes the runner and visible development and control cases. These results cannot establish clinical accuracy, safety or patient outcomes.
 
 Technical references — [SQLite FTS5](https://www.sqlite.org/fts5.html) and [Agent Skills specification](https://agentskills.io/specification).
+
+## Trace a statistical claim
+
+Run `python scripts/knowledge_search.py source medical:S769 --claims` to list affected longevity records. Use the qualified ID and claim ID to find the panel and exposure in `longevity/statistics.json`. Check the stated source location, design, population, comparator, interval and caution together. Consult `longevity/evidence-ledger.json` for reading depth and rights. A missing locator, unavailable packet or empty list leaves support unresolved. Verify permission separately and respect policy holds. The lookup covers this packet only.

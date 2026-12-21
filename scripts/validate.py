@@ -251,6 +251,31 @@ def check_module_index(index, paths, mapping):
         require(path in shipped, f'Module absent from all skills: {path}')
 
 
+def validate_claims(root):
+    from knowledge_search import claim_links
+    folder = root / 'knowledge/longevity'
+    catalog = json.loads((root / 'knowledge/source-catalog.json').read_text(encoding='utf-8'))
+    links = claim_links(root, None, catalog)['links']
+    ids = [row['claim_id'] for row in links]
+    require(ids and len(ids) == len(set(ids)), 'Missing or duplicate statistical claim IDs')
+    # Pin reviewed notes, structured results and provenance together. A change
+    # requires inspection of the affected source, never automated reapproval.
+    pins = json.loads((folder / 'claim-review.json').read_text(encoding='utf-8'))
+    text = (folder / '10_PREVENTION_EVIDENCE.md').read_text(encoding='utf-8')
+    for pin in pins['reviews']:
+        sid = pin['source_id']
+        rows = [r for r in links if r['source_id'] == sid]
+        require(rows and all(r['status'] == 'locator_recorded' for r in rows),
+                'Check policy or missing location for ' + sid)
+        sections = [s for s in text.split('\n## ') if s.startswith(sid + ' ')]
+        require(len(sections) == 1, 'Missing or ambiguous section ' + sid)
+        payload = json.dumps([sections[0].strip(), rows], sort_keys=True, ensure_ascii=True)
+        require(hashlib.sha256(payload.encode()).hexdigest() == pin['sha256'],
+                'Review changed claim links: ' + ', '.join(r['claim_id'] for r in rows))
+    require(sorted(p['source_id'] for p in pins['reviews']) == ['medical:S767', 'medical:S769'],
+            'Unexpected reviewed source set')
+
+
 def validate(root=ROOT):
     files = source_files(root)
     paths = {p.as_posix() for p in files}
@@ -287,6 +312,7 @@ def validate(root=ROOT):
     validate_import_amendments(root)
     from source_policy import validate_active_citations
     validate_active_citations(root)
+    validate_claims(root)
     require(json.loads((root/'knowledge/source-catalog.json').read_text(encoding='utf-8'))==catalog(root),'Stale unified source catalog')
     require((root/'skills/health-contribute/scripts/source_review.py').read_bytes()==(root/'scripts/source_review.py').read_bytes(),'Stale bundled source review helper')
     for skill in SEARCH_SKILLS:

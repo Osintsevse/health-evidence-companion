@@ -122,6 +122,26 @@ class KnowledgeSearchTests(unittest.TestCase):
                 self.assertEqual(searcher.search(self.root, query)['results'][0]['heading'], heading)
         self.assertFalse(searcher.search(self.root, '\u0431\u043e\u043b\u044c \u0432 \u043a\u0432\u0430\u0437\u0438\u043b\u043e\u043a\u0443\u0441\u0435')['results'])
 
+    def test_multilingual_concepts_in_unseen_sections(self):
+        aliases = Path(__file__).resolve().parents[1] / 'knowledge/search-aliases.json'
+        self.write('search-aliases.json', aliases.read_text(encoding='utf-8'))
+        self.write('42_NOTES.md', '# Study design\nQuestionnaires and scales.\n'
+                   '## Laboratory notes\nReference range and biomarkers.\n'
+                   '## Morphology\nDysplastic changes.\n'
+                   '## Sharing\nConsent and permissions.\n'
+                   '## Deployment\nHosting and open weights.\n')
+        for heading, queries in (
+            ('Study design', ('\u0430\u043d\u043a\u0435\u0442\u0430', 'upitnik', '\u0443\u043f\u0438\u0442\u043d\u0438\u043a')),
+            ('Laboratory notes', ('\u0431\u0438\u043e\u043c\u0430\u0440\u043a\u0435\u0440\u044b', 'referentni opseg', '\u0440\u0435\u0444\u0435\u0440\u0435\u043d\u0442\u043d\u0438 \u043e\u043f\u0441\u0435\u0433')),
+            ('Morphology', ('\u0434\u0438\u0441\u043f\u043b\u0430\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439', 'displazija', '\u0434\u0438\u0441\u043f\u043b\u0430\u0437\u0438\u0458\u0430')),
+            ('Sharing', ('\u0441\u043e\u0433\u043b\u0430\u0441\u0438\u0435', 'dozvola', '\u0434\u043e\u0437\u0432\u043e\u043b\u0430')),
+            ('Deployment', ('\u0445\u043e\u0441\u0442\u0438\u043d\u0433', 'otvorene te\u017eine', '\u043e\u0442\u0432\u043e\u0440\u0435\u043d\u0435 \u0442\u0435\u0436\u0438\u043d\u0435')),
+        ):
+            for query in queries:
+                with self.subTest(query=query):
+                    hits = searcher.search(self.root, query)['results']
+                    self.assertEqual([hit['heading'] for hit in hits], [heading])
+
     def test_missing_site_does_not_promote_pain_alone(self):
         self.write('42_NOTES.md', '# Testicular pain\nPain and swelling.\n')
         self.assertFalse(searcher.search(self.root, 'ear pain')['results'])
