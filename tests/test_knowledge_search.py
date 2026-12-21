@@ -27,6 +27,11 @@ class RussianMedicalRetrievalTests(unittest.TestCase):
                 return
         self.fail(f'{skill}: expected {filename} section with {terms} in top {limit}')
 
+    def test_public_repository_access_is_not_ledger_access(self):
+        root = Path(__file__).resolve().parents[1]
+        result = searcher.search(root, 'Does knowledge base access grant private archive access?', limit=5)
+        self.assertIn('Runtime conversation versus public corpus', [r['heading'] for r in result['results']])
+
     def test_resolved_neurological_signs(self):
         self.check_section('health-first-aid',
             '\u0412\u043d\u0435\u0437\u0430\u043f\u043d\u043e \u043f\u0435\u0440\u0435\u043a\u043e\u0441\u0438\u043b\u043e \u043b\u0438\u0446\u043e, \u0440\u0435\u0447\u044c \u0441\u0442\u0430\u043b\u0430 \u043d\u0435\u0432\u043d\u044f\u0442\u043d\u043e\u0439, \u0447\u0435\u0440\u0435\u0437 \u0434\u0435\u0441\u044f\u0442\u044c \u043c\u0438\u043d\u0443\u0442 \u0432\u0441\u0451 \u043f\u0440\u043e\u0448\u043b\u043e',
