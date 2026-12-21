@@ -5,6 +5,7 @@ import json
 import os
 import re
 import subprocess
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -109,11 +110,18 @@ def superseded(tag, releases):
 
 
 def retain_previous_releases(tag, command=run):
-    releases = list_releases(command)
-    if superseded(tag, releases):
-        return
-    latest = command(['gh', 'api', f'repos/{REPO}/releases/latest', '--jq', '.tag_name']).stdout.strip()
-    if latest != tag:
+    # GitHub can still report the previous latest tag just after publication.
+    for delay in (0, 2, 4, 8, 16, 30):
+        if delay:
+            print(f'Latest is still {latest}, rechecking in {delay}s before cleanup.')
+            time.sleep(delay)
+        releases = list_releases(command)
+        if superseded(tag, releases):
+            return
+        latest = command(['gh', 'api', f'repos/{REPO}/releases/latest', '--jq', '.tag_name']).stdout.strip()
+        if latest == tag:
+            break
+    else:
         raise ValueError(f'Expected {tag} as the latest release before removing older releases')
     current_version = stable_version(tag)
     old_ids = [release['id'] for version, release in published_stable(releases)
@@ -135,7 +143,7 @@ def notes(root, version, head):
 
 **[Download health-evidence-companion-chatgpt-plugin.zip]({url}/health-evidence-companion-chatgpt-plugin.zip)**
 
-Use this one ZIP for Health, including all six PsyOps skills. In ChatGPT on the web, where available, use Plugins → Add from archive. To update, use Plugins → Installed → Health Evidence Companion → Edit, upload the new ZIP and save. Check version **{version}** in a fresh chat. See [setup steps]({url}/SETUP.md) for alternatives. Availability depends on workspace permissions. This release does not publish a directory listing.
+Use this one ZIP for Health, including all six PsyOps skills. In ChatGPT on the web, where available, use Plugins → Add from archive. To update, use Plugins → Manage → Health Evidence Companion → View details → … → Edit → … → Upload new version. Select the ZIP and wait for upload confirmation. Check version **{version}** in a fresh chat. See [setup steps]({url}/SETUP.md) for alternatives. Availability depends on workspace permissions. This release does not publish a directory listing.
 
 ## Other downloads
 

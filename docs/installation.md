@@ -15,7 +15,7 @@ Follow [manual quick setup](quick-start.md) and use the [setup prompt](setup-pro
 
 ## Updates and contributions
 
-Update personal copies manually. In ChatGPT on the web use **Plugins → Installed → Health Evidence Companion → Edit** where available. Upload the latest plugin ZIP, save and check the version, references and a sample response in a fresh chat. See [agent setup](agent-setup.md) and [optional release checks](release-check.md). A workspace tag stays fixed. Branch sync depends on admin settings. For standalone PsyOps, read [combined-package migration](unification.md). No installation moves private records.
+For a personal ChatGPT copy, follow the [manual update steps](quick-start.md#updating-and-privacy). Check the version, references and a sample response in a fresh chat. See [agent setup](agent-setup.md) and [optional release checks](release-check.md). A workspace tag stays fixed. Branch sync depends on admin settings. For standalone PsyOps, read [combined-package migration](unification.md). No installation moves private records.
 
 Follow the [contribution workflow](contribution-workflow.md) for research proposals. GitHub write access, installation and private data access require separate permissions. A pull request does not establish approval or clinical validity.
 
