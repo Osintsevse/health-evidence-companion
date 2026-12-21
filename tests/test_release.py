@@ -2,6 +2,7 @@
 import copy
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -10,7 +11,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from release import REPO, expected_assets, main, notes, publish, release_tag, retain_previous_releases
+from release import REPO, expected_assets, main, notes, publish, release_tag
 
 HEAD = 'a' * 40
 VERSION = '0.2.1'
@@ -35,7 +36,6 @@ class FakeCommands:
         self.created = False
         self.other_releases = [release_entry('v0.0.1', 1)]
         self.next_listing_releases = []
-        self.latest = TAG
 
     def __call__(self, args, allowed=(0,)):
         self.calls.append(args)
@@ -73,12 +73,6 @@ class FakeCommands:
             self.release['draft'] = False
             self.release['html_url'] = f'https://github.com/{REPO}/releases/tag/{TAG}'
             data = json.dumps(self.release)
-        elif args == ['gh', 'api', f'repos/{REPO}/releases/latest', '--jq', '.tag_name']:
-            data = self.latest
-        elif args[:4] == ['gh', 'api', '--method', 'DELETE']:
-            release_id = int(args[-1].rsplit('/', 1)[1])
-            self.other_releases = [release for release in self.other_releases
-                                   if release['id'] != release_id]
         elif args == ['gh', 'api', f'repos/{REPO}/releases/17']:
             data = json.dumps(self.release)
         else:
@@ -169,6 +163,35 @@ class ReleaseTests(unittest.TestCase):
         self.assertFalse(any('--clobber' in args for args in fake.calls))
 
 
+    def test_publication_response_must_confirm_identity_and_uploaded_assets(self):
+        for fault in ('wrong-id', 'missing', 'corrupt', 'extra', 'duplicate', 'unfinished'):
+            with self.subTest(fault=fault):
+                fake = FakeCommands(self.root)
+
+                def command(args, **kwargs):
+                    response = fake(args, **kwargs)
+                    if args[:4] == ['gh', 'api', '--method', 'PATCH']:
+                        published = json.loads(response.stdout)
+                        assets = published['assets']
+                        if fault == 'wrong-id':
+                            published['id'] += 1
+                        elif fault == 'missing':
+                            assets.pop()
+                        elif fault == 'corrupt':
+                            assets[0]['digest'] = 'sha256:bad'
+                        elif fault == 'duplicate':
+                            assets.append(assets[0])
+                        elif fault == 'extra':
+                            assets.append({'name': 'unexpected.zip'})
+                        else:
+                            assets[0]['state'] = 'starter'
+                        response.stdout = json.dumps(published)
+                    return response
+
+                with self.assertRaises(ValueError):
+                    publish(self.root, self.env, command)
+                self.assertEqual(fake.calls[-1][:4], ['gh', 'api', '--method', 'PATCH'])
+
     def test_changelog_accepts_typographic_dashes_and_stops_at_next_version(self):
         for separator in ('-', '\u2013', '\u2014'):
             with self.subTest(separator=separator):
@@ -234,12 +257,6 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(publish(self.root, self.env, fake)['action'], 'superseded')
         self.assertEqual(fake.release, self.draft([asset]))
         self.assertEqual(fake.mutations(), [])
-        with patch.object(sys, 'argv', ['release.py', '--execute']), \
-                patch('release.publish', side_effect=lambda: publish(self.root, self.env, fake)), \
-                patch('release.retain_previous_releases') as retain:
-            main()
-        retain.assert_not_called()
-        self.assertEqual(fake.mutations(), [])
 
     def test_newer_release_appearing_during_upload_keeps_old_release_a_draft(self):
         fake = FakeCommands(self.root, self.draft([self.asset('SETUP.md')]), HEAD)
@@ -249,55 +266,30 @@ class ReleaseTests(unittest.TestCase):
         self.assertTrue(fake.mutations())
         self.assertTrue(all(args[:3] == ['gh', 'release', 'upload'] for args in fake.mutations()))
 
-    def test_retention_skips_when_newer_stable_exists_even_if_legacy_names_old_latest(self):
+    def test_execute_keeps_history_without_latest_lookup_even_on_retry(self):
         fake = FakeCommands(self.root)
-        fake.other_releases.append(release_entry('v0.2.2', 22))
-        self.assertEqual(fake.latest, TAG)
-        retain_previous_releases(TAG, fake)
+        history = copy.deepcopy(fake.other_releases)
+        output = self.root / 'outputs'
+        summary = self.root / 'summary'
+        env = dict(self.env, GITHUB_STEP_SUMMARY=str(summary))
+        with patch.object(sys, 'argv', ['release.py', '--execute']), \
+                patch.dict(os.environ, GITHUB_OUTPUT=str(output)), \
+                patch('release.publish', side_effect=lambda: publish(self.root, env, fake)):
+            main()
+            fake.calls.clear()
+            main()
         self.assertEqual(fake.mutations(), [])
+        self.assertEqual(fake.other_releases, history)
+        self.assertEqual(output.read_text().splitlines(), ['tag=' + TAG] * 2)
+        self.assertIn('/releases/download/' + TAG + '/', summary.read_text())
 
-    def test_retention_deletes_only_older_published_stable_release_entries(self):
-        fake = FakeCommands(self.root)
-        fake.other_releases.extend([
-            release_entry('v0.0.10', 2),
-            release_entry('v0.2.0-rc.1', 3, prerelease=True),
-            release_entry('v0.3.0', 4, draft=True),
-            release_entry('special', 5),
-            release_entry(TAG, 17),
-        ])
-        retain_previous_releases(TAG, fake)
-        self.assertEqual({release['id'] for release in fake.other_releases}, {3, 4, 5, 17})
-
-    def test_retention_waits_for_latest_before_cleanup(self):
-        fake = FakeCommands(self.root)
-        fake.other_releases.append(release_entry('v0.0.1', 2))
-        fake.latest = 'v0.0.1'
-
-        def confirm(delay):
-            self.assertEqual(fake.mutations(), [])
-            fake.latest = TAG
-
-        with patch('release.time.sleep', side_effect=confirm) as sleep:
-            retain_previous_releases(TAG, fake)
-        sleep.assert_called_once_with(2)
-        self.assertEqual(fake.other_releases, [])
-
-    def test_retention_stops_if_newer_release_appears_while_waiting(self):
-        fake = FakeCommands(self.root)
-        fake.latest = 'v0.0.1'
-        with patch('release.time.sleep', side_effect=lambda _: fake.other_releases.append(release_entry('v0.2.2', 22))):
-            retain_previous_releases(TAG, fake)
-        self.assertEqual(fake.mutations(), [])
-
-    @patch('release.time.sleep')
-    def test_retention_requires_github_to_confirm_expected_latest(self, sleep):
-        fake = FakeCommands(self.root)
-        fake.other_releases.append(release_entry('v0.0.1', 2))
-        fake.latest = 'v0.0.1'
-        with self.assertRaisesRegex(ValueError, 'as the latest release'):
-            retain_previous_releases(TAG, fake)
-        self.assertEqual(sleep.call_count, 5)
-        self.assertEqual(fake.mutations(), [])
+    def test_superseded_run_does_not_request_latest_check(self):
+        output = self.root / 'outputs'
+        with patch.object(sys, 'argv', ['release.py', '--execute']), \
+                patch.dict(os.environ, GITHUB_OUTPUT=str(output)), \
+                patch('release.publish', return_value={'action': 'superseded', 'tag': TAG}):
+            main()
+        self.assertFalse(output.exists())
 
     def test_missing_server_asset_prevents_publication(self):
         fake = FakeCommands(self.root)

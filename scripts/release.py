@@ -1,11 +1,10 @@
-"""Publish a checked main snapshot and retain its latest stable release."""
+"""Publish a checked main snapshot without removing previous releases."""
 import argparse
 import hashlib
 import json
 import os
 import re
 import subprocess
-import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,11 +76,13 @@ def expected_assets(root, version):
 
 def missing_assets(existing, hashes):
     assets = {asset['name']: asset for asset in existing.get('assets', [])}
+    if len(assets) != len(existing.get('assets', [])):
+        raise ValueError('Duplicate asset names; inspect the release before retrying')
     if set(assets) - set(hashes):
-        raise ValueError('Unexpected assets in the draft; inspect it before publication')
+        raise ValueError('Unexpected assets in the release; inspect it before publication')
     for name, asset in assets.items():
         if asset.get('state') != 'uploaded' or asset.get('digest') != 'sha256:' + hashes[name]:
-            raise ValueError('Existing draft asset differs or is unverifiable; do not overwrite')
+            raise ValueError('Existing release asset differs or is unverifiable; do not overwrite')
     return sorted(set(hashes) - set(assets))
 
 
@@ -107,29 +108,6 @@ def superseded(tag, releases):
         print(f'Skipping {tag}: a newer stable release is already published.')
         return True
     return False
-
-
-def retain_previous_releases(tag, command=run):
-    # GitHub can still report the previous latest tag just after publication.
-    for delay in (0, 2, 4, 8, 16, 30):
-        if delay:
-            print(f'Latest is still {latest}, rechecking in {delay}s before cleanup.')
-            time.sleep(delay)
-        releases = list_releases(command)
-        if superseded(tag, releases):
-            return
-        latest = command(['gh', 'api', f'repos/{REPO}/releases/latest', '--jq', '.tag_name']).stdout.strip()
-        if latest == tag:
-            break
-    else:
-        raise ValueError(f'Expected {tag} as the latest release before removing older releases')
-    current_version = stable_version(tag)
-    old_ids = [release['id'] for version, release in published_stable(releases)
-               if version < current_version]
-    if any(type(release_id) is not int or release_id <= 0 for release_id in old_ids):
-        raise ValueError('GitHub did not return valid release IDs for retention')
-    for release_id in old_ids:
-        command(['gh', 'api', '--method', 'DELETE', f'repos/{REPO}/releases/{release_id}'])
 
 
 def notes(root, version, head):
@@ -233,13 +211,17 @@ def publish(root=ROOT, env=None, command=None):
     published = json.loads(command(['gh', 'api', '--method', 'PATCH',
                                     f'repos/{REPO}/releases/{draft["id"]}',
                                     '-F', 'draft=false', '-f', 'make_latest=legacy']).stdout)
-    if published['draft']:
+    if published['draft'] or published['tag_name'] != tag or published['prerelease']:
         raise ValueError('GitHub did not confirm publication')
+    if type(published['id']) is not int or published['id'] != existing['id']:
+        raise ValueError('Published release ID changed; inspect the release before retrying')
+    if missing_assets(published, hashes):
+        raise ValueError('Published assets are incomplete; inspect the release before retrying')
     print(published['html_url'])
     if env.get('GITHUB_STEP_SUMMARY'):
         with Path(env['GITHUB_STEP_SUMMARY']).open('a') as summary:
             summary.write(f'Published [{tag}]({published["html_url"]}).\n\n'
-                          f'[Download latest ChatGPT plugin ZIP](https://github.com/{REPO}/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip).\n')
+                          f'[Download {tag} ChatGPT plugin ZIP](https://github.com/{REPO}/releases/download/{tag}/health-evidence-companion-chatgpt-plugin.zip).\n')
     return {'action': action, 'tag': tag, 'url': published['html_url']}
 
 
@@ -251,8 +233,9 @@ def main():
         print('No changes made. GitHub Actions uses --execute after main validation/build.')
         return
     result = publish()
-    if result['action'] != 'superseded':
-        retain_previous_releases(result['tag'])
+    if result['action'] != 'superseded' and os.environ.get('GITHUB_OUTPUT'):
+        with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as output:
+            output.write(f"tag={result['tag']}\n")
 
 
 if __name__ == '__main__':
