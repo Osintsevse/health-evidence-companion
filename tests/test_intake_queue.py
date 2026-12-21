@@ -15,6 +15,21 @@ import intake_queue as queue
 import accept_owner_report as accept
 
 class IntakeTests(unittest.TestCase):
+    def test_selected_status_reads_one_package_without_listing(self):
+        from unittest.mock import patch
+        other = self.root / 'other.txt'
+        other.write_text('Unrelated synthetic package', encoding='utf-8')
+        second = queue.stage(self.q, other, 'synthetic-owner')
+        # An invalid unrelated package must never be touched for a scoped request.
+        (self.q / 'packages' / second['queue_id'] / 'manifest.json').write_text('invalid', encoding='utf-8')
+        with patch.object(Path, 'iterdir', side_effect=AssertionError('Unexpected enumeration')):
+            result = queue.selected_status(self.q, self.m['queue_id'])
+            self.assertEqual(result['status'], 'pending_review')
+            self.assertNotIn('incoming_files', result)
+            self.assertNotIn('original_filename', result)
+            with self.assertRaises(ValueError):
+                queue.selected_status(self.q, '')
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name); self.archive = self.root / 'archive'; self.archive.mkdir()

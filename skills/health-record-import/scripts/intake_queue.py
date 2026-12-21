@@ -154,6 +154,16 @@ def package(queue, key):
     require(digest(raw) == m['source_sha256'], 'Package source hash mismatch')
     return q, folder, m, raw
 
+def selected_status(queue, key):
+    # Do not enumerate incoming files, packages or unrelated receipts.
+    q, _, manifest, _ = package(queue, key)
+    receipt = read_receipt(q, manifest)
+    return {'queue_id': key, 'source_sha256': manifest['source_sha256'],
+            'status': receipt.get('status', 'pending_review'),
+            **{field: bool(receipt.get(field)) for field in
+               ('ledger_committed', 'views_verified', 'view_data_verified', 'ui_verified')}}
+
+
 def inventory(queue):
     q = private(queue)
     config = read_json(q / 'queue.json')
@@ -183,7 +193,8 @@ def main():
     sub = p.add_subparsers(dest='command', required=True)
     i = sub.add_parser('init'); i.add_argument('--record-id', required=True)
     s = sub.add_parser('stage'); s.add_argument('--record-id', required=True); s.add_argument('--input', required=True); s.add_argument('--title')
-    sub.add_parser('status')
+    status = sub.add_parser('status')
+    status.add_argument('--queue-id', help='Verify only this authorized package and receipt')
     scan = sub.add_parser('scan'); scan.add_argument('--record-id', required=True)
     a = p.parse_args()
     if a.command == 'init':
@@ -199,7 +210,7 @@ def main():
                 except (ValueError, OSError, UnicodeError) as e: errors.append({'file': f.name, 'error': type(e).__name__})
         result = {'staged': results, 'errors': errors, 'ledger_write_performed': False}
     else:
-        result = inventory(a.queue)
+        result = selected_status(a.queue, a.queue_id) if a.queue_id is not None else inventory(a.queue)
     print(json.dumps(result, ensure_ascii=True))
 
 if __name__ == '__main__':

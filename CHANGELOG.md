@@ -4,6 +4,7 @@
 
 - Trace longevity statistics by source and claim ID. Check reviewed comparisons against the corresponding notes and source metadata.
 - Extend Russian and Serbian search and route archive and health questions to focused sections.
+- Check a single authorized intake package and receipt with status --queue-id without listing the queue.
 - Compact selected JSON registries in ChatGPT and Claude uploads while retaining standalone skills and unchanged source files.
 
 ## 0.16.2 - 2026-12-21
