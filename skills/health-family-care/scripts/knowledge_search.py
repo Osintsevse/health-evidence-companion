@@ -508,11 +508,16 @@ def review_digest(pin, claims, note, sources, readings):
     sid = pin['source_id']
     sections = [s.strip() for s in note.split('\n## ') if s.startswith(sid + ' ')]
     if len(sections) != 1:
-        raise ValueError('Missing or ambiguous prevention section: ' + sid)
+        raise ValueError('Missing or ambiguous evidence section: ' + sid)
     ids = {sid, *(d['source_id'] for d in pin['disagreements'])}
     return _digest([{k: v for k, v in pin.items() if k != 'sha256'}, sections[0],
                     [claims[key] for key in pin['claim_ids']],
                     [(sources[k], readings[k]) for k in sorted(ids)]])
+
+
+# Only read known packet files. Reviewed groups must not fall back to unverified
+# records when a manifest entry is removed or an ID changes.
+GEROSCIENCE_REVIEWS = {'medical:S777': {'geroscience-1', 'geroscience-2'}}
 
 
 def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
@@ -535,13 +540,23 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
     if policy is None:
         policy = _json(folder / 'source-use-policy.json', {})
     rules = policy.get('rules') or []
-    note = (packet / '10_PREVENTION_EVIDENCE.md').read_text(encoding='utf-8')
+    notes = {name: (packet / name).read_text(encoding='utf-8')
+             for name in ('10_PREVENTION_EVIDENCE.md', '20_GEROSCIENCE_EVIDENCE.md')}
+    for sid, ids in GEROSCIENCE_REVIEWS.items():
+        if set(pins.get(sid, {}).get('claim_ids', [])) != ids:
+            raise ValueError('Missing or changed geroscience review: ' + sid)
+    note_names = {sid: ('20_GEROSCIENCE_EVIDENCE.md' if sid in GEROSCIENCE_REVIEWS
+                        else '10_PREVENTION_EVIDENCE.md') for sid in pins}
     claims = {}
     for key, row in claim_rows(stats):
         if not key or key in claims:
             raise ValueError('Missing or duplicate claim ID')
         claims[key] = row
-    digests = {sid: review_digest(pin, claims, note, sources, readings) for sid, pin in pins.items()}
+    for sid, ids in GEROSCIENCE_REVIEWS.items():
+        if any(claims.get(key, {}).get('source_id') != sid for key in ids):
+            raise ValueError('Changed geroscience claim group: ' + sid)
+    digests = {sid: review_digest(pin, claims, notes[note_names[sid]], sources, readings)
+               for sid, pin in pins.items()}
     links = []
     for key, record in claims.items():
         sid = record['source_id']
@@ -568,7 +583,7 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
         links.append({'claim_id': key, 'source_id': sid, 'source_url': source['url'],
                       'title': reading['title'], 'version': pin.get('version'), 'topic_ids': topics,
                       'relation': pin.get('relation', 'recorded_in'),
-                      'note_section': 'longevity/10_PREVENTION_EVIDENCE.md / ' + sid if pin else None,
+                      'note_section': 'longevity/' + note_names[sid] + ' / ' + sid if pin else None,
                       'catalog_date': source['checked_on'], 'catalog_scope': source['reading_status'],
                       'source_location': location, 'checked_on': reading['checked_on'],
                       'location_checked_on': pin.get('location_checked_on'),

@@ -252,7 +252,7 @@ def check_module_index(index, paths, mapping):
 
 
 def validate_claims(root):
-    from knowledge_search import claim_links
+    from knowledge_search import GEROSCIENCE_REVIEWS, claim_links
     folder = root / 'knowledge/longevity'
     pins = json.loads((folder / 'claim-review.json').read_text(encoding='utf-8'))['reviews']
     topics = json.loads((root / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))
@@ -261,14 +261,19 @@ def validate_claims(root):
     affected = [r['claim_id'] for r in links if r['status'] in ('policy_hold', 'review_stale')]
     require(not affected, 'Review changed claim links: ' + ', '.join(affected))
     required = {r['source_id'] for r in links if r['claim_id'].startswith('prevention.')}
-    require(required and required == {p['source_id'] for p in pins}, 'Incomplete prevention review set')
+    require(required and required | set(GEROSCIENCE_REVIEWS) == {p['source_id'] for p in pins},
+            'Incomplete statistical review set')
     for pin in pins:
         sid = pin['source_id']
         rows = {r['claim_id']: r for r in links if r['source_id'] == sid}
         require(sorted(rows) == sorted(pin['claim_ids']), 'Review membership changed: ' + sid)
         require(pin['topic_ids'] and set(pin['topic_ids']) <= known, 'Unknown clinical topic: ' + sid)
-        require(pin['relation'] == 'reports' and pin['version'] and pin['scope'] and
-                all(r['source_location'] == pin['scope'] for r in rows.values()), 'Review scope mismatch: ' + sid)
+        scope = pin['scope']
+        if isinstance(scope, str):
+            scope = dict.fromkeys(rows, scope)
+        require(pin['relation'] == 'reports' and pin['version'] and isinstance(scope, dict)
+                and scope.keys() == rows.keys() and all(scope[key] and r['source_location'] == scope[key]
+                                                       for key, r in rows.items()), 'Review scope mismatch: ' + sid)
         datetime.date.fromisoformat(pin['location_checked_on'])
         for d in pin['disagreements']:
             require(d['relation'] == 'disagrees_on_field' and d['claim_id'] in rows and

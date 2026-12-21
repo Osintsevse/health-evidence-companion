@@ -234,7 +234,7 @@
       "estimate": 0.001,
       "p_value": 0.942,
       "confidence_interval": null,
-      "source_location": "Abstract; DXA primary endpoint described in Methods",
+      "source_location": "Abstract, Design and Results (DXA visceral adiposity), Methods eligibility and Results completer counts",
       "record_id": "geroscience-1"
     },
     {
@@ -251,7 +251,7 @@
         "upper": 11.5105
       },
       "p_value": 0.018,
-      "source_location": "Results normalization paragraph and Table 2",
+      "source_location": "Results, normalization to individual baseline and Table 2, females at 48 weeks, LTM, higher nominal exposure versus placebo",
       "limitation": "Small subgroup; completer analysis; not a survival endpoint",
       "record_id": "geroscience-2"
     },

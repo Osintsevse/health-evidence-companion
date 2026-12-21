@@ -113,6 +113,26 @@
       "scope": "Table 2, fully adjusted column, low, high and higher intake versus lifetime nondrinkers",
       "disagreements": [],
       "sha256": "c6b064c545771dd62ffd29f12bcf6e018e45106d4f5bff9db46133d7205ad365"
+    },
+    {
+      "source_id": "medical:S777",
+      "topic_ids": [
+        "adult-healthy-ageing",
+        "expanded-frontier"
+      ],
+      "claim_ids": [
+        "geroscience-1",
+        "geroscience-2"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Moel et al., Aging, 2025-04-04, article 206235",
+      "scope": {
+        "geroscience-1": "Abstract, Design and Results (DXA visceral adiposity), Methods eligibility and Results completer counts",
+        "geroscience-2": "Results, normalization to individual baseline and Table 2, females at 48 weeks, LTM, higher nominal exposure versus placebo"
+      },
+      "disagreements": [],
+      "sha256": "984cd90d1be2de78256a0624900877bc21c803c57f52b38be66d90dc651995ea"
     }
   ]
 }

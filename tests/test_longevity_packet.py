@@ -104,7 +104,13 @@ class LongevityPacketTests(unittest.TestCase):
         self.assertEqual(review[0]['disagreements'][0]['reported_value'], 85816)
         self.assertEqual(review[0]['disagreements'][0]['field'], 'n')
         self.assertIn('medicines', review[0]['topic_ids'])
-        self.assertEqual(lookup('medical:S777')[0]['location_check'], 'unverified')
+        primary, subgroup = lookup('medical:S777')
+        self.assertTrue(all(r['location_check'] == 'pinned' and '20_GEROSCIENCE' in r['note_section']
+                            and not r['permission_inferred'] for r in (primary, subgroup)))
+        self.assertIn('visceral adiposity', primary['source_location'])
+        self.assertIn('Table 2, females at 48 weeks', subgroup['source_location'])
+        self.assertIn('not kilograms', subgroup['record']['unit'])
+        self.assertEqual(lookup('medical:S778')[0]['location_check'], 'unverified')
         self.assertEqual(lookup('psychology:S01'), [])
 
     def test_topic_and_claim_selectors_agree_in_checkout_and_installed_packet(self):
@@ -137,6 +143,19 @@ class LongevityPacketTests(unittest.TestCase):
                 rel = Path('knowledge/clinical') / name
                 shutil.copyfile(ROOT / rel, root / rel)
             validate_claims(root)
+            packet = root / 'knowledge/longevity'
+            note = packet / '20_GEROSCIENCE_EVIDENCE.md'
+            note.write_text(note.read_text(encoding='utf-8').replace('PEARL:', 'PEARL synthetic:'), encoding='utf-8')
+            rows = claim_links(root, 'medical:S777')['links']
+            self.assertTrue(all(r['status'] == 'review_stale' and r['record'] is None for r in rows))
+            shutil.copyfile(ROOT / 'knowledge/longevity' / note.name, note)
+            manifest = packet / 'claim-review.json'
+            review = json.loads(manifest.read_bytes())
+            review['reviews'] = [p for p in review['reviews'] if p['source_id'] != 'medical:S777']
+            manifest.write_text(json.dumps(review), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'geroscience review'):
+                claim_links(root)
+            shutil.copyfile(ROOT / 'knowledge/longevity' / manifest.name, manifest)
             original = claim_links(root, 'medical:S767')
             policy_path = root / 'knowledge/clinical/source-use-policy.json'
             raw_policy = policy_path.read_bytes()
