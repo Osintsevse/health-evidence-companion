@@ -89,6 +89,34 @@ class FileLedgerTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             f.build_index(self.root, 'demo')
 
+    def test_bad_shape_before_publish(self):
+        row = self.event['rows']['observations'][0]
+        for field, value in [('numeric_value', True), ('numeric_value', 'NaN'),
+                             ('analyte_name_raw', ['x']), ('issued_date', '2026-02-31')]:
+            original = dict(row)
+            row[field] = value
+            with self.assertRaises(ValueError):
+                self.add()
+            row.clear()
+            row.update(original)
+        self.assertFalse(list((self.root/'events').iterdir()))
+
+    def test_lost_terms(self):
+        self.add()
+        index = f.build_index(self.root, 'demo')
+        index['sections']['observations']['by_term'] = {}
+        (self.root/'index.json').write_bytes(f.encode(index))
+        with self.assertRaises(ValueError):
+            f.verify(self.root, 'demo')
+
+    def test_lost_tail_and_index(self):
+        self.add()
+        f.build_index(self.root, 'demo')
+        (self.root/'events/E-1.json').rename(self.root/'lost.json')
+        (self.root/'index.json').rename(self.root/'old.json')
+        with self.assertRaises(ValueError):
+            f.build_index(self.root, 'demo')
+
     def test_tamper(self):
         self.add()
         f.build_index(self.root, 'demo')

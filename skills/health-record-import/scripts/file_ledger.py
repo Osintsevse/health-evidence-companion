@@ -71,6 +71,7 @@ def initialize(folder, owner, tables=None):
     require(set(TABLES) <= tables.keys(), 'Incomplete base')
     for row in tables['imports']:
         check_owner(row['record_id'], owner)
+    check_keys(tables)
     root.mkdir(mode=0o700)
     for part in ('tables', 'events', 'pages'):
         (root/part).mkdir(mode=0o700)
@@ -107,6 +108,16 @@ def check_date(value, precision):
     if not isinstance(value, str) or len(value) != sizes.get(precision):
         return False
     return date.fromisoformat(value + {'year': '-01-01', 'month': '-01', 'day': ''}[precision]).isoformat().startswith(value)
+
+
+def check_keys(tables):
+    for table in TABLES:
+        key = 'import_id' if table == 'imports' else 'entry_id'
+        ids = [row[key] for row in tables[table]]
+        require(all(isinstance(i, str) and i.strip() for i in ids) and len(ids) == len(set(ids)),
+                'Missing or duplicate base row ID')
+    known = {row['import_id'] for row in tables['imports']}
+    require(all(row['import_id'] in known for name in DATA for row in tables[name]), 'Unknown base import')
 
 
 def active(tables, name):
@@ -148,6 +159,11 @@ def apply_event(tables, event, owner, parent):
     for name in DATA:
         for item in rows.get(name, []):
             require(isinstance(item, dict) and item.keys() <= set(columns(name)), 'Unexpected field')
+            for field, value in item.items():
+                if field in ('size_bytes', 'page_order'):
+                    require(value is None or type(value) is int and value >= 0, 'Invalid size or page')
+                else:
+                    require(value is None or isinstance(value, str) and value.strip(), 'Expected text or null')
             row = dict.fromkeys(columns(name))
             row.update(import_id=op, recorded_at=event['recorded_at'], record_status='active')
             row.update(item)
@@ -157,6 +173,9 @@ def apply_event(tables, event, owner, parent):
                     and row['supersedes_entry_id'] is None, 'Invalid or reused row ID or state')
             old_ids.add(key.casefold())
             added[name].append(row)
+            prefix = 'document' if name == 'documents' else 'issued' if name == 'observations' else None
+            if prefix and (row[prefix+'_date'] is not None or row[prefix+'_date_precision'] is not None):
+                require(check_date(row[prefix+'_date'], row[prefix+'_date_precision']), 'Invalid secondary date')
             if name == 'documents':
                 require(row['storage_readback_status'] == 'bytes_verified' and row['remote_file_id']
                         and re.fullmatch('[0-9a-f]{64}', row['received_sha256'] or '')
@@ -172,6 +191,9 @@ def apply_event(tables, event, owner, parent):
             else:
                 require(row['source_text'], 'Missing reported statement')
             if name == 'observations':
+                for field in ('numeric_value', 'reference_low', 'reference_high'):
+                    if row[field] is not None:
+                        require(re.fullmatch(r'[+-]?[0-9]+(?:\.[0-9]+)?', row[field]), 'Invalid decimal')
                 require(row['analyte_name_raw'] and row['raw_value'] not in (None, ''), 'Incomplete observation')
             elif name == 'clinical_entries':
                 require(row['entry_kind'] and row['statement_raw'], 'Incomplete statement')
@@ -209,7 +231,8 @@ def load(folder, owner):
     check_owner(base['record_id'], owner)
     require(base['schema'] == FORMAT and set(TABLES) <= base['tables'].keys(), 'Invalid base')
     for part in ('tables', 'events'):
-        require((root/part).is_dir() and not (root/part).is_symlink(), 'Missing or redirected directory')
+        require((root/part).is_dir() and not (root/part).is_symlink() and
+                (root/part).resolve() == root.resolve()/part, 'Missing or redirected directory')
     tables = {}
     for name, ref in base['tables'].items():
         require(re.fullmatch('[a-z][a-z0-9_]*', name), 'Invalid table name')
@@ -221,6 +244,7 @@ def load(folder, owner):
         require(len(tables[name]) == ref['count'], 'Row count mismatch')
     for row in tables['imports']:
         check_owner(row['record_id'], owner)
+    check_keys(tables)
     by_parent = {}
     for path in (root/'events').iterdir():
         if path.name.lower() in ('desktop.ini', '.ds_store'):
@@ -238,6 +262,11 @@ def load(folder, owner):
         chain[head] = digest(encode(event))
     require(not by_parent, 'Missing parent or disconnected event')
     state = dict(base_sha256=digest(encode(base)), head=head, events=chain)
+    receipt = root/'checkpoint.json'
+    if receipt.exists():
+        saved = read(receipt)
+        require(saved['base_sha256'] == state['base_sha256'] and saved['events'].items() <= chain.items(),
+                'Checkpoint history mismatch')
     previous = root/'index.json'
     if previous.exists():
         old = read(previous)['state']
@@ -258,7 +287,15 @@ def append(folder, owner, event):
             require(state['events'][key] == digest(raw), 'Operation ID conflict')
             return state
         apply_event(tables, event, owner, state['head'])
-        fresh(root/'events'/(key+'.json'), raw)
+        temp = root/('write-'+uuid.uuid4().hex+'.tmp')
+        fresh(temp, raw)
+        dest = root/'events'/(key+'.json')
+        if os.name == 'nt':
+            os.rename(temp, dest)  # Windows rejects an existing destination
+        else:
+            os.link(temp, dest)  # atomic no-clobber on supported local filesystems
+            temp.unlink()
+        require(dest.read_bytes() == raw, 'Event readback mismatch')
         _, after = load(root, owner)
         require(after['head'] == key and after['events'][key] == digest(raw), 'Reconcile write')
         return after
@@ -266,7 +303,7 @@ def append(folder, owner, event):
         lock.rmdir()
 
 
-def build_index(folder, owner):
+def build_index(folder, owner, *, verify_only=False):
     """Generate bounded pages. An interrupted rebuild never replaces the current index early."""
     root = Path(folder)
     tables, state = load(root, owner)
@@ -274,8 +311,9 @@ def build_index(folder, owner):
     helper = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(helper)
     pages = root/'pages'
-    require(not pages.is_symlink(), 'Redirected pages')
-    pages.mkdir(exist_ok=True)
+    require(not pages.is_symlink() and pages.resolve() == root.resolve()/'pages', 'Redirected pages')
+    if not verify_only:
+        pages.mkdir(exist_ok=True)
     index = dict(schema='file-index-v1', record_id=owner, state=state, built_at=now(),
                  vocabulary_sha256=digest((HERE.parent/'references/search-aliases.json').read_bytes()),
                  sections={})
@@ -307,14 +345,19 @@ def build_index(folder, owner):
                          for r in batch if r['entry_id'] in affected}))
             sha = digest(raw)
             path = pages/(sha+'.json')
-            if not path.exists():
+            if not verify_only and not path.exists():
                 fresh(path, raw)
             require(not path.is_symlink() and digest(path.read_bytes()) == sha, 'Damaged page')
             section['pages'].append(dict(path='pages/'+path.name, count=len(batch), sha256=sha))
         index['sections'][name] = section
+    if verify_only:
+        return index
     tmp = root/('index-'+uuid.uuid4().hex+'.tmp')
     fresh(tmp, encode(index))
     require(load(root, owner)[1] == state, 'Concurrent change during rebuild')
+    checkpoint = root/('checkpoint-'+uuid.uuid4().hex+'.tmp')
+    fresh(checkpoint, encode(state))
+    os.replace(checkpoint, root/'checkpoint.json')
     os.replace(tmp, root/'index.json')
     require(read(root/'index.json') == index, 'Index readback failed')
     return index
@@ -323,11 +366,15 @@ def build_index(folder, owner):
 def verify(folder, owner):
     tables, state = load(folder, owner)
     root = Path(folder)
+    require(read(root/'checkpoint.json') == state, 'Stale checkpoint')
     idx = read(root/'index.json')
     check_owner(idx['record_id'], owner)
     require(idx['schema'] == 'file-index-v1' and idx['state'] == state and
             idx['vocabulary_sha256'] == digest((HERE.parent/'references/search-aliases.json').read_bytes()),
             'Stale index')
+    expected_index = build_index(root, owner, verify_only=True)
+    require(idx['state'] == expected_index['state'] and encode(idx['sections']) == encode(expected_index['sections']),
+            'Wrong term, correction or page mapping')
     for name in DATA:
         section = idx['sections'][name]
         expected = effective(tables, name) if name in FACTS else active(tables, name)
@@ -336,6 +383,7 @@ def verify(folder, owner):
         for n, ref in enumerate(section['pages']):
             sha = ref['sha256']
             require(re.fullmatch('[0-9a-f]{64}', sha) and ref['path'] == 'pages/'+sha+'.json', 'Bad pointer')
+            require(not (root/ref['path']).is_symlink(), 'Redirected page')
             raw = (root/ref['path']).read_bytes()
             require(digest(raw) == sha, 'Page checksum mismatch')
             page = decode(raw)

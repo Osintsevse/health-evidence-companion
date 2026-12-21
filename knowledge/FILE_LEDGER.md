@@ -31,4 +31,6 @@ file_ledger.py reindex --folder LEDGER_FOLDER --record-id OWNER
 file_ledger.py verify --folder LEDGER_FOLDER --record-id OWNER
 ```
 
+The local helper requires authorization to read the whole ledger, including auxiliary tables. It writes checkpoint.json on reindex. Keep an independent trusted copy of the latest head, base digest and event hashes after each operation. If the index is corrupt, stop writers and compare all files against the checkpoint and external receipts first. Preserve the corrupt index outside the active folder before rebuilding. A missing last event cannot be detected from the remaining chain alone. Never rely on a partial cloud listing.
+
 The host must verify access, clinical meaning, original bytes and backups. The tool validates structure and consistency locally. A hash cannot authenticate an attacker-controlled directory. Before migration freeze writers, verify the configured ledger and owner, back up settings and bytes, compare every source row and effective view, preserve evidence links, then switch settings last. Record the cutover and deprecated snapshot digest. Rollback after new events requires replay and reconciliation. Never silently reactivate a stale copy.
