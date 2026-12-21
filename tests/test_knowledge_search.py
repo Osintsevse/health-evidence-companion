@@ -107,6 +107,21 @@ class KnowledgeSearchTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 searcher.search_sources(root, query, limit, domain)
 
+    def test_catalog_namespace_and_permissions_survive_skill_install(self):
+        root = Path(__file__).resolve().parents[1]
+        for folder in [root] + [root / 'skills' / skill / 'references' for skill in
+                               ('health-medicine-info', 'health-research', 'health-family-care')]:
+            for query, expected in [('WHO ICD classification and terminology', 'medical:S01'),
+                                    ('APA evidence based practice psychology', 'psychology:S01'),
+                                    ('registar lekova Srbije', 'medical:S76')]:
+                result = searcher.search_sources(folder, query)['results'][0]
+                self.assertEqual(result['qualified_id'], expected)
+                self.assertFalse(result['permission_inferred'])
+            held = searcher.search_sources(folder, 'NICE NG222', domain='psychology')['results']
+            self.assertIn('psychology:S03', [r['qualified_id'] for r in held])
+            self.assertTrue(all(r['rights_status'] == 'restricted' and r['rights_rules']
+                                and not r['permission_inferred'] for r in held))
+
     def test_catalog_search_combines_current_policy_and_record_holds(self):
         (self.root / 'references').mkdir()
         self.save('references/source-catalog.json', {'records': [

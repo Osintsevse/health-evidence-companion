@@ -71,6 +71,7 @@ class LongevityPacketTests(unittest.TestCase):
         self.assertEqual(record['absolute_effect']['unit'],'percentage_points')
         self.assertAlmostEqual(record['absolute_effect']['estimate']*10,-3.5)
         self.assertIn('Varying',record['follow_up'])
+        self.assertIn('1 to 6 years',record['follow_up'])
         self.assertIn('no fixed-year NNT',record['caution'])
 
     def test_relevant_installed_skills_have_complete_nested_packet(self):
@@ -94,10 +95,31 @@ class LongevityPacketTests(unittest.TestCase):
         self.assertEqual(len({row['claim_id'] for row in activity}), 3)
         self.assertTrue(all('Table 2' in row['source_location'] and
                             row['record']['caution'] and not row['permission_inferred'] for row in activity))
-        unresolved = lookup('medical:S774')
-        self.assertEqual(len(unresolved), 2)
-        self.assertTrue(all(r['status'] == 'locator_missing' for r in unresolved))
+        diet = lookup('medical:S774')
+        self.assertEqual(len(diet), 2)
+        self.assertTrue(all(r['location_check'] == 'pinned' and 'Table 3' in r['source_location'] for r in diet))
+        review = lookup('medical:S772')
+        self.assertEqual(review, lookup('medical:S773'))
+        self.assertEqual(review[0]['record']['n'], 85186)
+        self.assertEqual(review[0]['disagreements'][0]['reported_value'], 85816)
+        self.assertEqual(review[0]['disagreements'][0]['field'], 'n')
+        self.assertIn('medicines', review[0]['topic_ids'])
+        self.assertEqual(lookup('medical:S777')[0]['location_check'], 'unverified')
         self.assertEqual(lookup('psychology:S01'), [])
+
+    def test_topic_and_claim_selectors_agree_in_checkout_and_installed_packet(self):
+        def trace(folder, *args):
+            output = subprocess.check_output([sys.executable, str(folder / 'scripts/knowledge_search.py'),
+                                              'claims', *args])
+            return json.loads(output)
+        topic = trace(ROOT, '--topic', 'medicines')
+        direct = trace(ROOT, '--id', 'prevention.statin_primary_prevention_mortality')
+        self.assertEqual(len(direct['links']), 1)
+        self.assertIn(direct['links'][0], topic['links'])
+        self.assertEqual(topic, trace(ROOT / 'skills/health-explain', '--topic', 'medicines'))
+        self.assertEqual(trace(ROOT, '--id', 'synthetic-unknown')['links'], [])
+        self.assertEqual(trace(ROOT / 'skills/health-family-care', '--topic', 'nutrition')['scope'],
+                         'packet_unavailable')
 
     def test_changed_comparison_and_policy_hold(self):
         import tempfile
@@ -110,13 +132,34 @@ class LongevityPacketTests(unittest.TestCase):
             root = Path(tmp)
             shutil.copytree(ROOT / 'knowledge/longevity', root / 'knowledge/longevity')
             shutil.copyfile(ROOT / 'knowledge/source-catalog.json', root / 'knowledge/source-catalog.json')
+            (root / 'knowledge/clinical').mkdir()
+            for name in ('navigation.json', 'source-use-policy.json'):
+                rel = Path('knowledge/clinical') / name
+                shutil.copyfile(ROOT / rel, root / rel)
             validate_claims(root)
+            original = claim_links(root, 'medical:S767')
+            policy_path = root / 'knowledge/clinical/source-use-policy.json'
+            raw_policy = policy_path.read_bytes()
+            policy = json.loads(raw_policy)
+            policy['rules'].append({'id': 'synthetic-hold', 'host_suffix': 'jamanetwork.com',
+                                    'path_prefix': '/', 'action': 'exclude'})
+            policy_path.write_text(json.dumps(policy), encoding='utf-8')
+            restricted = claim_links(root, 'medical:S767')
+            self.assertNotEqual(original['claims_fingerprint'], restricted['claims_fingerprint'])
+            self.assertTrue(all(row['status'] == 'policy_hold' and row['record'] is None
+                                for row in restricted['links']))
+            policy_path.unlink()
+            self.assertTrue(all(r['status'] == 'policy_hold' for r in claim_links(root)['links']))
+            policy_path.write_bytes(raw_policy)
             stats = root / 'knowledge/longevity/statistics.json'
             data = json.loads(stats.read_text(encoding='utf-8'))
             data['prevention_panels'][0]['reference'] = 'synthetic_changed_comparator'
             stats.write_text(json.dumps(data), encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'Review changed claim links'):
                 validate_claims(root)
+            changed = claim_links(root, 'medical:S767')
+            self.assertTrue(all(row['status'] == 'review_stale' and row['record'] is None for row in changed['links']))
+            self.assertNotEqual(original['claims_fingerprint'], changed['claims_fingerprint'])
             catalog = json.loads((root / 'knowledge/source-catalog.json').read_text(encoding='utf-8'))
             next(r for r in catalog['records'] if r['qualified_id'] == 'medical:S767')['active_use'] = 'bibliographic_only'
             rows = claim_links(root, 'medical:S767', catalog)['links']

@@ -1,0 +1,118 @@
+{
+  "schema": "statistical-claim-review-v2",
+  "scope": "Selected locations only. No reassessment of the full studies, permissions or clinical applicability.",
+  "reviews": [
+    {
+      "source_id": "medical:S767",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "claim_ids": [
+        "prevention.smoking_cessation_age.current_smoking",
+        "prevention.smoking_cessation_age.quit_before_age_35",
+        "prevention.smoking_cessation_age.quit_at_age_35_to_44",
+        "prevention.smoking_cessation_age.quit_at_age_45_to_54",
+        "prevention.smoking_cessation_age.quit_at_age_55_to_64"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "2022, e2231480",
+      "scope": "Figure 1, overall estimates versus never smoking, plus the Results paragraph on age at quitting",
+      "disagreements": [],
+      "sha256": "859eefad79214b49b1b2c634b41c7b5366d0f0dcc66e965bfa9f044885dcbdb0"
+    },
+    {
+      "source_id": "medical:S769",
+      "topic_ids": [
+        "expanded-movement"
+      ],
+      "claim_ids": [
+        "prevention.activity_categories.recommended_strengthening_only",
+        "prevention.activity_categories.recommended_aerobic_only",
+        "prevention.activity_categories.both_recommended_activity_types"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "2020, m2031",
+      "scope": "Table 2, all-cause mortality, model 3, activity group columns versus insufficient activity",
+      "disagreements": [],
+      "sha256": "5c59c04cb2c08e42508570ab5ec73ce67ae0e3bcd673230747713a32c75b16d8"
+    },
+    {
+      "source_id": "medical:S771",
+      "topic_ids": [
+        "chronic",
+        "medicines"
+      ],
+      "claim_ids": [
+        "prevention.bp_standardized_cardiovascular_effect.without_previous_cardiovascular_disease",
+        "prevention.bp_standardized_cardiovascular_effect.with_previous_cardiovascular_disease"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "2021, PMID 33933205",
+      "scope": "Abstract, Findings: major cardiovascular events per 5 mm Hg systolic reduction, stratified by prior cardiovascular disease",
+      "disagreements": [],
+      "sha256": "0a136cfd755fe4c764f191bfe225bc4bd6d886647bd42eff17f165643400afd2"
+    },
+    {
+      "source_id": "medical:S772",
+      "topic_ids": [
+        "medicines",
+        "chronic"
+      ],
+      "claim_ids": [
+        "prevention.statin_primary_prevention_mortality"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "2022-08-23, evidence summary",
+      "scope": "Results, Key Question 1a, all-cause mortality paragraph and Figure 3, 18 trials",
+      "disagreements": [
+        {
+          "claim_id": "prevention.statin_primary_prevention_mortality",
+          "source_id": "medical:S773",
+          "relation": "disagrees_on_field",
+          "field": "n",
+          "reported_value": 85816,
+          "source_location": "Supporting Evidence, Benefits of Preventive Medication, pooled all-cause mortality",
+          "version": "2022-08-23, final recommendation"
+        }
+      ],
+      "sha256": "bf04c9b9aab1bcae613d19d2052ea4605ee3262d33ddb1e4e6523a050e4ca573"
+    },
+    {
+      "source_id": "medical:S774",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "claim_ids": [
+        "prevention.diet_adjustment_sensitivity.age_original_trial_assignment_and_energy_adjusted",
+        "prevention.diet_adjustment_sensitivity.basic_model_with_additional_lifestyle_and_menopausal_factors"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "2024, e2414322",
+      "scope": "Table 3, highest versus lowest diet score, age/trial/energy and basic models",
+      "disagreements": [],
+      "sha256": "bc8df5716a8eee1e1fd7af5f0b6fdeba1428b126309e96a220aefd8cfdab06fe"
+    },
+    {
+      "source_id": "medical:S775",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "prevention.alcohol_intake_categories.1.3_to_less_than_25",
+        "prevention.alcohol_intake_categories.45_to_less_than_65",
+        "prevention.alcohol_intake_categories.65_or_more"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "2023, e236185, Table 2",
+      "scope": "Table 2, fully adjusted column, low, high and higher intake versus lifetime nondrinkers",
+      "disagreements": [],
+      "sha256": "c6b064c545771dd62ffd29f12bcf6e018e45106d4f5bff9db46133d7205ad365"
+    }
+  ]
+}

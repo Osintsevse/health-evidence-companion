@@ -254,26 +254,27 @@ def check_module_index(index, paths, mapping):
 def validate_claims(root):
     from knowledge_search import claim_links
     folder = root / 'knowledge/longevity'
-    catalog = json.loads((root / 'knowledge/source-catalog.json').read_text(encoding='utf-8'))
-    links = claim_links(root, None, catalog)['links']
-    ids = [row['claim_id'] for row in links]
-    require(ids and len(ids) == len(set(ids)), 'Missing or duplicate statistical claim IDs')
-    # Pin reviewed notes, structured results and provenance together. A change
-    # requires inspection of the affected source, never automated reapproval.
-    pins = json.loads((folder / 'claim-review.json').read_text(encoding='utf-8'))
-    text = (folder / '10_PREVENTION_EVIDENCE.md').read_text(encoding='utf-8')
-    for pin in pins['reviews']:
+    pins = json.loads((folder / 'claim-review.json').read_text(encoding='utf-8'))['reviews']
+    topics = json.loads((root / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))
+    known = {t['id'] for t in topics['topics']}
+    links = claim_links(root)['links']
+    affected = [r['claim_id'] for r in links if r['status'] in ('policy_hold', 'review_stale')]
+    require(not affected, 'Review changed claim links: ' + ', '.join(affected))
+    required = {r['source_id'] for r in links if r['claim_id'].startswith('prevention.')}
+    require(required and required == {p['source_id'] for p in pins}, 'Incomplete prevention review set')
+    for pin in pins:
         sid = pin['source_id']
-        rows = [r for r in links if r['source_id'] == sid]
-        require(rows and all(r['status'] == 'locator_recorded' for r in rows),
-                'Check policy or missing location for ' + sid)
-        sections = [s for s in text.split('\n## ') if s.startswith(sid + ' ')]
-        require(len(sections) == 1, 'Missing or ambiguous section ' + sid)
-        payload = json.dumps([sections[0].strip(), rows], sort_keys=True, ensure_ascii=True)
-        require(hashlib.sha256(payload.encode()).hexdigest() == pin['sha256'],
-                'Review changed claim links: ' + ', '.join(r['claim_id'] for r in rows))
-    require(sorted(p['source_id'] for p in pins['reviews']) == ['medical:S767', 'medical:S769'],
-            'Unexpected reviewed source set')
+        rows = {r['claim_id']: r for r in links if r['source_id'] == sid}
+        require(sorted(rows) == sorted(pin['claim_ids']), 'Review membership changed: ' + sid)
+        require(pin['topic_ids'] and set(pin['topic_ids']) <= known, 'Unknown clinical topic: ' + sid)
+        require(pin['relation'] == 'reports' and pin['version'] and pin['scope'] and
+                all(r['source_location'] == pin['scope'] for r in rows.values()), 'Review scope mismatch: ' + sid)
+        datetime.date.fromisoformat(pin['location_checked_on'])
+        for d in pin['disagreements']:
+            require(d['relation'] == 'disagrees_on_field' and d['claim_id'] in rows and
+                    d['source_id'] != sid and d['source_location'] and d['version'] and
+                    d['reported_value'] != rows[d['claim_id']]['record'][d['field']],
+                    'Invalid field disagreement: ' + sid)
 
 
 def validate(root=ROOT):

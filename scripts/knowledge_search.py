@@ -310,15 +310,12 @@ def _provenance(section, snapshot):
     domain = 'psychology' if section['canonical_path'].startswith('knowledge/psychology/') else 'medical'
     ids.update(domain + ':' + sid for sid in re.findall(r'(?<![:\w])S\d+\b', citation_text))
     sources = []
-    from urllib.parse import urlparse
     for sid in sorted(ids):
         record = records.get(sid, {'qualified_id': sid, 'reading_status': 'unknown'})
-        parsed = urlparse(record.get('url', ''))
-        matches = [rule for rule in policy.get('rules', [])
-                   if (parsed.hostname == rule.get('host_suffix') or (parsed.hostname or '').endswith('.' + rule.get('host_suffix', '!')))
-                   and parsed.path.startswith(rule.get('path_prefix', '/'))]
-        sources.append({**record, 'rights_rules': matches, 'permission_inferred': False,
-                        'rights_status': 'restricted' if matches else 'unknown',
+        pointer = _catalog_pointer(record, policy.get('rules', []))
+        sources.append({**record, 'rights_rules': pointer['rights_rules'],
+                        'unresolved_rule_ids': pointer['unresolved_rule_ids'],
+                        'permission_inferred': False, 'rights_status': pointer['rights_status'],
                         'citation_scope': 'parent_section; citation presence is not claim support'})
     return sources
 
@@ -493,45 +490,117 @@ def claim_rows(stats):
     yield 'mouse.remaining_vs_total', stats['mouse_denominator_example']
 
 
-def claim_links(root, qualified_id, catalog):
-    """Resolve source impact within one optional packet. No clinical approval."""
+def _keyed(rows, key):
+    result = {}
+    for row in rows:
+        if not row[key] or row[key] in result:
+            raise ValueError('Missing or duplicate ' + key)
+        result[row[key]] = row
+    return result
+
+
+def _digest(value):
+    return _hash(json.dumps(value, sort_keys=True, ensure_ascii=True))
+
+
+def review_digest(pin, claims, note, sources, readings):
+    """Bind the selected authored group and all its named sources, independently of local paths."""
+    sid = pin['source_id']
+    sections = [s.strip() for s in note.split('\n## ') if s.startswith(sid + ' ')]
+    if len(sections) != 1:
+        raise ValueError('Missing or ambiguous prevention section: ' + sid)
+    ids = {sid, *(d['source_id'] for d in pin['disagreements'])}
+    return _digest([{k: v for k, v in pin.items() if k != 'sha256'}, sections[0],
+                    [claims[key] for key in pin['claim_ids']],
+                    [(sources[k], readings[k]) for k in sorted(ids)]])
+
+
+def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
+    """Locate authored statistical links. A pin verifies continuity, not clinical validity."""
+    root = Path(root)
     folder = root / 'knowledge' if (root / 'knowledge').is_dir() else root
     packet = folder / 'longevity'
-    stats = _json(packet / 'statistics.json', None)
-    if stats is None:
+    if not packet.is_dir():
         return {'scope': 'packet_unavailable', 'links': []}
-    ledger = _json(packet / 'evidence-ledger.json', {})['records']
-    readings = {r['source_id']: r for r in ledger}
-    if len(readings) != len(ledger):
-        raise ValueError('Ambiguous evidence ledger')
-    sources = {s['qualified_id']: s for s in catalog['records']}
+    stats = _json(packet / 'statistics.json', {})
+    review = _json(packet / 'claim-review.json', {})
+    if review.get('schema') != 'statistical-claim-review-v2':
+        raise ValueError('Missing or unsupported review manifest')
+    pins = _keyed(review['reviews'], 'source_id')
+    readings = _keyed(_json(packet / 'evidence-ledger.json', {})['records'], 'source_id')
+    if catalog is None:
+        catalog = _json(folder / 'source-catalog.json', {})
+    sources = _keyed(catalog['records'], 'qualified_id')
+    policy = _json(folder / 'clinical/source-use-policy.json', None)
+    if policy is None:
+        policy = _json(folder / 'source-use-policy.json', {})
+    rules = policy.get('rules') or []
+    note = (packet / '10_PREVENTION_EVIDENCE.md').read_text(encoding='utf-8')
+    claims = {}
+    for key, row in claim_rows(stats):
+        if not key or key in claims:
+            raise ValueError('Missing or duplicate claim ID')
+        claims[key] = row
+    digests = {sid: review_digest(pin, claims, note, sources, readings) for sid, pin in pins.items()}
     links = []
-    for key, record in claim_rows(stats):
+    for key, record in claims.items():
         sid = record['source_id']
-        if qualified_id is not None and sid != qualified_id:
+        pin = pins.get(sid, {})
+        topics = pin.get('topic_ids', [])
+        conflicts = [d for d in pin.get('disagreements', []) if d['claim_id'] == key]
+        related = {sid, *(d['source_id'] for d in conflicts)}
+        if qualified_id is not None and qualified_id not in related:
             continue
-        if sid not in sources or sid not in readings:
-            raise ValueError('Unresolved source for ' + key)
+        if (topic is not None and topic not in topics) or (claim_id is not None and claim_id != key):
+            continue
+        if any(sources[s]['url'] != readings[s]['url'] for s in related):
+            raise ValueError('Source URL differs from ledger: ' + key)
         source, reading = sources[sid], readings[sid]
-        if source['url'] != reading['url']:
-            raise ValueError('Source URL differs from ledger: ' + sid)
-        held = source['active_use'] != 'not_determined'
+        pointers = [_catalog_pointer(sources[s], rules) for s in sorted(related)]
+        held = not rules or any(p['rights_status'] == 'restricted' for p in pointers)
+        stale = bool(pin) and (digests[sid] != pin.get('sha256') or key not in pin['claim_ids'])
+        if not pin and key.startswith('prevention.'):
+            stale = True
         location = record.get('source_location')
-        links.append({'claim_id': key, 'source_id': sid, 'source_url': source['url'], 'version': reading['title'],
+        status = ('policy_hold' if held else 'review_stale' if stale else 'locator_missing'
+                  if not location else 'locator_recorded')
+        visible = status == 'locator_recorded'
+        links.append({'claim_id': key, 'source_id': sid, 'source_url': source['url'],
+                      'title': reading['title'], 'version': pin.get('version'), 'topic_ids': topics,
+                      'relation': pin.get('relation', 'recorded_in'),
+                      'note_section': 'longevity/10_PREVENTION_EVIDENCE.md / ' + sid if pin else None,
                       'catalog_date': source['checked_on'], 'catalog_scope': source['reading_status'],
                       'source_location': location, 'checked_on': reading['checked_on'],
+                      'location_checked_on': pin.get('location_checked_on'),
+                      'location_check': 'stale' if stale else 'pinned' if pin else 'unverified',
                       'reading_scope': reading['reading_scope'], 'rights': reading['rights'],
                       'active_use': source['active_use'], 'permission_inferred': False,
-                      'review_status': reading['review_status'],
-                      'status': 'policy_hold' if held else 'locator_missing' if not location else 'locator_recorded',
-                      'record': None if held else record})
+                      'rights_rules': [rule for p in pointers for rule in p['rights_rules']],
+                      'review_status': reading['review_status'], 'status': status,
+                      'has_disagreement': bool(conflicts),
+                      'disagreements': [{**d, 'url': sources[d['source_id']]['url']} for d in conflicts] if visible else [],
+                      'record': record if visible else None})
     return {'scope': 'longevity/statistics.json only', 'links': links,
-            'display_rules': stats['display_rules']}
+            'claims_fingerprint': _digest([stats, review, readings, digests, policy, catalog]),
+            'display_rules': stats['display_rules'], 'permission_inferred': False}
 
 
 # Catalog vocabulary is intentionally separate from symptom aliases. Every
 # significant term must match, including unfamiliar product or variant names.
 _SOURCE_WORDS = (
+    'statin statins \u0441\u0442\u0430\u0442\u0438\u043d \u0441\u0442\u0430\u0442\u0438\u043d\u044b \u0441\u0442\u0430\u0442\u0438\u043d\u043e\u0432 \u0441\u0442\u0430\u0442\u0438\u043d\u0430\u043c\u0438 statini statina \u0441\u0442\u0430\u0442\u0438\u043d\u0438 \u0441\u0442\u0430\u0442\u0438\u043d\u0430',
+    'depression \u0434\u0435\u043f\u0440\u0435\u0441\u0441\u0438\u044f \u0434\u0435\u043f\u0440\u0435\u0441\u0441\u0438\u0438 depresija depresije \u0434\u0435\u043f\u0440\u0435\u0441\u0438\u0458\u0430 \u0434\u0435\u043f\u0440\u0435\u0441\u0438\u0458\u0435',
+    'diet dietary \u0434\u0438\u0435\u0442\u0430 \u0434\u0438\u0435\u0442\u044b ishrana \u0438\u0441\u0445\u0440\u0430\u043d\u0430',
+    'mediterranean \u0441\u0440\u0435\u0434\u0438\u0437\u0435\u043c\u043d\u043e\u043c\u043e\u0440\u0441\u043a\u0430\u044f \u0441\u0440\u0435\u0434\u0438\u0437\u0435\u043c\u043d\u043e\u043c\u043e\u0440\u0441\u043a\u043e\u0439 mediteranska \u043c\u0435\u0434\u0438\u0442\u0435\u0440\u0430\u043d\u0441\u043a\u0430',
+    'smoking \u043a\u0443\u0440\u0435\u043d\u0438\u0435 \u043a\u0443\u0440\u0435\u043d\u0438\u044f \u043a\u0443\u0440\u0435\u043d\u0438\u0438 pu\u0161enje pusenje \u043f\u0443\u0448\u0435\u045a\u0435',
+    'alcohol \u0430\u043b\u043a\u043e\u0433\u043e\u043b\u044c \u0430\u043b\u043a\u043e\u0433\u043e\u043b\u044f alkohol \u0430\u043b\u043a\u043e\u0445\u043e\u043b',
+    'evidence \u0434\u043e\u043a\u0430\u0437\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u0434\u043e\u043a\u0430\u0437\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u0439 dokazi \u0434\u043e\u043a\u0430\u0437\u0438',
+    'practice practices \u043f\u0440\u0430\u043a\u0442\u0438\u043a\u0430 \u043f\u0440\u0430\u043a\u0442\u0438\u043a\u0438 praksa \u043f\u0440\u0430\u043a\u0441\u0430',
+    'psychology \u043f\u0441\u0438\u0445\u043e\u043b\u043e\u0433\u0438\u044f \u043f\u0441\u0438\u0445\u043e\u043b\u043e\u0433\u0438\u0438 psihologija \u043f\u0441\u0438\u0445\u043e\u043b\u043e\u0433\u0438\u0458\u0430',
+    'classification \u043a\u043b\u0430\u0441\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f \u043a\u043b\u0430\u0441\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u0438 klasifikacija \u043a\u043b\u0430\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u0458\u0430',
+    'terminology \u0442\u0435\u0440\u043c\u0438\u043d\u043e\u043b\u043e\u0433\u0438\u044f \u0442\u0435\u0440\u043c\u0438\u043d\u043e\u043b\u043e\u0433\u0438\u0438 terminologija \u0442\u0435\u0440\u043c\u0438\u043d\u043e\u043b\u043e\u0433\u0438\u0458\u0430',
+    'icd \u043c\u043a\u0431 mkb',
+    'who \u0432\u043e\u0437 szo \u0441\u0437\u043e',
     'register registry registries \u0440\u0435\u0435\u0441\u0442\u0440 \u0440\u0435\u0435\u0441\u0442\u0440\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0435 \u0440\u0435\u0433\u0438\u0441\u0442\u0440 registar registra registru \u0440\u0435\u0433\u0438\u0441\u0442\u0430\u0440 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0443',
     'medicine medicines drug drugs \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u043e \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0430 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442\u043e\u0432 lek leka lekova lekovi \u043b\u0435\u043a \u043b\u0435\u043a\u0430 \u043b\u0435\u043a\u043e\u0432\u0430 \u043b\u0435\u043a\u043e\u0432\u0438',
     'serbia serbian \u0441\u0435\u0440\u0431\u0438\u044f \u0441\u0435\u0440\u0431\u0438\u0438 \u0441\u0435\u0440\u0431\u0441\u043a\u0438\u0439 \u0441\u0435\u0440\u0431\u0441\u043a\u043e\u0433\u043e srbija srbije srbiji srpski \u0441\u0440\u0431\u0438\u0458\u0430 \u0441\u0440\u0431\u0438\u0458\u0435 \u0441\u0440\u0431\u0438\u0458\u0438 \u0441\u0440\u043f\u0441\u043a\u0438',
@@ -546,7 +615,7 @@ _SOURCE_WORDS = (
     'variable \u0432\u0430\u0440\u0438\u0430\u0431\u0435\u043b\u044c\u043d\u0430\u044f \u0432\u0430\u0440\u0438\u0430\u0431\u0435\u043b\u044c\u043d\u043e\u0439 promenljiva promenljive varijabilna varijabilne \u043f\u0440\u043e\u043c\u0435\u043d\u0459\u0438\u0432\u0430 \u043f\u0440\u043e\u043c\u0435\u043d\u0459\u0438\u0432\u0435 \u0432\u0430\u0440\u0438\u0458\u0430\u0431\u0438\u043b\u043d\u0430 \u0432\u0430\u0440\u0438\u0458\u0430\u0431\u0438\u043b\u043d\u0435',
 )
 _SOURCE_TERMS = {term: frozenset(group.split()) for group in _SOURCE_WORDS for term in group.split()}
-_SOURCE_STOP = set(('the a an of in on for to is where find source sources official '
+_SOURCE_STOP = set(('the a an and of in on for to is where find source sources official '
                     '\u0433\u0434\u0435 \u0438\u0441\u043a\u0430\u0442\u044c \u043d\u0430\u0439\u0442\u0438 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u0443\u043a\u0430\u0437\u0430\u043d \u043f\u0435\u0440\u0432\u0438\u0447\u043d\u044b\u0439 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438 \u043e\u043f\u0438\u0441\u0430\u043d \u043f\u043e '
                     'gde na\u0107i pronaci prona\u0107i izvor zvani\u010dni zvanicni za u o i '
                     '\u0433\u0434\u0435 \u043d\u0430\u045b\u0438 \u043f\u0440\u043e\u043d\u0430\u045b\u0438 \u0438\u0437\u0432\u043e\u0440 \u0437\u0432\u0430\u043d\u0438\u0447\u043d\u0438 \u0437\u0430 \u0443 \u043e \u0438 \u0432').split())
@@ -565,7 +634,7 @@ def _catalog_pointer(record, rules):
     held = matched or declared or active != 'not_determined'
     pointer = {'qualified_id': record['qualified_id'], 'active_use': active,
                'rights_status': 'restricted' if held else 'unknown',
-               'rights_rules': [{k: rule[k] for k in ('id', 'action', 'limits', 'verified_permission_available')
+               'rights_rules': [{k: rule[k] for k in ('id', 'action', 'limits', 'verified_permission_available', 'basis_urls')
                                  if k in rule} for rule in matched],
                'unresolved_rule_ids': unresolved, 'permission_inferred': False,
                'citation_scope': 'bibliographic pointer only; no claim support or permission established',
@@ -614,14 +683,24 @@ def search_sources(root, query, limit=5, domain='all'):
             continue
         title = set(_tokens(record.get('title', '')))
         fields = title.union(_tokens(record.get('region', '')))
-        if not all(group & fields for group in terms):
-            continue
         coverage = sum(bool(group & title) for group in terms)
-        ranked.append((-coverage, len(title), sid, _catalog_pointer(record, rules)))
+        title_region = all(group & fields for group in terms)
+        if not title_region and not coverage:
+            continue
+        pointer = _catalog_pointer(record, rules)
+        if not title_region:
+            # A title anchor is required. Purpose is an editorial hint, never a claim.
+            if not rules or pointer['rights_status'] == 'restricted':
+                continue
+            fields.update(_tokens(record.get('purpose', '').replace('_', ' ')))
+            if not all(group & fields for group in terms):
+                continue
+        pointer['purpose_match_needed'] = not title_region
+        ranked.append((-coverage, len(title), sid, pointer))
     return {'schema': SCHEMA, 'result_type': 'bibliographic_metadata', 'domain': domain,
-            'ranking': 'qualified ID or all terms in title and region; prefer title matches then shorter titles',
+            'ranking': 'qualified ID or all terms in title, region or title-anchored purpose; prefer title matches then shorter titles',
             'external_content_fetched': False, 'permission_inferred': False,
-            'policy_available': policy is not None, 'evidence_status': 'not_appraised_by_search',
+            'policy_available': bool(rules), 'evidence_status': 'not_appraised_by_search',
             'result_count': len(ranked), 'truncated': len(ranked) > limit,
             'results': [item[-1] for item in sorted(ranked)[:limit]]}
 
@@ -670,6 +749,10 @@ def main(argv=None):
     sources.add_argument('query')
     sources.add_argument('--limit', type=int, default=5)
     sources.add_argument('--domain', choices=('medical', 'psychology', 'all'), default='all')
+    trace = sub.add_parser('claims', help='Inspect authored statistical links by topic or exact claim ID')
+    selector = trace.add_mutually_exclusive_group(required=True)
+    selector.add_argument('--topic')
+    selector.add_argument('--id', dest='claim_id')
     source = sub.add_parser('source')
     source.add_argument('qualified_id')
     source.add_argument('--claims', action='store_true', help='Include statistical claim links in the longevity packet')
@@ -682,10 +765,12 @@ def main(argv=None):
             result = fetch(root, args.section_id, args.offset, args.max_chars, args.index, args.expected_sha256)
         elif args.command == 'sources':
             result = search_sources(root, args.query, args.limit, args.domain)
+        elif args.command == 'claims':
+            result = claim_links(root, topic=args.topic, claim_id=args.claim_id)
         elif args.command == 'source':
             result = lookup_source(root, args.qualified_id)
             if args.claims:
-                result['claims'] = claim_links(root, args.qualified_id, {'records': [result['source']]})
+                result['claims'] = claim_links(root, args.qualified_id)
         else:
             result = (build_index if args.command == 'build' else status)(root, args.index)
         print(json.dumps(result, ensure_ascii=False, indent=2))

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.18.0 - 2026-12-21
+
+- Search public source metadata separately from clinical notes and inspect source restrictions.
+- Trace prevention comparisons by topic, claim or source and withhold stale or blocked records.
+- Distinguish different participant counts reported by the USPSTF evidence summary and recommendation for pooled all-cause mortality. Scope follow-up to that outcome.
+- Shorten entry instructions for medicines, family care and research.
+
 ## 0.17.0 - 2026-12-21
 
 - Trace longevity statistics by source and claim ID. Check reviewed comparisons against the corresponding notes and source metadata.

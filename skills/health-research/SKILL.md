@@ -17,7 +17,7 @@ Before medical research or contributions, check the [source-use policy](referenc
 
 Use [clinical navigation](references/CLINICAL_INDEX.md) for the relevant specialty, symptom, procedure or treatment. Follow [package search](references/knowledge-search.md) for passages. Run `python scripts/knowledge_search.py sources QUERY` for public metadata only. Without Python use the linked indexes. Never search with private details. A metadata match establishes neither clinical evidence nor permission.
 
-Follow [grounded reasoning](references/39_GROUNDED_REASONING.md) and [verification](references/VERIFY_EVIDENCE.md). Read the relevant section. Recheck source restrictions even for prior reads. Cite inspected sources beside key claims with date, version, population, outcome and reading limits. Check current local guidance and conflicts. Separate observations, interpretations, diagnoses and decisions. Mechanisms cannot prove benefit. Flag unverified claims, alternatives, uncertainty and what could resolve it.
+Follow [grounded reasoning](references/39_GROUNDED_REASONING.md) and [verification](references/VERIFY_EVIDENCE.md). Read the relevant section. Recheck source restrictions even for prior reads. Cite inspected primary sources beside key claims with date, version, population, outcome and reading limits. Check current local guidance and conflicts. Separate observations, interpretations, diagnoses and decisions. Mechanisms cannot prove benefit. Flag unverified claims, alternatives, uncertainty and what could resolve it.
 
 In the [source map](references/01_SOURCE_MAP.md) read Verification order and Search procedure, then only relevant entries by ID or title. Check scope and restrictions.
 
