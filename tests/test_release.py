@@ -11,7 +11,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from release import REPO, expected_assets, main, notes, publish, release_tag
+from release import REPO, expected_assets, main, maintain, notes, publish, release_tag
 
 HEAD = 'a' * 40
 VERSION = '0.2.1'
@@ -280,8 +280,112 @@ class ReleaseTests(unittest.TestCase):
             main()
         self.assertEqual(fake.mutations(), [])
         self.assertEqual(fake.other_releases, history)
-        self.assertEqual(output.read_text().splitlines(), ['tag=' + TAG] * 2)
+        first, receipt, retry = output.read_text().splitlines()
+        self.assertEqual(first, retry)
+        self.assertEqual(first, 'tag=' + TAG)
+        self.assertEqual(json.loads(receipt.removeprefix('receipt=')),
+                         {'tag': TAG, 'id': 17, 'hashes': expected_assets(self.root, VERSION)})
         self.assertIn('/releases/download/' + TAG + '/', summary.read_text())
+
+    def maintenance_fixture(self):
+        fake = FakeCommands(self.root)
+        receipt = publish(self.root, self.env, fake)['receipt']
+        fake.calls.clear()
+        fake.other_releases.extend([
+            release_entry('v0.1.9', 2), release_entry('v0.1.10', 3),
+            release_entry('v0.0.3', 4, draft=True),
+            release_entry('v0.0.4', 5, prerelease=True),
+            release_entry('v0.2.2-rc.1', 6), release_entry('special', 7)])
+        endpoint = f'repos/{REPO}/releases'
+
+        def command(args):
+            if args[:4] == ['gh', 'api', '--paginate', '--slurp']:
+                return fake(args)
+            fake.calls.append(args)
+            if args == ['gh', 'api', endpoint + '/latest']:
+                data = fake.release
+            elif args[:4] == ['gh', 'api', '--method', 'DELETE']:
+                self.assertIn(args[-1], [endpoint + '/1', endpoint + '/2'])
+                fake.other_releases = [item for item in fake.other_releases
+                                       if endpoint + '/' + str(item['id']) != args[-1]]
+                data = None
+            elif args[:2] == ['gh', 'api']:
+                data = next(item for item in fake.other_releases
+                            if endpoint + '/' + str(item['id']) == args[-1])
+            else:
+                self.fail(f'Unexpected command: {args}')
+            return subprocess.CompletedProcess(args, 0, stdout=json.dumps(data))
+
+        return receipt, fake, command
+
+    def test_maintenance_preview_and_execution_keep_newest_two_by_semver(self):
+        receipt, fake, command = self.maintenance_fixture()
+        preview = maintain(receipt, command)
+        self.assertEqual([rid for _, rid in preview], [1, 2])
+        self.assertEqual(fake.mutations(), [])
+        self.assertEqual(maintain(receipt, command, execute=True), preview)
+        self.assertEqual([r['id'] for r in fake.other_releases], [3, 4, 5, 6, 7])
+        self.assertEqual(maintain(receipt, command, execute=True), [])
+        self.assertEqual(len(fake.mutations()), 2)
+
+    def test_maintenance_rejects_changed_or_ambiguous_history(self):
+        for extra in [release_entry('v0.10.0', 99), release_entry('v0.1.9', 99),
+                      release_entry('v0.1.5', 17), release_entry('v0.1.3', True)]:
+            with self.subTest(extra=extra):
+                receipt, fake, command = self.maintenance_fixture()
+                fake.other_releases.append(extra)
+                with self.assertRaises(ValueError):
+                    maintain(receipt, command, execute=True)
+                self.assertEqual(fake.mutations(), [])
+
+    def test_maintenance_checks_individual_status_and_latest_digests_before_delete(self):
+        for target, change in [('1', {'draft': True}), ('1', {'prerelease': True}),
+                               ('3', {'tag_name': 'v0.1.8'}), ('latest', {'id': 99}),
+                               ('latest', {'assets': []}), ('latest', {'tag_name': 'v0.2.2'})]:
+            with self.subTest(target=target, change=change):
+                receipt, fake, command = self.maintenance_fixture()
+
+                def race(args):
+                    result = command(args)
+                    if args[-1].endswith('/' + target):
+                        result.stdout = json.dumps({**json.loads(result.stdout), **change})
+                    return result
+
+                with self.assertRaises(ValueError):
+                    maintain(receipt, race, execute=True)
+                self.assertEqual(fake.mutations(), [])
+
+    def test_maintenance_stops_on_mid_batch_race(self):
+        receipt, fake, command = self.maintenance_fixture()
+
+        def race(args):
+            response = command(args)
+            if args[:4] == ['gh', 'api', '--method', 'DELETE']:
+                fake.other_releases.append(release_entry('v0.2.2', 88))
+            return response
+
+        with self.assertRaisesRegex(ValueError, 'history changed'):
+            maintain(receipt, race, execute=True)
+        self.assertEqual(len(fake.mutations()), 1)
+
+    def test_maintenance_cli_only_executes_in_maintenance_job(self):
+        env = dict(self.env, PUBLICATION_RECEIPT=json.dumps({'tag': TAG}), GITHUB_JOB='release')
+        with patch('release.ROOT', self.root), patch.dict(os.environ, env), \
+                patch('release.run', return_value=subprocess.CompletedProcess([], 0, stdout=HEAD)), \
+                patch('release.maintain') as retention, \
+                patch.object(sys, 'argv', ['release.py', '--maintain']):
+            main()
+            retention.assert_called_once_with({'tag': TAG}, execute=False)
+            sys.argv.append('--execute')
+            with self.assertRaises(ValueError):
+                main()
+            os.environ['GITHUB_JOB'] = 'retain-stable'
+            os.environ['LATEST_CONFIRMED'] = 'false'
+            with self.assertRaises(ValueError):
+                main()
+            os.environ['LATEST_CONFIRMED'] = 'true'
+            main()
+            retention.assert_called_with({'tag': TAG}, execute=True)
 
     def test_superseded_run_does_not_request_latest_check(self):
         output = self.root / 'outputs'

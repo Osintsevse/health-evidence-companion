@@ -25,6 +25,7 @@ jobs:
     timeout-minutes: 10
     outputs:
       tag: ${{ steps.publish.outputs.tag }}
+      receipt: ${{ steps.publish.outputs.receipt }}
     permissions:
       contents: write
     steps:
@@ -56,10 +57,13 @@ jobs:
     if: needs.release.outputs.tag != ''
     runs-on: ubuntu-latest
     timeout-minutes: 3
+    outputs:
+      confirmed: ${{ steps.pointer.outputs.confirmed }}
     permissions:
       contents: read
     steps:
       - name: Check latest pointer independently of publication
+        id: pointer
         env:
           GH_TOKEN: ${{ github.token }}
           EXPECTED_TAG: ${{ needs.release.outputs.tag }}
@@ -68,8 +72,36 @@ jobs:
             sleep "$delay"
             if latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.tag_name') && [[ "$latest" == "$EXPECTED_TAG" ]]; then
               echo "Latest confirmed for $EXPECTED_TAG" >> "$GITHUB_STEP_SUMMARY"
+              echo "confirmed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
           done
           echo "::warning::Latest pointer unconfirmed for $EXPECTED_TAG. Inspect releases before changing it."
           echo "Latest unconfirmed for $EXPECTED_TAG. Versioned downloads remain available." >> "$GITHUB_STEP_SUMMARY"
+
+  retain-stable:
+    needs: [release, check-latest]
+    if: needs.release.outputs.receipt != '' && needs.check-latest.outputs.confirmed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    continue-on-error: true
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Keep the two newest stable releases
+        id: maintenance
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LATEST_CONFIRMED: ${{ needs.check-latest.outputs.confirmed }}
+          PUBLICATION_RECEIPT: ${{ needs.release.outputs.receipt }}
+        run: python3 scripts/release.py --maintain --execute
+      - name: Report maintenance independently
+        if: steps.maintenance.outcome == 'failure'
+        run: |
+          echo "::warning::Retention stopped. Check release history before any manual action."
+          echo "Publication succeeded. Retention stopped. Inspect the maintenance log for partial progress." >> "$GITHUB_STEP_SUMMARY"

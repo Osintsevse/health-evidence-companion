@@ -42,7 +42,7 @@ Do not introduce external data transmission, a record store, MCP connection or p
 
 The owner checks evidence applicability, safety limits, citations, intellectual property, privacy and actual tests. CODEOWNERS requests owner review; repository branch protection must also require it. Contributions are not automatically merged. For changed skills, perform fresh-context synthetic forward checks and inspect actual output; do not supply expected answers to the executing agent.
 
-Include a higher stable `X.Y.Z` version in `plugin.json` and a matching changelog section in the PR. After review and merge to `main`, the release workflow validates/tests/builds and automatically creates `vX.Y.Z` with permanent plugin/source ZIP downloads, browser setup files and checksums. Existing published versions are not overwritten; a failed release may be retried on `main`. GitHub/manual installation is the distribution target. GitHub publication does not approve or update an installed ChatGPT copy; host controls still apply. See the repository's distribution guide.
+Include a higher stable `X.Y.Z` version in `plugin.json` and a matching changelog section in the PR. After review and merge to `main`, the release workflow validates/tests/builds and automatically creates `vX.Y.Z` with versioned plugin/source ZIP downloads, browser setup files and checksums. Automated maintenance retains downloads for the two newest stable versions and preserves Git tags. Existing published versions are not overwritten; a failed release may be retried on `main`. GitHub/manual installation is the distribution target. GitHub publication does not approve or update an installed ChatGPT copy; host controls still apply. See the repository's distribution guide.
 
 ## Psychology namespace
 
