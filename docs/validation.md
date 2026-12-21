@@ -2,7 +2,11 @@
 
 ## Release history and integration checks
 
-Publication retains prior releases and their downloads. A separate read-only job retries the GitHub latest pointer. If it warns, use the versioned link in the publication summary and inspect the latest pointer before taking manual action. The publisher never performs cleanup. Any removal needs a separate maintainer decision.
+The publisher never deletes releases. A separate read-only job retries GitHub’s latest pointer. If unconfirmed, use the versioned download and inspect the pointer. After a new publication with verified assets and a confirmed pointer, a separate maintenance job keeps the two highest published stable vX.Y.Z versions. Older stable releases and their downloadable assets are removed oldest first. Git tags, drafts, prereleases and nonstandard versions remain. A skipped publication cannot authorize cleanup.
+
+Retention compares the stable history before each deletion, checks both the previous release and the candidate by ID, and rechecks latest against the published ID, version and asset digests. Workflow concurrency serializes automated runs. GitHub does not make the checks and deletion atomic. Avoid manual release changes during maintenance. A mismatch or API failure stops cleanup and reports a warning independently of publication. Inspect the log for partial progress. The next successful publication recomputes the plan.
+
+For a read-only preview in the same main checkout and Actions environment, pass the publication job’s receipt output as PUBLICATION_RECEIPT and run python3 scripts/release.py --maintain without --execute. Offline tests simulate both modes without GitHub calls.
 
 The browser-and-previews CI job installs test dependencies outside the checkout. Both synthetic checks must run without skips. The standard-library suite still supports local runs without a browser or Pillow.
 

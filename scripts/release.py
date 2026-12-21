@@ -222,13 +222,90 @@ def publish(root=ROOT, env=None, command=None):
         with Path(env['GITHUB_STEP_SUMMARY']).open('a') as summary:
             summary.write(f'Published [{tag}]({published["html_url"]}).\n\n'
                           f'[Download {tag} ChatGPT plugin ZIP](https://github.com/{REPO}/releases/download/{tag}/health-evidence-companion-chatgpt-plugin.zip).\n')
-    return {'action': action, 'tag': tag, 'url': published['html_url']}
+    return {'action': action, 'tag': tag, 'url': published['html_url'],
+            'receipt': {'id': published['id'], 'tag': tag, 'hashes': hashes}}
+
+
+def stable_history(command):
+    history = []
+    ids = set()
+    versions = set()
+    for release in list_releases(command):
+        rid = release['id']
+        if type(rid) is not int or rid <= 0 or rid in ids:
+            raise ValueError('Invalid or duplicate release ID')
+        ids.add(rid)
+        if type(release['draft']) is not bool or type(release['prerelease']) is not bool:
+            raise ValueError('Ambiguous release status')
+        version = stable_version(release['tag_name'])
+        if release['draft'] or release['prerelease'] or version is None:
+            continue
+        if version in versions:
+            raise ValueError('Duplicate stable version')
+        versions.add(version)
+        history.append((version, rid))
+    return sorted(history, reverse=True)
+
+
+def verify_identity(release, expected):
+    if (release['draft'] is not False or release['prerelease'] is not False
+            or type(release['id']) is not int
+            or (stable_version(release['tag_name']), release['id']) != expected):
+        raise ValueError('Release identity or status changed during retention')
+
+
+def maintain(receipt, command=run, *, execute=False):
+    """Keep the published version and its immediate stable predecessor. Never touch Git refs."""
+    version = stable_version(receipt['tag'])
+    hashes = receipt['hashes']
+    if (version is None or type(receipt['id']) is not int or receipt['id'] <= 0
+            or not hashes or not all(re.fullmatch('[0-9a-f]{64}', h) for h in hashes.values())):
+        raise ValueError('Invalid publication receipt')
+    history = stable_history(command)
+    if not history or history[0] != (version, receipt['id']):
+        raise ValueError('Publication is not the newest stable release')
+    endpoint = f'repos/{REPO}/releases'
+    planned = list(reversed(history[2:]))
+    for candidate in planned:
+        # Abort on additions, removals or retagging. Do not expand the initial plan.
+        if stable_history(command) != history:
+            raise ValueError('Stable history changed during retention')
+        for expected in (history[1], candidate):
+            current = json.loads(command(['gh', 'api', f'{endpoint}/{expected[1]}']).stdout)
+            verify_identity(current, expected)
+        latest = json.loads(command(['gh', 'api', endpoint + '/latest']).stdout)
+        verify_identity(latest, history[0])
+        if missing_assets(latest, hashes):
+            raise ValueError('Latest assets incomplete during retention')
+        tag = 'v' + '.'.join(map(str, candidate[0]))
+        if execute:
+            command(['gh', 'api', '--method', 'DELETE', f'{endpoint}/{candidate[1]}'])
+            history.pop()
+            print(f'Removed release {tag}, preserved Git tag')
+        else:
+            print(f'Would remove release {tag}, preserving Git tag')
+    return planned
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--execute', action='store_true')
+    parser.add_argument('--maintain', action='store_true',
+                        help='Check the retention plan. Add --execute to apply it in the maintenance job.')
     args = parser.parse_args()
+    if args.maintain:
+        receipt = json.loads(os.environ['PUBLICATION_RECEIPT'])
+        env = os.environ
+        version = json.loads((ROOT / 'plugin.json').read_text())['version']
+        tag = release_tag(version, env.get('GITHUB_REPOSITORY'), env.get('GITHUB_EVENT_NAME'),
+                          env.get('GITHUB_REF'))
+        if (receipt['tag'] != tag or env.get('GITHUB_REF') != 'refs/heads/main'
+                or run(['git', 'rev-parse', 'HEAD']).stdout.strip() != env.get('GITHUB_SHA')
+                or (args.execute and (env.get('GITHUB_JOB') != 'retain-stable'
+                                      or env.get('LATEST_CONFIRMED') != 'true'))):
+            raise ValueError('Retention requires the verified main publication')
+        maintain(receipt, execute=args.execute)
+        return
     if not args.execute:
         print('No changes made. GitHub Actions uses --execute after main validation/build.')
         return
@@ -236,6 +313,8 @@ def main():
     if result['action'] != 'superseded' and os.environ.get('GITHUB_OUTPUT'):
         with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as output:
             output.write(f"tag={result['tag']}\n")
+            if 'receipt' in result:
+                output.write('receipt=' + json.dumps(result['receipt']) + '\n')
 
 
 if __name__ == '__main__':
