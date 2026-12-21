@@ -28,6 +28,7 @@ SECURITY.md
 TERMS.md
 assets/icon.svg
 docs/adult-evidence-review.md
+docs/agent-setup.md
 docs/archive-followup-review.md
 docs/blood-pressure-review.md
 docs/broad-curriculum-depth-audit.md
@@ -62,6 +63,7 @@ docs/knowledge-search-review.md
 docs/knowledge-search.md
 docs/laboratory-identity-review.md
 docs/learning-programme.md
+docs/release-check.md
 docs/textbook-workflow.md
 docs/longevity-bibliography.md
 docs/longevity-review-2026-10-18.md
@@ -355,6 +357,7 @@ skills/health-allergology/references/VERIFY_EVIDENCE.md
 skills/health-allergology/references/knowledge-search-map.json
 skills/health-allergology/references/knowledge-search.md
 skills/health-allergology/references/medical-source-attribution.md
+skills/health-allergology/references/release-check.md
 skills/health-allergology/references/search-aliases.json
 skills/health-allergology/references/source-catalog.json
 skills/health-allergology/references/source-review.json
@@ -450,6 +453,7 @@ skills/health-care-navigation/references/psychology/14_FOUNDATIONS.md
 skills/health-care-navigation/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-care-navigation/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-care-navigation/references/psychology/sources.json
+skills/health-care-navigation/references/release-check.md
 skills/health-care-navigation/references/routes.json
 skills/health-care-navigation/references/search-aliases.json
 skills/health-care-navigation/references/source-catalog.json
@@ -579,6 +583,7 @@ skills/health-contribute/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-contribute/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-contribute/references/psychology/SOURCES.md
 skills/health-contribute/references/psychology/sources.json
+skills/health-contribute/references/release-check.md
 skills/health-contribute/references/routes.json
 skills/health-contribute/references/search-aliases.json
 skills/health-contribute/references/source-catalog.json
@@ -706,6 +711,7 @@ skills/health-explain/references/UROLOGY.md
 skills/health-explain/references/VERIFY_EVIDENCE.md
 skills/health-explain/references/WEEKLY_ACTIVITY.md
 skills/health-explain/references/YOGA.md
+skills/health-explain/references/agent-setup.md
 skills/health-explain/references/archive_tables.json
 skills/health-explain/references/evidence-methods.md
 skills/health-explain/references/genetic-analysis-workflow.md
@@ -727,6 +733,7 @@ skills/health-explain/references/psychology/14_FOUNDATIONS.md
 skills/health-explain/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-explain/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-explain/references/psychology/sources.json
+skills/health-explain/references/release-check.md
 skills/health-explain/references/routes.json
 skills/health-explain/references/search-aliases.json
 skills/health-explain/references/source-catalog.json
@@ -734,6 +741,7 @@ skills/health-explain/references/source-review.json
 skills/health-explain/references/source-use-policy.json
 skills/health-explain/references/sources.json
 skills/health-explain/references/terminology.json
+skills/health-explain/scripts/check_release.py
 skills/health-explain/scripts/knowledge_search.py
 skills/health-family-care/SKILL.md
 skills/health-family-care/agents/openai.yaml
@@ -829,6 +837,7 @@ skills/health-family-care/references/psychology/14_FOUNDATIONS.md
 skills/health-family-care/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-family-care/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-family-care/references/psychology/sources.json
+skills/health-family-care/references/release-check.md
 skills/health-family-care/references/routes.json
 skills/health-family-care/references/search-aliases.json
 skills/health-family-care/references/source-catalog.json
@@ -840,6 +849,7 @@ skills/health-family-care/scripts/knowledge_search.py
 skills/health-feedback/SKILL.md
 skills/health-feedback/agents/openai.yaml
 skills/health-feedback/references/feedback.md
+skills/health-feedback/references/release-check.md
 skills/health-first-aid/SKILL.md
 skills/health-first-aid/agents/openai.yaml
 skills/health-first-aid/references/00_KNOWLEDGE_POLICY.md
@@ -976,6 +986,7 @@ skills/health-history-intake/references/knowledge-search-map.json
 skills/health-history-intake/references/knowledge-search.md
 skills/health-history-intake/references/medical-source-attribution.md
 skills/health-history-intake/references/navigation.json
+skills/health-history-intake/references/release-check.md
 skills/health-history-intake/references/routes.json
 skills/health-history-intake/references/search-aliases.json
 skills/health-history-intake/references/source-catalog.json
@@ -1089,6 +1100,7 @@ skills/health-medicine-info/references/psychology/14_FOUNDATIONS.md
 skills/health-medicine-info/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-medicine-info/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-medicine-info/references/psychology/sources.json
+skills/health-medicine-info/references/release-check.md
 skills/health-medicine-info/references/routes.json
 skills/health-medicine-info/references/search-aliases.json
 skills/health-medicine-info/references/source-catalog.json
@@ -1195,6 +1207,7 @@ skills/health-mental-health/references/psychology/14_FOUNDATIONS.md
 skills/health-mental-health/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-mental-health/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-mental-health/references/psychology/sources.json
+skills/health-mental-health/references/release-check.md
 skills/health-mental-health/references/routes.json
 skills/health-mental-health/references/search-aliases.json
 skills/health-mental-health/references/source-catalog.json
@@ -1303,6 +1316,7 @@ skills/health-nutrition/references/psychology/14_FOUNDATIONS.md
 skills/health-nutrition/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-nutrition/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-nutrition/references/psychology/sources.json
+skills/health-nutrition/references/release-check.md
 skills/health-nutrition/references/routes.json
 skills/health-nutrition/references/search-aliases.json
 skills/health-nutrition/references/source-catalog.json
@@ -1422,6 +1436,7 @@ skills/health-prevention/references/psychology/14_FOUNDATIONS.md
 skills/health-prevention/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-prevention/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-prevention/references/psychology/sources.json
+skills/health-prevention/references/release-check.md
 skills/health-prevention/references/routes.json
 skills/health-prevention/references/search-aliases.json
 skills/health-prevention/references/source-catalog.json
@@ -1506,6 +1521,7 @@ skills/health-record-design/references/knowledge-search-map.json
 skills/health-record-design/references/knowledge-search.md
 skills/health-record-design/references/medical-source-attribution.md
 skills/health-record-design/references/navigation.json
+skills/health-record-design/references/release-check.md
 skills/health-record-design/references/routes.json
 skills/health-record-design/references/search-aliases.json
 skills/health-record-design/references/source-catalog.json
@@ -1612,6 +1628,7 @@ skills/health-record-import/references/knowledge-search.md
 skills/health-record-import/references/medical-source-attribution.md
 skills/health-record-import/references/navigation.json
 skills/health-record-import/references/private-record-sharing.md
+skills/health-record-import/references/release-check.md
 skills/health-record-import/references/routes.json
 skills/health-record-import/references/search-aliases.json
 skills/health-record-import/references/source-catalog.json
@@ -1775,6 +1792,7 @@ skills/health-research/references/psychology/30_EVIDENCE_TRIAGE.md
 skills/health-research/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-research/references/psychology/SOURCES.md
 skills/health-research/references/psychology/sources.json
+skills/health-research/references/release-check.md
 skills/health-research/references/routes.json
 skills/health-research/references/search-aliases.json
 skills/health-research/references/source-catalog.json
@@ -1851,6 +1869,7 @@ skills/psyops-cbt-act-mct/references/psychology/CHANGELOG.md
 skills/psyops-cbt-act-mct/references/psychology/QUALITY_REVIEW.md
 skills/psyops-cbt-act-mct/references/psychology/SOURCES.md
 skills/psyops-cbt-act-mct/references/psychology/sources.json
+skills/psyops-cbt-act-mct/references/release-check.md
 skills/psyops-cbt-act-mct/references/search-aliases.json
 skills/psyops-cbt-act-mct/references/source-catalog.json
 skills/psyops-cbt-act-mct/references/source-use-policy.json
@@ -1924,6 +1943,7 @@ skills/psyops-dialogue/references/psychology/CHANGELOG.md
 skills/psyops-dialogue/references/psychology/QUALITY_REVIEW.md
 skills/psyops-dialogue/references/psychology/SOURCES.md
 skills/psyops-dialogue/references/psychology/sources.json
+skills/psyops-dialogue/references/release-check.md
 skills/psyops-dialogue/references/search-aliases.json
 skills/psyops-dialogue/references/source-catalog.json
 skills/psyops-dialogue/references/source-use-policy.json
@@ -1977,6 +1997,7 @@ skills/psyops-private-records/references/psychology/SOURCES.md
 skills/psyops-private-records/references/psychology/sources.json
 skills/psyops-private-records/references/psychology/templates/session-review.blank.json
 skills/psyops-private-records/references/psychology/templates/sport-review.blank.json
+skills/psyops-private-records/references/release-check.md
 skills/psyops-private-records/references/search-aliases.json
 skills/psyops-private-records/references/source-catalog.json
 skills/psyops-private-records/references/source-use-policy.json
@@ -2027,6 +2048,7 @@ skills/psyops-relationships/references/psychology/CHANGELOG.md
 skills/psyops-relationships/references/psychology/QUALITY_REVIEW.md
 skills/psyops-relationships/references/psychology/SOURCES.md
 skills/psyops-relationships/references/psychology/sources.json
+skills/psyops-relationships/references/release-check.md
 skills/psyops-relationships/references/search-aliases.json
 skills/psyops-relationships/references/source-catalog.json
 skills/psyops-relationships/references/source-use-policy.json
@@ -2099,6 +2121,7 @@ skills/psyops-research/references/psychology/CHANGELOG.md
 skills/psyops-research/references/psychology/QUALITY_REVIEW.md
 skills/psyops-research/references/psychology/SOURCES.md
 skills/psyops-research/references/psychology/sources.json
+skills/psyops-research/references/release-check.md
 skills/psyops-research/references/search-aliases.json
 skills/psyops-research/references/source-catalog.json
 skills/psyops-research/references/source-use-policy.json
@@ -2175,6 +2198,7 @@ skills/psyops-sport/references/psychology/SOURCES.md
 skills/psyops-sport/references/psychology/sources.json
 skills/psyops-sport/references/psychology/templates/session-review.blank.json
 skills/psyops-sport/references/psychology/templates/sport-review.blank.json
+skills/psyops-sport/references/release-check.md
 skills/psyops-sport/references/search-aliases.json
 skills/psyops-sport/references/source-catalog.json
 skills/psyops-sport/references/source-use-policy.json
@@ -2215,6 +2239,7 @@ tests/test_platforms.py
 tests/test_psychology_records.py
 tests/test_record_tools.py
 tests/test_release.py
+tests/test_release_check.py
 tests/test_snapshot_safety.py
 tests/test_source_citations.py
 tests/test_source_policy.py

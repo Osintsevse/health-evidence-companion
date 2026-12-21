@@ -1,6 +1,6 @@
 {
   "name": "health-evidence-companion",
-  "version": "0.15.1",
+  "version": "0.16.0",
   "description": "Evidence-based medical and adult psychological education with separate private-record workflows.",
   "author": {
     "name": "Osintsevse",
@@ -45,7 +45,7 @@
         "privacyPolicyURL": "https://github.com/Osintsevse/health-evidence-companion/blob/main/PRIVACY.md",
         "termsOfServiceURL": "https://github.com/Osintsevse/health-evidence-companion/blob/main/TERMS.md",
         "defaultPrompt": [
-          "Help me understand this health concern and prepare clinician questions.",
+          "Show me how to get started with or without a medical record, or help me with a health question.",
           "Help me reflect on this difficulty or choose an optional psychological practice.",
           "Review this public study and prepare a knowledge pull request."
         ],
@@ -55,7 +55,7 @@
       },
       "onboardingSkill": "./skills/health-explain/SKILL.md",
       "publication": {
-        "release_notes": "Version 0.15.1 provides one ChatGPT plugin ZIP with all six PsyOps skills included."
+        "release_notes": "Version 0.16.0 adds guided setup, optional release checks, private archive workflows and knowledge maintenance instructions."
       }
     }
   }

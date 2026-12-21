@@ -185,6 +185,10 @@ for _card, _skills in EVERYDAY_CARDS.items():
 # Search only this project's packaged notes. Every installed pack retains its
 # canonical locators without requiring access to a development checkout.
 SEARCH_SKILLS = sorted(skill for skill in MAP if skill != 'health-feedback')
+MAP['health-explain'] += ['docs/agent-setup.md']
+for _skill in MAP:
+    if _skill != 'health-first-aid':
+        MAP[_skill] += ['docs/release-check.md']
 for _skill in SEARCH_SKILLS:
     MAP[_skill] = list(dict.fromkeys(MAP[_skill] + [
         'docs/knowledge-search.md', 'knowledge/search-aliases.json',

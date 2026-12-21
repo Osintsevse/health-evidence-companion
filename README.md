@@ -1,6 +1,10 @@
 # Health Evidence Companion
 
-Ask about symptoms, medicines, test results or adult psychology in your own language. The 21 skills use English reference material. They need no paid medical API or dedicated server.
+**First, send this message to your AI agent.**
+
+> Help me set up Health Evidence Companion in my language. Read the setup guide at https://github.com/Osintsevse/health-evidence-companion and walk me through installation and my first question. Ask before setting up a private record.
+
+Your agent can follow the [setup guide for agents](docs/agent-setup.md). You can ask about symptoms, medicines, test results or adult psychology without a medical record, paid medical API or dedicated server.
 
 **[Download ChatGPT plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip)** · [Quick setup](docs/quick-start.md) · [Setup prompt](docs/setup-prompt.txt) · [Releases](https://github.com/Osintsevse/health-evidence-companion/releases) · [Codex and Claude](docs/platforms.md)
 
@@ -10,9 +14,14 @@ If you suspect an emergency, call local emergency services immediately. See [fir
 
 The Health plugin already includes all six PsyOps skills. [Migration and privacy](docs/unification.md)
 
-## Install or send to a friend
+## Install or update in ChatGPT
 
-Share the release ZIP above. GitHub's source archives are for contributors. Use the personal or workspace controls your host permits. If the host refuses installation, stop. For an existing PsyOps installation, follow the [migration guide](docs/unification.md). A release does not update installed copies.
+This plugin is distributed through GitHub, outside the public ChatGPT store. Download the latest **ChatGPT plugin ZIP** above and keep it zipped.
+
+- **Install** in ChatGPT on the web under **Plugins → Add from archive**. Select the ZIP and confirm.
+- **Update** under **Plugins → Installed → Health Evidence Companion → Edit**. Upload the new ZIP, save and check the version in a new chat.
+
+Controls vary by account. See [quick setup](docs/quick-start.md) for alternatives, optional update notices and a first test. Stop if your host refuses this use. Personal updates are manual.
 
 ## Finding a clinical question
 

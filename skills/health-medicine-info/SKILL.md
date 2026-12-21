@@ -66,3 +66,5 @@ Address emergencies first. For other questions, open only the relevant section. 
 - [Before and after an operation](references/PERIOPERATIVE.md)
 - [Open journals and medical references](references/OPEN_SOURCES.md)
 - [Harm reduction and dependence](references/HARMFUL_HABITS.md)
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

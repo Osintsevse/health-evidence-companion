@@ -1,5 +1,7 @@
 # Maintain Health Evidence Companion
 
+For a repository link or a setup request, start with `docs/agent-setup.md` in the repository. For an installed copy use `health-explain` and its setup reference. Do not start a contribution, import data or edit files just because someone shared the link.
+
 Use this procedure in a checkout. Installed skills contain generated copies. Paths below are repository-relative.
 
 ## Choose the smallest change

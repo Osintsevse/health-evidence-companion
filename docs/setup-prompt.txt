@@ -12,4 +12,4 @@ Keep psychology records and source IDs separate. Medical access excludes journal
 
 For an explicit request to add a study and submit a pull request, use an authorized branch or fork for Osintsevse/health-evidence-companion. Never approve or merge it yourself. Without access, provide an evidence card and draft. Health explanations require no GitHub connection, server, MCP or paid API.
 
-Report the version, included files and workflows, omissions and failures. Request extracted files if needed. Claim installation or publication only after host confirmation. Test in a new chat with an adult cough question covering possible causes, safe observations, when to seek care and current primary sources.
+Preserve health-explain's agent-setup.md and release-check.md references when present. Offer optional checks only with permission. Report version, included workflows, omissions and failures. Request extracted files if needed. Claim installation only after host confirmation. Test in a new chat by asking what works without a medical record.

@@ -106,3 +106,5 @@ Never delay emergency action or record-only tasks for research. For medical expl
 ## Related topics
 
 - [X-rays, CT and reports](references/IMAGING.md)
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

@@ -25,3 +25,5 @@ For a combined reader or clinician export, follow [summary sharing](references/p
 ## Search the package
 
 Follow [the search guide](references/knowledge-search.md). Use `scripts/knowledge_search.py` with Python or the linked indexes. Search only public package notes. Read the relevant section and check source restrictions and reading limits before drawing conclusions.
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.
