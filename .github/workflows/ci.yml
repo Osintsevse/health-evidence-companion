@@ -10,6 +10,20 @@ permissions:
   contents: read
 
 jobs:
+  search-quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compare native and alternate retrieval with the approved fixture
+        run: |
+          args=(--root . --cases evals/knowledge-search-cases.json --index "$RUNNER_TEMP/search.db")
+          python3 scripts/evaluate_knowledge_search.py "${args[@]}" --native-only --output "$RUNNER_TEMP/native.json"
+          python3 scripts/evaluate_knowledge_search.py "${args[@]}" --output "$RUNNER_TEMP/alternate.json"
+          python3 scripts/check_search_quality.py "$RUNNER_TEMP/native.json" "$RUNNER_TEMP/alternate.json"
+
   validate-and-build:
     name: validate-and-build
     runs-on: ubuntu-latest

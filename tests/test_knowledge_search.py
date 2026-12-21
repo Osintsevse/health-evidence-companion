@@ -95,6 +95,38 @@ class KnowledgeSearchTests(unittest.TestCase):
         self.assertNotIn('Follow-up', fetched['text'])
         self.assertFalse(fetched['truncated'])
 
+    def test_localized_pain_rejects_generic_pain_before_fusion(self):
+        knowledge = Path(__file__).resolve().parents[1] / 'knowledge'
+        for note in ('search-aliases.json', 'clinical/SYMPTOMS.md'):
+            self.write(note, (knowledge / note).read_text(encoding='utf-8'))
+        for query in ('\u0431\u043e\u043b\u044c \u0432 \u0443\u0445\u0435', '\u0431\u043e\u043b\u0438\u0442 \u043b\u0435\u0432\u043e\u0435 \u0443\u0445\u043e', 'bol u uhu', 'boli me uvo', '\u0431\u043e\u043b \u0443 \u0443\u0432\u0443'):
+            for alternatives in (None, ['ear pain']):
+                with self.subTest(query=query, alternatives=alternatives):
+                    hits = searcher.search(self.root, query, alternate_queries=alternatives)['results']
+                    self.assertEqual(hits[0]['heading'], 'Ear pain and discharge')
+                    self.assertFalse(any('Testicular' in hit['heading'] for hit in hits))
+        for query in ('\u0431\u043e\u043b\u044c \u0432 \u044f\u0438\u0447\u043a\u0435', 'bol u testisu'):
+            self.assertIn('Testicular', searcher.search(self.root, query)['results'][0]['heading'])
+
+    def test_serbian_queries_reach_the_clinical_passage(self):
+        knowledge = Path(__file__).resolve().parents[1] / 'knowledge'
+        for note in ('search-aliases.json', 'clinical/SYMPTOMS.md', 'clinical/MEDICINES.md'):
+            self.write(note, (knowledge / note).read_text(encoding='utf-8'))
+        for query, heading in (
+            ('gu\u0161enje bol u grudima', 'Chest pain or pressure'),
+            ('\u0433\u0443\u0448\u0435\u045a\u0435 \u0431\u043e\u043b \u0443 \u0433\u0440\u0443\u0434\u0438\u043c\u0430', 'Chest pain or pressure'),
+            ('propu\u0161tena doza leka', 'Structured review, errors and reactions'),
+            ('\u043f\u0440\u043e\u043f\u0443\u0448\u0442\u0435\u043d\u0430 \u0434\u043e\u0437\u0430 \u043b\u0435\u043a\u0430', 'Structured review, errors and reactions'),
+        ):
+            with self.subTest(query=query):
+                self.assertEqual(searcher.search(self.root, query)['results'][0]['heading'], heading)
+        self.assertFalse(searcher.search(self.root, '\u0431\u043e\u043b\u044c \u0432 \u043a\u0432\u0430\u0437\u0438\u043b\u043e\u043a\u0443\u0441\u0435')['results'])
+
+    def test_missing_site_does_not_promote_pain_alone(self):
+        self.write('42_NOTES.md', '# Testicular pain\nPain and swelling.\n')
+        self.assertFalse(searcher.search(self.root, 'ear pain')['results'])
+        self.assertTrue(searcher.search(self.root, 'pain')['results'])
+
     def test_hearing_queries_reach_symptom_guidance_without_generic_sound_aliases(self):
         # Exercise the shipped aliases against the actual hearing sections and a competing
         # speech-related heading. These synthetic prompts test retrieval, not triage.

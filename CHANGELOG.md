@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.2 - 2026-12-21
+
+- Filter pain-only matches before rank fusion and add Russian and Serbian navigation terms.
+- Compare native and alternate rankings by language and category. Check visible localization and missed-dose probes separately.
+- Resolve the existing archive ledger before import and narrow source map reading to relevant entries.
+
 ## 0.16.1 - 2026-12-21
 
 - Align setup guides, agent reminders and release instructions with the two ChatGPT menus for uploading a new version.

@@ -73,3 +73,9 @@ within twenty results; the cellular-growth probe is seventh. This diagnostic
 selection was visible during implementation and is not a new blinded benchmark.
 The earlier model responses and command replays remain historical observations
 of their recorded helper hash, not responses re-executed with this repair.
+
+## Continuous ranking checks
+
+The search-quality job runs all 200 visible questions with and without authored alternatives. Both runs use the same corpus and a 20-result budget. The logs compare each language and task category with the pinned a1fccf9 results in `evals/knowledge-search-baseline.json`. Only the 68 reviewed examples contribute to metric floors. Any loss of module recall at 5 or 20, passage hit rate at 20, changed denominators or execution error fails the job. A fixture change needs a new reviewed comparison. Keep the historical result files separate.
+
+Six additional synthetic Russian and Serbian probes run in both modes against the full corpus. Each requires the intended section in the first five results. These visible checks cover two Serbian scripts and three topics. They cannot estimate general Serbian accuracy or validate advice. Run the commands in `.github/workflows/ci.yml` with RUNNER_TEMP set to a disposable directory to reproduce the comparison.

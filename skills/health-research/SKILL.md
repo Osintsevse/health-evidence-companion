@@ -5,7 +5,7 @@ description: Find and critically explain medical research, guidelines, medicine 
 
 # Medical evidence
 
-Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Emergencies take priority. Read the [policy](references/00_KNOWLEDGE_POLICY.md), [source map](references/01_SOURCE_MAP.md) and [evidence methods](references/evidence-methods.md). For integrations, see [AI systems](references/08_MEDICAL_AI.md) or [free tools](references/free-medical-tools.md).
+Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Emergencies take priority. Read the [policy](references/00_KNOWLEDGE_POLICY.md) and [evidence methods](references/evidence-methods.md). For integrations, see [AI systems](references/08_MEDICAL_AI.md) or [free tools](references/free-medical-tools.md). In the [source map](references/01_SOURCE_MAP.md), read Verification order and Search procedure, then look up only relevant source headings by ID (e.g. `### S01 -`) or title. Check each entry’s scope and restrictions before use.
 
 Define population, intervention, comparator and outcome without identifiers. Search current official guidance, systematic reviews and original studies where browsing is available. PubMed and Europe PMC help locate sources. Indexing cannot grade evidence. Disclose abstract-only access.
 

@@ -373,9 +373,14 @@ def _search_one(root, query, limit=5, index_path=None):
         rows = conn.execute('SELECT id, bm25(search,0,5,1) AS rank FROM search WHERE search MATCH ? ORDER BY rank,id LIMIT 400', (expression,)).fetchall()
         candidates = []
         navigation_intent = _navigation_requested(query, concepts)
+        pain = {c['term'] for c in concepts if 'pain' in c['variants']}
         for sid, rank in rows:
             section = json.loads(conn.execute('SELECT data FROM sections WHERE id=?', (sid,)).fetchone()[0])
             matched, coverage = _coverage(section, concepts)
+            # Do not let a shared generic symptom crowd out other qualifiers
+            # in either list before reciprocal rank fusion.
+            if pain and len(concepts) > len(pain) and pain.issuperset(matched):
+                continue
             bibliography = bool(re.search(r'^(?:source register|sources?|references?|bibliograph)', section['heading'], re.I))
             is_navigation = bool(re.search(r'INDEX|CURRICULUM|_MAP', Path(section['canonical_path']).name))
             navigation = not is_navigation if navigation_intent else is_navigation
@@ -403,7 +408,7 @@ def _search_one(root, query, limit=5, index_path=None):
                 break
         return {'schema': SCHEMA, 'query': query, 'query_mode': 'lexical_concept_coverage_with_curated_aliases',
                 'query_concepts': concepts, 'candidate_limit': 400,
-                'ranking': 'navigation requests prefer indexes; other queries prefer content; then concept/heading coverage and BM25; no evidence confidence score',
+                'ranking': 'navigation requests prefer indexes; other queries prefer content; exclude pain-only matches for qualified queries; then concept/heading coverage and BM25; no evidence confidence score',
                 'fingerprint': snapshot[-1], 'results': results, 'permission_inferred': False}
     finally:
         conn.close()
