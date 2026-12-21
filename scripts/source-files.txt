@@ -1679,6 +1679,7 @@ skills/health-record-import/scripts/medication_chart.py
 skills/health-record-import/scripts/medication_reconciliation.py
 skills/health-record-import/scripts/medication_timeline.py
 skills/health-record-import/scripts/plan_archive_sync.py
+skills/health-record-import/scripts/portable_facts.py
 skills/health-record-import/scripts/psychology_records.py
 skills/health-record-import/scripts/record_feedback.py
 skills/health-record-import/scripts/sqlite_snapshot.py
@@ -2249,6 +2250,7 @@ tests/test_medication_reconciliation.py
 tests/test_medication_timeline.py
 tests/test_package.py
 tests/test_platforms.py
+tests/test_portable_facts.py
 tests/test_psychology_records.py
 tests/test_record_tools.py
 tests/test_release.py

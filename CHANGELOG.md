@@ -2,8 +2,9 @@
 
 ## 0.18.0 - 2026-12-21
 
+- Add an optional private in-memory JSON index for reading selected history without SQL.
 - Search public source metadata separately from clinical notes and inspect source restrictions.
-- Trace prevention comparisons by topic, claim or source and withhold stale or blocked records.
+- Trace prevention and selected geroscience comparisons by topic, claim or source and withhold stale or blocked records.
 - Distinguish different participant counts reported by the USPSTF evidence summary and recommendation for pooled all-cause mortality. Scope follow-up to that outcome.
 - Shorten entry instructions for medicines, family care and research.
 
