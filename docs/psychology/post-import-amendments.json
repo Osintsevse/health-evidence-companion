@@ -124,9 +124,9 @@
     {
       "path": "docs/psychology/DISTRIBUTION.md",
       "original_import_sha256": "fe1cb97d49019f746aa7d3b2dddc23207c067e510f2476e9c33d50db125fa85f",
-      "current_sha256": "aca8fbce4640e1a224ea48c26ae963057df4f75d71c65cc21a54d2ff95041cf1",
-      "date": "2026-12-20",
-      "reason": "Replace standalone installation paths with the Health plugin and psychology Project release instructions.",
+      "current_sha256": "4fc89d00aa7807fed744d742ccc90e41ff6461e6a11ff9473b178adabd79367e",
+      "date": "2026-12-21",
+      "reason": "Direct users to the combined Health plugin after retiring the standalone Project download.",
       "review_document": "docs/unification.md"
     }
   ]

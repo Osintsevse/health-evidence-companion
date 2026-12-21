@@ -10,7 +10,7 @@ Hosts may also reject manual imports. Describe the medical purpose accurately an
 
 ## Release and use
 
-The release workflow validates, tests and builds reviewed versions on `main`. It publishes stable and versioned ZIPs, source files, setup instructions and checksums. Existing releases remain unchanged. Users and admins control installation, sharing and updates.
+The release workflow validates, tests and builds reviewed versions on `main`. It publishes one ChatGPT plugin ZIP, Claude skills, source files, setup instructions and checksums. Published versions are never overwritten. After verifying the new latest release, the workflow removes older stable release entries and keeps the tags. Users and admins control installation, sharing and updates.
 
 ## Health and privacy limits
 

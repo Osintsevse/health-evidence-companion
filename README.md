@@ -2,13 +2,13 @@
 
 Ask about symptoms, medicines, test results or adult psychology in your own language. The 21 skills use English reference material. They need no paid medical API or dedicated server.
 
-**[Download plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion.zip)** · [Quick setup](docs/quick-start.md) · [Setup prompt](docs/setup-prompt.txt) · [Releases](https://github.com/Osintsevse/health-evidence-companion/releases) · [Codex and Claude](docs/platforms.md)
+**[Download ChatGPT plugin ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip)** · [Quick setup](docs/quick-start.md) · [Setup prompt](docs/setup-prompt.txt) · [Releases](https://github.com/Osintsevse/health-evidence-companion/releases) · [Codex and Claude](docs/platforms.md)
 
 If you suspect an emergency, call local emergency services immediately. See [first aid](knowledge/clinical/EMERGENCY.md) and [urgent signs](knowledge/clinical/URGENT_SIGNS.md). This is an information tool. It cannot diagnose, prescribe, change treatment or replace clinical care. It is not intended for use as a medical device.
 
-## PsyOps for ChatGPT Projects
+## Psychology in Health
 
-For adult psychology only, [download the PsyOps Project ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) from Health 0.15.0 or later. Extract it and open `START_HERE.md`. The combined plugin already includes all six PsyOps skills. [Migration and privacy](docs/unification.md)
+The Health plugin already includes all six PsyOps skills. [Migration and privacy](docs/unification.md)
 
 ## Install or send to a friend
 

@@ -23,20 +23,17 @@ def build(root=ROOT, output=None):
     dest = Path(output) if output else root / 'dist'
     dest.mkdir(parents=True, exist_ok=True)
     base = f"health-evidence-companion-{report['version']}"
-    plugin = dest / (base + '.zip')
+    plugin = dest / 'health-evidence-companion-chatgpt-plugin.zip'
     source = dest / (base + '-source.zip')
     archive(root, plugin_files(root), plugin)
     validate_zip(plugin)
     archive(root, source_files(root), source, prefix='health-evidence-companion/')
-    # Stable names support /releases/latest/download/... without knowing a version.
-    alias = dest / 'health-evidence-companion.zip'
     setup = dest / 'SETUP.md'
     prompt = dest / 'SETUP_PROMPT.txt'
-    shutil.copyfile(plugin, alias)
     shutil.copyfile(root / 'docs/quick-start.md', setup)
     shutil.copyfile(root / 'docs/setup-prompt.txt', prompt)
     hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
-              for p in [plugin, source, alias, setup, prompt]}
+              for p in [plugin, source, setup, prompt]}
     platforms=build_platforms(root,dest)
     (dest / 'SHA256SUMS.txt').write_text(''.join(f'{h}  {name}\n' for name, h in {**hashes,**platforms}.items()))
     report['platform_sha256']=platforms

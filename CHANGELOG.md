@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.1 - 2026-12-21
+
+- Download `health-evidence-companion-chatgpt-plugin.zip` for ChatGPT. Update bookmarks to the new filename. The release tag and plugin manifest identify the version.
+- Remove the duplicate plugin ZIP and the separate psychology Project download. All six PsyOps skills remain in Health.
+- Label the downloads and explain how to install individual Claude skills.
+
 ## 0.15.0 - 2026-12-20
 
 - Build `psyops-chatgpt-project.zip` from the Health psychology modules and source register. Include the two Project guides, license, privacy policy and terms.

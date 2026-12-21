@@ -1,6 +1,6 @@
 {
   "name": "health-evidence-companion",
-  "version": "0.15.0",
+  "version": "0.15.1",
   "description": "Evidence-based medical and adult psychological education with separate private-record workflows.",
   "author": {
     "name": "Osintsevse",
@@ -55,7 +55,7 @@
       },
       "onboardingSkill": "./skills/health-explain/SKILL.md",
       "publication": {
-        "release_notes": "Version 0.15.0 adds a standalone PsyOps ChatGPT Project built from the same psychology modules and source register as the six PsyOps skills."
+        "release_notes": "Version 0.15.1 provides one ChatGPT plugin ZIP with all six PsyOps skills included."
       }
     }
   }
