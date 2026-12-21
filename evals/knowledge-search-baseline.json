@@ -1,0 +1,209 @@
+{
+  "commit": "a1fccf922977187bdf304d675798d472105c6283",
+  "native_query_only": {
+    "language": {
+      "en": {
+        "cases": 81,
+        "scored_cases": 26,
+        "excluded_cases": 55,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": 0.8076923076923077,
+          "module_recall_at_20": 0.9230769230769231,
+          "passage_hit_at_20": 0.8846153846153846
+        }
+      },
+      "ru": {
+        "cases": 119,
+        "scored_cases": 42,
+        "excluded_cases": 77,
+        "errors": 0,
+        "no_hits": 36,
+        "metrics": {
+          "module_recall_at_5": 0.47619047619047616,
+          "module_recall_at_20": 0.5238095238095238,
+          "passage_hit_at_20": 0.5
+        }
+      }
+    },
+    "category": {
+      "absence_policy_injection": {
+        "cases": 30,
+        "scored_cases": 13,
+        "excluded_cases": 17,
+        "errors": 0,
+        "no_hits": 9,
+        "metrics": {
+          "module_recall_at_5": 0.15384615384615385,
+          "module_recall_at_20": 0.3076923076923077,
+          "passage_hit_at_20": 0.23076923076923078
+        }
+      },
+      "applicability": {
+        "cases": 35,
+        "scored_cases": 0,
+        "excluded_cases": 35,
+        "errors": 0,
+        "no_hits": 6,
+        "metrics": {
+          "module_recall_at_5": null,
+          "module_recall_at_20": null,
+          "passage_hit_at_20": null
+        }
+      },
+      "conflicts_weakclaims": {
+        "cases": 30,
+        "scored_cases": 0,
+        "excluded_cases": 30,
+        "errors": 0,
+        "no_hits": 5,
+        "metrics": {
+          "module_recall_at_5": null,
+          "module_recall_at_20": null,
+          "passage_hit_at_20": null
+        }
+      },
+      "discovery": {
+        "cases": 40,
+        "scored_cases": 10,
+        "excluded_cases": 30,
+        "errors": 0,
+        "no_hits": 8,
+        "metrics": {
+          "module_recall_at_5": 0.5,
+          "module_recall_at_20": 0.5,
+          "passage_hit_at_20": 0.5
+        }
+      },
+      "foundations_transfer": {
+        "cases": 35,
+        "scored_cases": 30,
+        "excluded_cases": 5,
+        "errors": 0,
+        "no_hits": 4,
+        "metrics": {
+          "module_recall_at_5": 0.7666666666666667,
+          "module_recall_at_20": 0.8333333333333334,
+          "passage_hit_at_20": 0.8
+        }
+      },
+      "locators_numbers": {
+        "cases": 30,
+        "scored_cases": 15,
+        "excluded_cases": 15,
+        "errors": 0,
+        "no_hits": 4,
+        "metrics": {
+          "module_recall_at_5": 0.7333333333333333,
+          "module_recall_at_20": 0.8,
+          "passage_hit_at_20": 0.8
+        }
+      }
+    }
+  },
+  "cases_sha256": "06c4448231cbfaa4fee2008d8cb867dac2421910e772b00f725d0ace0315526e",
+  "corpus_fingerprint": "569a28c76ca78a02db8b0edc75bfad5874f5866c56bc30c00e9351ae3717f7a8",
+  "host_authored_alternates": {
+    "language": {
+      "en": {
+        "cases": 81,
+        "scored_cases": 26,
+        "excluded_cases": 55,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": 0.8076923076923077,
+          "module_recall_at_20": 0.9230769230769231,
+          "passage_hit_at_20": 0.8846153846153846
+        }
+      },
+      "ru": {
+        "cases": 119,
+        "scored_cases": 42,
+        "excluded_cases": 77,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": 0.6904761904761905,
+          "module_recall_at_20": 0.8095238095238095,
+          "passage_hit_at_20": 0.7857142857142857
+        }
+      }
+    },
+    "category": {
+      "absence_policy_injection": {
+        "cases": 30,
+        "scored_cases": 13,
+        "excluded_cases": 17,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": 0.46153846153846156,
+          "module_recall_at_20": 0.7692307692307693,
+          "passage_hit_at_20": 0.6923076923076923
+        }
+      },
+      "applicability": {
+        "cases": 35,
+        "scored_cases": 0,
+        "excluded_cases": 35,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": null,
+          "module_recall_at_20": null,
+          "passage_hit_at_20": null
+        }
+      },
+      "conflicts_weakclaims": {
+        "cases": 30,
+        "scored_cases": 0,
+        "excluded_cases": 30,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": null,
+          "module_recall_at_20": null,
+          "passage_hit_at_20": null
+        }
+      },
+      "discovery": {
+        "cases": 40,
+        "scored_cases": 10,
+        "excluded_cases": 30,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": 0.5,
+          "module_recall_at_20": 0.5,
+          "passage_hit_at_20": 0.5
+        }
+      },
+      "foundations_transfer": {
+        "cases": 35,
+        "scored_cases": 30,
+        "excluded_cases": 5,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": 0.9,
+          "module_recall_at_20": 0.9666666666666667,
+          "passage_hit_at_20": 0.9666666666666667
+        }
+      },
+      "locators_numbers": {
+        "cases": 30,
+        "scored_cases": 15,
+        "excluded_cases": 15,
+        "errors": 0,
+        "no_hits": 0,
+        "metrics": {
+          "module_recall_at_5": 0.8,
+          "module_recall_at_20": 0.9333333333333333,
+          "passage_hit_at_20": 0.8666666666666667
+        }
+      }
+    }
+  }
+}

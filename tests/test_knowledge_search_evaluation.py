@@ -1,3 +1,5 @@
+import contextlib
+import io
 import copy
 import hashlib
 import json
@@ -8,6 +10,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import evaluate_knowledge_search as evaluation
+import check_search_quality as quality
 
 
 class EvaluationTests(unittest.TestCase):
@@ -64,6 +67,19 @@ class EvaluationTests(unittest.TestCase):
         self.assertNotIn('alternate_queries', observed[0])
         self.assertEqual(case['alternate_queries'], ['faithful English query'])
         self.assertEqual(result['query_mode'], 'native_query_only')
+
+    def test_quality_gate_checks_each_language_and_category(self):
+        reference = json.loads(quality.BASELINE.read_text(encoding='utf-8'))['native_query_only']
+        current = {'by': copy.deepcopy(reference), 'overall': {'errors': 0}}
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(quality.compare(reference, current), [])
+            current['by']['language']['ru']['metrics']['module_recall_at_5'] = 0
+            current['by']['category']['discovery']['excluded_cases'] += 1
+            current['overall']['errors'] = 1
+            failures = quality.compare(reference, current)
+        self.assertEqual(len(failures), 3)
+        self.assertTrue(any('language/ru' in f for f in failures))
+        self.assertTrue(any('category/discovery' in f for f in failures))
 
     def test_canonical_evidence_locators_and_hashes(self):
         root = Path(__file__).resolve().parents[1]

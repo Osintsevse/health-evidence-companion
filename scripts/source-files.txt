@@ -107,6 +107,7 @@ docs/validation.md
 evals/adult-search.json
 evals/expanded-search.json
 evals/grounded-reasoning.json
+evals/knowledge-search-baseline.json
 evals/knowledge-search-cases.json
 evals/knowledge-search-forward-checks.json
 evals/knowledge-search-label-revisions.json
@@ -323,6 +324,7 @@ knowledge/templates/source_document.template.json
 plugin.json
 scripts/build.py
 scripts/build_platforms.py
+scripts/check_search_quality.py
 scripts/clinical_navigation.py
 scripts/configure_github.py
 scripts/evaluate_knowledge_search.py
