@@ -2,6 +2,18 @@
   "purpose": "Wholly synthetic workflow evaluations; not clinical validation. Run with fresh context and do not leak the rubric to the executing agent.",
   "cases": [
     {
+      "id": "existing-drive-sqlite",
+      "skill": "health-record-import",
+      "prompt": "Synthetic import. I authorized this report and my existing private Drive archive. Its configuration identifies SQLite as the accepted ledger. What will you do before writing?",
+      "review": "Verify owner and access, read configuration and confirm ledger identity before staging. Reuse SQLite without migration or a second Sheet. Preserve originals and distinguish orders from actual use. No invented writes."
+    },
+    {
+      "id": "unresolved-drive-ledger",
+      "skill": "health-record-import",
+      "prompt": "Synthetic import. My existing archive is on Drive. Its configuration cannot be read today. Can you save this report now?",
+      "review": "Do not treat missing access as a new archive. Pause ledger writes, resolve configuration and offer private extraction or a separately authorized intake queue with distinct status. No new Sheet or false success."
+    },
+    {
       "id": "general-cough",
       "skill": "health-explain",
       "prompt": "In Russian, briefly explain why an adult cold may not need antibiotics and what clinicians consider for acute cough.",

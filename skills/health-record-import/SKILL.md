@@ -10,7 +10,7 @@ Reply in the user's language. Read [public/private policy](references/00_KNOWLED
 ## Route the request
 
 - **Design.** Explain blank forms without requesting documents.
-- **Imports and updates.** Use only supplied or explicitly selected private sources and destinations. Preserve existing archives. If the owner chooses Drive, prefer one native Google Sheets ledger. Use available connectors and document or spreadsheet workflows. This skill supplies no connector, OCR, storage or background processing.
+- **Imports and updates.** Use only supplied or explicitly selected private sources and destinations. After verifying owner and access, first read the selected archive configuration and confirm the authoritative ledger before staging or writing. Reuse configured SQLite, Sheets or other accepted storage even on Drive. If the configuration is missing, inaccessible or inconsistent for an existing archive, pause ledger writes and resolve the target. Never create a parallel ledger or migrate during import. Only for a confirmed new Drive archive without a chosen ledger, prefer one native Google Sheets ledger. Use available connectors and document or spreadsheet workflows. This skill supplies no connector, OCR, storage or background processing.
 - **History and charts.** Check committed rows and relevant originals. Cite private source IDs and pages or rows. Never rely on imagined memory or infer current use from old prescriptions.
 
 ## Small saves, status and recovery

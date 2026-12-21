@@ -7,7 +7,7 @@ description: Explain adult psychiatry concepts, medicine classes, monitoring, in
 
 For immediate self-harm risk, severe reactions or rapid deterioration, prioritize immediate local help. Never invent emergency numbers or delay for documentation.
 
-Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Emergencies take priority. Read the [policy](references/00_KNOWLEDGE_POLICY.md), [psychiatry](references/06_PSYCHIATRY.md), [interactions](references/12_DRUG_INTERACTIONS.md) and the [source map](references/01_SOURCE_MAP.md).
+Reply in the user's language. Apply [response limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Emergencies take priority. Read the [policy](references/00_KNOWLEDGE_POLICY.md), [psychiatry](references/06_PSYCHIATRY.md) and [interactions](references/12_DRUG_INTERACTIONS.md). In the [source map](references/01_SOURCE_MAP.md), read Verification order and Search procedure, then look up only relevant source headings by ID (e.g. `### S01 -`) or title. Check each entry’s scope and restrictions before use.
 
 Separate information, psychotherapy and private records. Therapy attendance, screening or family history cannot establish a disorder. Use minimal, voluntary symptom or medicine information in the authorized chat. Never request identity, records or full therapy transcripts. Compare explanations and screening limits. Explain when individual assessment is needed.
 
