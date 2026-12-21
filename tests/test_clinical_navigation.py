@@ -24,7 +24,7 @@ class ClinicalNavigationTests(unittest.TestCase):
             path = self.root / module
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text('Original generic reference S01.', encoding='utf-8')
-            topics.append({'id': name.lower(), 'module': module, 'skills': ['health-explain'], 'source_ids': ['S01'], 'route_ids': ['route'], 'evaluation_ids': ['case'], 'coverage_limits': ['Reference map only'], 'reading_depth': 'Relevant section only'})
+            topics.append({'id': name.lower(), 'module': module, 'reference_name': path.name, 'skills': ['health-explain'], 'source_ids': ['S01'], 'route_ids': ['route'], 'evaluation_ids': ['case'], 'coverage_limits': ['Reference map only'], 'reading_depth': 'Relevant section only'})
             if name + '.md' in UNDER_FIVE_MODULES:
                 topics[-1]['age_scope'] = {'minimum_months': 0, 'maximum_months': 59, 'routing_age': 'chronological'}
         self.put('knowledge/clinical/navigation.json', {'schema': 'clinical-navigation-v1', 'purpose': 'reference_navigation_not_diagnostic_engine', 'topics': topics})
@@ -66,6 +66,24 @@ class ClinicalNavigationTests(unittest.TestCase):
         result = validate_clinical(self.root)
         self.assertEqual(result['clinical_topics'], len(CLINICAL_TOPICS))
         self.assertFalse(result['clinical_validation'])
+
+    def test_installed_reference_must_resolve_to_the_topic(self):
+        self.alter('knowledge/clinical/navigation.json',
+                   lambda d: d['topics'][0].update(reference_name='OTHER.md'))
+        with self.assertRaisesRegex(ValueError, 'Wrong installed reference'):
+            validate_clinical(self.root)
+
+    def test_unlinked_route_is_rejected(self):
+        self.alter('knowledge/clinical/routes.json',
+                   lambda d: d['routes'].append(dict(d['routes'][0], id='unused')))
+        with self.assertRaisesRegex(ValueError, 'Unlinked clinical route_ids'):
+            validate_clinical(self.root)
+
+    def test_unlinked_evaluation_is_rejected(self):
+        self.alter('evals/medical-expansion/cases.json',
+                   lambda d: d['cases'].append(dict(d['cases'][0], id='unused')))
+        with self.assertRaisesRegex(ValueError, 'Unlinked clinical evaluation_ids'):
+            validate_clinical(self.root)
 
     def test_source_index_cannot_grant_ai_permission(self):
         self.alter('knowledge/clinical/source-use-policy.json', lambda d: d.update(permission_assumed=True))

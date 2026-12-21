@@ -10,8 +10,23 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from build import build
-from validate import SOURCE_MANIFEST, check_blank, check_blank_markdown, privacy_check, source_files, validate, validate_zip
+from validate import SOURCE_MANIFEST, check_blank, check_blank_markdown, check_module_index, privacy_check, source_files, validate, validate_zip
 from sync_references import sync
+
+
+class ModuleIndexTests(unittest.TestCase):
+    paths = {'knowledge/00_INDEX.md', 'knowledge/99_TOPIC.md'}
+
+    def test_number_without_link_is_not_navigation(self):
+        with self.assertRaisesRegex(ValueError, 'Missing index link'):
+            check_module_index('| 99 | Topic |', self.paths, {'skill': self.paths})
+
+    def test_module_needs_an_installed_reader(self):
+        with self.assertRaisesRegex(ValueError, 'absent from all skills'):
+            check_module_index('[Topic](99_TOPIC.md)', self.paths, {})
+
+    def test_section_link_and_mapped_module(self):
+        check_module_index('[Topic](99_TOPIC.md#scope)', self.paths, {'skill': self.paths})
 
 
 class PackageTests(unittest.TestCase):

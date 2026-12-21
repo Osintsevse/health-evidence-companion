@@ -16,6 +16,7 @@
 .github/workflows/release.yml
 .gitignore
 ACCESSIBILITY.md
+AGENTS.md
 CHANGELOG.md
 CODE_OF_CONDUCT.md
 CONTRIBUTING.md
@@ -553,6 +554,7 @@ skills/health-contribute/references/UROLOGY.md
 skills/health-contribute/references/VERIFY_EVIDENCE.md
 skills/health-contribute/references/WEEKLY_ACTIVITY.md
 skills/health-contribute/references/YOGA.md
+skills/health-contribute/references/agent-maintenance.md
 skills/health-contribute/references/contributing.md
 skills/health-contribute/references/contribution-workflow.md
 skills/health-contribute/references/evidence-methods.md

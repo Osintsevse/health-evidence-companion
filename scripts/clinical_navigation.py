@@ -2,7 +2,7 @@
 import json
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlsplit
-from sync_references import CLINICAL_TOPICS, MAP
+from sync_references import CLINICAL_TOPICS, MAP, destination
 
 ROOT = Path(__file__).resolve().parents[1]
 UNDER_FIVE_MODULES = {'PEDIATRICS.md', 'PEDIATRIC_CARE.md', 'FONTANELS.md',
@@ -95,6 +95,8 @@ def validate_clinical(root=ROOT):
         require(not path.is_absolute() and '..' not in path.parts and '\\' not in module and ':' not in module,
                 'Unsafe clinical module path')
         require((root / module).is_file(), 'Missing clinical module')
+        require(topic.get('reference_name') == destination(module),
+                f'Wrong installed reference for {module}')
         if path.name in UNDER_FIVE_MODULES:
             scope = topic.get('age_scope', {})
             require(scope.get('minimum_months') == 0 and scope.get('maximum_months') == 59
@@ -125,6 +127,9 @@ def validate_clinical(root=ROOT):
         require('{{SRC:' not in text, 'Unresolved clinical source token')
         for skill in topic['skills']:
             require(module in MAP[skill], 'Clinical topic is not shipped with its skill')
+    for key, ids in (('route_ids', route_ids), ('evaluation_ids', case_ids)):
+        unused = ids - {item for topic in topics for item in topic[key]}
+        require(not unused, f'Unlinked clinical {key}: {sorted(unused)}')
     for route in route_rows:
         require(route.get('actions') and route.get('avoid') and route.get('minimum_context') and
                 route.get('escalation') and route.get('source_ids') and

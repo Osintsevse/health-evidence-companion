@@ -53,6 +53,7 @@ Provide one entry point. Show dates, last reconciliation, evidence quality, gaps
 
 ### Vaccinations
 
+- For schedule or catch-up questions use `health-prevention`, module 17 and current local guidance. Do not infer missing doses from an incomplete archive.
 - Link each administration to a clinical entry. Optional `vaccination_details` stores original sheet, row and cells by `entry_id`. Copy the complete native workbook before adapting a separate view.
 - Keep infection, product, type, literal and accepted dates, precision, dose number, volume/unit, route, site, provider, result, comment, batch, manufacturer, source and review status when available.
 - Count a combination administration once across antigens. Keep repeats distinct. Separate documented and reported doses, plans, cancellations, tuberculin tests and past infections. Exclude plans and cancellations from administered totals.
@@ -76,7 +77,7 @@ Separate visits, investigations, diagnoses, allergies, recommendations and compl
 
 ## Generate privately
 
-Prefer the archive's reviewed command for custom sections. Save the command, scripts, template and configuration privately. Record tool versions, hashes, working directory, inputs, included/excluded IDs, output paths, managed file IDs and generation time. Use authorized host equivalents when needed.
+Preserve custom sections. Save the exact rebuild command, working directory, scripts, template and configuration in the private archive. Record tool versions, hashes, inputs, included/excluded IDs, output paths, managed file IDs and generation time. Use authorized host equivalents when needed.
 
 ### HTML
 
@@ -90,7 +91,7 @@ Escape text. Embed data and assets for offline use without external requests. Op
 
 ### Questions
 
-Preserve stable IDs, previous answers and answer cells. Browser drafts require export and ingestion. Show verified previews beside questions with full-original links. For local thumbnails configure `originals_root`, `embed_question_originals: true` and Pillow. Verify checksums and label resized images. Use labelled text or explicit links for unsupported sources. PDF page previews require a separate renderer. Never publish images for spreadsheet formulas.
+Keep a separate questions page. Verify stable IDs, previous answers and editable answer cells after refresh. Browser drafts require export and ingestion. Show verified previews beside questions with full-original links. For local thumbnails configure `originals_root`, `embed_question_originals: true` and Pillow. Verify checksums and label resized images. Use labelled text or explicit links for unsupported sources. PDF page previews require a separate renderer. Never publish images for spreadsheet formulas.
 
 ### Sheets
 

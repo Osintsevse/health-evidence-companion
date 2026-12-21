@@ -239,9 +239,21 @@ def plugin_files(root=ROOT):
     return result
 
 
+def check_module_index(index, paths, mapping):
+    """Each numbered module needs a repository link and an installed route."""
+    linked = set(re.findall(r'\]\(([^#)\s]+)(?:#[^)]*)?\)', index))
+    shipped = {source for sources in mapping.values() for source in sources}
+    for path in sorted(paths):
+        if path == 'knowledge/00_INDEX.md' or not re.fullmatch(r'knowledge/\d+_[^/]+\.md', path):
+            continue
+        require(PurePosixPath(path).name in linked, f'Missing index link: {path}')
+        require(path in shipped, f'Module absent from all skills: {path}')
+
+
 def validate(root=ROOT):
     files = source_files(root)
     paths = {p.as_posix() for p in files}
+    check_module_index((root / 'knowledge/00_INDEX.md').read_text(encoding='utf-8'), paths, MAP)
     manifest = json.loads((root / 'plugin.json').read_text(encoding='utf-8'))
     check_manifest(manifest, paths)
     from sync_platforms import expected as platform_expected
