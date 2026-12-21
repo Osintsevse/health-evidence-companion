@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.0 - 2026-12-22
+
+- Default new single-writer archives to an append-only file ledger with derived JSON search pages. Preserve existing backend choices until verified migration.
+- Extend multilingual lab concepts and clinical evidence locators with explicit verification scope.
+
 ## 0.18.0 - 2026-12-21
 
 - Add an optional private in-memory JSON index for reading selected history without SQL.
