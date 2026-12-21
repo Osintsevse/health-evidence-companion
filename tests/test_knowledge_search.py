@@ -84,6 +84,22 @@ class KnowledgeSearchTests(unittest.TestCase):
     def test_catalog_search_uses_only_bibliographic_metadata(self):
         root = Path(__file__).resolve().parents[1]
         for sid, queries in (
+            ('medical:S99', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043d\u0430 HbA1c', 'A1C test', 'analiza na HbA1c', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043d\u0430 HbA1c')),
+            ('medical:S100', ('\u0444\u0435\u0440\u0440\u0438\u0442\u0438\u043d \u0412\u041e\u0417', 'WHO ferritin', 'SZO feritin', '\u0421\u0417\u041e \u0444\u0435\u0440\u0438\u0442\u0438\u043d')),
+            ('medical:S439', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043d\u0430 \u0436\u0435\u043b\u0435\u0437\u043e', 'iron tests', 'analiza gvo\u017e\u0111a', 'analiza gvozdja', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u0433\u0432\u043e\u0436\u0452\u0430')),
+            ('medical:S719', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043a\u0440\u043e\u0432\u0438 \u043d\u0430 \u043d\u0430\u0442\u0440\u0438\u0439', 'sodium blood test', 'analiza krvi na natrijum',
+                              '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043a\u0440\u0432\u0438 \u043d\u0430 \u043d\u0430\u0442\u0440\u0438\u0458\u0443\u043c')),
+            ('medical:S759', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043d\u0430 \u0422\u0422\u0413', 'TSH test', 'analiza na TSH', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043d\u0430 \u0422\u0421\u0425')),
+            ('medical:S761', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043a\u0440\u043e\u0432\u0438 \u043d\u0430 \u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d', 'analiza krvi na bilirubin', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043a\u0440\u0432\u0438 \u043d\u0430 \u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d')),
+            ('medical:S981', ('\u0430\u043d\u0430\u043b\u0438\u0437 \u043a\u0440\u043e\u0432\u0438 \u043d\u0430 \u0438\u043c\u043c\u0443\u043d\u043e\u0433\u043b\u043e\u0431\u0443\u043b\u0438\u043d\u044b', 'analiza imunoglobulina', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u0438\u043c\u0443\u043d\u043e\u0433\u043b\u043e\u0431\u0443\u043b\u0438\u043d\u0430')),
+            ('medical:S472', ('\u043a\u0440\u043e\u0432\u044c \u0432 \u043c\u043e\u0447\u0435', 'blood in urine', 'krv u mokra\u0107i', 'krv u mokraci', '\u043a\u0440\u0432 \u0443 \u043c\u043e\u043a\u0440\u0430\u045b\u0438')),
+            ('medical:S965', ('\u0433\u0435\u043c\u0430\u0442\u0443\u0440\u0438\u044f', 'haematuria', 'hematurija', '\u0445\u0435\u043c\u0430\u0442\u0443\u0440\u0438\u0458\u0430')),
+            ('medical:S1054', ('\u0432\u044b\u0441\u043e\u043a\u043e\u0435 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 NHLBI', 'NHLBI visok pritisak', 'NHLBI \u0432\u0438\u0441\u043e\u043a \u043f\u0440\u0438\u0442\u0438\u0441\u0430\u043a')),
+            ('medical:S391', ('\u043d\u0438\u0437\u043a\u043e\u0435 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 NHS', 'NHS low blood pressure', 'NHS nizak pritisak', 'NHS \u043d\u0438\u0437\u0430\u043a \u043f\u0440\u0438\u0442\u0438\u0441\u0430\u043a')),
+            ('medical:S640', ('\u043c\u043e\u043d\u0438\u0442\u043e\u0440\u0438\u043d\u0433 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0434\u043e\u043c\u0430', 'home blood pressure monitoring', 'ku\u0107no pra\u0107enje pritiska',
+                              'kucno pracenje pritiska', '\u043a\u0443\u045b\u043d\u043e \u043f\u0440\u0430\u045b\u0435\u045a\u0435 \u043f\u0440\u0438\u0442\u0438\u0441\u043a\u0430')),
+            ('medical:S129', ('FHIR \u043d\u0430\u0431\u043b\u044e\u0434\u0435\u043d\u0438\u0435', 'FHIR Observation', 'FHIR opservacija', 'FHIR \u043e\u043f\u0441\u0435\u0440\u0432\u0430\u0446\u0438\u0458\u0430')),
+            ('medical:S87', ('FHIR \u043f\u0440\u043e\u0438\u0441\u0445\u043e\u0436\u0434\u0435\u043d\u0438\u0435', 'FHIR provenance', 'FHIR poreklo', 'FHIR \u043f\u043e\u0440\u0435\u043a\u043b\u043e')),
             ('medical:S76', ('\u0440\u0435\u0435\u0441\u0442\u0440 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442\u043e\u0432 \u0421\u0435\u0440\u0431\u0438\u0438', 'Serbian medicines registry',
                              'registar lekova Srbije', '\u0440\u0435\u0433\u0438\u0441\u0442\u0430\u0440 \u043b\u0435\u043a\u043e\u0432\u0430 \u0421\u0440\u0431\u0438\u0458\u0435')),
             ('medical:S138', ('\u0442\u0438\u043f\u044b \u0448\u043a\u0430\u043b LOINC', 'LOINC scale types', 'LOINC vrste skala', 'LOINC \u0432\u0440\u0441\u0442\u0435 \u0441\u043a\u0430\u043b\u0430')),
@@ -97,7 +113,9 @@ class KnowledgeSearchTests(unittest.TestCase):
                     self.assertEqual(result['results'][0]['qualified_id'], sid)
                     self.assertFalse(result['external_content_fetched'])
                     self.assertFalse(result['results'][0]['permission_inferred'])
-        for query in ('LOINC imaginary-marker-123456', 'medical:S999999', 'the'):
+        for query in ('LOINC imaginary-marker-123456', 'medical:S999999', 'the',
+                      '\u0430\u043d\u0430\u043b\u0438\u0437 \u043c\u043e\u0447\u0438 \u043d\u0430 \u043d\u0430\u0442\u0440\u0438\u0439', 'analiza urina na bilirubin', '\u0430\u043d\u0430\u043b\u0438\u0437\u0430 \u043a\u0440\u0432\u0438 \u043d\u0430 xyz123',
+                      'sodium blood Na bilirubin', 'test Na bilirubin', 'WHO ferritin Na', '\u043d\u0438\u0437\u043a\u043e\u0435 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 NHLBI', 'FHIR \u043d\u0430\u0431\u043b\u044e\u0434\u0435\u043d\u0438\u0435 xyz123'):
             self.assertEqual(searcher.search_sources(root, query)['results'], [])
         self.assertEqual(searcher.search_sources(root, 'medical:S12', domain='psychology')['results'], [])
         self.assertEqual(searcher.search_sources(root, 'psychology:S12')['results'][0]['qualified_id'], 'psychology:S12')
