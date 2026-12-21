@@ -506,7 +506,8 @@ def _digest(value):
 def review_digest(pin, claims, note, sources, readings):
     """Bind the selected authored group and all its named sources, independently of local paths."""
     sid = pin['source_id']
-    sections = [s.strip() for s in note.split('\n## ') if s.startswith(sid + ' ')]
+    heading = REVIEW_HEADINGS.get(sid, sid)
+    sections = [s.strip() for s in note.split('\n## ') if s.startswith(heading + ' ')]
     if len(sections) != 1:
         raise ValueError('Missing or ambiguous evidence section: ' + sid)
     ids = {sid, *(d['source_id'] for d in pin['disagreements'])}
@@ -517,7 +518,20 @@ def review_digest(pin, claims, note, sources, readings):
 
 # Only read known packet files. Reviewed groups must not fall back to unverified
 # records when a manifest entry is removed or an ID changes.
-GEROSCIENCE_REVIEWS = {'medical:S777': {'geroscience-1', 'geroscience-2'}}
+GEROSCIENCE_REVIEWS = {
+    'medical:S777': {'geroscience-1', 'geroscience-2'},
+    'medical:S778': {'geroscience-3', 'geroscience-4'},
+    'medical:S779': {'geroscience-5'},
+    'medical:S780': {'geroscience-6'},
+    'medical:S781': {'geroscience-7'},
+    'medical:S782': {'geroscience-8', 'geroscience-9'},
+    'medical:S783': {'geroscience-10'},
+    'medical:S677': {'geroscience-11', 'geroscience-12'},
+    'medical:S784': {'geroscience-13'},
+}
+OTHER_REVIEWS = {**GEROSCIENCE_REVIEWS, 'medical:S785': {'mouse.remaining_vs_total'}}
+REVIEW_HEADINGS = {'medical:S785': 'R1.'}
+REVIEW_RELATIONS = {'medical:S780': 'describes_plan', 'medical:S785': 'reports_inputs_for_derivation'}
 
 
 def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
@@ -541,18 +555,20 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
         policy = _json(folder / 'source-use-policy.json', {})
     rules = policy.get('rules') or []
     notes = {name: (packet / name).read_text(encoding='utf-8')
-             for name in ('10_PREVENTION_EVIDENCE.md', '20_GEROSCIENCE_EVIDENCE.md')}
-    for sid, ids in GEROSCIENCE_REVIEWS.items():
+             for name in ('10_PREVENTION_EVIDENCE.md', '20_GEROSCIENCE_EVIDENCE.md',
+                          '30_RADICAL_EXTENSION_EVIDENCE.md')}
+    for sid, ids in OTHER_REVIEWS.items():
         if set(pins.get(sid, {}).get('claim_ids', [])) != ids:
             raise ValueError('Missing or changed geroscience review: ' + sid)
-    note_names = {sid: ('20_GEROSCIENCE_EVIDENCE.md' if sid in GEROSCIENCE_REVIEWS
-                        else '10_PREVENTION_EVIDENCE.md') for sid in pins}
+    note_names = {sid: ('30_RADICAL_EXTENSION_EVIDENCE.md' if sid in REVIEW_HEADINGS else
+                        '20_GEROSCIENCE_EVIDENCE.md' if sid in GEROSCIENCE_REVIEWS else
+                        '10_PREVENTION_EVIDENCE.md') for sid in pins}
     claims = {}
     for key, row in claim_rows(stats):
         if not key or key in claims:
             raise ValueError('Missing or duplicate claim ID')
         claims[key] = row
-    for sid, ids in GEROSCIENCE_REVIEWS.items():
+    for sid, ids in OTHER_REVIEWS.items():
         if any(claims.get(key, {}).get('source_id') != sid for key in ids):
             raise ValueError('Changed geroscience claim group: ' + sid)
     digests = {sid: review_digest(pin, claims, notes[note_names[sid]], sources, readings)
@@ -572,9 +588,12 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
             raise ValueError('Source URL differs from ledger: ' + key)
         source, reading = sources[sid], readings[sid]
         pointers = [_catalog_pointer(sources[s], rules) for s in sorted(related)]
+        basis = pin.get('location_basis')
+        if basis and basis['url'] != source['url']:
+            pointers.append(_catalog_pointer({**source, 'url': basis['url']}, rules))
         held = not rules or any(p['rights_status'] == 'restricted' for p in pointers)
         stale = bool(pin) and (digests[sid] != pin.get('sha256') or key not in pin['claim_ids'])
-        if not pin and key.startswith('prevention.'):
+        if not pin:
             stale = True
         location = record.get('source_location')
         status = ('policy_hold' if held else 'review_stale' if stale else 'locator_missing'
@@ -583,7 +602,8 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
         links.append({'claim_id': key, 'source_id': sid, 'source_url': source['url'],
                       'title': reading['title'], 'version': pin.get('version'), 'topic_ids': topics,
                       'relation': pin.get('relation', 'recorded_in'),
-                      'note_section': 'longevity/' + note_names[sid] + ' / ' + sid if pin else None,
+                      'note_section': 'longevity/' + note_names[sid] + ' / ' + REVIEW_HEADINGS.get(sid, sid) if pin else None,
+                      'location_basis': basis if visible else None,
                       'catalog_date': source['checked_on'], 'catalog_scope': source['reading_status'],
                       'source_location': location, 'checked_on': reading['checked_on'],
                       'location_checked_on': pin.get('location_checked_on'),

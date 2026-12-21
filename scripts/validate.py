@@ -254,7 +254,7 @@ def check_module_index(index, paths, mapping):
 
 
 def validate_claims(root):
-    from knowledge_search import GEROSCIENCE_REVIEWS, claim_links
+    from knowledge_search import OTHER_REVIEWS, REVIEW_RELATIONS, claim_links
     folder = root / 'knowledge/longevity'
     pins = json.loads((folder / 'claim-review.json').read_text(encoding='utf-8'))['reviews']
     topics = json.loads((root / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))
@@ -263,17 +263,23 @@ def validate_claims(root):
     affected = [r['claim_id'] for r in links if r['status'] in ('policy_hold', 'review_stale')]
     require(not affected, 'Review changed claim links: ' + ', '.join(affected))
     required = {r['source_id'] for r in links if r['claim_id'].startswith('prevention.')}
-    require(required and required | set(GEROSCIENCE_REVIEWS) == {p['source_id'] for p in pins},
+    require(required and required | set(OTHER_REVIEWS) == {p['source_id'] for p in pins},
             'Incomplete statistical review set')
     for pin in pins:
         sid = pin['source_id']
         rows = {r['claim_id']: r for r in links if r['source_id'] == sid}
         require(sorted(rows) == sorted(pin['claim_ids']), 'Review membership changed: ' + sid)
         require(pin['topic_ids'] and set(pin['topic_ids']) <= known, 'Unknown clinical topic: ' + sid)
+        basis = pin.get('location_basis')
+        if basis is not None:
+            require(basis.get('kind') in ('primary_sections', 'abstract_and_caption', 'indexed_primary_excerpt')
+                    and basis.get('url', '').startswith('https://') and basis.get('limits'),
+                    'Incomplete location basis: ' + sid)
         scope = pin['scope']
         if isinstance(scope, str):
             scope = dict.fromkeys(rows, scope)
-        require(pin['relation'] == 'reports' and pin['version'] and isinstance(scope, dict)
+        require(pin['relation'] == REVIEW_RELATIONS.get(sid, 'reports')
+                and pin['version'] and isinstance(scope, dict)
                 and scope.keys() == rows.keys() and all(scope[key] and r['source_location'] == scope[key]
                                                        for key, r in rows.items()), 'Review scope mismatch: ' + sid)
         datetime.date.fromisoformat(pin['location_checked_on'])

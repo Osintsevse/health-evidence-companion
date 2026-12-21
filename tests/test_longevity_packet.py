@@ -85,7 +85,7 @@ class LongevityPacketTests(unittest.TestCase):
                 self.assertEqual((refs/paths[canonical]).read_bytes(),(ROOT/canonical).read_bytes())
             self.assertTrue((refs/'longevity/statistics.json').is_file())
 
-    def test_qualified_source_links_and_unresolved_locators(self):
+    def test_qualified_source_links_and_locators(self):
         script = ROOT / 'skills/health-prevention/scripts/knowledge_search.py'
         def lookup(sid):
             output = subprocess.check_output([sys.executable, str(script), 'source', sid, '--claims'])
@@ -110,7 +110,19 @@ class LongevityPacketTests(unittest.TestCase):
         self.assertIn('visceral adiposity', primary['source_location'])
         self.assertIn('Table 2, females at 48 weeks', subgroup['source_location'])
         self.assertIn('not kilograms', subgroup['record']['unit'])
-        self.assertEqual(lookup('medical:S778')[0]['location_check'], 'unverified')
+        self.assertIn('Table 3, All cause', lookup('medical:S779')[0]['source_location'])
+        self.assertIn('Figure 3a', lookup('medical:S781')[0]['source_location'])
+        for number in (778, 780, 782, 677):
+            for row in lookup('medical:S' + str(number)):
+                self.assertEqual(row['location_basis']['kind'], 'indexed_primary_excerpt')
+                self.assertTrue(row['location_basis']['limits'])
+        plan, = lookup('medical:S780')
+        self.assertEqual(plan['relation'], 'describes_plan')
+        self.assertIsNone(plan['record']['estimate'])
+        mouse, = lookup('medical:S785')
+        self.assertIn('30_RADICAL_EXTENSION_EVIDENCE.md / R1.', mouse['note_section'])
+        self.assertEqual(mouse['relation'], 'reports_inputs_for_derivation')
+        self.assertTrue(mouse['record']['not_human_data'])
         self.assertEqual(lookup('psychology:S01'), [])
 
     def test_topic_and_claim_selectors_agree_in_checkout_and_installed_packet(self):
@@ -126,6 +138,17 @@ class LongevityPacketTests(unittest.TestCase):
         self.assertEqual(trace(ROOT, '--id', 'synthetic-unknown')['links'], [])
         self.assertEqual(trace(ROOT / 'skills/health-family-care', '--topic', 'nutrition')['scope'],
                          'packet_unavailable')
+
+    def test_complete_and_consistent_packet(self):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        self.addCleanup(sys.path.pop, 0)
+        from knowledge_search import claim_links
+        links = claim_links(ROOT)['links']
+        self.assertEqual(len({r['claim_id'] for r in links}), 30)
+        self.assertTrue(all(r['location_check'] == 'pinned' and r['topic_ids'] and r['source_location']
+                            and r['record'] is not None for r in links))
+        for skill in ('health-explain', 'health-prevention', 'health-research', 'health-contribute', 'health-nutrition'):
+            self.assertEqual(links, claim_links(ROOT / 'skills' / skill / 'references')['links'])
 
     def test_changed_comparison_and_policy_hold(self):
         import tempfile
@@ -144,6 +167,12 @@ class LongevityPacketTests(unittest.TestCase):
                 shutil.copyfile(ROOT / rel, root / rel)
             validate_claims(root)
             packet = root / 'knowledge/longevity'
+            note = packet / '30_RADICAL_EXTENSION_EVIDENCE.md'
+            note.write_text(note.read_text(encoding='utf-8').replace('8.86', '8.87'), encoding='utf-8')
+            mouse, = claim_links(root, 'medical:S785')['links']
+            self.assertEqual(mouse['status'], 'review_stale')
+            self.assertIsNone(mouse['record'])
+            shutil.copyfile(ROOT / 'knowledge/longevity' / note.name, note)
             note = packet / '20_GEROSCIENCE_EVIDENCE.md'
             note.write_text(note.read_text(encoding='utf-8').replace('PEARL:', 'PEARL synthetic:'), encoding='utf-8')
             rows = claim_links(root, 'medical:S777')['links']
@@ -167,6 +196,12 @@ class LongevityPacketTests(unittest.TestCase):
             self.assertNotEqual(original['claims_fingerprint'], restricted['claims_fingerprint'])
             self.assertTrue(all(row['status'] == 'policy_hold' and row['record'] is None
                                 for row in restricted['links']))
+            policy['rules'].append({'id': 'synthetic-location-hold', 'host_suffix': 'oncotarget.com',
+                                    'path_prefix': '/', 'action': 'exclude'})
+            policy_path.write_text(json.dumps(policy), encoding='utf-8')
+            safety, = claim_links(root, 'medical:S784')['links']
+            self.assertEqual(safety['status'], 'policy_hold')
+            self.assertIsNone(safety['record'])
             policy_path.unlink()
             self.assertTrue(all(r['status'] == 'policy_hold' for r in claim_links(root)['links']))
             policy_path.write_bytes(raw_policy)
