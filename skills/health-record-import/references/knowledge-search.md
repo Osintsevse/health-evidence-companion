@@ -50,6 +50,12 @@ python -X utf8 scripts/knowledge_search.py --index /local/cache/notes.sqlite sea
 
 Put `--root` and `--index` before the command. Choose the checkout root or the installed `references/` directory containing the generated map. After changes to notes, vocabulary, catalog, policy or indexing, run `build` again. The helper refuses unrelated databases. It closes the temporary database before replacing a recognized cache.
 
+## Laboratory concept dictionary
+
+Read `search-aliases.json` → `concepts` for local `lab.*` IDs, context, preferred English, Russian and Serbian labels (`sr-Latn`, `sr-Cyrl`) and spelling variants. Preserve IDs across label edits. Give distinct measurements distinct IDs. Reject overlapping normalized aliases. Keep general navigation phrases in `groups`.
+
+Use exact labels for candidate discovery. Check specimen, fraction, method, units, comparator, date precision, uncertainty and review status before comparison. Never assign a clinical code or merge observations from lexical matches. The private observation index includes concept IDs as route terms only. Rebuild authorized views to pick up new routes. Keep private queries outside public search.
+
 ## Check proposed use before processing a publication
 
 Use `rights QUALIFIED_ID OPERATION` on the actual work and edition. Operations cover a URL pointer (`link`), verbatim excerpts (`quote`), keeping a copy (`store_text`), compiling external text into a corpus (`index_text`), supplying it to a model (`ai_input`) and sharing copies (`redistribute`). Check every applicable operation. This is local guidance, with no network enforcement.

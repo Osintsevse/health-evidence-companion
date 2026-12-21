@@ -3,6 +3,8 @@ import importlib.util
 import json
 from pathlib import Path
 import sqlite3
+import sys
+from unittest.mock import patch
 import unittest
 
 script = Path(__file__).resolve().parents[1] / 'skills/health-record-import/scripts/portable_facts.py'
@@ -91,6 +93,28 @@ class PortableFactsTests(unittest.TestCase):
         self.assertEqual(lookup('visit')['status'], 'no_matching_route')
         self.assertEqual(json.loads(idx)['count'], 1)
         self.assertEqual(json.loads(idx)['routes'][0]['terms'], [])
+
+    def test_file_reader_without_sqlite(self):
+        with patch.dict(sys.modules, {'sqlite3': None}):
+            reader = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(reader)
+            keys = reader.terms('observations', {'analyte_name_raw': 'glukoza',
+                                                 'analyte_mapping_status': 'unknown'})
+            self.assertIn('lab.glucose', keys)
+
+    def test_language_routes_only_for_lab_candidates(self):
+        self.add('a', analyte_name_raw='Glukoza')
+        self.add('b', analyte_name_raw='HDL holesterol')
+        self.add('c', analyte_name_raw='non-HDL holesterol')
+        self.add('d', 'medication_orders', brand_raw='Glukoza')
+        _, _, lookup = self.get()
+        for label in ['\u0413\u043b\u044e\u043a\u043e\u0437\u0430', '\u0413\u043b\u0443\u043a\u043e\u0437\u0430', 'Glucose', 'lab.glucose']:
+            row, = lookup(label)['rows']
+            self.assertEqual(row['analyte_name_raw'], 'Glukoza')
+            self.assertIsNone(row['analyte_id'])
+        self.assertEqual([r['entry_id'] for r in lookup('\u0425\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u0438\u043d \u041b\u041f\u0412\u041f')['rows']], ['b'])
+        self.assertEqual([r['entry_id'] for r in lookup('\u0425\u0421 \u043d\u0435-\u041b\u041f\u0412\u041f')['rows']], ['c'])
+        self.assertEqual(self.get('medication_orders')[2]('\u0413\u043b\u044e\u043a\u043e\u0437\u0430')['status'], 'no_matching_route')
 
     def test_owner_and_table(self):
         self.add('one', 'medication_orders', brand_raw='Example')

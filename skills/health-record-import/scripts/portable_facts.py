@@ -15,8 +15,6 @@ def _load(name):
     return module
 
 
-views = _load('generate_views')
-ledger = _load('sqlite_snapshot')
 labs = _load('lab_identity')
 CONTRACT = json.loads((Path(__file__).resolve().parents[1] / 'references' /
                        'archive_tables.json').read_text(encoding='utf-8'))
@@ -25,6 +23,27 @@ KEYS = {'observations': ('analyte_name_raw',),
         'medication_orders': ('brand_raw', 'inn_raw'),
         'medication_use_events': ('product_identity_raw',)}
 OMIT = {'source_text', 'clinician_raw', 'prescriber_raw', 'organization_raw'}
+
+
+CONCEPTS = json.loads((Path(__file__).resolve().parents[1] / 'references' /
+                       'search-aliases.json').read_text(encoding='utf-8'))['concepts']
+
+
+def _routes():
+    result = {}
+    for concept in CONCEPTS:
+        values = {name.strip().casefold() for name in [*concept['labels'].values(), *concept['aliases']]}
+        component = concept['id'].removeprefix('lab.')
+        # Preserve the existing laboratory display families as additional routes only.
+        values.update(name for name, pair in labs.ALIASES.items() if pair[0] == component)
+        for name in values:
+            if name in result:
+                raise ValueError('Ambiguous private laboratory alias')
+            result[name] = values | {concept['id']}
+    return result
+
+
+LAB_ROUTES = _routes()
 
 
 def encode(value):
@@ -36,6 +55,7 @@ def terms(table, row):
     names = {row[k].strip().casefold() for k in KEYS[table] if row[k] and row[k].strip()}
     if table == 'observations':
         for name in tuple(names):
+            names.update(LAB_ROUTES.get(name, ()))
             if name in labs.ALIASES:
                 component, label = labs.ALIASES[name]
                 names.update(key for key, pair in labs.ALIASES.items() if pair[0] == component)
@@ -49,6 +69,8 @@ def project(connection, record_id, table):
     """Use one read transaction. The caller must authorize this owner's entire selected table."""
     if table not in KEYS or not connection.in_transaction:
         raise ValueError('Select one supported table in a read transaction')
+    views = _load('generate_views')
+    ledger = _load('sqlite_snapshot')
     ledger.check_owner(connection, record_id)
     committed = {row[0] for row in connection.execute(
         "SELECT import_id FROM imports WHERE state='committed' AND ledger_readback_status='rows_verified'")}
@@ -91,7 +113,7 @@ def project(connection, record_id, table):
 
 def build(db, record_id, table):
     """Return (index bytes, filename -> page bytes). No persistence or network access."""
-    with ledger.snapshot(db, record_id) as connection:
+    with _load('sqlite_snapshot').snapshot(db, record_id) as connection:
         return project(connection, record_id, table)
 
 

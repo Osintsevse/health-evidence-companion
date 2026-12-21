@@ -483,5 +483,64 @@ class PublicationRightsTests(unittest.TestCase):
             self.run_check('quote')
 
 
+class LaboratoryConceptTests(unittest.TestCase):
+    root = Path(__file__).resolve().parents[1]
+
+    def test_dictionary_coverage_and_conflict(self):
+        aliases = json.loads((self.root/'knowledge/search-aliases.json').read_text(encoding='utf8'))
+        index = searcher.concept_index(aliases)
+        self.assertGreaterEqual(len(aliases['concepts']), 40)
+        for concept in aliases['concepts']:
+            labels = concept['labels']
+            en = ' '.join(searcher._tokens(labels['en']))
+            for value in labels.values():
+                self.assertIn(en, index[' '.join(searcher._tokens(value))])
+        aliases['concepts'][0]['aliases'].append(aliases['concepts'][1]['labels']['en'])
+        with self.assertRaisesRegex(ValueError, 'Ambiguous'):
+            searcher.concept_index(aliases)
+
+    def test_serbian_and_russian_titles(self):
+        for root in (self.root, self.root/'skills/health-research/references'):
+            for query, sid in [('kompletna krvna slika','S102'), ('\u043a\u043e\u043c\u043f\u043b\u0435\u0442\u043d\u0430 \u043a\u0440\u0432\u043d\u0430 \u0441\u043b\u0438\u043a\u0430','S102'),
+                               ('\u041e\u0410\u041a','S102'), ('\u0421-\u0440\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u044b\u0439 \u0431\u0435\u043b\u043e\u043a','S104'),
+                               ('C-reaktivni protein','S104'), ('\u0426-\u0440\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u0438 \u043f\u0440\u043e\u0442\u0435\u0438\u043d','S104')]:
+                hit = searcher.search_sources(root, query)['results'][0]
+                self.assertEqual(hit['qualified_id'], 'medical:' + sid)
+            for query in ('\u0426-\u0440\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u0438 \u043f\u0440\u043e\u0442\u0435\u0438\u043d xyz123', '\u0433\u043b\u0443\u043a\u043e\u0437\u0430 \u043c\u043e\u043a\u0440\u0430\u045b\u0435', '\u0433\u043b\u044e\u043a\u043e\u0437\u0430 \u043c\u043e\u0447\u0438'):
+                self.assertEqual(searcher.search_sources(root, query)['results'], [])
+
+    def test_longest_alias_and_qualifiers(self):
+        aliases = json.loads((self.root/'knowledge/search-aliases.json').read_text(encoding='utf8'))
+        plan = searcher._query_plan('\u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u0438\u043d \u043d\u0435-\u041b\u041f\u0412\u041f serum', aliases)
+        self.assertIn('non hdl cholesterol', plan[0]['variants'])
+        self.assertNotIn('hdl cholesterol', plan[0]['variants'])
+        self.assertIn('serum', plan[1]['variants'])
+        self.assertNotIn('tsh', searcher._query_plan('\u0441\u043b\u043e\u0431\u043e\u0434\u043d\u0438 \u04224', aliases)[0]['variants'])
+        self.assertNotIn('sodium', searcher._query_plan('Na', aliases)[0]['variants'])
+
+    def test_catalog_uses_specific_phrase_on_both_sides(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            aliases = self.root/'knowledge/search-aliases.json'
+            (root/'search-aliases.json').write_bytes(aliases.read_bytes())
+            catalog = {'records': [
+                {'qualified_id': 'medical:S01', 'title': 'Non-HDL cholesterol'},
+                {'qualified_id': 'medical:S02', 'title': 'HDL cholesterol'},
+                {'qualified_id': 'medical:S03', 'title': 'Glycated hemoglobin'},
+                {'qualified_id': 'medical:S04', 'title': 'Hemoglobin'}
+            ]}
+            (root/'source-catalog.json').write_text(json.dumps(catalog), encoding='utf8')
+            for query, sid in [('HDL holesterol', 'S02'), ('non-HDL-C', 'S01'),
+                               ('hemoglobin', 'S04'), ('HbA1c', 'S03')]:
+                match, = searcher.search_sources(root, query)['results']
+                self.assertEqual(match['qualified_id'], 'medical:' + sid)
+
+    def test_lab_question_first_passage(self):
+        for query, expected in [('\u041f\u043e\u0447\u0435\u043c\u0443 HbA1c \u0438 \u0440\u0430\u0437\u043e\u0432\u0430\u044f \u0433\u043b\u044e\u043a\u043e\u0437\u0430 \u043c\u043e\u0433\u0443\u0442 \u0440\u0430\u0441\u0445\u043e\u0434\u0438\u0442\u044c\u0441\u044f?', 'ENDO-F1'),
+                                ('\u041f\u043e\u0447\u0435\u043c\u0443 \u0433\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d \u043f\u0440\u0438 \u0431\u0435\u0440\u0435\u043c\u0435\u043d\u043d\u043e\u0441\u0442\u0438 \u0442\u0440\u0435\u0431\u0443\u0435\u0442 \u0441\u0440\u043e\u043a\u0430?', 'MAT-F1')]:
+            hit = searcher.search(self.root, query)['results'][0]
+            self.assertTrue(hit['heading'].startswith(expected), hit['heading'])
+
+
 if __name__ == '__main__':
     unittest.main()
