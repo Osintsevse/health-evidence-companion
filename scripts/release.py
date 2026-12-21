@@ -135,7 +135,7 @@ def notes(root, version, head):
 
 **[Download health-evidence-companion-chatgpt-plugin.zip]({url}/health-evidence-companion-chatgpt-plugin.zip)**
 
-Use this one ZIP for Health, including all six PsyOps skills. In ChatGPT on the web, where available, use Plugins → Add from archive. To update, use Plugins → Installed → Health Evidence Companion → Edit, upload the new ZIP and save. Check version **{version}** in a fresh chat. See [setup steps]({url}/SETUP.md) for alternatives. Availability depends on workspace permissions. This release does not publish a directory listing.
+Use this one ZIP for Health, including all six PsyOps skills. In ChatGPT on the web, where available, use Plugins → Add from archive. To update, use Plugins → Manage → Health Evidence Companion → View details → … → Edit → … → Upload new version. Select the ZIP and wait for upload confirmation. Check version **{version}** in a fresh chat. See [setup steps]({url}/SETUP.md) for alternatives. Availability depends on workspace permissions. This release does not publish a directory listing.
 
 ## Other downloads
 

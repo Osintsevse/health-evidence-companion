@@ -14,7 +14,7 @@ Read [latest release metadata](https://api.github.com/repos/Osintsevse/health-ev
 
 Require a published, non-draft, non-prerelease `vMAJOR.MINOR.PATCH` with the uploaded, nonempty `health-evidence-companion-chatgpt-plugin.zip`. Compare the three integers in order. Notify only for a newer version, once per version across skills. An explicit check may repeat the result. Record `last_notified` after notifying.
 
-In the user's language append one short notice with both versions and the [latest ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip). For a personal ChatGPT copy say “Plugins → Installed → Health Evidence Companion → Edit → upload the new ZIP → Save. Verify the version in a new chat.” For other hosts use [platform instructions](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/platforms.md) or the workspace admin. Preserve custom changes and private data.
+In the user's language append one short notice with both versions and the [latest ZIP](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip). For a personal ChatGPT copy say “Plugins → Manage → Health Evidence Companion → View details → … → Edit → … → Upload new version. Select the ZIP and wait for upload confirmation. Verify the version in a new chat.” For other hosts use [platform instructions](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/platforms.md) or the workspace admin. Preserve custom changes and private data.
 
 With Python, `health-explain/scripts/check_release.py` can evaluate timing and metadata offline. Pass JSON on stdin in this format.
 

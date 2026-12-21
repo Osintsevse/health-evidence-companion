@@ -25,7 +25,15 @@ Where permitted, use the relevant general modules, policies and source map as Pr
 
 ## Updating and privacy
 
-Download the latest plugin ZIP. In ChatGPT on the web open **Plugins → Installed → Health Evidence Companion → Edit**. Preserve custom changes. Upload the replacement ZIP if offered, save, then repeat step 4. If your editor has no archive control, use the allowed editing workflow or ask the workspace admin. Never upload your medical folder as part of an update.
+Preserve custom edits and download the latest plugin ZIP above. In ChatGPT on the web, labels and permissions may vary.
+
+1. Open **Plugins → Manage → Health Evidence Companion → View details**.
+2. On the plugin page, open **…** next to **Settings** and choose **Edit**.
+3. In the editor, open **…** at the top right beside **Save and publish** and choose **Upload new version**.
+4. Select or drop `health-evidence-companion-chatgpt-plugin.zip` without unpacking it. Wait for **New version uploaded**, then select **View plugin**.
+5. Compare the installed version with the release and repeat the checks in step 4 of **Personal ChatGPT copy**.
+
+If the upload option is missing, use the allowed editing workflow or ask the workspace admin. Never upload your medical folder as part of an update.
 
 You can ask your agent to check GitHub during ordinary use up to once every 30 days. This needs web access and durable private preferences. Say “Stop checking for updates” to opt out. Otherwise ask “Check for a new Health Evidence Companion release now.” There is no background service or automatic personal installation. Workspace sync is separate. Read the [PsyOps migration guide](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/unification.md) before disabling a standalone copy.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.1 - 2026-12-21
+
+- Align setup guides, agent reminders and release instructions with the two ChatGPT menus for uploading a new version.
+
 ## 0.16.0 - 2026-12-21
 
 - Improve Russian search for urgent symptoms, swallowed batteries, infant fever, medicine combinations and home versus clinic blood pressure.
