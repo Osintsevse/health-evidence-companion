@@ -76,11 +76,13 @@ def expected_assets(root, version):
 
 def missing_assets(existing, hashes):
     assets = {asset['name']: asset for asset in existing.get('assets', [])}
+    if len(assets) != len(existing.get('assets', [])):
+        raise ValueError('Duplicate asset names; inspect the release before retrying')
     if set(assets) - set(hashes):
-        raise ValueError('Unexpected assets in the draft; inspect it before publication')
+        raise ValueError('Unexpected assets in the release; inspect it before publication')
     for name, asset in assets.items():
         if asset.get('state') != 'uploaded' or asset.get('digest') != 'sha256:' + hashes[name]:
-            raise ValueError('Existing draft asset differs or is unverifiable; do not overwrite')
+            raise ValueError('Existing release asset differs or is unverifiable; do not overwrite')
     return sorted(set(hashes) - set(assets))
 
 
@@ -211,6 +213,10 @@ def publish(root=ROOT, env=None, command=None):
                                     '-F', 'draft=false', '-f', 'make_latest=legacy']).stdout)
     if published['draft'] or published['tag_name'] != tag or published['prerelease']:
         raise ValueError('GitHub did not confirm publication')
+    if type(published['id']) is not int or published['id'] != existing['id']:
+        raise ValueError('Published release ID changed; inspect the release before retrying')
+    if missing_assets(published, hashes):
+        raise ValueError('Published assets are incomplete; inspect the release before retrying')
     print(published['html_url'])
     if env.get('GITHUB_STEP_SUMMARY'):
         with Path(env['GITHUB_STEP_SUMMARY']).open('a') as summary:

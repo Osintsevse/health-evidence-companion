@@ -163,6 +163,35 @@ class ReleaseTests(unittest.TestCase):
         self.assertFalse(any('--clobber' in args for args in fake.calls))
 
 
+    def test_publication_response_must_confirm_identity_and_uploaded_assets(self):
+        for fault in ('wrong-id', 'missing', 'corrupt', 'extra', 'duplicate', 'unfinished'):
+            with self.subTest(fault=fault):
+                fake = FakeCommands(self.root)
+
+                def command(args, **kwargs):
+                    response = fake(args, **kwargs)
+                    if args[:4] == ['gh', 'api', '--method', 'PATCH']:
+                        published = json.loads(response.stdout)
+                        assets = published['assets']
+                        if fault == 'wrong-id':
+                            published['id'] += 1
+                        elif fault == 'missing':
+                            assets.pop()
+                        elif fault == 'corrupt':
+                            assets[0]['digest'] = 'sha256:bad'
+                        elif fault == 'duplicate':
+                            assets.append(assets[0])
+                        elif fault == 'extra':
+                            assets.append({'name': 'unexpected.zip'})
+                        else:
+                            assets[0]['state'] = 'starter'
+                        response.stdout = json.dumps(published)
+                    return response
+
+                with self.assertRaises(ValueError):
+                    publish(self.root, self.env, command)
+                self.assertEqual(fake.calls[-1][:4], ['gh', 'api', '--method', 'PATCH'])
+
     def test_changelog_accepts_typographic_dashes_and_stops_at_next_version(self):
         for separator in ('-', '\u2013', '\u2014'):
             with self.subTest(separator=separator):
