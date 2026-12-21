@@ -268,11 +268,35 @@ class ReleaseTests(unittest.TestCase):
         retain_previous_releases(TAG, fake)
         self.assertEqual({release['id'] for release in fake.other_releases}, {3, 4, 5, 17})
 
-    def test_retention_requires_github_to_confirm_expected_latest(self):
+    def test_retention_waits_for_latest_before_cleanup(self):
         fake = FakeCommands(self.root)
+        fake.other_releases.append(release_entry('v0.0.1', 2))
+        fake.latest = 'v0.0.1'
+
+        def confirm(delay):
+            self.assertEqual(fake.mutations(), [])
+            fake.latest = TAG
+
+        with patch('release.time.sleep', side_effect=confirm) as sleep:
+            retain_previous_releases(TAG, fake)
+        sleep.assert_called_once_with(2)
+        self.assertEqual(fake.other_releases, [])
+
+    def test_retention_stops_if_newer_release_appears_while_waiting(self):
+        fake = FakeCommands(self.root)
+        fake.latest = 'v0.0.1'
+        with patch('release.time.sleep', side_effect=lambda _: fake.other_releases.append(release_entry('v0.2.2', 22))):
+            retain_previous_releases(TAG, fake)
+        self.assertEqual(fake.mutations(), [])
+
+    @patch('release.time.sleep')
+    def test_retention_requires_github_to_confirm_expected_latest(self, sleep):
+        fake = FakeCommands(self.root)
+        fake.other_releases.append(release_entry('v0.0.1', 2))
         fake.latest = 'v0.0.1'
         with self.assertRaisesRegex(ValueError, 'as the latest release'):
             retain_previous_releases(TAG, fake)
+        self.assertEqual(sleep.call_count, 5)
         self.assertEqual(fake.mutations(), [])
 
     def test_missing_server_asset_prevents_publication(self):
