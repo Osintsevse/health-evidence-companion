@@ -75,7 +75,7 @@ For authorized chat saves without safe ledger access use [private intake queues]
 
 ## Focused intake and clinical reports
 
-For voluntary interviews use health-history-intake and [history/test guidance](references/DIAGNOSTICS.md). Ask only decision-relevant questions in small adaptive groups via chat or available host controls. Allow unknown and declined answers. Preserve accepted facts.
+For voluntary interviews use health-history-intake and [history/test guidance](references/DIAGNOSTICS.md). For complete forms or numbered replies use the questionnaire and review rules in health-history-intake. Otherwise ask decision-relevant questions in small adaptive groups via chat or available host controls. Allow unknown and declined answers. Preserve accepted facts.
 
 For requested reviews, distinguish current symptoms, dated evidence, hypotheses, conflicts and urgency. Include clinician questions and follow-up responsibility. Use [Clinical navigation](references/CLINICAL_INDEX.md). Separate new interpretations from accepted facts and diagnoses. Normal panels cannot establish overall health. Historical abnormalities alone cannot establish current emergencies.
 

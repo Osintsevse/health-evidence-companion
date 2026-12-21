@@ -11491,5 +11491,14 @@
     "retrieval_status": "Prescribing information revised September 2022, Instructions for Use revised September 2020. Read selected sections 2.3, 2.4, 17 and device instructions on cap movement, counter, handling and discard limits. No stock claim or recommendation to switch products.",
     "use": "Distinguish dry powder loading from successful inhalation.",
     "checked_on": "2026-12-20"
+  },
+  {
+    "id": "S1278",
+    "title": "VA Lexington Health Care, Telehealth Urgent Care",
+    "url": "https://www.va.gov/lexington-health-care/programs/telehealth-urgent-care/",
+    "region": "US",
+    "retrieval_status": "Updated June 4, 2026. Read the life-threatening symptoms section, including breathing difficulty and uncontrolled bleeding.",
+    "use": "Interrupt history intake for immediate emergency help.",
+    "checked_on": "2026-12-21"
   }
 ]
