@@ -1,6 +1,6 @@
 # Privacy policy
 
-Publisher: **Osintsevse**. Project: **Health Evidence Companion**. Last updated: **2026-10-08**. This policy covers the distributed skills package and its public GitHub project; it does not replace the host's privacy policy.
+Publisher: **Osintsevse**. Project: **Health Evidence Companion**. Last updated: **2026-12-21**. This policy covers the distributed skills package and its public GitHub project; it does not replace the host's privacy policy.
 
 ## Data categories and purposes
 
@@ -11,6 +11,8 @@ ChatGPT processes the messages and files you choose to supply under its own poli
 If you voluntarily open a GitHub issue, PR or discussion, GitHub stores your public account name and submitted content. The maintainer uses that information to respond to support requests and review contributions. Submit only general knowledge or package problems; never real cases, medical records or secrets, even with names removed.
 
 ## Recipients and external services
+
+On request or after opt-in, your host may read the public GitHub release endpoint. This can reveal interest in this plugin and normal request metadata to GitHub and the host. The request contains no medical data or installed version. Optional checks during routine use require private host settings for consent, last attempt date and last notified tag. Ask to stop checks and remove those preferences at any time. The bundled comparison helper works offline. No background service or automatic update is installed.
 
 The publisher receives no conversations through the package and operates no transmission endpoint. ChatGPT/OpenAI handles host conversations. If you authorize web search, the host and its search/retrieval providers handle the queries and retrieved material under their policies; use generic, non-identifying queries.
 

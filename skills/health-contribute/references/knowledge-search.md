@@ -2,6 +2,17 @@
 
 Give emergency actions before searching. For other questions, locate a passage, read it in context and verify the sources behind any consequential claim. A high rank alone says nothing about clinical relevance.
 
+## Choose a section
+
+1. Identify the task and preserve age, timing, negation, setting and country. Route current danger to `health-first-aid` first. Distinguish symptom explanation, drug safety, prevention, evidence review and record maintenance.
+2. In a checkout start at `knowledge/00_INDEX.md`. In a skill use its own search map. For clinical questions follow `CLINICAL_INDEX.md` and `navigation.json` where available. Match the topic's keywords, scope and exclusions. Open its `module` in the repository or `reference_name` in the skill.
+3. Match `route_ids` to `routes.json`. Check triggers, minimum context, actions, avoidances and escalation. Use `evaluation_ids` for testing only. For psychology follow the dedicated skill and `psychology/00_COMMON_INDEX.md`. Respect separate permissions.
+4. Follow the passage's source IDs to the qualified catalog and applicable reading records. Distinguish active evidence from bibliographic pointers. Verify current permitted primary sources. If two sections fit, resolve the decision-changing difference or ask for the missing fact.
+
+If the required section is missing, switch to a skill that includes it or report the gap. Never substitute the nearest hit or transfer private records automatically.
+
+Example: record a dose with `health-record-import` (21). Assess schedule completion with `health-prevention` (17) and current local guidance. A single entry cannot establish a complete history.
+
 ## Available hosts
 
 Use Python 3.11+ with SQLite FTS5. The helper runs offline with the standard library. Without Python, open `knowledge-search-map.json` in the skill's references and follow the matching `local_path`, or use a topic index. Say which method you used.

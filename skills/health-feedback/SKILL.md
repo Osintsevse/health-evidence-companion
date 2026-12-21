@@ -21,3 +21,5 @@ Show the complete title, body and issue form link. If GitHub is available, optio
 Draft first. Submit only on explicit request, respecting any required final approval. Use available tools to open the reviewed issue in `Osintsevse/health-evidence-companion`. Verify title and body, then return the issue number and URL. If submission is uncertain, check for the exact issue before retrying. Stop if unresolved. Drafts, forms and attempts cannot confirm submission.
 
 Use `health-contribute` or `psyops-research` for requested appraisal or implementation. Otherwise provide a draft and contribution guide link. Issues authorize no implementation, merge, release, installation or private storage. Verify linked issues, PRs and releases before distinguishing proposal, acceptance, merge, release and installation. No automatic monitoring or alerts.
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

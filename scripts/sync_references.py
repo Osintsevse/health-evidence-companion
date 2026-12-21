@@ -33,7 +33,7 @@ MAP = {
         'knowledge/12_DRUG_INTERACTIONS.md', 'knowledge/18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md'],
     'health-record-design': COMMON + DASHBOARD + ARCHIVE + ['knowledge/14_PATIENT_RECORD_RULES.md'] + TEMPLATES,
     'health-record-import': COMMON + DASHBOARD + ARCHIVE + ['knowledge/14_PATIENT_RECORD_RULES.md'] + TEMPLATES,
-    'health-contribute': COMMON + ['CONTRIBUTING.md', 'docs/contribution-workflow.md', 'knowledge/EVIDENCE_METHODS.md',
+    'health-contribute': COMMON + ['AGENTS.md', 'CONTRIBUTING.md', 'docs/contribution-workflow.md', 'knowledge/EVIDENCE_METHODS.md',
         'knowledge/18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md'],
 }
 
@@ -80,6 +80,8 @@ for _skill, _sources in MAP.items():
         MAP[_skill] = list(dict.fromkeys(_sources + ['knowledge/36_PRIVATE_INTAKE_QUEUE.md']))
 
 def destination(source):
+    if source == 'AGENTS.md':
+        return 'agent-maintenance.md'
     if source.startswith('knowledge/longevity/'):
         return 'longevity/' + source[len('knowledge/longevity/'):]
     if source.startswith('knowledge/psychology/'):
@@ -183,6 +185,10 @@ for _card, _skills in EVERYDAY_CARDS.items():
 # Search only this project's packaged notes. Every installed pack retains its
 # canonical locators without requiring access to a development checkout.
 SEARCH_SKILLS = sorted(skill for skill in MAP if skill != 'health-feedback')
+MAP['health-explain'] += ['docs/agent-setup.md']
+for _skill in MAP:
+    if _skill != 'health-first-aid':
+        MAP[_skill] += ['docs/release-check.md']
 for _skill in SEARCH_SKILLS:
     MAP[_skill] = list(dict.fromkeys(MAP[_skill] + [
         'docs/knowledge-search.md', 'knowledge/search-aliases.json',

@@ -47,3 +47,5 @@ Address emergencies first. For other questions, open only the relevant section. 
 - [When conditions and treatments interact](references/MULTIMORBIDITY.md)
 - [Life after organ removal](references/AFTER_SURGERY.md)
 - [Building, changing and sustaining habits](references/HABITS.md)
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

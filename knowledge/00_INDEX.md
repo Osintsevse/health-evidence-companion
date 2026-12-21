@@ -8,28 +8,28 @@ Start searching across medical topics with this table of contents. Psychology an
 
 | Module | Purpose |
 |---|---|
-| 01 | Official sources and verification rules |
-| 02 | Primary care reasoning and urgency |
-| 03 | Colds, cough, sore throat and nasal symptoms |
-| 04 | Medicine classes, product labels and label checks |
-| 05 | Allergy, skin, eyes and respiratory symptoms |
-| 06 | Psychiatry and medication monitoring |
-| 07 | Laboratory tests, prevention and metabolism |
-| 08 | Medical AI, models, APIs and architecture |
-| 09 | Study log, coverage gaps and development roadmap |
-| 10 | General workflows and blank response structures |
-| 11 | Pharmacology, ADME and formulations |
-| 12 | Drug interactions and compatibility |
-| 13 | Curriculum across medical disciplines |
-| 14 | Universal private health record rules |
-| 15 | Allergology: testing, rhinitis, hives and emergency distinctions |
-| 16 | Laboratory literacy: units, patterns, confirmation and interference |
-| 17 | Vaccination: dated Serbia/Russia landmarks and catch-up source rules |
-| 18 | Treatment evidence, homeopathy and an indication-specific watchlist |
-| 19 | Symptom differential, safe self-checks, basic self-care and response limits |
-| 20 | Owner-authorized document import, Drive/local archive, laboratory/visit/medicine history, corrections and charts |
+| [01](01_SOURCE_MAP.md) | Official sources and verification rules |
+| [02](02_PRIMARY_CARE.md) | Primary care reasoning and urgency |
+| [03](03_RESPIRATORY.md) | Colds, cough, sore throat and nasal symptoms |
+| [04](04_MEDICATIONS.md) | Medicine classes, product labels and label checks |
+| [05](05_ALLERGY_SKIN_EYES.md) | Allergy, skin, eyes and respiratory symptoms |
+| [06](06_PSYCHIATRY.md) | Psychiatry and medication monitoring |
+| [07](07_LABS_PREVENTION_METABOLISM.md) | Laboratory tests, prevention and metabolism |
+| [08](08_MEDICAL_AI.md) | Medical AI, models, APIs and architecture |
+| [09](09_STUDY_LOG_AND_ROADMAP.md) | Study log, coverage gaps and development roadmap |
+| [10](10_WORKFLOW_AND_TEMPLATES.md) | General workflows and blank response structures |
+| [11](11_PHARMACOLOGY_FOUNDATIONS.md) | Pharmacology, ADME and formulations |
+| [12](12_DRUG_INTERACTIONS.md) | Drug interactions and compatibility |
+| [13](13_MEDICAL_CURRICULUM.md) | Curriculum across medical disciplines |
+| [14](14_PATIENT_RECORD_RULES.md) | Universal private health record rules |
+| [15](15_ALLERGOLOGY.md) | Allergology: testing, rhinitis, hives and emergency distinctions |
+| [16](16_LABORATORY_LITERACY.md) | Laboratory literacy: units, patterns, confirmation and interference |
+| [17](17_VACCINATION.md) | Vaccination: dated Serbia/Russia landmarks and catch-up source rules |
+| [18](18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md) | Treatment evidence, homeopathy and an indication-specific watchlist |
+| [19](19_SYMPTOM_REASONING_AND_SELF_CARE.md) | Symptom differential, safe self-checks, basic self-care and response limits |
+| [20](20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md) | Owner-authorized document import, Drive/local archive, laboratory/visit/medicine history, corrections and charts |
 
-`00_KNOWLEDGE_POLICY.md` governs every copy and export. `sources.json` and `sources.csv` retain the medical entries and all original stable IDs. Three secondary medicine lists are explicitly discovery leads, not primary clinical evidence. Record/storage sources support a data workflow, not clinical accuracy. `archive_tables.json` defines the private longitudinal row contract; `templates/` contains twelve blank forms plus their guide. The repository review and access-audit scope are documented under `docs/`.
+[00_KNOWLEDGE_POLICY.md](00_KNOWLEDGE_POLICY.md) governs every copy and export. [sources.json](sources.json) and [sources.csv](sources.csv) retain the medical entries and all original stable IDs. Three secondary medicine lists are explicitly discovery leads, not primary clinical evidence. Record/storage sources support a data workflow, not clinical accuracy. [archive_tables.json](archive_tables.json) defines the private longitudinal row contract; `templates/` contains twelve blank forms plus their guide. The repository review and access-audit scope are documented under `docs/`.
 
 ## Use
 
@@ -51,14 +51,14 @@ The curriculum describes intended coverage. This edition has not completed a med
 
 | Module | Purpose |
 |---|---|
-| 25 | Laboratory plots and a separately dated health review |
-| 26 | Clinical workflow and knowledge routing |
-| 27 | Foundations cards, curricula, textbook and lecture reading index |
-| 28 | Pediatrics, reproductive health, dentistry, eyes, skin, lungs and rehabilitation |
-| 29 | Age/risk prevention, nutrition, longevity evidence, visits and insurance |
-| 30 | Private images, genetic exports and activity-data boundaries |
-| 31 | Source inventory and periodic review procedure |
-| 32 | Adverse effects, absolute risks and understandable probabilities |
+| [25](25_LAB_GRAPHS_AND_HEALTH_REVIEW.md) | Laboratory plots and a separately dated health review |
+| [26](26_CLINICAL_ROUTING_AND_SCOPE.md) | Clinical workflow and knowledge routing |
+| [27](27_FOUNDATIONS_AND_LEARNING_INDEX.md) | Foundations cards, curricula, textbook and lecture reading index |
+| [28](28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md) | Pediatrics, reproductive health, dentistry, eyes, skin, lungs and rehabilitation |
+| [29](29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md) | Age/risk prevention, nutrition, longevity evidence, visits and insurance |
+| [30](30_PRIVATE_IMAGES_GENETICS_AND_ACTIVITY.md) | Private images, genetic exports and activity-data boundaries |
+| [31](31_SOURCE_MAINTENANCE.md) | Source inventory and periodic review procedure |
+| [32](32_RISK_COMMUNICATION.md) | Adverse effects, absolute risks and understandable probabilities |
 
 For exposure history, targeted tests or allergy medicines, use health-allergology and [module 15](15_ALLERGOLOGY.md). Health-family-care and health-prevention cover the life-stage routes. Load only relevant references; sources and book indices do not establish completed medical training.
 

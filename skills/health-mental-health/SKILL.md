@@ -56,3 +56,5 @@ Address emergencies first. For other questions, open only the relevant section. 
 - [Choosing and practising yoga](references/YOGA.md)
 - [Building, changing and sustaining habits](references/HABITS.md)
 - [Harm reduction and dependence](references/HARMFUL_HABITS.md)
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

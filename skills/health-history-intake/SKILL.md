@@ -32,3 +32,5 @@ Never delay emergency action or record-only tasks for research. For medical expl
 ## Related topics
 
 - [Safe home observations](references/SELF_CHECKS.md)
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

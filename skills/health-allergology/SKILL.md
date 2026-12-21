@@ -26,3 +26,5 @@ Address emergencies first. For other questions, open only the relevant section. 
 
 - [Daily life with asthma, allergy or diabetes](references/LIVING_WITH_CONDITIONS.md)
 - [Skin diseases and changing lesions](references/DERMATOLOGY.md)
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

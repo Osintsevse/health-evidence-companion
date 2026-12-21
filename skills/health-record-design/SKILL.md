@@ -21,7 +21,7 @@ Use only explicitly synthetic examples. Exclude records, de-identified cases and
 
 ## Readable archive views
 
-Follow [readable-view rules](references/21_READABLE_ARCHIVE_VIEWS.md) for dashboards, vaccine and lab tables, folder layout and repeatable exports. Preserve the accepted ledger, history, raw values, uncertainty and permissions. Keep outputs and settings private. Save generation rules and scripts with the archive. Verify each view. A snapshot cannot correct records or establish current health.
+Use the [archive workflow](references/21_READABLE_ARCHIVE_VIEWS.md) for inbox processing, vaccines, measurements and HTML/PDF exports. Reuse the authorized layout and ledger. Verify each output separately.
 
 ## Laboratory identity and clarification
 
@@ -58,3 +58,5 @@ Follow [the knowledge search guide](references/knowledge-search.md). Use `script
 ## Clinical claims
 
 Never delay emergency action or record-only tasks for research. For medical explanations, use [source verification](references/VERIFY_EVIDENCE.md). Check relevant local guidance. Cite inspected primary sources beside key claims. Separate dated observations from current guidance, diagnoses and treatment decisions. Exclude private data from searches.
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

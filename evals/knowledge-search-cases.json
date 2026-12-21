@@ -67,7 +67,7 @@
           "heading": "Contents",
           "line": 5,
           "line_end": 34,
-          "text_sha256": "dc928e425f3e4702951a307c9b3134ef3026c79c189e1937884143b8857826e8",
+          "text_sha256": "4e12053a6885ed1b24ce66495c716f7c9d127f31f8f80c2b0ea53e6c2311bce8",
           "relevance": 3,
           "justification": "The contents table maps the bundled medical modules.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -117,7 +117,7 @@
           "heading": "Contents",
           "line": 5,
           "line_end": 34,
-          "text_sha256": "dc928e425f3e4702951a307c9b3134ef3026c79c189e1937884143b8857826e8",
+          "text_sha256": "4e12053a6885ed1b24ce66495c716f7c9d127f31f8f80c2b0ea53e6c2311bce8",
           "relevance": 3,
           "justification": "The contents table names modules and purposes.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."

@@ -38,3 +38,5 @@ Address emergencies first. For other questions, open only the relevant section. 
 ## Related topics
 
 - [Map of operations and surgical sources](references/OPERATIONS.md)
+
+After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.

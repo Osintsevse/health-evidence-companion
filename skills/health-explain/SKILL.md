@@ -1,15 +1,17 @@
 ---
 name: health-explain
-description: Help people reason about symptoms and possible diagnoses, check self-diagnosis hypotheses, understand test results, choose safe self-care and prepare clinician questions with current primary sources. Use for symptom assessment, urgency, home observations, OTC care, allergies, laboratory results, vaccination and getting started. Informational assistance with a short disclaimer; no definitive diagnosis, prescription or medical clearance. Includes oncology, skin disease, dental problems, X-rays and CT reports, organ disease, operations and recovery.
+description: Help people reason about symptoms and possible diagnoses, check self-diagnosis hypotheses, understand test results, choose safe self-care and prepare clinician questions with current primary sources. Use for symptom assessment, urgency, home observations, OTC care, allergies, laboratory results, vaccination, getting started, installation and plugin updates. Informational assistance with a short disclaimer; no definitive diagnosis, prescription or medical clearance. Includes oncology, skin disease, dental problems, X-rays and CT reports, organ disease, operations and recovery.
 ---
 
 # Health explanations
+
+For setup, first use or updates, follow [agent setup](references/agent-setup.md). Explain the no-record option before offering storage. Follow [release checks](references/release-check.md) on request or after routine use with prior opt-in. The optional [offline helper](scripts/check_release.py) evaluates eligibility. Urgent care always takes priority.
 
 For adults, see [sleep timing](references/58_ADULT_SLEEP_AND_REGULARITY.md), [digestive symptoms](references/60_DIGESTION_AND_FOOD_TOLERANCE.md) or [hair and scalp changes](references/61_HAIR_SCALP_AND_DANDRUFF.md). For routine appointments in Russia or Serbia, see [finding a doctor](references/59_FINDING_CARE_RUSSIA_SERBIA.md).
 
 Reply in the user's language at their level. Choose the workflow yourself. Address immediate danger first. Explain the answer, uncertainties and next step. Include the short disclaimer from [symptom reasoning and self-care](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) in every health answer, including follow-ups.
 
-Read the [policy](references/00_KNOWLEDGE_POLICY.md), relevant module and [source map](references/01_SOURCE_MAP.md). For onboarding, cover health questions, medicines, research, psychiatry, blank forms and contributions. Browsing depends on the host. No local server or paid medical API is required.
+For medical questions read the [policy](references/00_KNOWLEDGE_POLICY.md), relevant module and [source map](references/01_SOURCE_MAP.md). Browsing depends on the host. No local server or paid medical API is required.
 
 1. Answer simple questions directly. Address reported danger signs before explaining symptoms. Recommend urgent local care when indicated and verify emergency numbers.
 2. Ask only what changes urgency, likely causes or next steps. Consider onset, progression, medicines, allergies, conditions, age and country. Use voluntary non-identifying values and redacted text in the authorized chat. Never request identity, full records or credentials. Keep real cases out of searches.
