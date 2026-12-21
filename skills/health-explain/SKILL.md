@@ -57,7 +57,7 @@ Follow [graphs and health-review rules](references/25_LAB_GRAPHS_AND_HEALTH_REVI
 
 For psychological support, relationships, sport or sharing across domains, follow [unified routing](references/35_UNIFIED_HEALTH_AND_PSYCHOLOGY.md) and use the relevant psyops-* skill if available. Medical archive access excludes psychological journals. Load only explicitly authorized, selected summaries.
 
-For an authorized chat save without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload is unavailable or fails, provide a download and placement instructions. Use `intake_queue.py` and `accept_owner_report.py` on an authorized host. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
+For authorized chat saves check the configured ledger first. For [file-ledger-v1](references/FILE_LEDGER.md) verify direct commit capabilities. Without safe ledger access, use [private intake queues](references/36_PRIVATE_INTAKE_QUEUE.md). Read back the source and content from the authorized inbox. Report queuing, ledger verification and view verification separately. If upload is unavailable or fails, provide a download and placement instructions. Use `intake_queue.py` on an authorized host. Reserve `accept_owner_report.py` for configured SQLite. No extra devices, server or ledger are required. Keep family reports distinct from personal diagnoses and allergies.
 
 ## Blood pressure and measurement
 

@@ -125,6 +125,7 @@ def check_blank_markdown(text, path):
 
 def plugin_paths():
     paths = ROOT_FILES | {'skills/health-record-import/scripts/blood_pressure.py','skills/health-record-import/assets/blood_pressure_ui.mjs','skills/health-record-import/assets/blood_pressure.css', 'skills/health-record-import/scripts/sqlite_snapshot.py', 'skills/health-record-import/scripts/intake_queue.py', 'skills/health-record-import/scripts/accept_owner_report.py', 'skills/psyops-private-records/scripts/psychology_records.py','skills/health-contribute/scripts/source_review.py', 'skills/health-record-import/scripts/psychology_records.py','skills/health-record-import/assets/genetic_labels.json','skills/health-record-import/scripts/genetic_annotation.py','skills/health-record-import/scripts/genetic_evidence.py','skills/health-record-import/scripts/genetic_reports.py','skills/health-record-import/scripts/genetic_marker_query.py','skills/health-record-import/scripts/genetic_staging.py','skills/health-record-import/scripts/lab_dashboard.py','skills/health-record-import/assets/lab_dashboard_ui.mjs','skills/health-record-import/assets/lab_dashboard.css','skills/health-record-import/scripts/medication_chart.py','skills/health-record-import/scripts/medication_reconciliation.py','skills/health-record-import/assets/medication_chart_ui.mjs','skills/health-record-import/assets/medication_chart.css','skills/health-record-import/scripts/plan_archive_sync.py','assets/icon.svg', 'skills/health-record-import/scripts/generate_views.py', 'skills/health-record-import/scripts/build_labs.mjs', 'skills/health-record-import/scripts/lab_identity.py', 'skills/health-record-import/scripts/document_previews.py', 'skills/health-record-import/scripts/medication_timeline.py', 'skills/health-record-import/scripts/record_feedback.py', 'skills/health-record-import/scripts/collect_feedback.py', 'skills/health-record-import/assets/archive-view.html'}
+    paths.add('skills/health-record-import/scripts/file_ledger.py')
     paths.add('skills/health-record-import/scripts/portable_facts.py')
     paths.add('skills/health-explain/scripts/check_release.py')
     for skill, sources in MAP.items():
@@ -253,7 +254,7 @@ def check_module_index(index, paths, mapping):
 
 
 def validate_claims(root):
-    from knowledge_search import GEROSCIENCE_REVIEWS, claim_links
+    from knowledge_search import OTHER_REVIEWS, REVIEW_RELATIONS, claim_links
     folder = root / 'knowledge/longevity'
     pins = json.loads((folder / 'claim-review.json').read_text(encoding='utf-8'))['reviews']
     topics = json.loads((root / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))
@@ -262,17 +263,23 @@ def validate_claims(root):
     affected = [r['claim_id'] for r in links if r['status'] in ('policy_hold', 'review_stale')]
     require(not affected, 'Review changed claim links: ' + ', '.join(affected))
     required = {r['source_id'] for r in links if r['claim_id'].startswith('prevention.')}
-    require(required and required | set(GEROSCIENCE_REVIEWS) == {p['source_id'] for p in pins},
+    require(required and required | set(OTHER_REVIEWS) == {p['source_id'] for p in pins},
             'Incomplete statistical review set')
     for pin in pins:
         sid = pin['source_id']
         rows = {r['claim_id']: r for r in links if r['source_id'] == sid}
         require(sorted(rows) == sorted(pin['claim_ids']), 'Review membership changed: ' + sid)
         require(pin['topic_ids'] and set(pin['topic_ids']) <= known, 'Unknown clinical topic: ' + sid)
+        basis = pin.get('location_basis')
+        if basis is not None:
+            require(basis.get('kind') in ('primary_sections', 'abstract_and_caption', 'indexed_primary_excerpt')
+                    and basis.get('url', '').startswith('https://') and basis.get('limits'),
+                    'Incomplete location basis: ' + sid)
         scope = pin['scope']
         if isinstance(scope, str):
             scope = dict.fromkeys(rows, scope)
-        require(pin['relation'] == 'reports' and pin['version'] and isinstance(scope, dict)
+        require(pin['relation'] == REVIEW_RELATIONS.get(sid, 'reports')
+                and pin['version'] and isinstance(scope, dict)
                 and scope.keys() == rows.keys() and all(scope[key] and r['source_location'] == scope[key]
                                                        for key, r in rows.items()), 'Review scope mismatch: ' + sid)
         datetime.date.fromisoformat(pin['location_checked_on'])

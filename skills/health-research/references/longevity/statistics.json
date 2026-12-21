@@ -270,7 +270,7 @@
         "upper": 0.34
       },
       "p_value": 0.089,
-      "source_location": "Abstract and primary results table",
+      "source_location": "Abstract, Results and Table 5, 30-second chair stand, week 13, primary intention-to-treat contrast",
       "record_id": "geroscience-3"
     },
     {
@@ -292,7 +292,7 @@
         "active_participants_with_event": 17,
         "placebo_participants_with_event": 17
       },
-      "source_location": "Safety/adverse-event analysis",
+      "source_location": "Safety results and Table 6, participants with at least one adverse event, total events and event rate ratio",
       "limitation": "Events can recur within participants; event counts are not participant risks",
       "record_id": "geroscience-4"
     },
@@ -316,7 +316,7 @@
         "placebo_rate": 6.59,
         "rate_unit": "deaths per 1000 person-years"
       },
-      "source_location": "Abstract and Table 2",
+      "source_location": "Abstract and Table 3, All cause row, placebo and metformin counts and rates, metformin versus placebo HR",
       "limitation": "Rates are not cumulative risks; open-label follow-up/crossover; no NNT inferred",
       "record_id": "geroscience-5"
     },
@@ -327,7 +327,7 @@
       "endpoint": "Planned age-related disease outcomes",
       "estimate": null,
       "confidence_interval": null,
-      "source_location": "AFAR proposal/status page",
+      "source_location": "What is the TAME Trial, duration once launched and fundraising sections",
       "limitation": "No results; indexed undated page cannot establish real-time registry status",
       "record_id": "geroscience-6"
     },
@@ -354,7 +354,7 @@
       },
       "p_value": 0.611,
       "confidence_interval": null,
-      "source_location": "Primary endpoint results/Table 2",
+      "source_location": "Abstract, primary endpoint and Figure 3a caption, 20-week serum CTx percent change, medians and IQR",
       "limitation": "IQR describes within-arm dispersion and must not be relabelled as CI",
       "record_id": "geroscience-7"
     },
@@ -370,7 +370,7 @@
       "p_value": 0.95,
       "fdr_adjusted_p_value": 0.999,
       "confidence_interval": null,
-      "source_location": "Table 8, all participants",
+      "source_location": "Table 8, All row, hearing change to week 24 and FDR-adjusted comparison",
       "limitation": "No treatment-effect CI reported in main table; accepted article contains other possible labelling errors not adopted here",
       "record_id": "geroscience-8"
     },
@@ -392,7 +392,7 @@
       },
       "p_value": 1.0,
       "confidence_interval": null,
-      "source_location": "Table 2",
+      "source_location": "Results, adverse events and Table 2, participants with any event in the safety population",
       "record_id": "geroscience-9"
     },
     {
@@ -410,7 +410,7 @@
         "upper": 0.05
       },
       "p_value": 0.47,
-      "source_location": "Abstract and primary outcome results",
+      "source_location": "Abstract, Statistical Analysis and Results with Figures 2 and 3, adjusted 12-month mnemonic discrimination difference",
       "limitation": "ITT with multiple imputation; not a pure compound or mortality endpoint",
       "record_id": "geroscience-10"
     },
@@ -429,7 +429,7 @@
         "upper": -0.09
       },
       "reported_approximate_relative_marker_change": "2-3% slower pace in this marker",
-      "source_location": "Results, Fig. 2 and accompanying text",
+      "source_location": "Results accompanying Figure 2, 24-month DunedinPACE treatment effect and pace interpretation",
       "limitation": "Not an observed 10-15% mortality reduction or estimate of years of life gained",
       "record_id": "geroscience-11"
     },
@@ -457,7 +457,7 @@
           "upper": 0.17
         }
       },
-      "source_location": "Results",
+      "source_location": "Results accompanying Figure 2, 24-month PhenoAge and GrimAge intention-to-treat effects",
       "record_id": "geroscience-12"
     },
     {
@@ -481,7 +481,7 @@
         "persistent_hematocrit_decrease": 2,
         "bone_loss": 1
       },
-      "source_location": "Results: Drop in hematocrit levels; bone mineral density",
+      "source_location": "Results, Excessive bone loss and Drop in hematocrit levels, participant counts and permanent withdrawals",
       "limitation": "Monitoring triggers are not identical to diagnosed anemia; same trial as medical:S677, not independent replication",
       "record_id": "geroscience-13"
     }
@@ -505,7 +505,7 @@
     "derived_total_age_relative_increase_percent_rounded": 7.3,
     "derivation": "Total median age equals treatment-start age plus median remaining life; relative total-age difference is (142.5/132.86-1)*100, rounded to one decimal.",
     "limitation": "Illustrates denominator choice only. No individual-level dataset, confidence interval, pooled estimate or human-year conversion is supplied.",
-    "source_location": "Main Results and Figure 1; article rounds control total median to approximately 133 weeks. Derived total ages are explicitly distinguished from reported remaining-life values.",
+    "source_location": "Results, Figure 1b and 1c and accompanying text, remaining median lifespan from week 124 versus concurrent controls",
     "source_id": "medical:S785"
   },
   "review_status": "source_checked_maintainer_and_clinical_review_pending"

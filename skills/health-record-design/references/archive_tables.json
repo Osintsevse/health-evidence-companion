@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "format": "private_longitudinal_tables",
-  "description": "Project row contract, not a FHIR profile. Actual rows and destination IDs are private. The configured accepted-history ledger is authoritative, including an existing Sheet or SQLite store; import JSON and derived charts are snapshots.",
+  "description": "Project row contract, not a FHIR profile. Actual rows and destination IDs are private. The configured accepted-history ledger is authoritative, including file-ledger-v1 (new archive default), SQLite or Sheets. Extraction snapshots and derived views are separate from accepted history.",
   "common_columns": ["entry_id", "import_id", "recorded_at", "record_status", "supersedes_entry_id"],
   "fact_columns": ["source_kind", "source_document_id", "source_locator", "source_text", "event_date", "event_date_precision", "review_status", "uncertainties"],
   "enums": {
@@ -57,7 +57,7 @@
     "numeric_value": "Finite decimal string using a dot, never a boolean; preserve raw_value and comparator. Conversions are derived and not performed by the offline helper.",
     "dates": "ISO year/month/day/datetime paired with exact precision; null with unknown precision. Datetime includes its known timezone.",
     "missing": "Null, never fabricated zero, midnight, date, diagnosis or actual medicine use.",
-    "literal_text": "Native Sheets stringValue for source text; safe escaped CSV for optional staging. Do not interpret extracted formulas.",
+    "literal_text": "UTF-8 JSON strings, native Sheets stringValue or safely escaped CSV for optional staging. Do not interpret extracted formulas.",
     "provenance": "For medical-document facts use a known document entry ID and nonempty page/row/section locator. Owner reports retain their own source kind and private statement locator.",
     "readback": "metadata_verified checks observed file metadata; bytes_verified additionally checks received byte integrity. Neither asserts transcription/clinical verification."
   }

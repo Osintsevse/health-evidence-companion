@@ -2628,6 +2628,600 @@
       "\u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u043d\u0430 \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u043e\u0432",
       "pristanak na obradu dokumenata",
       "\u043f\u0440\u0438\u0441\u0442\u0430\u043d\u0430\u043a \u043d\u0430 \u043e\u0431\u0440\u0430\u0434\u0443 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0430\u0442\u0430"
+    ],
+    [
+      "knowledge base",
+      "public corpus",
+      "knowledge repository",
+      "general knowledge",
+      "\u0431\u0430\u0437\u0430 \u0437\u043d\u0430\u043d\u0438\u0439",
+      "\u0431\u0430\u0437\u044b \u0437\u043d\u0430\u043d\u0438\u0439",
+      "\u0431\u0430\u0437\u0435 \u0437\u043d\u0430\u043d\u0438\u0439",
+      "\u0431\u0430\u0437\u0443 \u0437\u043d\u0430\u043d\u0438\u0439",
+      "baza znanja",
+      "\u0431\u0430\u0437\u0430 \u0437\u043d\u0430\u045a\u0430"
+    ],
+    [
+      "authorize",
+      "authorise",
+      "grant"
     ]
+  ],
+  "concept_scope": "Navigation candidates only. Verify analyte, specimen, method, unit, time, comparator and uncertainty before comparison. Never infer standard codes.",
+  "concepts": [
+    {
+      "id": "lab.glucose",
+      "context": "chemistry",
+      "labels": {
+        "en": "glucose",
+        "ru": "\u0433\u043b\u044e\u043a\u043e\u0437\u0430",
+        "sr-Latn": "glukoza",
+        "sr-Cyrl": "\u0433\u043b\u0443\u043a\u043e\u0437\u0430"
+      },
+      "aliases": [
+        "\u0433\u043b\u044e\u043a\u043e\u0437\u044b",
+        "glukoze",
+        "\u0433\u043b\u0443\u043a\u043e\u0437\u0435"
+      ]
+    },
+    {
+      "id": "lab.creatinine",
+      "context": "chemistry",
+      "labels": {
+        "en": "creatinine",
+        "ru": "\u043a\u0440\u0435\u0430\u0442\u0438\u043d\u0438\u043d",
+        "sr-Latn": "kreatinin",
+        "sr-Cyrl": "\u043a\u0440\u0435\u0430\u0442\u0438\u043d\u0438\u043d"
+      },
+      "aliases": [
+        "\u043a\u0440\u0435\u0430\u0442\u0438\u043d\u0438\u043d\u0430",
+        "kreatinina"
+      ]
+    },
+    {
+      "id": "lab.urea",
+      "context": "chemistry",
+      "labels": {
+        "en": "urea",
+        "ru": "\u043c\u043e\u0447\u0435\u0432\u0438\u043d\u0430",
+        "sr-Latn": "urea",
+        "sr-Cyrl": "\u0443\u0440\u0435\u0430"
+      },
+      "aliases": [
+        "\u043c\u043e\u0447\u0435\u0432\u0438\u043d\u044b",
+        "uree",
+        "\u0443\u0440\u0435\u0435"
+      ]
+    },
+    {
+      "id": "lab.sodium",
+      "context": "chemistry",
+      "labels": {
+        "en": "sodium",
+        "ru": "\u043d\u0430\u0442\u0440\u0438\u0439",
+        "sr-Latn": "natrijum",
+        "sr-Cyrl": "\u043d\u0430\u0442\u0440\u0438\u0458\u0443\u043c"
+      },
+      "aliases": [
+        "\u043d\u0430\u0442\u0440\u0438\u044f",
+        "natrijuma",
+        "\u043d\u0430\u0442\u0440\u0438\u0458\u0443\u043c\u0430"
+      ]
+    },
+    {
+      "id": "lab.potassium",
+      "context": "chemistry",
+      "labels": {
+        "en": "potassium",
+        "ru": "\u043a\u0430\u043b\u0438\u0439",
+        "sr-Latn": "kalijum",
+        "sr-Cyrl": "\u043a\u0430\u043b\u0438\u0458\u0443\u043c"
+      },
+      "aliases": [
+        "\u043a\u0430\u043b\u0438\u044f",
+        "kalijuma",
+        "\u043a\u0430\u043b\u0438\u0458\u0443\u043c\u0430"
+      ]
+    },
+    {
+      "id": "lab.calcium",
+      "context": "chemistry",
+      "labels": {
+        "en": "calcium",
+        "ru": "\u043a\u0430\u043b\u044c\u0446\u0438\u0439",
+        "sr-Latn": "kalcijum",
+        "sr-Cyrl": "\u043a\u0430\u043b\u0446\u0438\u0458\u0443\u043c"
+      },
+      "aliases": [
+        "\u043a\u0430\u043b\u044c\u0446\u0438\u044f",
+        "kalcijuma",
+        "\u043a\u0430\u043b\u0446\u0438\u0458\u0443\u043c\u0430"
+      ]
+    },
+    {
+      "id": "lab.magnesium",
+      "context": "chemistry",
+      "labels": {
+        "en": "magnesium",
+        "ru": "\u043c\u0430\u0433\u043d\u0438\u0439",
+        "sr-Latn": "magnezijum",
+        "sr-Cyrl": "\u043c\u0430\u0433\u043d\u0435\u0437\u0438\u0458\u0443\u043c"
+      },
+      "aliases": [
+        "\u043c\u0430\u0433\u043d\u0438\u044f",
+        "magnezijuma",
+        "\u043c\u0430\u0433\u043d\u0435\u0437\u0438\u0458\u0443\u043c\u0430"
+      ]
+    },
+    {
+      "id": "lab.bilirubin",
+      "context": "chemistry",
+      "labels": {
+        "en": "bilirubin",
+        "ru": "\u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d",
+        "sr-Latn": "bilirubin",
+        "sr-Cyrl": "\u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d"
+      },
+      "aliases": [
+        "\u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d\u0430",
+        "bilirubina"
+      ]
+    },
+    {
+      "id": "lab.alt",
+      "context": "chemistry",
+      "labels": {
+        "en": "alanine aminotransferase",
+        "ru": "\u0430\u043b\u0430\u043d\u0438\u043d\u0430\u043c\u0438\u043d\u043e\u0442\u0440\u0430\u043d\u0441\u0444\u0435\u0440\u0430\u0437\u0430",
+        "sr-Latn": "alanin aminotransferaza",
+        "sr-Cyrl": "\u0430\u043b\u0430\u043d\u0438\u043d \u0430\u043c\u0438\u043d\u043e\u0442\u0440\u0430\u043d\u0441\u0444\u0435\u0440\u0430\u0437\u0430"
+      },
+      "aliases": [
+        "ALT",
+        "\u0410\u041b\u0422",
+        "\u0410\u043b\u0410\u0422"
+      ]
+    },
+    {
+      "id": "lab.ast",
+      "context": "chemistry",
+      "labels": {
+        "en": "aspartate aminotransferase",
+        "ru": "\u0430\u0441\u043f\u0430\u0440\u0442\u0430\u0442\u0430\u043c\u0438\u043d\u043e\u0442\u0440\u0430\u043d\u0441\u0444\u0435\u0440\u0430\u0437\u0430",
+        "sr-Latn": "aspartat aminotransferaza",
+        "sr-Cyrl": "\u0430\u0441\u043f\u0430\u0440\u0442\u0430\u0442 \u0430\u043c\u0438\u043d\u043e\u0442\u0440\u0430\u043d\u0441\u0444\u0435\u0440\u0430\u0437\u0430"
+      },
+      "aliases": [
+        "AST",
+        "\u0410\u0421\u0422",
+        "\u0410\u0441\u0410\u0422"
+      ]
+    },
+    {
+      "id": "lab.ggt",
+      "context": "chemistry",
+      "labels": {
+        "en": "gamma glutamyl transferase",
+        "ru": "\u0433\u0430\u043c\u043c\u0430-\u0433\u043b\u0443\u0442\u0430\u043c\u0438\u043b\u0442\u0440\u0430\u043d\u0441\u0444\u0435\u0440\u0430\u0437\u0430",
+        "sr-Latn": "gama glutamil transferaza",
+        "sr-Cyrl": "\u0433\u0430\u043c\u0430 \u0433\u043b\u0443\u0442\u0430\u043c\u0438\u043b \u0442\u0440\u0430\u043d\u0441\u0444\u0435\u0440\u0430\u0437\u0430"
+      },
+      "aliases": [
+        "GGT",
+        "\u0413\u0413\u0422",
+        "\u0433\u0430\u043c\u043c\u0430-\u0413\u0422"
+      ]
+    },
+    {
+      "id": "lab.hba1c",
+      "context": "chemistry",
+      "labels": {
+        "en": "glycated hemoglobin",
+        "ru": "\u0433\u043b\u0438\u043a\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0439 \u0433\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d",
+        "sr-Latn": "glikirani hemoglobin",
+        "sr-Cyrl": "\u0433\u043b\u0438\u043a\u0438\u0440\u0430\u043d\u0438 \u0445\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d"
+      },
+      "aliases": [
+        "HbA1c",
+        "A1C",
+        "glycated haemoglobin",
+        "glikovani hemoglobin",
+        "\u0433\u043b\u0438\u043a\u043e\u0432\u0430\u043d\u0438 \u0445\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d"
+      ]
+    },
+    {
+      "id": "lab.iron",
+      "context": "chemistry",
+      "labels": {
+        "en": "iron",
+        "ru": "\u0436\u0435\u043b\u0435\u0437\u043e",
+        "sr-Latn": "gvo\u017e\u0111e",
+        "sr-Cyrl": "\u0433\u0432\u043e\u0436\u0452\u0435"
+      },
+      "aliases": [
+        "gvo\u017e\u0111a",
+        "gvozdje",
+        "gvozdja",
+        "\u0433\u0432\u043e\u0436\u0452\u0430"
+      ]
+    },
+    {
+      "id": "lab.ferritin",
+      "context": "chemistry",
+      "labels": {
+        "en": "ferritin",
+        "ru": "\u0444\u0435\u0440\u0440\u0438\u0442\u0438\u043d",
+        "sr-Latn": "feritin",
+        "sr-Cyrl": "\u0444\u0435\u0440\u0438\u0442\u0438\u043d"
+      },
+      "aliases": [
+        "\u0444\u0435\u0440\u0440\u0438\u0442\u0438\u043d\u0430",
+        "feritina",
+        "\u0444\u0435\u0440\u0438\u0442\u0438\u043d\u0430"
+      ]
+    },
+    {
+      "id": "lab.crp",
+      "context": "chemistry",
+      "labels": {
+        "en": "C-reactive protein",
+        "ru": "\u0421-\u0440\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u044b\u0439 \u0431\u0435\u043b\u043e\u043a",
+        "sr-Latn": "C-reaktivni protein",
+        "sr-Cyrl": "\u0426-\u0440\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u0438 \u043f\u0440\u043e\u0442\u0435\u0438\u043d"
+      },
+      "aliases": [
+        "CRP",
+        "\u0421\u0420\u0411",
+        "C reaktivni protein",
+        "\u0421 \u0440\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u044b\u0439 \u0431\u0435\u043b\u043e\u043a",
+        "\u0421-\u0440\u0435\u0430\u043a\u0442\u0438\u0432\u043d\u0438 \u043f\u0440\u043e\u0442\u0435\u0438\u043d"
+      ]
+    },
+    {
+      "id": "lab.cholesterol_total",
+      "context": "lipids",
+      "labels": {
+        "en": "total cholesterol",
+        "ru": "\u043e\u0431\u0449\u0438\u0439 \u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u0438\u043d",
+        "sr-Latn": "ukupni holesterol",
+        "sr-Cyrl": "\u0443\u043a\u0443\u043f\u043d\u0438 \u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u043e\u043b"
+      },
+      "aliases": [
+        "\u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u0438\u043d \u043e\u0431\u0449\u0438\u0439"
+      ]
+    },
+    {
+      "id": "lab.cholesterol_hdl",
+      "context": "lipids",
+      "labels": {
+        "en": "HDL cholesterol",
+        "ru": "\u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u0438\u043d \u041b\u041f\u0412\u041f",
+        "sr-Latn": "HDL holesterol",
+        "sr-Cyrl": "\u0425\u0414\u041b \u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u043e\u043b"
+      },
+      "aliases": [
+        "HDL-C",
+        "\u0425\u0421 \u041b\u041f\u0412\u041f"
+      ]
+    },
+    {
+      "id": "lab.cholesterol_ldl",
+      "context": "lipids",
+      "labels": {
+        "en": "LDL cholesterol",
+        "ru": "\u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u0438\u043d \u041b\u041f\u041d\u041f",
+        "sr-Latn": "LDL holesterol",
+        "sr-Cyrl": "\u041b\u0414\u041b \u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u043e\u043b"
+      },
+      "aliases": [
+        "LDL-C",
+        "\u0425\u0421 \u041b\u041f\u041d\u041f"
+      ]
+    },
+    {
+      "id": "lab.cholesterol_non_hdl",
+      "context": "lipids",
+      "labels": {
+        "en": "non-HDL cholesterol",
+        "ru": "\u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u0438\u043d \u043d\u0435-\u041b\u041f\u0412\u041f",
+        "sr-Latn": "non-HDL holesterol",
+        "sr-Cyrl": "\u043d\u043e\u043d-\u0425\u0414\u041b \u0445\u043e\u043b\u0435\u0441\u0442\u0435\u0440\u043e\u043b"
+      },
+      "aliases": [
+        "non-HDL-C",
+        "\u0425\u0421 \u043d\u0435-\u041b\u041f\u0412\u041f"
+      ]
+    },
+    {
+      "id": "lab.triglycerides",
+      "context": "lipids",
+      "labels": {
+        "en": "triglycerides",
+        "ru": "\u0442\u0440\u0438\u0433\u043b\u0438\u0446\u0435\u0440\u0438\u0434\u044b",
+        "sr-Latn": "trigliceridi",
+        "sr-Cyrl": "\u0442\u0440\u0438\u0433\u043b\u0438\u0446\u0435\u0440\u0438\u0434\u0438"
+      },
+      "aliases": [
+        "\u0442\u0440\u0438\u0433\u043b\u0438\u0446\u0435\u0440\u0438\u0434\u043e\u0432",
+        "triglicerida",
+        "\u0442\u0440\u0438\u0433\u043b\u0438\u0446\u0435\u0440\u0438\u0434\u0430"
+      ]
+    },
+    {
+      "id": "lab.tsh",
+      "context": "thyroid",
+      "labels": {
+        "en": "thyroid stimulating hormone",
+        "ru": "\u0442\u0438\u0440\u0435\u043e\u0442\u0440\u043e\u043f\u043d\u044b\u0439 \u0433\u043e\u0440\u043c\u043e\u043d",
+        "sr-Latn": "tireostimuli\u0161u\u0107i hormon",
+        "sr-Cyrl": "\u0442\u0438\u0440\u0435\u043e\u0441\u0442\u0438\u043c\u0443\u043b\u0438\u0448\u0443\u045b\u0438 \u0445\u043e\u0440\u043c\u043e\u043d"
+      },
+      "aliases": [
+        "TSH",
+        "\u0422\u0422\u0413",
+        "\u0422\u0421\u0425"
+      ]
+    },
+    {
+      "id": "lab.ft4",
+      "context": "thyroid",
+      "labels": {
+        "en": "free thyroxine",
+        "ru": "\u0441\u0432\u043e\u0431\u043e\u0434\u043d\u044b\u0439 \u0442\u0438\u0440\u043e\u043a\u0441\u0438\u043d",
+        "sr-Latn": "slobodni tiroksin",
+        "sr-Cyrl": "\u0441\u043b\u043e\u0431\u043e\u0434\u043d\u0438 \u0442\u0438\u0440\u043e\u043a\u0441\u0438\u043d"
+      },
+      "aliases": [
+        "FT4",
+        "free T4",
+        "\u04224 \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u044b\u0439",
+        "\u0441\u0432\u043e\u0431\u043e\u0434\u043d\u044b\u0439 \u04224",
+        "slobodni T4",
+        "\u0441\u043b\u043e\u0431\u043e\u0434\u043d\u0438 \u04224"
+      ]
+    },
+    {
+      "id": "lab.ft3",
+      "context": "thyroid",
+      "labels": {
+        "en": "free triiodothyronine",
+        "ru": "\u0441\u0432\u043e\u0431\u043e\u0434\u043d\u044b\u0439 \u0442\u0440\u0438\u0439\u043e\u0434\u0442\u0438\u0440\u043e\u043d\u0438\u043d",
+        "sr-Latn": "slobodni trijodtironin",
+        "sr-Cyrl": "\u0441\u043b\u043e\u0431\u043e\u0434\u043d\u0438 \u0442\u0440\u0438\u0458\u043e\u0434\u0442\u0438\u0440\u043e\u043d\u0438\u043d"
+      },
+      "aliases": [
+        "FT3",
+        "free T3",
+        "\u04223 \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u044b\u0439",
+        "\u0441\u0432\u043e\u0431\u043e\u0434\u043d\u044b\u0439 \u04223",
+        "slobodni T3",
+        "\u0441\u043b\u043e\u0431\u043e\u0434\u043d\u0438 \u04223"
+      ]
+    },
+    {
+      "id": "lab.cbc",
+      "context": "hematology",
+      "labels": {
+        "en": "complete blood count",
+        "ru": "\u043e\u0431\u0449\u0438\u0439 \u0430\u043d\u0430\u043b\u0438\u0437 \u043a\u0440\u043e\u0432\u0438",
+        "sr-Latn": "kompletna krvna slika",
+        "sr-Cyrl": "\u043a\u043e\u043c\u043f\u043b\u0435\u0442\u043d\u0430 \u043a\u0440\u0432\u043d\u0430 \u0441\u043b\u0438\u043a\u0430"
+      },
+      "aliases": [
+        "CBC",
+        "\u041e\u0410\u041a",
+        "KKS",
+        "\u041a\u041a\u0421",
+        "full blood count"
+      ]
+    },
+    {
+      "id": "lab.hemoglobin",
+      "context": "hematology",
+      "labels": {
+        "en": "hemoglobin",
+        "ru": "\u0433\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d",
+        "sr-Latn": "hemoglobin",
+        "sr-Cyrl": "\u0445\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d"
+      },
+      "aliases": [
+        "HGB",
+        "haemoglobin",
+        "\u0433\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d\u0430",
+        "hemoglobina",
+        "\u0445\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d\u0430"
+      ]
+    },
+    {
+      "id": "lab.hematocrit",
+      "context": "hematology",
+      "labels": {
+        "en": "hematocrit",
+        "ru": "\u0433\u0435\u043c\u0430\u0442\u043e\u043a\u0440\u0438\u0442",
+        "sr-Latn": "hematokrit",
+        "sr-Cyrl": "\u0445\u0435\u043c\u0430\u0442\u043e\u043a\u0440\u0438\u0442"
+      },
+      "aliases": [
+        "HCT",
+        "haematocrit"
+      ]
+    },
+    {
+      "id": "lab.erythrocytes",
+      "context": "hematology",
+      "labels": {
+        "en": "erythrocytes",
+        "ru": "\u044d\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u044b",
+        "sr-Latn": "eritrociti",
+        "sr-Cyrl": "\u0435\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0438"
+      },
+      "aliases": [
+        "RBC",
+        "red blood cells"
+      ]
+    },
+    {
+      "id": "lab.leukocytes",
+      "context": "hematology",
+      "labels": {
+        "en": "leukocytes",
+        "ru": "\u043b\u0435\u0439\u043a\u043e\u0446\u0438\u0442\u044b",
+        "sr-Latn": "leukociti",
+        "sr-Cyrl": "\u043b\u0435\u0443\u043a\u043e\u0446\u0438\u0442\u0438"
+      },
+      "aliases": [
+        "WBC",
+        "white blood cells",
+        "leucocytes"
+      ]
+    },
+    {
+      "id": "lab.platelets",
+      "context": "hematology",
+      "labels": {
+        "en": "platelets",
+        "ru": "\u0442\u0440\u043e\u043c\u0431\u043e\u0446\u0438\u0442\u044b",
+        "sr-Latn": "trombociti",
+        "sr-Cyrl": "\u0442\u0440\u043e\u043c\u0431\u043e\u0446\u0438\u0442\u0438"
+      },
+      "aliases": [
+        "PLT",
+        "thrombocytes"
+      ]
+    },
+    {
+      "id": "lab.mcv",
+      "context": "hematology",
+      "labels": {
+        "en": "mean corpuscular volume",
+        "ru": "\u0441\u0440\u0435\u0434\u043d\u0438\u0439 \u043e\u0431\u044a\u0435\u043c \u044d\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0430",
+        "sr-Latn": "prose\u010dna zapremina eritrocita",
+        "sr-Cyrl": "\u043f\u0440\u043e\u0441\u0435\u0447\u043d\u0430 \u0437\u0430\u043f\u0440\u0435\u043c\u0438\u043d\u0430 \u0435\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0430"
+      },
+      "aliases": [
+        "MCV"
+      ]
+    },
+    {
+      "id": "lab.mch",
+      "context": "hematology",
+      "labels": {
+        "en": "mean corpuscular hemoglobin",
+        "ru": "\u0441\u0440\u0435\u0434\u043d\u0435\u0435 \u0441\u043e\u0434\u0435\u0440\u0436\u0430\u043d\u0438\u0435 \u0433\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d\u0430 \u0432 \u044d\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0435",
+        "sr-Latn": "prose\u010dan sadr\u017eaj hemoglobina u eritrocitu",
+        "sr-Cyrl": "\u043f\u0440\u043e\u0441\u0435\u0447\u0430\u043d \u0441\u0430\u0434\u0440\u0436\u0430\u0458 \u0445\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d\u0430 \u0443 \u0435\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0443"
+      },
+      "aliases": [
+        "MCH"
+      ]
+    },
+    {
+      "id": "lab.mchc",
+      "context": "hematology",
+      "labels": {
+        "en": "mean corpuscular hemoglobin concentration",
+        "ru": "\u0441\u0440\u0435\u0434\u043d\u044f\u044f \u043a\u043e\u043d\u0446\u0435\u043d\u0442\u0440\u0430\u0446\u0438\u044f \u0433\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d\u0430 \u0432 \u044d\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0435",
+        "sr-Latn": "prose\u010dna koncentracija hemoglobina u eritrocitu",
+        "sr-Cyrl": "\u043f\u0440\u043e\u0441\u0435\u0447\u043d\u0430 \u043a\u043e\u043d\u0446\u0435\u043d\u0442\u0440\u0430\u0446\u0438\u0458\u0430 \u0445\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d\u0430 \u0443 \u0435\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0443"
+      },
+      "aliases": [
+        "MCHC"
+      ]
+    },
+    {
+      "id": "lab.mpv",
+      "context": "hematology",
+      "labels": {
+        "en": "mean platelet volume",
+        "ru": "\u0441\u0440\u0435\u0434\u043d\u0438\u0439 \u043e\u0431\u044a\u0435\u043c \u0442\u0440\u043e\u043c\u0431\u043e\u0446\u0438\u0442\u0430",
+        "sr-Latn": "prose\u010dna zapremina trombocita",
+        "sr-Cyrl": "\u043f\u0440\u043e\u0441\u0435\u0447\u043d\u0430 \u0437\u0430\u043f\u0440\u0435\u043c\u0438\u043d\u0430 \u0442\u0440\u043e\u043c\u0431\u043e\u0446\u0438\u0442\u0430"
+      },
+      "aliases": [
+        "MPV"
+      ]
+    },
+    {
+      "id": "lab.rdw",
+      "context": "hematology",
+      "labels": {
+        "en": "red cell distribution width",
+        "ru": "\u0448\u0438\u0440\u0438\u043d\u0430 \u0440\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u0435\u043d\u0438\u044f \u044d\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u043e\u0432",
+        "sr-Latn": "\u0161irina distribucije eritrocita",
+        "sr-Cyrl": "\u0448\u0438\u0440\u0438\u043d\u0430 \u0434\u0438\u0441\u0442\u0440\u0438\u0431\u0443\u0446\u0438\u0458\u0435 \u0435\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0430"
+      },
+      "aliases": [
+        "RDW"
+      ]
+    },
+    {
+      "id": "lab.esr",
+      "context": "hematology",
+      "labels": {
+        "en": "erythrocyte sedimentation rate",
+        "ru": "\u0441\u043a\u043e\u0440\u043e\u0441\u0442\u044c \u043e\u0441\u0435\u0434\u0430\u043d\u0438\u044f \u044d\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u043e\u0432",
+        "sr-Latn": "sedimentacija eritrocita",
+        "sr-Cyrl": "\u0441\u0435\u0434\u0438\u043c\u0435\u043d\u0442\u0430\u0446\u0438\u0458\u0430 \u0435\u0440\u0438\u0442\u0440\u043e\u0446\u0438\u0442\u0430"
+      },
+      "aliases": [
+        "ESR",
+        "\u0421\u041e\u042d"
+      ]
+    },
+    {
+      "id": "lab.neutrophils",
+      "context": "differential",
+      "labels": {
+        "en": "neutrophils",
+        "ru": "\u043d\u0435\u0439\u0442\u0440\u043e\u0444\u0438\u043b\u044b",
+        "sr-Latn": "neutrofili",
+        "sr-Cyrl": "\u043d\u0435\u0443\u0442\u0440\u043e\u0444\u0438\u043b\u0438"
+      },
+      "aliases": []
+    },
+    {
+      "id": "lab.lymphocytes",
+      "context": "differential",
+      "labels": {
+        "en": "lymphocytes",
+        "ru": "\u043b\u0438\u043c\u0444\u043e\u0446\u0438\u0442\u044b",
+        "sr-Latn": "limfociti",
+        "sr-Cyrl": "\u043b\u0438\u043c\u0444\u043e\u0446\u0438\u0442\u0438"
+      },
+      "aliases": []
+    },
+    {
+      "id": "lab.monocytes",
+      "context": "differential",
+      "labels": {
+        "en": "monocytes",
+        "ru": "\u043c\u043e\u043d\u043e\u0446\u0438\u0442\u044b",
+        "sr-Latn": "monociti",
+        "sr-Cyrl": "\u043c\u043e\u043d\u043e\u0446\u0438\u0442\u0438"
+      },
+      "aliases": []
+    },
+    {
+      "id": "lab.eosinophils",
+      "context": "differential",
+      "labels": {
+        "en": "eosinophils",
+        "ru": "\u044d\u043e\u0437\u0438\u043d\u043e\u0444\u0438\u043b\u044b",
+        "sr-Latn": "eozinofili",
+        "sr-Cyrl": "\u0435\u043e\u0437\u0438\u043d\u043e\u0444\u0438\u043b\u0438"
+      },
+      "aliases": []
+    },
+    {
+      "id": "lab.basophils",
+      "context": "differential",
+      "labels": {
+        "en": "basophils",
+        "ru": "\u0431\u0430\u0437\u043e\u0444\u0438\u043b\u044b",
+        "sr-Latn": "bazofili",
+        "sr-Cyrl": "\u0431\u0430\u0437\u043e\u0444\u0438\u043b\u0438"
+      },
+      "aliases": []
+    }
   ]
 }

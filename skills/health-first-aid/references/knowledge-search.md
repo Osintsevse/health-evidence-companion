@@ -50,6 +50,12 @@ python -X utf8 scripts/knowledge_search.py --index /local/cache/notes.sqlite sea
 
 Put `--root` and `--index` before the command. Choose the checkout root or the installed `references/` directory containing the generated map. After changes to notes, vocabulary, catalog, policy or indexing, run `build` again. The helper refuses unrelated databases. It closes the temporary database before replacing a recognized cache.
 
+## Laboratory concept dictionary
+
+Read `search-aliases.json` → `concepts` for local `lab.*` IDs, context, preferred English, Russian and Serbian labels (`sr-Latn`, `sr-Cyrl`) and spelling variants. Preserve IDs across label edits. Give distinct measurements distinct IDs. Reject overlapping normalized aliases. Keep general navigation phrases in `groups`.
+
+Use exact labels for candidate discovery. Check specimen, fraction, method, units, comparator, date precision, uncertainty and review status before comparison. Never assign a clinical code or merge observations from lexical matches. The private observation index includes concept IDs as route terms only. Rebuild authorized views to pick up new routes. Keep private queries outside public search.
+
 ## Check proposed use before processing a publication
 
 Use `rights QUALIFIED_ID OPERATION` on the actual work and edition. Operations cover a URL pointer (`link`), verbatim excerpts (`quote`), keeping a copy (`store_text`), compiling external text into a corpus (`index_text`), supplying it to a model (`ai_input`) and sharing copies (`redistribute`). Check every applicable operation. This is local guidance, with no network enforcement.
@@ -93,4 +99,4 @@ Technical references — [SQLite FTS5](https://www.sqlite.org/fts5.html) and [Ag
 
 Run `python scripts/knowledge_search.py source medical:S769 --claims` to list affected longevity records. Use the qualified ID and claim ID to find the panel and exposure in `longevity/statistics.json`. Check the stated source location, design, population, comparator, interval and caution together. Consult `longevity/evidence-ledger.json` for reading depth and rights. A missing locator, unavailable packet or empty list leaves support unresolved. Verify permission separately and respect policy holds. The lookup covers this packet only.
 
-Reviewed prevention and geroscience comparisons link to clinical topic IDs. Check `has_disagreement` and each conflicting field before quoting a number. Source lookup includes conflicting sources. A pinned location means the reviewed inputs match. It does not imply independent appraisal. Withhold a stale or blocked result. An unverified location requires separate review. Without Python, follow claim-review.json by topic or claim ID and verify the linked section, statistics and sources manually.
+Every record in longevity/statistics.json links to clinical topic IDs. Check the relation before using a number. `describes_plan` has no observed result. For `reports_inputs_for_derivation` separate published inputs from the local calculation. Read `location_basis` when present for limits on locator verification, including indexed primary excerpts. Never infer permission from a pin. Check `has_disagreement` and each conflicting field before quoting a number. Source lookup includes conflicting sources. A pinned location means the reviewed inputs match. It does not imply independent appraisal. Withhold a stale or blocked result. An unverified location requires separate review. Without Python, follow claim-review.json by topic or claim ID and verify the linked section, statistics and sources manually.

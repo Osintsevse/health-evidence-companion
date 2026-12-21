@@ -5,6 +5,8 @@
   "storage_backend": null,
   "root_folder_id": null,
   "ledger_file_id": null,
+  "ledger_format": null,
+  "authoritative_ledger": null,
   "folder_ids": {
     "originals": null,
     "imports": null,

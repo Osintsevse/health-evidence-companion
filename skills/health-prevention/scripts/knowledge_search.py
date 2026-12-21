@@ -241,6 +241,30 @@ def _navigation_requested(query, concepts):
     return bool(words & {'where','\u0433\u0434\u0435'} and variants & {'search','searching','psychology','health'})
 
 
+def concept_index(aliases):
+    """Exact navigation labels only. Identifiers do not establish assay equivalence."""
+    result = {}
+    seen = set()
+    for record in aliases.get('concepts', []):
+        key = record['id']
+        if not re.fullmatch(r'lab\.[a-z][a-z0-9_]*', key) or key in seen or not record['context']:
+            raise ValueError('Invalid or duplicate lab concept')
+        seen.add(key)
+        labels = record['labels']
+        if set(labels) != {'en', 'ru', 'sr-Latn', 'sr-Cyrl'} or not isinstance(record['aliases'], list):
+            raise ValueError('Missing concept language or aliases')
+        values = [*labels.values(), *record['aliases']]
+        if len(values) > 32 or any(not isinstance(v, str) or len(v) > 100 or
+                                   not 1 <= len(_tokens(v)) <= 5 for v in values):
+            raise ValueError('Invalid concept labels')
+        variants = frozenset(' '.join(_tokens(v)) for v in values)
+        for term in variants:
+            if term in result:
+                raise ValueError('Ambiguous lab concept')
+            result[term] = variants
+    return result
+
+
 def _query_plan(query, aliases):
     if not isinstance(query, str) or len(query) > 500:
         raise ValueError('Query must be at most 500 characters')
@@ -255,6 +279,7 @@ def _query_plan(query, aliases):
             raise ValueError('Invalid navigation alias')
         groups.append(sorted(set(' '.join(_tokens(v)) for v in group if _tokens(v))))
     ru_groups = [{key for value in values if (key := _ru_phrase_key(value)) is not None} for values in groups]
+    exact = concept_index(aliases)
     concepts, seen = [], set()
     position = 0
     while position < len(terms):
@@ -264,22 +289,25 @@ def _query_plan(query, aliases):
             phrase_key = _ru_phrase_key(phrase) if size > 1 else None
             found = [i for i, values in enumerate(groups) if phrase in values
                      or (phrase_key is not None and phrase_key in ru_groups[i])]
-            if found:
+            extra = exact.get(phrase)
+            if found or extra:
                 consumed = size
                 break
         term = ' '.join(terms[position:position + consumed])
         position += consumed
-        if not found and consumed == 1 and _ru_key(term):
+        if not extra and not found and consumed == 1 and _ru_key(term):
             found = [i for i, values in enumerate(groups)
                      if any(' ' not in v and _ru_key(v) == _ru_key(term) for v in values)]
-        if not found and (term in STOP_WORDS or len(term) < 2):
+        if not extra and not found and (term in STOP_WORDS or len(term) < 2):
             continue
         key = ('alias', *found) if found else ('literal', term)
+        if extra:
+            key = ('concept', extra)
         if key in seen:
             continue
         seen.add(key)
-        variants = sorted({term, *(v for i in found for v in groups[i])})
-        concepts.append({'term': term, 'variants': variants, 'expanded': bool(found)})
+        variants = sorted({term, *(extra or ()), *(v for i in found for v in groups[i])})
+        concepts.append({'term': term, 'variants': variants, 'expanded': bool(found or extra)})
     return concepts
 
 
@@ -506,7 +534,8 @@ def _digest(value):
 def review_digest(pin, claims, note, sources, readings):
     """Bind the selected authored group and all its named sources, independently of local paths."""
     sid = pin['source_id']
-    sections = [s.strip() for s in note.split('\n## ') if s.startswith(sid + ' ')]
+    heading = REVIEW_HEADINGS.get(sid, sid)
+    sections = [s.strip() for s in note.split('\n## ') if s.startswith(heading + ' ')]
     if len(sections) != 1:
         raise ValueError('Missing or ambiguous evidence section: ' + sid)
     ids = {sid, *(d['source_id'] for d in pin['disagreements'])}
@@ -517,7 +546,20 @@ def review_digest(pin, claims, note, sources, readings):
 
 # Only read known packet files. Reviewed groups must not fall back to unverified
 # records when a manifest entry is removed or an ID changes.
-GEROSCIENCE_REVIEWS = {'medical:S777': {'geroscience-1', 'geroscience-2'}}
+GEROSCIENCE_REVIEWS = {
+    'medical:S777': {'geroscience-1', 'geroscience-2'},
+    'medical:S778': {'geroscience-3', 'geroscience-4'},
+    'medical:S779': {'geroscience-5'},
+    'medical:S780': {'geroscience-6'},
+    'medical:S781': {'geroscience-7'},
+    'medical:S782': {'geroscience-8', 'geroscience-9'},
+    'medical:S783': {'geroscience-10'},
+    'medical:S677': {'geroscience-11', 'geroscience-12'},
+    'medical:S784': {'geroscience-13'},
+}
+OTHER_REVIEWS = {**GEROSCIENCE_REVIEWS, 'medical:S785': {'mouse.remaining_vs_total'}}
+REVIEW_HEADINGS = {'medical:S785': 'R1.'}
+REVIEW_RELATIONS = {'medical:S780': 'describes_plan', 'medical:S785': 'reports_inputs_for_derivation'}
 
 
 def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
@@ -541,18 +583,20 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
         policy = _json(folder / 'source-use-policy.json', {})
     rules = policy.get('rules') or []
     notes = {name: (packet / name).read_text(encoding='utf-8')
-             for name in ('10_PREVENTION_EVIDENCE.md', '20_GEROSCIENCE_EVIDENCE.md')}
-    for sid, ids in GEROSCIENCE_REVIEWS.items():
+             for name in ('10_PREVENTION_EVIDENCE.md', '20_GEROSCIENCE_EVIDENCE.md',
+                          '30_RADICAL_EXTENSION_EVIDENCE.md')}
+    for sid, ids in OTHER_REVIEWS.items():
         if set(pins.get(sid, {}).get('claim_ids', [])) != ids:
             raise ValueError('Missing or changed geroscience review: ' + sid)
-    note_names = {sid: ('20_GEROSCIENCE_EVIDENCE.md' if sid in GEROSCIENCE_REVIEWS
-                        else '10_PREVENTION_EVIDENCE.md') for sid in pins}
+    note_names = {sid: ('30_RADICAL_EXTENSION_EVIDENCE.md' if sid in REVIEW_HEADINGS else
+                        '20_GEROSCIENCE_EVIDENCE.md' if sid in GEROSCIENCE_REVIEWS else
+                        '10_PREVENTION_EVIDENCE.md') for sid in pins}
     claims = {}
     for key, row in claim_rows(stats):
         if not key or key in claims:
             raise ValueError('Missing or duplicate claim ID')
         claims[key] = row
-    for sid, ids in GEROSCIENCE_REVIEWS.items():
+    for sid, ids in OTHER_REVIEWS.items():
         if any(claims.get(key, {}).get('source_id') != sid for key in ids):
             raise ValueError('Changed geroscience claim group: ' + sid)
     digests = {sid: review_digest(pin, claims, notes[note_names[sid]], sources, readings)
@@ -572,9 +616,12 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
             raise ValueError('Source URL differs from ledger: ' + key)
         source, reading = sources[sid], readings[sid]
         pointers = [_catalog_pointer(sources[s], rules) for s in sorted(related)]
+        basis = pin.get('location_basis')
+        if basis and basis['url'] != source['url']:
+            pointers.append(_catalog_pointer({**source, 'url': basis['url']}, rules))
         held = not rules or any(p['rights_status'] == 'restricted' for p in pointers)
         stale = bool(pin) and (digests[sid] != pin.get('sha256') or key not in pin['claim_ids'])
-        if not pin and key.startswith('prevention.'):
+        if not pin:
             stale = True
         location = record.get('source_location')
         status = ('policy_hold' if held else 'review_stale' if stale else 'locator_missing'
@@ -583,7 +630,8 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
         links.append({'claim_id': key, 'source_id': sid, 'source_url': source['url'],
                       'title': reading['title'], 'version': pin.get('version'), 'topic_ids': topics,
                       'relation': pin.get('relation', 'recorded_in'),
-                      'note_section': 'longevity/' + note_names[sid] + ' / ' + sid if pin else None,
+                      'note_section': 'longevity/' + note_names[sid] + ' / ' + REVIEW_HEADINGS.get(sid, sid) if pin else None,
+                      'location_basis': basis if visible else None,
                       'catalog_date': source['checked_on'], 'catalog_scope': source['reading_status'],
                       'source_location': location, 'checked_on': reading['checked_on'],
                       'location_checked_on': pin.get('location_checked_on'),
@@ -695,17 +743,49 @@ def search_sources(root, query, limit=5, domain='all'):
     # analyte. Never discard a standalone Na or an unknown qualifier.
     tokens = _tokens(query)
     original = TOKEN.findall(unicodedata.normalize('NFKC', query))
+    concepts = concept_index(_metadata(Path(root), 'search-aliases.json', {}))
     terms = set()
-    for i, token in enumerate(tokens):
-        if token in _SOURCE_STOP:
-            continue
+    i = 0
+    while i < len(tokens):
+        token = tokens[i]
         if (0 < i < len(tokens) - 1 and len(original) == len(tokens)
                 and (token == '\u043d\u0430' or original[i] == 'na')
                 and _SOURCE_TERMS.get(tokens[i - 1], set()) & {'test', 'blood', 'urine'}
-                and _SOURCE_TERMS.get(tokens[i + 1], set()) & {
-                    'sodium', 'bilirubin', 'immunoglobulins', 'iron', 'ferritin', 'a1c', 'tsh'}):
+                and (tokens[i + 1] in concepts or _SOURCE_TERMS.get(tokens[i + 1], set()) & {
+                    'sodium', 'bilirubin', 'immunoglobulins', 'iron', 'ferritin', 'a1c', 'tsh'})):
+            i += 1
             continue
-        terms.add(_SOURCE_TERMS.get(token, frozenset([token])))
+        for size in range(min(5, len(tokens) - i), 0, -1):
+            phrase = ' '.join(tokens[i:i + size])
+            if phrase in concepts:
+                terms.add(concepts[phrase])
+                break
+        else:
+            size = 1
+            if token not in _SOURCE_STOP:
+                terms.add(_SOURCE_TERMS.get(token, frozenset([token])))
+        i += size
+    # A narrower phrase must win on both sides. For example non-HDL
+    # cholesterol cannot provide an HDL cholesterol title match.
+    match_labs = any(group in terms for group in concepts.values())
+    starts = {word.split()[0] for word in concepts if ' ' in word}
+
+    def field_terms(value):
+        words = _tokens(value)
+        if not match_labs:
+            return set(words)
+        found = set()
+        pos = 0
+        while pos < len(words):
+            size = min(5, len(words) - pos) if words[pos] in starts else 1
+            while size > 1 and ' '.join(words[pos:pos + size]) not in concepts:
+                size -= 1
+            chunk = words[pos:pos + size]
+            found.add(' '.join(chunk))
+            found.update(w for w in chunk if w not in concepts)
+            pos += size
+        return found
+
     root = Path(root)
     catalog = _metadata(root, 'source-catalog.json', None)
     if catalog is None:
@@ -729,8 +809,8 @@ def search_sources(root, query, limit=5, domain='all'):
             continue
         if not terms:
             continue
-        title = set(_tokens(record.get('title', '')))
-        fields = title.union(_tokens(record.get('region', '')))
+        title = field_terms(record.get('title', ''))
+        fields = title.union(field_terms(record.get('region', '')))
         coverage = sum(bool(group & title) for group in terms)
         title_region = all(group & fields for group in terms)
         if not title_region and not coverage:
@@ -740,7 +820,7 @@ def search_sources(root, query, limit=5, domain='all'):
             # A title anchor is required. Purpose is an editorial hint, never a claim.
             if not rules or pointer['rights_status'] == 'restricted':
                 continue
-            fields.update(_tokens(record.get('purpose', '').replace('_', ' ')))
+            fields.update(field_terms(record.get('purpose', '').replace('_', ' ')))
             if not all(group & fields for group in terms):
                 continue
         pointer['purpose_match_needed'] = not title_region

@@ -4,7 +4,7 @@ General owner-authorized record workflow. Actual documents, dates, medicine hist
 
 ## Start without requiring layout coaching
 
-Reuse the chosen archive and its single authoritative ledger. For a new archive, put originals, database, import journals, backups, configuration, generators and derived JSON in a system area. Put all current reader documents in one reader area with an entry point and navigation. Use one accepted source model to generate HTML, human-readable summaries and optional native Sheets. Keep the selected folder names, schema, commands and version with that owner's archive; do not transplant another person's paths or configuration.
+Reuse the chosen archive and its single authoritative ledger. For a new archive, put originals, ledger, import journals, backups, configuration, generators and derived JSON in a system area. Put all current reader documents in one reader area with an entry point and navigation. Use one accepted source model to generate HTML, human-readable summaries and optional native Sheets. Keep the selected folder names, schema, commands and version with that owner's archive; do not transplant another person's paths or configuration.
 
 Default readable views start with summaries, then source-linked details: overview; preserved vaccination layout; analytes in rows and dated laboratory events in columns; measurements; visits/reports; diagnoses sorted by date with first/last mentions; separate allergies/reactions; medication-use timeline; originals/parsed documents; and clarification. Module 22 governs safe display aliases and feedback. Generate static assets without external requests. A native Sheet can be used directly in Drive, while HTML may need a local synchronized file or download.
 

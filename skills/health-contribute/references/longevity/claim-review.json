@@ -133,6 +133,219 @@
       },
       "disagreements": [],
       "sha256": "984cd90d1be2de78256a0624900877bc21c803c57f52b38be66d90dc651995ea"
+    },
+    {
+      "source_id": "medical:S778",
+      "topic_ids": [
+        "expanded-movement",
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "geroscience-3",
+        "geroscience-4"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Stanfield et al. 2026, DOI 10.1002/jcsm.70274",
+      "scope": {
+        "geroscience-3": "Abstract, Results and Table 5, 30-second chair stand, week 13, primary intention-to-treat contrast",
+        "geroscience-4": "Safety results and Table 6, participants with at least one adverse event, total events and event rate ratio"
+      },
+      "location_basis": {
+        "kind": "indexed_primary_excerpt",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13082878/",
+        "limits": "Indexed trial abstract and selected outcome and safety rows. No fresh full-text or participant-level audit."
+      },
+      "disagreements": [],
+      "sha256": "628474bc6af8b1f8fc635009b44a661f0d4791ab0ebd05653b45254585bdf91a"
+    },
+    {
+      "source_id": "medical:S779",
+      "topic_ids": [
+        "chronic",
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "geroscience-5"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Lee et al. Diabetes Care 2021, DOI 10.2337/dc21-1046",
+      "scope": {
+        "geroscience-5": "Abstract and Table 3, All cause row, placebo and metformin counts and rates, metformin versus placebo HR"
+      },
+      "location_basis": {
+        "kind": "primary_sections",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8669534/",
+        "limits": "Original assignment comparison. Table 2 alone has counts, not the rates and hazard ratio."
+      },
+      "disagreements": [],
+      "sha256": "84f6e9c31e0836ed2573b93f8d2dbe8597f054c29fd9a579f63f69adde4be8ce"
+    },
+    {
+      "source_id": "medical:S780",
+      "topic_ids": [
+        "expanded-frontier",
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "geroscience-6"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "describes_plan",
+      "version": "AFAR TAME, undated project page",
+      "scope": {
+        "geroscience-6": "What is the TAME Trial, duration once launched and fundraising sections"
+      },
+      "location_basis": {
+        "kind": "indexed_primary_excerpt",
+        "url": "https://www.afar.org/tame-trial",
+        "limits": "Indexed planning and fundraising text only. No live trial status, registration or efficacy verification."
+      },
+      "disagreements": [],
+      "sha256": "20d7c4bd3b0ac3e50013a6e57e28fd32b7116fad066d9ad90a2214d73286cc1e"
+    },
+    {
+      "source_id": "medical:S781",
+      "topic_ids": [
+        "expanded-frontier",
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "geroscience-7"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Farr et al. Nature Medicine 2024, DOI 10.1038/s41591-024-03096-2",
+      "scope": {
+        "geroscience-7": "Abstract, primary endpoint and Figure 3a caption, 20-week serum CTx percent change, medians and IQR"
+      },
+      "location_basis": {
+        "kind": "abstract_and_caption",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38956196/",
+        "limits": "PubMed abstract and figure legend only. No new full-text or reuse clearance."
+      },
+      "disagreements": [],
+      "sha256": "279ad432087f8c9375a97f34b0ba434cf5bf9ed4e40b2ae8c5394526fa820a2e"
+    },
+    {
+      "source_id": "medical:S782",
+      "topic_ids": [
+        "expanded-frontier",
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "geroscience-8",
+        "geroscience-9"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Igarashi et al. 2026, DOI 10.1038/s41514-026-00482-7, article in press",
+      "scope": {
+        "geroscience-8": "Table 8, All row, hearing change to week 24 and FDR-adjusted comparison",
+        "geroscience-9": "Results, adverse events and Table 2, participants with any event in the safety population"
+      },
+      "location_basis": {
+        "kind": "indexed_primary_excerpt",
+        "url": "https://www.nature.com/articles/s41514-026-00482-7_reference.pdf",
+        "limits": "Indexed publisher article-in-press extracts only. Check for revisions before reuse. No new full-text review."
+      },
+      "disagreements": [],
+      "sha256": "29c07796a6bf2779f17ed95981242175649b76172a894f78a1ec97d718f0e0e2"
+    },
+    {
+      "source_id": "medical:S783",
+      "topic_ids": [
+        "adult-healthy-ageing",
+        "neuro"
+      ],
+      "claim_ids": [
+        "geroscience-10"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Schwarz et al. JAMA Network Open 2022, DOI 10.1001/jamanetworkopen.2022.13875",
+      "scope": {
+        "geroscience-10": "Abstract, Statistical Analysis and Results with Figures 2 and 3, adjusted 12-month mnemonic discrimination difference"
+      },
+      "location_basis": {
+        "kind": "primary_sections",
+        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2792725",
+        "limits": "Publisher abstract and primary analysis. Do not substitute the per-protocol comparison."
+      },
+      "disagreements": [],
+      "sha256": "ee67d5c95a924c6997396e90942ba5377863a07529c51fe02088308df399181c"
+    },
+    {
+      "source_id": "medical:S677",
+      "topic_ids": [
+        "nutrition",
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "geroscience-11",
+        "geroscience-12"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Waziry et al. Nature Aging 2023, DOI 10.1038/s43587-022-00357-y",
+      "scope": {
+        "geroscience-11": "Results accompanying Figure 2, 24-month DunedinPACE treatment effect and pace interpretation",
+        "geroscience-12": "Results accompanying Figure 2, 24-month PhenoAge and GrimAge intention-to-treat effects"
+      },
+      "location_basis": {
+        "kind": "indexed_primary_excerpt",
+        "url": "https://www.nature.com/articles/s43587-022-00357-y",
+        "limits": "Indexed primary publication excerpts for methylation outcomes only. Same trial as medical:S784."
+      },
+      "disagreements": [],
+      "sha256": "1df2725163491bb42696392261d94db63e178c8b7205444b1fd608d0999ec19f"
+    },
+    {
+      "source_id": "medical:S784",
+      "topic_ids": [
+        "nutrition",
+        "adult-healthy-ageing"
+      ],
+      "claim_ids": [
+        "geroscience-13"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports",
+      "version": "Romashkan et al. Oncotarget 2016, DOI 10.18632/oncotarget.8093",
+      "scope": {
+        "geroscience-13": "Results, Excessive bone loss and Drop in hematocrit levels, participant counts and permanent withdrawals"
+      },
+      "location_basis": {
+        "kind": "primary_sections",
+        "url": "https://www.oncotarget.com/article/8093/text/",
+        "limits": "Safety follow-up, same trial as medical:S677. Counts refer to participants triggering surveillance."
+      },
+      "disagreements": [],
+      "sha256": "11858cf3809747caac7028744f0e1cfa6ca43290d4b136a30bf11e6e2d8882e5"
+    },
+    {
+      "source_id": "medical:S785",
+      "topic_ids": [
+        "expanded-frontier",
+        "expanded-papers"
+      ],
+      "claim_ids": [
+        "mouse.remaining_vs_total"
+      ],
+      "location_checked_on": "2026-12-21",
+      "relation": "reports_inputs_for_derivation",
+      "version": "Cano Macip et al. 2024, DOI 10.1089/cell.2023.0072",
+      "scope": {
+        "mouse.remaining_vs_total": "Results, Figure 1b and 1c and accompanying text, remaining median lifespan from week 124 versus concurrent controls"
+      },
+      "location_basis": {
+        "kind": "primary_sections",
+        "url": "https://doi.org/10.1089/cell.2023.0072",
+        "limits": "Mouse study only. Reported inputs are distinct from derived total-age calculations."
+      },
+      "disagreements": [],
+      "sha256": "4bc4a3b4c1515066858cde8e7e9b862c13a2ce8a79b844360fcc8292f3290c46"
     }
   ]
 }
