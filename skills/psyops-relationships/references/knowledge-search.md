@@ -35,6 +35,7 @@ python -X utf8 scripts/knowledge_search.py sources "registar lekova Srbije" --do
 python -X utf8 scripts/knowledge_search.py source psychology:S104
 python -X utf8 scripts/knowledge_search.py claims --topic medicines
 python -X utf8 scripts/knowledge_search.py claims --id prevention.statin_primary_prevention_mortality
+python -X utf8 scripts/knowledge_search.py rights medical:S777 quote
 python -X utf8 scripts/knowledge_search.py status
 ```
 
@@ -48,6 +49,16 @@ python -X utf8 scripts/knowledge_search.py --index /local/cache/notes.sqlite sea
 ```
 
 Put `--root` and `--index` before the command. Choose the checkout root or the installed `references/` directory containing the generated map. After changes to notes, vocabulary, catalog, policy or indexing, run `build` again. The helper refuses unrelated databases. It closes the temporary database before replacing a recognized cache.
+
+## Check proposed use before processing a publication
+
+Use `rights QUALIFIED_ID OPERATION` on the actual work and edition. Operations cover a URL pointer (`link`), verbatim excerpts (`quote`), keeping a copy (`store_text`), compiling external text into a corpus (`index_text`), supplying it to a model (`ai_input`) and sharing copies (`redistribute`). Check every applicable operation. This is local guidance, with no network enforcement.
+
+- `prohibited` → stop that operation. `policy_hold` → project restriction or unresolved rule. Keep permitted historical metadata only. Never bypass through mirrors.
+- `conditional` → verify current terms, edition, material, jurisdiction and every requirement before use. Check separately credited content separately.
+- `unknown`, `review_required`, missing policy or error → inspect primary terms first or choose an independently usable source. Never infer a ban or a grant.
+
+Without code, read `source-use-policy.json`. Match rule IDs, hostname and path, then qualified ID, exact URL, title and catalog date in `publication_reviews`. A prohibition wins over a hold, which wins over a conditional review. Never generalize across editions, sites or operations. Update evidence links, terms locator, scope, version and review date when conditions change. An unchanged URL alone cannot prove unchanged terms.
 
 ## Query and result limits
 

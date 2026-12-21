@@ -7,10 +7,10 @@ from urllib.parse import urlparse
 
 def matching_rules(url, policy):
     parsed = urlparse(url)
-    hostname = (parsed.hostname or '').lower()
+    hostname = (parsed.hostname or '').lower().rstrip('.')
     return [rule for rule in policy.get('rules', [])
             if (hostname == rule['host_suffix'] or hostname.endswith('.' + rule['host_suffix']))
-            and parsed.path.startswith(rule.get('path_prefix', '/'))
+            and (parsed.path or '/').startswith(rule.get('path_prefix', '/'))
             and not rule.get('verified_permission_available', False)]
 
 

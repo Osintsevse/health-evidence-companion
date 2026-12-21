@@ -319,6 +319,8 @@ def validate(root=ROOT):
     validate_import_amendments(root)
     from source_policy import validate_active_citations
     validate_active_citations(root)
+    from knowledge_search import _use_reviews
+    _use_reviews(root)
     validate_claims(root)
     require(json.loads((root/'knowledge/source-catalog.json').read_text(encoding='utf-8'))==catalog(root),'Stale unified source catalog')
     require((root/'skills/health-contribute/scripts/source_review.py').read_bytes()==(root/'scripts/source_review.py').read_bytes(),'Stale bundled source review helper')

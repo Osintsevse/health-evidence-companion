@@ -420,5 +420,68 @@ class KnowledgeSearchTests(unittest.TestCase):
         self.assertEqual(result['sources'][0]['active_use'],'bibliographic_only')
         self.assertFalse(result['sources'][0]['permission_inferred'])
 
+class PublicationRightsTests(unittest.TestCase):
+    root = Path(__file__).resolve().parents[1]
+
+    def test_only_documented_operations_in_checkout_and_skill(self):
+        for root in (self.root, self.root/'skills/health-research/references'):
+            for op in searcher.USE_OPERATIONS:
+                result = searcher.check_use(root, 'medical:S777', op)
+                self.assertEqual(result['status'], 'conditional' if op in ('quote', 'redistribute') else 'unknown')
+                self.assertFalse(result['permission_inferred'])
+                self.assertFalse(result['external_content_fetched'])
+            self.assertEqual(searcher.check_use(root, 'medical:S07', 'ai_input')['status'], 'policy_hold')
+            with self.assertRaises(ValueError):
+                searcher.check_use(root, 'S777', 'quote')
+            with self.assertRaises(ValueError):
+                searcher.check_use(root, 'medical:S777', 'other')
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.folder = Path(tmp.name)
+        src = self.root/'knowledge'
+        self.policy = json.loads((src/'clinical/source-use-policy.json').read_text('utf8'))
+        self.row = next(r for r in json.loads((src/'source-catalog.json').read_text('utf8'))['records']
+                        if r['qualified_id'] == 'medical:S777')
+        self.review = self.policy['publication_reviews'][0]
+
+    def run_check(self, operation):
+        (self.folder/'source-catalog.json').write_text(json.dumps({'records':[self.row]}), encoding='utf8')
+        (self.folder/'source-use-policy.json').write_text(json.dumps(self.policy), encoding='utf8')
+        return searcher.check_use(self.folder, 'medical:S777', operation)
+
+    def test_rule_precedence_and_host_boundaries(self):
+        self.row['url'] = self.review['url'] = 'https://www.childrenscolorado.org./example'
+        self.assertEqual(self.run_check('index_text')['status'], 'prohibited')
+        self.assertEqual(self.run_check('quote')['status'], 'policy_hold')
+        self.row['url'] = self.review['url'] = 'https://notchildrenscolorado.org/example'
+        self.assertEqual(self.run_check('index_text')['status'], 'unknown')
+        self.row['source_use_rule_ids'] = ['missing-rule']
+        self.assertEqual(self.run_check('quote')['status'], 'policy_hold')
+
+    def test_encyclopedia_paths_only(self):
+        for path in ('ency/', 'spanish/ency/', 'about/'):
+            self.row['url'] = self.review['url'] = 'https://medlineplus.gov/' + path
+            self.assertEqual(self.run_check('ai_input')['status'],
+                             'unknown' if path == 'about/' else 'policy_hold')
+
+    def test_missing_stale_or_ambiguous_reviews(self):
+        self.row['title'] += ' changed'
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+        self.row['title'] = self.review['title']
+        self.review['operations'].append(self.review['operations'][0])
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+        self.review['operations'].pop()
+        self.review['basis_urls'] = []
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+        self.policy['rules'] = []
+        with self.assertRaises(ValueError):
+            self.run_check('quote')
+
+
 if __name__ == '__main__':
     unittest.main()

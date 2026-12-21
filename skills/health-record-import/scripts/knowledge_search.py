@@ -667,7 +667,8 @@ def _catalog_pointer(record, rules):
     held = matched or declared or active != 'not_determined'
     pointer = {'qualified_id': record['qualified_id'], 'active_use': active,
                'rights_status': 'restricted' if held else 'unknown',
-               'rights_rules': [{k: rule[k] for k in ('id', 'action', 'limits', 'verified_permission_available', 'basis_urls')
+               'rights_rules': [{k: rule[k] for k in ('id', 'action', 'limits', 'verified_permission_available', 'basis_urls',
+                                                    'terms_checked_on', 'terms_locator', 'prohibited_operations')
                                  if k in rule} for rule in matched],
                'unresolved_rule_ids': unresolved, 'permission_inferred': False,
                'citation_scope': 'bibliographic pointer only; no claim support or permission established',
@@ -752,6 +753,76 @@ def search_sources(root, query, limit=5, domain='all'):
             'results': [item[-1] for item in sorted(ranked)[:limit]]}
 
 
+USE_OPERATIONS = ('link', 'quote', 'store_text', 'index_text', 'ai_input', 'redistribute')
+
+
+def _use_reviews(root):
+    from datetime import date
+    catalog = _metadata(root, 'source-catalog.json', {})
+    sources = _keyed(catalog['records'], 'qualified_id')
+    policy = _metadata(root, 'clinical/source-use-policy.json', None)
+    if policy is None:
+        policy = _metadata(root, 'source-use-policy.json', {})
+    if (policy.get('schema') != 'external-clinical-source-use-v1' or
+            policy.get('permission_assumed') is not False or not policy.get('rules')):
+        raise ValueError('Missing or invalid source-use policy')
+    rules = _keyed(policy['rules'], 'id')
+    reviews = _keyed(policy['publication_reviews'], 'qualified_id')
+    for rule in rules.values():
+        denied = rule.get('prohibited_operations', [])
+        if not isinstance(denied, list) or not set(denied) <= set(USE_OPERATIONS):
+            raise ValueError('Invalid prohibited operation')
+        if denied:
+            date.fromisoformat(rule['terms_checked_on'])
+    for sid, review in reviews.items():
+        source = sources.get(sid)
+        if not source or any(review[key] != source[key] for key in ('title', 'url', 'checked_on')):
+            raise ValueError('Changed publication identity or reading date: ' + sid)
+        if date.fromisoformat(review['terms_checked_on']) < date.fromisoformat(review['checked_on']):
+            raise ValueError('Review predates catalog check: ' + sid)
+        if (not all(isinstance(review[k], str) and review[k].strip()
+                    for k in ('version', 'scope', 'terms_locator')) or
+                not isinstance(review['basis_urls'], list) or not review['basis_urls'] or
+                not all(isinstance(u, str) and u.startswith('https://') for u in review['basis_urls'])):
+            raise ValueError('Incomplete rights evidence: ' + sid)
+        decisions = _keyed(review['operations'], 'operation')
+        if not decisions or not decisions.keys() <= set(USE_OPERATIONS):
+            raise ValueError('Invalid operation: ' + sid)
+        for decision in decisions.values():
+            if (decision['status'] not in ('conditional', 'prohibited', 'review_required') or
+                    not isinstance(decision['requirements'], str) or not decision['requirements'].strip()):
+                raise ValueError('Invalid decision or missing conditions: ' + sid)
+    return sources, rules, reviews
+
+
+def check_use(root, qualified_id, operation):
+    """Offline triage of the named use of external material. Never authorizes an action."""
+    if operation not in USE_OPERATIONS:
+        raise ValueError('Unknown operation')
+    sources, rules, reviews = _use_reviews(Path(root))
+    if qualified_id not in sources:
+        raise ValueError('Unknown qualified source ID')
+    source = sources[qualified_id]
+    pointer = _catalog_pointer(source, rules.values())
+    review = reviews.get(qualified_id)
+    decision = next((d for d in review['operations'] if d['operation'] == operation), None) if review else None
+    denials = [r['id'] for r in pointer['rights_rules']
+               if operation in rules[r['id']].get('prohibited_operations', [])]
+    status = decision['status'] if decision else 'unknown'
+    if denials:
+        status = 'prohibited'
+    elif pointer['rights_status'] == 'restricted' and status != 'prohibited':
+        status = 'policy_hold'
+    return {'schema': 'publication-use-v1', 'qualified_id': qualified_id, 'url': source['url'],
+            'operation': operation, 'status': status, 'prohibiting_rules': denials,
+            'matched_rules': pointer['rights_rules'], 'unresolved_rule_ids': pointer['unresolved_rule_ids'],
+            'review': {k: v for k, v in review.items() if k != 'operations'} if review else None,
+            'requirements': decision['requirements'] if decision and status == decision['status'] else None,
+            'next_step': 'verify_scope_and_conditions' if status == 'conditional' else
+                         'stop' if status in ('prohibited', 'policy_hold') else 'check_terms_first',
+            'permission_inferred': False, 'external_content_fetched': False}
+
+
 def lookup_source(root, qualified_id):
     if not re.fullmatch(r'(?:medical|psychology):S\d{2,}', qualified_id):
         raise ValueError('Use an explicit medical:Sxx or psychology:Sxx source ID')
@@ -800,6 +871,9 @@ def main(argv=None):
     selector = trace.add_mutually_exclusive_group(required=True)
     selector.add_argument('--topic')
     selector.add_argument('--id', dest='claim_id')
+    rights = sub.add_parser('rights', help='Check one proposed use of an external publication')
+    rights.add_argument('qualified_id')
+    rights.add_argument('operation', choices=USE_OPERATIONS)
     source = sub.add_parser('source')
     source.add_argument('qualified_id')
     source.add_argument('--claims', action='store_true', help='Include statistical claim links in the longevity packet')
@@ -814,6 +888,8 @@ def main(argv=None):
             result = search_sources(root, args.query, args.limit, args.domain)
         elif args.command == 'claims':
             result = claim_links(root, topic=args.topic, claim_id=args.claim_id)
+        elif args.command == 'rights':
+            result = check_use(root, args.qualified_id, args.operation)
         elif args.command == 'source':
             result = lookup_source(root, args.qualified_id)
             if args.claims:

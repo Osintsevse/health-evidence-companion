@@ -24,7 +24,20 @@
       "action": "exclude_ai_restricted_adam_pages_and_mirrors",
       "verified_permission_available": false,
       "basis_urls": [
-        "https://medlineplus.gov/ency/article/003310.htm"
+        "https://medlineplus.gov/ency/article/003310.htm",
+        "https://medlineplus.gov/about/using/usingcontent/"
+      ],
+      "limits": "This concerns third-party A.D.A.M. encyclopedia pages, not every independently authored federal MedlinePlus resource. Check the actual provider; a government hostname is insufficient."
+    },
+    {
+      "id": "adam-medlineplus-spanish-encyclopedia",
+      "host_suffix": "medlineplus.gov",
+      "path_prefix": "/spanish/ency/",
+      "action": "exclude_ai_restricted_adam_pages_and_mirrors",
+      "verified_permission_available": false,
+      "basis_urls": [
+        "https://medlineplus.gov/ency/article/003310.htm",
+        "https://medlineplus.gov/about/using/usingcontent/"
       ],
       "limits": "This concerns third-party A.D.A.M. encyclopedia pages, not every independently authored federal MedlinePlus resource. Check the actual provider; a government hostname is insufficient."
     },
@@ -37,7 +50,12 @@
       "basis_urls": [
         "https://www.childrenscolorado.org/terms-of-use/"
       ],
-      "limits": "Targeted terms review for this contribution; no broader legal conclusion about every ordinary human use is made."
+      "limits": "Targeted terms review for this contribution; no broader legal conclusion about every ordinary human use is made.",
+      "prohibited_operations": [
+        "index_text"
+      ],
+      "terms_checked_on": "2026-12-21",
+      "terms_locator": "Restrictions on your use of the website, item 6. Manual and automated compilation."
     },
     {
       "id": "openstax-ai-permission",
@@ -126,6 +144,36 @@
     "Use independently authored usable primary guidance instead; omit unsupported exact algorithms or thresholds.",
     "Preserved historical source IDs and bibliographic links do not grant current AI reuse permission.",
     "Ordinary copyright is not automatically an AI ban: retain brief original factual synthesis and citations with actual source rights, without copying protected expression, questionnaires, tables or algorithms.",
-    "Runtime source selection must follow this policy; no built-in browser filter or permission negotiation is implemented."
+    "Runtime source selection must follow this policy; no built-in browser filter or permission negotiation is implemented.",
+    "Check each operation separately with knowledge_search.py rights. Never infer AI input or indexing permission from quotation or redistribution terms. Stop on prohibitions and policy holds. Verify unknown uses and all conditions before proceeding."
+  ],
+  "publication_reviews": [
+    {
+      "qualified_id": "medical:S777",
+      "url": "https://www.aging-us.com/article/206235/text",
+      "title": "Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial results",
+      "checked_on": "2026-10-18",
+      "version": "Aging 2025-04-04, DOI 10.18632/aging.206235",
+      "scope": "Original author text covered by CC BY 4.0 only. Excludes third-party content, supplements, participant data and unrelated site materials.",
+      "terms_checked_on": "2026-12-21",
+      "terms_locator": "Article copyright notice and Creative Commons Attribution 4.0, sections 2 and 3",
+      "basis_urls": [
+        "https://www.aging-us.com/article/206235/text",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+      ],
+      "operations": [
+        {
+          "operation": "quote",
+          "status": "conditional",
+          "requirements": "Credit Moel et al. (2025), retain supplied notices, link the source and CC BY 4.0, mark modifications and avoid implied endorsement or added restrictions."
+        },
+        {
+          "operation": "redistribute",
+          "status": "conditional",
+          "requirements": "Credit Moel et al. (2025), retain supplied notices, link the source and CC BY 4.0, mark modifications and avoid implied endorsement or added restrictions."
+        }
+      ]
+    }
   ]
 }
