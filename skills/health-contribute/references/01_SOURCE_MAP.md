@@ -10237,3 +10237,11 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Distinguish dry powder loading from successful inhalation.
 - Checked: 2026-12-20
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1278 - VA Lexington Health Care, Telehealth Urgent Care
+- URL: https://www.va.gov/lexington-health-care/programs/telehealth-urgent-care/
+- Region: US
+- Reading status: Updated June 4, 2026. Read the life-threatening symptoms section, including breathing difficulty and uncontrolled bleeding.
+- Purpose: Interrupt history intake for immediate emergency help.
+- Checked: 2026-12-21
+- Active-use disposition: not_determined (not a permission grant)

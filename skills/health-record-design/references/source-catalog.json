@@ -1,7 +1,7 @@
 {
   "schema": "unified-source-catalog-v1",
-  "record_count": 1394,
-  "unique_url_count": 1390,
+  "record_count": 1395,
+  "unique_url_count": 1391,
   "records": [
     {
       "namespace": "medical",
@@ -20543,6 +20543,22 @@
       "reading_status": "Prescribing information revised September 2022, Instructions for Use revised September 2020. Read selected sections 2.3, 2.4, 17 and device instructions on cap movement, counter, handling and discard limits. No stock claim or recommendation to switch products.",
       "limitations": "Prescribing information revised September 2022, Instructions for Use revised September 2020. Read selected sections 2.3, 2.4, 17 and device instructions on cap movement, counter, handling and discard limits. No stock claim or recommendation to switch products.",
       "purpose": "Distinguish dry powder loading from successful inhalation.",
+      "region": "US",
+      "canonical_path": "knowledge/sources.json",
+      "active_use": "not_determined",
+      "source_use_rule_ids": [],
+      "permission_inferred": false
+    },
+    {
+      "namespace": "medical",
+      "id": "S1278",
+      "qualified_id": "medical:S1278",
+      "title": "VA Lexington Health Care, Telehealth Urgent Care",
+      "url": "https://www.va.gov/lexington-health-care/programs/telehealth-urgent-care/",
+      "checked_on": "2026-12-21",
+      "reading_status": "Updated June 4, 2026. Read the life-threatening symptoms section, including breathing difficulty and uncontrolled bleeding.",
+      "limitations": "Updated June 4, 2026. Read the life-threatening symptoms section, including breathing difficulty and uncontrolled bleeding.",
+      "purpose": "Interrupt history intake for immediate emergency help.",
       "region": "US",
       "canonical_path": "knowledge/sources.json",
       "active_use": "not_determined",

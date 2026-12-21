@@ -1,5 +1,6 @@
 """Structural checks for the voluntary history workflow, not clinical validation."""
 from pathlib import Path
+import json
 import re
 import unittest
 
@@ -16,6 +17,20 @@ class HistoryInterviewTests(unittest.TestCase):
                 self.assertIn(f"(references/{name})", instructions)
                 self.assertEqual((ROOT / "docs" / name).read_bytes(),
                                  (SKILL / "references" / name).read_bytes())
+
+    def test_emergency_source_in_installed_form(self):
+        refs = SKILL / "references"
+        form = (refs / "history-questionnaire.md").read_text(encoding="utf-8")
+        warning = form.split("\n\n")[1]
+        self.assertIn("call local emergency services now", warning)
+        self.assertNotIn("medlineplus.gov/ency/", form.lower())
+        reviews = json.loads((refs / "source-review.json").read_text(encoding="utf-8"))
+        review, = [r for r in reviews["records"] if r["local_key"] == "history-emergency-stop"]
+        self.assertIn("medical:" + review["source_id"], warning)
+        self.assertIn("(" + review["url"] + ")", warning)
+        self.assertIn("https://department.va.gov/copyright-policy/", review["rights"])
+        sources = json.loads((refs / "sources.json").read_text(encoding="utf-8"))
+        self.assertIn((review["source_id"], review["url"]), {(s["id"], s["url"]) for s in sources})
 
     def test_stable_answer_ids(self):
         form = (ROOT / "docs/history-questionnaire.md").read_text(encoding="utf-8")

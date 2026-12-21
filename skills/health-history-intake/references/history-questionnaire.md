@@ -1,6 +1,6 @@
 # Medical history questionnaire
 
-For current breathing difficulty, bleeding that will not stop or other immediate threats to life, stop and call local emergency services now. [Emergency signs, MedlinePlus](https://medlineplus.gov/ency/article/001927.htm).
+For current breathing difficulty, bleeding that will not stop or other immediate threats to life, stop and call local emergency services now. [medical:S1278 — VA Lexington, life-threatening symptoms](https://www.va.gov/lexington-health-care/programs/telehealth-urgent-care/).
 
 Use one form per person. Reply by number all at once or by section. For example, "03 no, 12 unknown, 30 and 31 later". Choose compatible options together. Any item can take free text, unknown, not applicable, skip or later. Blanks remain unanswered. Omit names, addresses and document numbers. Correct by number and repeat rows for separate events.
 
