@@ -81,6 +81,55 @@ class KnowledgeSearchTests(unittest.TestCase):
     def save(self, name, data):
         (self.root / name).write_text(json.dumps(data), encoding='utf-8')
 
+    def test_catalog_search_uses_only_bibliographic_metadata(self):
+        root = Path(__file__).resolve().parents[1]
+        for sid, queries in (
+            ('medical:S76', ('\u0440\u0435\u0435\u0441\u0442\u0440 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442\u043e\u0432 \u0421\u0435\u0440\u0431\u0438\u0438', 'Serbian medicines registry',
+                             'registar lekova Srbije', '\u0440\u0435\u0433\u0438\u0441\u0442\u0430\u0440 \u043b\u0435\u043a\u043e\u0432\u0430 \u0421\u0440\u0431\u0438\u0458\u0435')),
+            ('medical:S138', ('\u0442\u0438\u043f\u044b \u0448\u043a\u0430\u043b LOINC', 'LOINC scale types', 'LOINC vrste skala', 'LOINC \u0432\u0440\u0441\u0442\u0435 \u0441\u043a\u0430\u043b\u0430')),
+            ('medical:S139', ('\u043c\u0435\u0442\u043e\u0434 LOINC', 'LOINC method')),
+            ('medical:S160', ('\u0441\u043d\u0438\u0436\u0435\u043d\u043d\u0430\u044f \u043f\u0435\u043d\u0435\u0442\u0440\u0430\u043d\u0442\u043d\u043e\u0441\u0442\u044c', 'reduced penetrance', 'smanjena penetrantnost',
+                              '\u0441\u043c\u0430\u045a\u0435\u043d\u0430 \u043f\u0435\u043d\u0435\u0442\u0440\u0430\u043d\u0442\u043d\u043e\u0441\u0442', 'variable expressivity')),
+        ):
+            for query in queries:
+                with self.subTest(query=query):
+                    result = searcher.search_sources(root, query, limit=1)
+                    self.assertEqual(result['results'][0]['qualified_id'], sid)
+                    self.assertFalse(result['external_content_fetched'])
+                    self.assertFalse(result['results'][0]['permission_inferred'])
+        for query in ('LOINC imaginary-marker-123456', 'medical:S999999', 'the'):
+            self.assertEqual(searcher.search_sources(root, query)['results'], [])
+        self.assertEqual(searcher.search_sources(root, 'medical:S12', domain='psychology')['results'], [])
+        self.assertEqual(searcher.search_sources(root, 'psychology:S12')['results'][0]['qualified_id'], 'psychology:S12')
+        self.assertTrue(searcher.search_sources(root, 'LOINC', limit=1)['truncated'])
+        for query, limit, domain in [('S12', 1, 'all'), ('x', 21, 'all'), ('x', 0, 'all'),
+                                     ('x', 1, 'private'), ('x ' * 25, 1, 'all'), ('x' * 501, 1, 'all')]:
+            with self.assertRaises(ValueError):
+                searcher.search_sources(root, query, limit, domain)
+
+    def test_catalog_search_combines_current_policy_and_record_holds(self):
+        (self.root / 'references').mkdir()
+        self.save('references/source-catalog.json', {'records': [
+            {'qualified_id': 'medical:S10', 'title': 'Notes', 'active_use': 'not_determined',
+             'url': 'https://sub.restricted.example/held/page'},
+            {'qualified_id': 'medical:S11', 'title': 'Notes', 'active_use': 'rights_metadata_only',
+             'url': 'https://elsewhere.example/', 'source_use_rule_ids': ['rule', 'legacy']},
+            {'qualified_id': 'medical:S12', 'title': 'Notes', 'active_use': 'not_determined',
+             'url': 'https://restricted.example/other', 'purpose': 'unlisted'},
+        ]})
+        self.save('references/source-use-policy.json', {'rules': [
+            {'id': 'rule', 'host_suffix': 'restricted.example', 'path_prefix': '/held/',
+             'action': 'exclude', 'limits': 'No reuse'}]})
+        first, second, last = searcher.search_sources(self.root / 'references', 'notes')['results']
+        self.assertEqual(first['rights_status'], 'restricted')
+        self.assertEqual(first['rights_rules'][0]['action'], 'exclude')
+        self.assertEqual(second['active_use'], 'rights_metadata_only')
+        self.assertEqual(second['rights_rules'][0]['limits'], 'No reuse')
+        self.assertEqual(second['unresolved_rule_ids'], ['legacy'])
+        self.assertEqual(last['rights_status'], 'unknown')
+        self.assertFalse(last['permission_inferred'])
+        self.assertEqual(searcher.search_sources(self.root / 'references', 'unlisted')['results'], [])
+
     def test_aliases_fences_exact_locator_and_provenance(self):
         result = searcher.search(self.root, '\u0434\u0435\u0442\u0441\u043a\u0430\u044f \u0430\u0441\u0442\u043c\u0430')['results'][0]
         self.assertEqual(result['heading'], 'Asthma')

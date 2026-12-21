@@ -529,6 +529,103 @@ def claim_links(root, qualified_id, catalog):
             'display_rules': stats['display_rules']}
 
 
+# Catalog vocabulary is intentionally separate from symptom aliases. Every
+# significant term must match, including unfamiliar product or variant names.
+_SOURCE_WORDS = (
+    'register registry registries \u0440\u0435\u0435\u0441\u0442\u0440 \u0440\u0435\u0435\u0441\u0442\u0440\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0435 \u0440\u0435\u0433\u0438\u0441\u0442\u0440 registar registra registru \u0440\u0435\u0433\u0438\u0441\u0442\u0430\u0440 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0443',
+    'medicine medicines drug drugs \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u043e \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0430 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442\u043e\u0432 lek leka lekova lekovi \u043b\u0435\u043a \u043b\u0435\u043a\u0430 \u043b\u0435\u043a\u043e\u0432\u0430 \u043b\u0435\u043a\u043e\u0432\u0438',
+    'serbia serbian \u0441\u0435\u0440\u0431\u0438\u044f \u0441\u0435\u0440\u0431\u0438\u0438 \u0441\u0435\u0440\u0431\u0441\u043a\u0438\u0439 \u0441\u0435\u0440\u0431\u0441\u043a\u043e\u0433\u043e srbija srbije srbiji srpski \u0441\u0440\u0431\u0438\u0458\u0430 \u0441\u0440\u0431\u0438\u0458\u0435 \u0441\u0440\u0431\u0438\u0458\u0438 \u0441\u0440\u043f\u0441\u043a\u0438',
+    'national \u043d\u0430\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u043d\u0430\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u043e\u0433\u043e nacionalni nacionalnog \u043d\u0430\u0446\u0438\u043e\u043d\u0430\u043b\u043d\u0438 \u043d\u0430\u0446\u0438\u043e\u043d\u0430\u043b\u043d\u043e\u0433',
+    'scale scales \u0448\u043a\u0430\u043b\u0430 \u0448\u043a\u0430\u043b\u044b \u0448\u043a\u0430\u043b \u0448\u043a\u0430\u043b\u0435 skala skale \u0441\u043a\u0430\u043b\u0430 \u0441\u043a\u0430\u043b\u0435',
+    'type types \u0442\u0438\u043f \u0442\u0438\u043f\u0430 \u0442\u0438\u043f\u044b \u0442\u0438\u043f\u043e\u0432 \u0442\u0438\u043f\u0430\u0445 tip tipa tipovi vrste vrsta \u0442\u0438\u043f\u043e\u0432\u0438 \u0432\u0440\u0441\u0442\u0435 \u0432\u0440\u0441\u0442\u0430',
+    'method methods \u043c\u0435\u0442\u043e\u0434 \u043c\u0435\u0442\u043e\u0434\u0430 \u043c\u0435\u0442\u043e\u0434\u044b \u043c\u0435\u0442\u043e\u0434\u0430\u0445 metod metode \u043c\u0435\u0442\u043e\u0434\u0435',
+    'guide \u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e \u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0435 vodi\u010d vodic \u0432\u043e\u0434\u0438\u0447',
+    'penetrance \u043f\u0435\u043d\u0435\u0442\u0440\u0430\u043d\u0442\u043d\u043e\u0441\u0442\u044c \u043f\u0435\u043d\u0435\u0442\u0440\u0430\u043d\u0442\u043d\u043e\u0441\u0442\u0438 penetrantnost penetrantnosti \u043f\u0435\u043d\u0435\u0442\u0440\u0430\u043d\u0442\u043d\u043e\u0441\u0442',
+    'reduced incomplete \u0441\u043d\u0438\u0436\u0435\u043d\u043d\u0430\u044f \u0441\u043d\u0438\u0436\u0435\u043d\u043d\u043e\u0439 \u043d\u0435\u043f\u043e\u043b\u043d\u0430\u044f \u043d\u0435\u043f\u043e\u043b\u043d\u043e\u0439 \u0441\u043e\u043a\u0440\u0430\u0449\u0435\u043d\u043d\u0430\u044f \u0441\u043e\u043a\u0440\u0430\u0449\u0435\u043d\u043d\u043e\u0439 smanjena smanjene nepotpuna nepotpune \u0441\u043c\u0430\u045a\u0435\u043d\u0430 \u0441\u043c\u0430\u045a\u0435\u043d\u0435 \u043d\u0435\u043f\u043e\u0442\u043f\u0443\u043d\u0430 \u043d\u0435\u043f\u043e\u0442\u043f\u0443\u043d\u0435',
+    'expressivity \u044d\u043a\u0441\u043f\u0440\u0435\u0441\u0441\u0438\u0432\u043d\u043e\u0441\u0442\u044c \u044d\u043a\u0441\u043f\u0440\u0435\u0441\u0441\u0438\u0432\u043d\u043e\u0441\u0442\u0438 ekspresivnost ekspresivnosti \u0435\u043a\u0441\u043f\u0440\u0435\u0441\u0438\u0432\u043d\u043e\u0441\u0442 \u0435\u043a\u0441\u043f\u0440\u0435\u0441\u0438\u0432\u043d\u043e\u0441\u0442\u0438',
+    'variable \u0432\u0430\u0440\u0438\u0430\u0431\u0435\u043b\u044c\u043d\u0430\u044f \u0432\u0430\u0440\u0438\u0430\u0431\u0435\u043b\u044c\u043d\u043e\u0439 promenljiva promenljive varijabilna varijabilne \u043f\u0440\u043e\u043c\u0435\u043d\u0459\u0438\u0432\u0430 \u043f\u0440\u043e\u043c\u0435\u043d\u0459\u0438\u0432\u0435 \u0432\u0430\u0440\u0438\u0458\u0430\u0431\u0438\u043b\u043d\u0430 \u0432\u0430\u0440\u0438\u0458\u0430\u0431\u0438\u043b\u043d\u0435',
+)
+_SOURCE_TERMS = {term: frozenset(group.split()) for group in _SOURCE_WORDS for term in group.split()}
+_SOURCE_STOP = set(('the a an of in on for to is where find source sources official '
+                    '\u0433\u0434\u0435 \u0438\u0441\u043a\u0430\u0442\u044c \u043d\u0430\u0439\u0442\u0438 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u0443\u043a\u0430\u0437\u0430\u043d \u043f\u0435\u0440\u0432\u0438\u0447\u043d\u044b\u0439 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438 \u043e\u043f\u0438\u0441\u0430\u043d \u043f\u043e '
+                    'gde na\u0107i pronaci prona\u0107i izvor zvani\u010dni zvanicni za u o i '
+                    '\u0433\u0434\u0435 \u043d\u0430\u045b\u0438 \u043f\u0440\u043e\u043d\u0430\u045b\u0438 \u0438\u0437\u0432\u043e\u0440 \u0437\u0432\u0430\u043d\u0438\u0447\u043d\u0438 \u0437\u0430 \u0443 \u043e \u0438 \u0432').split())
+
+
+def _catalog_pointer(record, rules):
+    from urllib.parse import urlparse
+    parsed = urlparse(record.get('url', ''))
+    host = (parsed.hostname or '').rstrip('.')
+    declared = set(record.get('source_use_rule_ids', []))
+    matched = [rule for rule in rules if rule['id'] in declared or
+               ((host == rule['host_suffix'] or host.endswith('.' + rule['host_suffix']))
+                and (parsed.path or '/').startswith(rule.get('path_prefix', '/')))]
+    unresolved = sorted(declared - {rule['id'] for rule in matched})
+    active = record.get('active_use') or 'unknown'
+    held = matched or declared or active != 'not_determined'
+    pointer = {'qualified_id': record['qualified_id'], 'active_use': active,
+               'rights_status': 'restricted' if held else 'unknown',
+               'rights_rules': [{k: rule[k] for k in ('id', 'action', 'limits', 'verified_permission_available')
+                                 if k in rule} for rule in matched],
+               'unresolved_rule_ids': unresolved, 'permission_inferred': False,
+               'citation_scope': 'bibliographic pointer only; no claim support or permission established',
+               'metadata_truncated': False}
+    for key, size in [('title', 300), ('url', 700), ('region', 120), ('checked_on', 30),
+                      ('reading_status', 350), ('limitations', 500)]:
+        value = str(record.get(key, 'unknown'))
+        pointer[key] = value[:size]
+        pointer['metadata_truncated'] |= len(value) > size
+    return pointer
+
+
+def search_sources(root, query, limit=5, domain='all'):
+    '''Find local bibliographic pointers independently of the notes index.'''
+    if domain not in ('medical', 'psychology', 'all') or not 1 <= limit <= 20:
+        raise ValueError('Use domain medical, psychology or all and limit 1-20')
+    if not isinstance(query, str) or len(query) > 500 or not 1 <= len(_tokens(query)) <= 24:
+        raise ValueError('Use 1-24 tokens and at most 500 characters')
+    query = query.strip()
+    exact = re.fullmatch(r'(?:medical|psychology):S\d{2,}', query)
+    if not exact and re.fullmatch(r'(?:\w+:)?s\d+', query, re.I):
+        raise ValueError('Use a qualified source ID such as medical:S12')
+    terms = {_SOURCE_TERMS.get(t, frozenset([t])) for t in _tokens(query) if t not in _SOURCE_STOP}
+    root = Path(root)
+    catalog = _metadata(root, 'source-catalog.json', None)
+    if catalog is None:
+        raise ValueError('Local source catalog unavailable')
+    policy = _metadata(root, 'clinical/source-use-policy.json', None)
+    if policy is None:
+        policy = _metadata(root, 'source-use-policy.json', None)
+    rules = policy['rules'] if policy is not None else []
+    ranked = []
+    seen = set()
+    for record in catalog['records']:
+        sid = record['qualified_id']
+        if sid in seen:
+            raise ValueError('Duplicate qualified source ID')
+        seen.add(sid)
+        if domain != 'all' and not sid.startswith(domain + ':'):
+            continue
+        if exact:
+            if sid == query:
+                ranked.append((0, 0, sid, _catalog_pointer(record, rules)))
+            continue
+        if not terms:
+            continue
+        title = set(_tokens(record.get('title', '')))
+        fields = title.union(_tokens(record.get('region', '')))
+        if not all(group & fields for group in terms):
+            continue
+        coverage = sum(bool(group & title) for group in terms)
+        ranked.append((-coverage, len(title), sid, _catalog_pointer(record, rules)))
+    return {'schema': SCHEMA, 'result_type': 'bibliographic_metadata', 'domain': domain,
+            'ranking': 'qualified ID or all terms in title and region; prefer title matches then shorter titles',
+            'external_content_fetched': False, 'permission_inferred': False,
+            'policy_available': policy is not None, 'evidence_status': 'not_appraised_by_search',
+            'result_count': len(ranked), 'truncated': len(ranked) > limit,
+            'results': [item[-1] for item in sorted(ranked)[:limit]]}
+
+
 def lookup_source(root, qualified_id):
     if not re.fullmatch(r'(?:medical|psychology):S\d{2,}', qualified_id):
         raise ValueError('Use an explicit medical:Sxx or psychology:Sxx source ID')
@@ -569,6 +666,10 @@ def main(argv=None):
     get.add_argument('--offset', type=int, default=0)
     get.add_argument('--max-chars', type=int, default=12000)
     get.add_argument('--expected-sha256')
+    sources = sub.add_parser('sources', help='Search local bibliographic titles and regions')
+    sources.add_argument('query')
+    sources.add_argument('--limit', type=int, default=5)
+    sources.add_argument('--domain', choices=('medical', 'psychology', 'all'), default='all')
     source = sub.add_parser('source')
     source.add_argument('qualified_id')
     source.add_argument('--claims', action='store_true', help='Include statistical claim links in the longevity packet')
@@ -579,6 +680,8 @@ def main(argv=None):
             result = search(root, args.query, args.limit, args.index, args.alternate_query)
         elif args.command == 'fetch':
             result = fetch(root, args.section_id, args.offset, args.max_chars, args.index, args.expected_sha256)
+        elif args.command == 'sources':
+            result = search_sources(root, args.query, args.limit, args.domain)
         elif args.command == 'source':
             result = lookup_source(root, args.qualified_id)
             if args.claims:
