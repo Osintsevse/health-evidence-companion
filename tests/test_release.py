@@ -63,7 +63,7 @@ class FakeCommands:
             self.created = True
             data = json.dumps(self.release)
         elif args[:3] == ['gh', 'release', 'upload']:
-            path = Path(args[4])
+            path = Path(args[4].split('#')[0])
             if path.name == self.fail_upload:
                 raise RuntimeError('Upload interrupted')
             if path.name != self.drop_upload:
@@ -102,13 +102,12 @@ class ReleaseTests(unittest.TestCase):
         (self.root / 'CHANGELOG.md').write_text(f'# Changelog\n\n## {VERSION} - 2026-10-07\n\n- Delivery update.\n')
         dest = self.root / 'dist'
         dest.mkdir()
-        names = [f'health-evidence-companion-{VERSION}.zip',
+        names = ['health-evidence-companion-chatgpt-plugin.zip',
                  f'health-evidence-companion-{VERSION}-source.zip',
-                 'health-evidence-companion.zip', 'SETUP.md', 'SETUP_PROMPT.txt']
-        platforms = ['health-evidence-companion-claude-skills.zip', 'PLATFORMS.md',
-                     'psyops-chatgpt-project.zip']
+                 'SETUP.md', 'SETUP_PROMPT.txt']
+        platforms = ['health-evidence-companion-claude-skills.zip', 'PLATFORMS.md']
         for name in names + platforms:
-            (dest / name).write_bytes(b'synthetic plugin' if name in {names[0], names[2]}
+            (dest / name).write_bytes(b'synthetic plugin' if name == names[0]
                                      else ('synthetic ' + name).encode())
         self.hashes = {name: hashlib.sha256((dest / name).read_bytes()).hexdigest() for name in names}
         extra = {name: hashlib.sha256((dest / name).read_bytes()).hexdigest() for name in platforms}
@@ -130,8 +129,15 @@ class ReleaseTests(unittest.TestCase):
         hashes = expected_assets(self.root, VERSION)
         return {'name': name, 'state': state, 'digest': digest or 'sha256:' + hashes[name]}
 
-    def test_project_required_in_release_and_notes(self):
-        name = 'psyops-chatgpt-project.zip'
+    def test_claude_bundle_required_in_release_and_notes(self):
+        name = 'health-evidence-companion-claude-skills.zip'
+        assets = expected_assets(self.root, VERSION)
+        body = notes(self.root, VERSION, HEAD)
+        self.assertEqual(len(assets), 8)
+        self.assertNotIn('psyops-chatgpt-project.zip', assets)
+        self.assertNotIn('psyops-chatgpt-project.zip', body)
+        for filename in assets:
+            self.assertIn(filename, body)
         self.assertIn(name, expected_assets(self.root, VERSION))
         self.assertIn(f'/download/{TAG}/{name}', notes(self.root, VERSION, HEAD))
         (self.root / 'dist' / name).write_bytes(b'changed')
@@ -153,6 +159,9 @@ class ReleaseTests(unittest.TestCase):
         create = next(args for args in fake.calls if args[:4] == ['gh', 'api', '--method', 'POST'])
         payload = json.loads(Path(create[create.index('--input') + 1]).read_text())
         self.assertEqual(payload['tag_name'], TAG)
+        uploads = [args[4] for args in fake.calls if args[:3] == ['gh', 'release', 'upload']]
+        self.assertTrue(all(arg.endswith(' - ' + Path(arg.split('#')[0]).name) for arg in uploads))
+        self.assertTrue(any('#ChatGPT plugin - download this ZIP' in arg for arg in uploads))
         self.assertEqual(payload['target_commitish'], HEAD)
         self.assertIs(payload['draft'], True)
         self.assertEqual(fake.calls[-1][-4:], ['-F', 'draft=false', '-f', 'make_latest=legacy'])
@@ -198,14 +207,14 @@ class ReleaseTests(unittest.TestCase):
         asset = self.asset('SETUP.md')
         fake = FakeCommands(self.root, self.draft([asset]), HEAD)
         self.assertEqual(publish(self.root, self.env, fake)['action'], 'resume')
-        uploads = [Path(args[4]).name for args in fake.calls if args[:3] == ['gh', 'release', 'upload']]
+        uploads = [Path(args[4].split('#')[0]).name for args in fake.calls if args[:3] == ['gh', 'release', 'upload']]
         self.assertNotIn('SETUP.md', uploads)
         self.assertEqual(len(uploads), len(expected_assets(self.root, VERSION)) - 1)
         self.assertEqual(fake.release['assets'][0], asset)
 
     def test_interrupted_upload_stays_draft_and_retry_fills_missing_assets(self):
         fake = FakeCommands(self.root)
-        fake.fail_upload = 'health-evidence-companion.zip'
+        fake.fail_upload = 'health-evidence-companion-chatgpt-plugin.zip'
         with self.assertRaisesRegex(RuntimeError, 'interrupted'):
             publish(self.root, self.env, fake)
         self.assertTrue(fake.release['draft'])
@@ -214,7 +223,7 @@ class ReleaseTests(unittest.TestCase):
         fake.calls.clear()
         fake.fail_upload = None
         self.assertEqual(publish(self.root, self.env, fake)['action'], 'resume')
-        uploaded = {Path(args[4]).name for args in fake.calls if args[:3] == ['gh', 'release', 'upload']}
+        uploaded = {Path(args[4].split('#')[0]).name for args in fake.calls if args[:3] == ['gh', 'release', 'upload']}
         self.assertTrue(uploaded.isdisjoint(a['name'] for a in retained))
         self.assertFalse(fake.release['draft'])
 

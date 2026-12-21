@@ -49,31 +49,28 @@ def disposition(existing, head, tag_commit):
 
 
 def expected_assets(root, version):
-    names = [f'health-evidence-companion-{version}.zip',
+    names = ['health-evidence-companion-chatgpt-plugin.zip',
              f'health-evidence-companion-{version}-source.zip',
-             'health-evidence-companion.zip', 'SETUP.md', 'SETUP_PROMPT.txt',
+             'SETUP.md', 'SETUP_PROMPT.txt',
              'SHA256SUMS.txt', 'build-report.json']
     report = json.loads((root / 'dist/build-report.json').read_text())
     if report['version'] != version:
         raise ValueError('Build report and manifest version differ')
     platform_hashes=report.get('platform_sha256',{})
-    if set(platform_hashes) != {'health-evidence-companion-claude-skills.zip', 'PLATFORMS.md',
-                                'psyops-chatgpt-project.zip'}:
+    if set(platform_hashes) != {'health-evidence-companion-claude-skills.zip', 'PLATFORMS.md'}:
         raise ValueError('Missing or unexpected platform assets')
     names+=list(platform_hashes)
     hashes = {name: hashlib.sha256((root / 'dist' / name).read_bytes()).hexdigest()
               for name in names}
-    if set(report['sha256']) != set(names[:5]):
+    if set(report['sha256']) != set(names[:4]):
         raise ValueError('Build report is missing expected asset checksums')
     if any(hashes.get(name) != digest for name, digest in report['sha256'].items()):
         raise ValueError('Built asset differs from its recorded checksum')
     if any(hashes[name]!=digest for name,digest in platform_hashes.items()):
         raise ValueError('Platform asset differs from its recorded checksum')
-    sums = ''.join(f'{hashes[name]}  {name}\n' for name in names[:5]+list(platform_hashes))
+    sums = ''.join(f'{hashes[name]}  {name}\n' for name in names[:4]+list(platform_hashes))
     if (root / 'dist/SHA256SUMS.txt').read_text() != sums:
         raise ValueError('Checksum file differs from the built assets')
-    if hashes[names[0]] != hashes['health-evidence-companion.zip']:
-        raise ValueError('Stable ZIP differs from the versioned plugin ZIP')
     return hashes
 
 
@@ -134,16 +131,44 @@ def notes(root, version, head):
     if not match:
         raise ValueError('Missing changelog section for the release version')
     url = f'https://github.com/{REPO}/releases/download/v{version}'
-    return (f'Download the [plugin ZIP]({url}/health-evidence-companion.zip). '
-            f'For psychology only, download [PsyOps for ChatGPT Projects]({url}/psyops-chatgpt-project.zip). '
-            f'Read [browser setup]({url}/SETUP.md) and the '
-            f'[copy-and-paste setup prompt]({url}/SETUP_PROMPT.txt).\n\n'
-            'The versioned plugin ZIP has the same bytes as the stable download. '
-            'The -source.zip asset is for contributors. [Codex/Claude setup]('+url+'/PLATFORMS.md) and [Claude skill uploads]('+url+'/health-evidence-companion-claude-skills.zip) are separate assets. SHA256SUMS.txt and '
-            'build-report.json accompany the downloads.\n\n'
-            'This GitHub release does not publish the plugin in the ChatGPT directory. '
-            'Browser creation/install options depend on account permissions.\n\n'
-            f'Source commit: {head}\n\n' + match.group(1).strip() + '\n')
+    return f"""## ChatGPT plugin
+
+**[Download health-evidence-companion-chatgpt-plugin.zip]({url}/health-evidence-companion-chatgpt-plugin.zip)**
+
+Use this one ZIP for Health, including all six PsyOps skills. If ChatGPT offers plugin ZIP import, select the file as downloaded. For Plugin Creator, select it with `@`, attach the ZIP and paste the [setup prompt]({url}/SETUP_PROMPT.txt). Check version **{version}** and the skill list before saving. Availability depends on workspace permissions. This release does not publish a directory listing.
+
+## Other downloads
+
+| File | When to use it |
+| --- | --- |
+| [health-evidence-companion-claude-skills.zip]({url}/health-evidence-companion-claude-skills.zip) | Claude chat or Cowork. Extract once and upload individual skill ZIPs in Claude Skills. |
+| [SETUP.md]({url}/SETUP.md) | ChatGPT installation and verification steps. |
+| [SETUP_PROMPT.txt]({url}/SETUP_PROMPT.txt) | Text to paste into Plugin Creator. |
+| [PLATFORMS.md]({url}/PLATFORMS.md) | Codex and Claude Code marketplace commands and Claude Skills setup. |
+| `health-evidence-companion-{version}-source.zip` | Reviewed source bundle for contributors. |
+| Source code (zip) and Source code (tar.gz) | GitHub snapshots of the tagged repository for development. |
+| SHA256SUMS.txt | Verify the three ZIPs and three setup files uploaded by the build. |
+| build-report.json | File counts, hashes and local checks. These do not certify clinical accuracy or platform installation. |
+
+## Changes in v{version}
+
+{match.group(1).strip()}
+
+Source commit: {head}
+"""
+
+
+def asset_label(name):
+    labels = {
+        'health-evidence-companion-chatgpt-plugin.zip': 'ChatGPT plugin - download this ZIP',
+        'health-evidence-companion-claude-skills.zip': 'Claude Skills - extract first',
+        'SETUP.md': 'ChatGPT setup guide',
+        'SETUP_PROMPT.txt': 'ChatGPT Plugin Creator prompt',
+        'PLATFORMS.md': 'Codex and Claude guide',
+        'SHA256SUMS.txt': 'Download checksums',
+        'build-report.json': 'Build details and local checks',
+    }
+    return f"{labels.get(name, 'Contributor source bundle')} - {name}"
 
 
 def publish(root=ROOT, env=None, command=None):
@@ -190,7 +215,7 @@ def publish(root=ROOT, env=None, command=None):
     disposition(draft, head, tag_commit)
     # Validate all existing assets before any upload, then fill only missing ones.
     for name in missing_assets(draft, hashes):
-        command(['gh', 'release', 'upload', tag, str(root / 'dist' / name)])
+        command(['gh', 'release', 'upload', tag, str(root / 'dist' / name) + '#' + asset_label(name)])
     uploaded = json.loads(command(['gh', 'api', endpoint]).stdout)
     if missing_assets(uploaded, hashes):
         raise ValueError('Release assets are incomplete; leave the release as a draft')
@@ -206,7 +231,7 @@ def publish(root=ROOT, env=None, command=None):
     if env.get('GITHUB_STEP_SUMMARY'):
         with Path(env['GITHUB_STEP_SUMMARY']).open('a') as summary:
             summary.write(f'Published [{tag}]({published["html_url"]}).\n\n'
-                          f'[Download latest ZIP](https://github.com/{REPO}/releases/latest/download/health-evidence-companion.zip).\n')
+                          f'[Download latest ChatGPT plugin ZIP](https://github.com/{REPO}/releases/latest/download/health-evidence-companion-chatgpt-plugin.zip).\n')
     return {'action': action, 'tag': tag, 'url': published['html_url']}
 
 

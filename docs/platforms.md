@@ -1,8 +1,8 @@
-# Health and PsyOps packages
+# Health Evidence Companion setup
 
-## PsyOps for ChatGPT Projects
+## ChatGPT plugin
 
-From Health 0.15.0, extract [psyops-chatgpt-project.zip](https://github.com/Osintsevse/health-evidence-companion/releases/latest/download/psyops-chatgpt-project.zip) and follow `START_HERE.md`. Upload only `PROJECT_KNOWLEDGE.md` and `SOURCE_REGISTER.json`. Copy `PROJECT_INSTRUCTIONS.md` into the project instructions. The ZIP does not install a plugin or move private files.
+Use `health-evidence-companion-chatgpt-plugin.zip` for the full plugin including all six PsyOps skills. See [ChatGPT setup](https://github.com/Osintsevse/health-evidence-companion/blob/main/docs/quick-start.md).
 
 ## Private archives in Codex and Claude
 
