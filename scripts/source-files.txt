@@ -57,6 +57,8 @@ docs/goal-study-cycle-015-review.md
 docs/goal-study-review-2026-10-17.md
 docs/grounded-knowledge-review.md
 docs/health-dashboard.md
+docs/history-interview.md
+docs/history-questionnaire.md
 docs/installation.md
 docs/knowledge-expansion-2026-10-08.md
 docs/knowledge-search-review.md
@@ -985,6 +987,8 @@ skills/health-history-intake/references/VERIFY_EVIDENCE.md
 skills/health-history-intake/references/WEEKLY_ACTIVITY.md
 skills/health-history-intake/references/YOGA.md
 skills/health-history-intake/references/intake-question-bank.json
+skills/health-history-intake/references/history-interview.md
+skills/health-history-intake/references/history-questionnaire.md
 skills/health-history-intake/references/knowledge-search-map.json
 skills/health-history-intake/references/knowledge-search.md
 skills/health-history-intake/references/medical-source-attribution.md
@@ -2214,6 +2218,7 @@ tests/test_archive_sync_plan.py
 tests/test_blood_pressure.py
 tests/test_blood_pressure_browser.py
 tests/test_clinical_navigation.py
+tests/test_history_interview.py
 tests/test_configure_github.py
 tests/test_document_previews.py
 tests/test_expanded_evidence.py

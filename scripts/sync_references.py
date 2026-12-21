@@ -120,6 +120,7 @@ for _skill in MAP:
     if _skill.startswith('health-'):
         MAP[_skill] = list(dict.fromkeys(MAP[_skill] + CLINICAL_PACK))
 
+MAP['health-history-intake'] += ['docs/history-questionnaire.md', 'docs/history-interview.md']
 MAP['health-feedback'] = ['docs/feedback.md']
 MAP['health-contribute'] += ['docs/feedback.md']
 
