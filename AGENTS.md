@@ -58,3 +58,5 @@ python scripts/build.py
 Registry generation updates the medical CSV, source map and qualified catalog. Reference sync updates installed search maps. Rebuild any disposable FTS index after corpus changes. Never commit caches. Review changed evaluation passages before updating their locators or hashes. Preserve relevance criteria.
 
 Check a synthetic query in the checkout and the target skill. Follow the hit to the intended section, route and permitted source. Check the near miss. Inspect ZIP paths and contents. Report scope, limitations, checks and open questions. CI cannot establish clinical correctness, licensing or installed updates.
+
+After pushing and again before reporting readiness, check PR comments, reviews and unresolved inline threads, including outdated ones. Compare each finding with the current head. Report pending reviews and unresolved findings separately from CI.
