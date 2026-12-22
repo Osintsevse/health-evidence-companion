@@ -657,7 +657,7 @@ def clinical_claim_links(root, qualified_id=None, catalog=None, *, topic=None, c
 
 
 def numbered_claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
-    """Read reviewed claims for numbered notes in a source checkout."""
+    """Read reviewed claims for numbered notes and selected longevity prose in a checkout."""
     return _reviewed_claim_links(root, qualified_id, catalog, topic, claim_id, numbered=True)
 
 
@@ -696,7 +696,11 @@ def _reviewed_claim_links(root, qualified_id, catalog, topic, claim_id, *, numbe
     for key, claim in claims.items():
         topics = claim['topic_ids']
         module = claim['module']
-        if not topics or not set(topics) <= known_topics or not re.fullmatch(filename, module):
+        valid_module = re.fullmatch(filename, module) or (numbered and module in {
+            'longevity/10_PREVENTION_EVIDENCE.md', 'longevity/30_RADICAL_EXTENSION_EVIDENCE.md',
+            'longevity/50_RESEARCH_UPDATE.md', 'longevity/60_FUNCTION_AND_COGNITION.md',
+        })
+        if not topics or not set(topics) <= known_topics or not valid_module:
             raise ValueError('Invalid clinical claim route: ' + key)
         if not all(claim.get(field) for field in ('heading', 'applicability', 'passage_sha256', 'sources')):
             raise ValueError('Incomplete clinical claim: ' + key)

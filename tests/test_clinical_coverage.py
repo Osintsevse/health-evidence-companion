@@ -1,4 +1,5 @@
 """Verify clinical coverage discovers locators without treating mentions as evidence."""
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -13,6 +14,42 @@ import knowledge_search
 
 
 class ClinicalCoverageTests(unittest.TestCase):
+    def test_baseline_clinical_followup_links_to_exact_evidence(self):
+        def load(path):
+            return json.loads((ROOT / path).read_text(encoding='utf-8'))
+
+        report = load('docs/clinical-271-review.json')
+        self.assertEqual(report['schema'], 'clinical-271-review-v1')
+        self.assertEqual(report['baseline_commit'], '2697554')
+        registry = {r['section_id']: r for r in load('docs/medical-section-review.json')['sections']}
+        catalog = {r['qualified_id'] for r in load('knowledge/source-catalog.json')['records']}
+        data = clinical_coverage.inventory(ROOT)
+        sections = {s['section_id']: (m['canonical_module'], s) for m in data['topics'] + data['other_canonical_medical_notes']
+                    for s in m['sections']}
+        decisions = report['decisions']
+        self.assertEqual(len(decisions), 271)
+        self.assertEqual(len({r['section_id'] for r in decisions}), len(decisions))
+        claim_ids = [cid for row in decisions for cid in row['claim_ids']]
+        self.assertEqual(len(set(claim_ids)), len(claim_ids))
+        ids = '\n'.join(sorted(r['section_id'] for r in decisions)) + '\n'
+        self.assertEqual(hashlib.sha256(ids.encode()).hexdigest(),
+                         '726dc7ea5dbee5cda283c0ab3cf3750e4b198f05336661d72861bd63b8f79cd5')
+        for row in decisions:
+            with self.subTest(section=row['section_id']):
+                editorial = registry[row['section_id']]
+                canonical_module, current = sections[row['section_id']]
+                self.assertEqual(canonical_module, editorial['canonical_module'])
+                self.assertEqual(editorial['kind'], 'clinical')
+                self.assertEqual(editorial['content_sha256'], row['content_sha256'])
+                self.assertEqual(current['content_sha256'], row['content_sha256'])
+                self.assertIn(row['decision'], {'partial', 'mapped', 'limited_access', 'needs_source', 'not_claim'})
+                self.assertEqual(row['decision'] in {'partial', 'mapped'}, bool(row['claim_ids']))
+                self.assertTrue(set(row['source_ids']) <= catalog)
+                self.assertTrue(all(s.partition(':')[0] in {'medical', 'psychology'} for s in row['source_ids']))
+                self.assertEqual(len(row['claim_ids']), len(set(row['claim_ids'])))
+                self.assertTrue(set(row['claim_ids']) <= set(current['recorded_claim_ids']))
+                self.assertTrue(row['reason'].strip())
+
     def test_section_review_matches_current_canonical_sections(self):
         review = json.loads((ROOT / 'docs/medical-section-review.json').read_text(encoding='utf-8'))
         self.assertEqual(review['schema'], 'medical-section-review-v1')

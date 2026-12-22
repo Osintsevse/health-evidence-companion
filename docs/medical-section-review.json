@@ -6167,7 +6167,7 @@
       "canonical_module": "knowledge/clinical/HEALTHY_AGEING.md",
       "content_sha256": "6cf375eefea27f56dcbe75fedcec343d4135d1f150347c293037af5beb604155",
       "kind": "clinical",
-      "assessment": "Examines cognitive test performance after intervention.",
+      "assessment": "Assesses informant-rated daily function after tailored rehabilitation in early dementia or mild cognitive impairment, with cognitive tasks as secondary outcomes.",
       "remaining": "Separate test performance from incident dementia and assess attrition."
     },
     {

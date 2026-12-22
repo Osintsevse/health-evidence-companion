@@ -57,6 +57,23 @@ class NumberedClaimsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Invalid clinical claim route'):
             search.numbered_claim_links(self.root)
 
+    def test_allowlisted_longevity_prose(self):
+        packet = json.loads((ROOT / 'knowledge/numbered-claim-review.json').read_text(encoding='utf-8'))
+        self.claim = next(row for row in packet['claims'] if row['module'].startswith('longevity/'))
+        module = self.claim['module']
+        (self.notes / 'longevity').mkdir()
+        shutil.copyfile(ROOT / 'knowledge' / module, self.notes / module)
+        self.save()
+        direct, = search.numbered_claim_links(self.root, claim_id=self.claim['claim_id'])['links']
+        self.assertEqual(direct['canonical_path'], 'knowledge/' + module)
+        self.assertEqual(direct['status'], 'locator_recorded')
+        self.assertIn(direct, search.numbered_claim_links(self.root, direct['source_ids'][0])['links'])
+        for invalid in ('longevity/99_UNREVIEWED.md', 'longevity/../00_INDEX.md', 'longevity/statistics.json'):
+            self.claim['module'] = invalid
+            self.save()
+            with self.assertRaisesRegex(ValueError, 'Invalid clinical claim route'):
+                search.numbered_claim_links(self.root)
+
     def test_all_sources_share_hold_and_reverse_lookup(self):
         catalog = json.loads((self.notes / 'source-catalog.json').read_text(encoding='utf-8'))
         secondary = next(r for r in catalog['records'] if r['qualified_id'] == 'medical:S851')
