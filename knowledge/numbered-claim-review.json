@@ -1,0 +1,740 @@
+{
+  "schema": "clinical-claim-review-v1",
+  "claims": [
+    {
+      "claim_id": "medical-note.biotin-troponin",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "61_HAIR_SCALP_AND_DANDRUFF.md",
+      "heading": "Biotin and supplements marketed for hair",
+      "passage_sha256": "8b23a1f6de3ea5e471a8bb89afbc20915c9ca43edd9f82faebbdbfce61e15fb4",
+      "applicability": "FDA received adverse-event reports for susceptible assays. No universal interference claim or washout interval.",
+      "sources": [
+        {
+          "source_id": "medical:S852",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Biotin Interference with Troponin Lab Tests, FDA safety notice",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "FDA received adverse-event reports for susceptible assays. No universal interference claim or washout interval.",
+          "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
+          "catalog_sha256": "f73de2633200e32a4bdfffbc274da38d9edd1801ae84811ada8971e0a70ec1b1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
+          "verified_location": "Biotin Interference with Troponin Lab Tests, FDA safety notice",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 193,
+          "focus_end": 263
+        }
+      ],
+      "section_sha256": "a40033e12d79d023f2772fb471c2751cdc69e441220c7c1d63fe359189f88969",
+      "focus_start": 193,
+      "focus_end": 263,
+      "review_sha256": "74b31afc070d79a4b7e4ce83044efd71c4747abe420275b7a00820483529f731"
+    },
+    {
+      "claim_id": "medical-note.withdrawal-emergency",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "62_TOBACCO_VAPING_AND_ALCOHOL.md",
+      "heading": "Alcohol withdrawal can need emergency care",
+      "passage_sha256": "7cd51be3e4224f1f41627c10046d946573813e545a11ca29e7b6f49eb6408dd1",
+      "applicability": "England emergency assessment for severe symptoms following cessation. Other withdrawal symptoms can also follow reduction. No personal detoxification schedule.",
+      "sources": [
+        {
+          "source_id": "medical:S870",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Alcohol withdrawal symptoms; Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency assessment for severe symptoms following cessation. Other withdrawal symptoms can also follow reduction. No personal detoxification schedule.",
+          "url": "https://www.nhs.uk/conditions/alcohol-use-disorder/",
+          "catalog_sha256": "6b16ffb3cf917ba2920fb423c11f5a35139393c15751b220188bb669fd0c7fbc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/alcohol-use-disorder/",
+          "verified_location": "Alcohol withdrawal symptoms; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 44,
+          "focus_end": 143
+        }
+      ],
+      "section_sha256": "54ac346edc037ee8ca04cc56f33dfbaa120ccccacd9e2e5f8df214bcc42218ca",
+      "focus_start": 44,
+      "focus_end": 143,
+      "review_sha256": "614480dbf8fd39f62853e66dd13dd448e1406429c4d0c40ee87d428bcf0bb17a"
+    },
+    {
+      "claim_id": "medical-note.uk-alcohol-unit-limit",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "62_TOBACCO_VAPING_AND_ALCOHOL.md",
+      "heading": "Alcohol quantity: define the unit before comparing",
+      "passage_sha256": "9e26ce50ef75f2071af73552e74cb9ca9bb4288ad370ec29b17b8b7e69f262e7",
+      "applicability": "UK units for regular drinking; the limit is not a risk-free target or applicable to pregnancy.",
+      "sources": [
+        {
+          "source_id": "medical:S868",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Lower-risk drinking advice",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "UK units for regular drinking; the limit is not a risk-free target or applicable to pregnancy.",
+          "url": "https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/",
+          "catalog_sha256": "65377b0b788e9ae85a2120656f7a61507c4b009b9f096c4f6f6aa6ddb3e54d49",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/",
+          "verified_location": "Lower-risk drinking advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 156
+        }
+      ],
+      "section_sha256": "cb8486a772792ddc4980c521fc9c3cb66a9c2c7b35c1714998c04cb1820c7a87",
+      "focus_start": 0,
+      "focus_end": 156,
+      "review_sha256": "d99a34630e8e8db2a0f062fcf4b487827219b665484e4e7a9a08b4a034e2bd28"
+    },
+    {
+      "claim_id": "medical-note.england-vaping-cessation",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "62_TOBACCO_VAPING_AND_ALCOHOL.md",
+      "heading": "Vaping: what is the intended outcome?",
+      "passage_sha256": "f95f5f8c9b31c24202edb174870fe70fafb40d8f36051993b6bc398806f68846",
+      "applicability": "England advice for adults who smoke. No claim about safety for non-smokers or authorization elsewhere.",
+      "sources": [
+        {
+          "source_id": "medical:S864",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "How vaping can help you quit smoking",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "England advice for adults who smoke. No claim about safety for non-smokers or authorization elsewhere.",
+          "url": "https://www.nhs.uk/better-health/quit-smoking/ready-to-quit-smoking/vaping-to-quit-smoking/",
+          "catalog_sha256": "83dd976dc1379e96e3853d1ddc46a3d2f05e13e7ea8231918496f3a99e1d4d4a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/better-health/quit-smoking/ready-to-quit-smoking/vaping-to-quit-smoking/",
+          "verified_location": "How vaping can help you quit smoking",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 89
+        }
+      ],
+      "section_sha256": "d54605a95fb4ad11857fed93ad703b8525e76a18f318f91c9181d8acf655524d",
+      "focus_start": 0,
+      "focus_end": 89,
+      "review_sha256": "26274c6cdc40cbb626a90bc3e4b19e58f8f3db693afa99a4b30f604662c8051b"
+    },
+    {
+      "claim_id": "medical-note.talk-test",
+      "topic_ids": [
+        "expanded-movement"
+      ],
+      "module": "63_ACTIVITY_FOR_HEALTH.md",
+      "heading": "What a balanced week includes",
+      "passage_sha256": "4df9956c7457fd0b5fcaa03ff47d4b3052846a4c0637e56c7912354bd718e0a9",
+      "applicability": "Adult aerobic activity rule of thumb. No clinical stress-test interpretation or exercise clearance.",
+      "sources": [
+        {
+          "source_id": "medical:S879",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Measuring relative intensity, Talk Test",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Adult aerobic activity rule of thumb. No clinical stress-test interpretation or exercise clearance.",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+          "catalog_sha256": "feeb31641f1536b2bd8aef71a31c3a31359d98d0e9edd807dcdcc3609ba909a7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+          "verified_location": "Measuring relative intensity, Talk Test",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 214,
+          "focus_end": 374
+        }
+      ],
+      "section_sha256": "23cfa0b9ac8fe9ba7e736fab1acafc9d0f35917a8278f52ddee70eeef5bea980",
+      "focus_start": 214,
+      "focus_end": 374,
+      "review_sha256": "cd3f2b6eb6f5b3a61e58cef41eb335929160ff61fa70e865644e47ac7cf9d32e"
+    },
+    {
+      "claim_id": "medical-note.me-cfs-pacing",
+      "topic_ids": [
+        "expanded-movement"
+      ],
+      "module": "63_ACTIVITY_FOR_HEALTH.md",
+      "heading": "Exercise that makes symptoms worse the next day",
+      "passage_sha256": "376a435f491da8edd057f8ff7b37e5302929dd3893ae36121eb258a723b0722b",
+      "applicability": "Managing ME/CFS symptoms by balancing activity and rest. No fixed exercise progression, cure or verified long COVID regimen.",
+      "sources": [
+        {
+          "source_id": "medical:S882",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Post-exertional malaise, activity management",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Managing ME/CFS symptoms by balancing activity and rest. No fixed exercise progression, cure or verified long COVID regimen.",
+          "url": "https://www.cdc.gov/me-cfs/hcp/clinical-care/treating-the-most-disruptive-symptoms-first-and-preventing-worsening-of-symptoms.html",
+          "catalog_sha256": "0f24f9b63f4bb302a3bf660f365f81404c19ec49875fce52d8e173ad7cc90232",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/me-cfs/hcp/clinical-care/treating-the-most-disruptive-symptoms-first-and-preventing-worsening-of-symptoms.html",
+          "verified_location": "Post-exertional malaise, activity management",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 340,
+          "focus_end": 467
+        }
+      ],
+      "section_sha256": "40e947ffc7bc59256989389ff218b00aec442f24743a9ffaa5d735a08b9b399a",
+      "focus_start": 340,
+      "focus_end": 467,
+      "review_sha256": "47bce387aaf467508efe87cc15e5122d1416fe73b352b50ce41a9ed95f8ad2ed"
+    },
+    {
+      "claim_id": "medical-note.cold-honey-infant",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "44_LABS_BP_ALLERGY_CHILDREN.md",
+      "heading": "AR2 — Symptom overlap and symptom relief are different questions",
+      "passage_sha256": "9372a4e536489d1c0b09694b97df72c43476eca28d29dc5243b19cbf698d2bc4",
+      "applicability": "US CDC includes honey only from age one for cough relief. This does not establish the cause of cough.",
+      "sources": [
+        {
+          "source_id": "medical:S08",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "How to feel better, honey for cough",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "US CDC includes honey only from age one for cough relief. This does not establish the cause of cough.",
+          "url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "catalog_sha256": "7beed21c7abd885e886dadcd7d0a123955d0188981c340158164d71f2aa3476f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "verified_location": "How to feel better, honey for cough",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 296,
+          "focus_end": 336
+        }
+      ],
+      "section_sha256": "a624287cc0425905955a2bab6b8f9b3cbb54cb403ce1eb2ed3cc3dee1a5ff347",
+      "focus_start": 296,
+      "focus_end": 336,
+      "review_sha256": "f1b7c0f17a73f353c5eb9bed00f2bee65d2617b2e613bb1a2e0f63bc4154255a"
+    },
+    {
+      "claim_id": "medical-note.antibiotics-viral-cold",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "44_LABS_BP_ALLERGY_CHILDREN.md",
+      "heading": "AR2 — Symptom overlap and symptom relief are different questions",
+      "passage_sha256": "9372a4e536489d1c0b09694b97df72c43476eca28d29dc5243b19cbf698d2bc4",
+      "applicability": "Uncomplicated viral cold only. Bacterial complications need their own assessment.",
+      "sources": [
+        {
+          "source_id": "medical:S08",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Treatment overview, antibiotics and viruses",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Uncomplicated viral cold only. Bacterial complications need their own assessment.",
+          "url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "catalog_sha256": "7beed21c7abd885e886dadcd7d0a123955d0188981c340158164d71f2aa3476f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "verified_location": "Treatment overview, antibiotics and viruses",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 337,
+          "focus_end": 375
+        }
+      ],
+      "section_sha256": "a624287cc0425905955a2bab6b8f9b3cbb54cb403ce1eb2ed3cc3dee1a5ff347",
+      "focus_start": 337,
+      "focus_end": 375,
+      "review_sha256": "a99ccdfe975ccd94497f90c58e31f1e344c136327d722bee6b029b269607d2d3"
+    },
+    {
+      "claim_id": "medical-note.tick-test-inference",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "47_TICKS_AND_SNAKEBITES.md",
+      "heading": "T1 — Act promptly and preserve the conflict in official removal advice",
+      "passage_sha256": "561e2d3b969ddb78f2ce17afe0e99898366906bca2e481a80fbfde45f5130778",
+      "applicability": "US guidance on testing the removed tick. Does not establish patient serology indications or local treatment policies.",
+      "sources": [
+        {
+          "source_id": "medical:S652",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Avoid: tick testing",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "US guidance on testing the removed tick. Does not establish patient serology indications or local treatment policies.",
+          "url": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+          "catalog_sha256": "4dd9b7587d790cc0e638a17465ac4e4940784f08ad15032dd707b1a7996616ff",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+          "verified_location": "Avoid: tick testing",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 177,
+          "focus_end": 274
+        }
+      ],
+      "section_sha256": "a91aacfe899831afc42d0d4eab6095d186a09e0a85c1e7ff933699c3f0eb2dc8",
+      "focus_start": 177,
+      "focus_end": 274,
+      "review_sha256": "3979c69a8599612c968bdf6cfefedc0061296a14a56a76e588d938df445f4d94"
+    },
+    {
+      "claim_id": "medical-note.tick-removal-us",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "47_TICKS_AND_SNAKEBITES.md",
+      "heading": "T1 — Act promptly and preserve the conflict in official removal advice",
+      "passage_sha256": "c4b715807449152271317a5fff8122bd566a34a3bce941bdca11bac55c4cb67e",
+      "applicability": "Specifically US CDC advice on an attached tick. The adjacent Serbian source differs; no universal removal rule.",
+      "sources": [
+        {
+          "source_id": "medical:S652",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "What to do after a tick bite, opening advice",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Specifically US CDC advice on an attached tick. The adjacent Serbian source differs; no universal removal rule.",
+          "url": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+          "catalog_sha256": "4dd9b7587d790cc0e638a17465ac4e4940784f08ad15032dd707b1a7996616ff",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+          "verified_location": "What to do after a tick bite, opening advice",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 265,
+          "focus_end": 309
+        }
+      ],
+      "section_sha256": "a91aacfe899831afc42d0d4eab6095d186a09e0a85c1e7ff933699c3f0eb2dc8",
+      "focus_start": 265,
+      "focus_end": 309,
+      "review_sha256": "8b2c4b7c002481e868370f67f5ac23f871d00cd59b67c12cad151dcd972c622f"
+    },
+    {
+      "claim_id": "medical-note.dry-eye-emergency",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "46_EXERCISE_VISION_AND_SCALP.md",
+      "heading": "V2 — Screen discomfort is not a diagnosis or proof that vision training works",
+      "passage_sha256": "7660c428f9b2770a1fe93f6665218649bd82a1390bdf28b59cf31090540992fa",
+      "applicability": "England eye-symptom routing. Photophobia here means pain looking at light, as distinguished from ordinary sensitivity in dry eye.",
+      "sources": [
+        {
+          "source_id": "medical:S699",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Immediate action required, changes to sight, pain on looking at light and injury",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "England eye-symptom routing. Photophobia here means pain looking at light, as distinguished from ordinary sensitivity in dry eye.",
+          "url": "https://www.nhs.uk/symptoms/dry-eyes/",
+          "catalog_sha256": "8e7433e634aa9b7c7b77f233e1ef0dd0cb397dbe47042fe2ce52acfb7476b8d9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/dry-eyes/",
+          "verified_location": "Immediate action required, changes to sight, pain on looking at light and injury",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 120,
+          "focus_end": 175
+        }
+      ],
+      "section_sha256": "c48032a9295bacb48b0f1bdfb4bd6af56eb7d9f62621836879a3017bcd136bfd",
+      "focus_start": 120,
+      "focus_end": 175,
+      "review_sha256": "d83d195e4fcfdb59742fafe5b5f8f5ce38c380ff8e44ccd37f5e184eabd57d97"
+    },
+    {
+      "claim_id": "medical-note.bp-setting-threshold",
+      "topic_ids": [
+        "expanded-self-check"
+      ],
+      "module": "38_BLOOD_PRESSURE_AND_MEASUREMENT.md",
+      "heading": "Interpreting ranges",
+      "passage_sha256": "f3567b799d3c4cd941e37ea5d15d1f11a190baae8bfc3d5e7888291dbbc30229",
+      "applicability": "England adult guidance distinguishes professional checks from home checks. No diagnosis from a single result or treatment target.",
+      "sources": [
+        {
+          "source_id": "medical:S638",
+          "relation": "supports",
+          "version": "Public agency page accessed 2026-12-22",
+          "location": "Understanding your blood pressure reading, high blood pressure",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England adult guidance distinguishes professional checks from home checks. No diagnosis from a single result or treatment target.",
+          "url": "https://www.nhs.uk/tests-and-treatments/blood-pressure-test/",
+          "catalog_sha256": "6cea14ebdb4537f103e2b2142b54d86391e60cbb2c2bc9c6bb4751b94753b93a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/tests-and-treatments/blood-pressure-test/",
+          "verified_location": "Understanding your blood pressure reading, high blood pressure",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 58
+        }
+      ],
+      "section_sha256": "ae4d8ec7b4cc8bf9265c0b371e86938f25faf6bc9c2d58d21d2ee0d2221af44b",
+      "focus_start": 0,
+      "focus_end": 58,
+      "review_sha256": "a69a7588704f03b3c74483c154137fac33c0a0c3ae6d76ed6915ca035b202a56"
+    },
+    {
+      "claim_id": "medical-note.cold-persistent-symptoms",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "03_RESPIRATORY.md",
+      "heading": "Practical assessment",
+      "passage_sha256": "652e3a9165e08dc5c4cca72a5fb3d274a2092f9e239ac66247485d3d9a8099b9",
+      "applicability": "Adult cold-like illness. Severe or concerning symptoms warrant earlier care regardless of these durations.",
+      "sources": [
+        {
+          "source_id": "medical:S08",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "When to seek medical care, For everyone",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Adult cold-like illness. Severe or concerning symptoms warrant earlier care regardless of these durations.",
+          "url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "catalog_sha256": "7beed21c7abd885e886dadcd7d0a123955d0188981c340158164d71f2aa3476f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "verified_location": "When to seek medical care, For everyone",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 138,
+          "focus_end": 259
+        }
+      ],
+      "section_sha256": "4864a0429a2ec3dc5c01ff11a3c076f1f84286796e13f254970c02f750c40dbc",
+      "focus_start": 138,
+      "focus_end": 259,
+      "review_sha256": "d7c5476ad968e8987206b6dde18408ffd49358d3060fdcfc9db0b8e35813a62a"
+    },
+    {
+      "claim_id": "medical-note.respiratory-sputum-colour",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "03_RESPIRATORY.md",
+      "heading": "Fundamentals",
+      "passage_sha256": "bb2e0d215a3f4141d5ef10368bcba3316183731c8d921e959df370ae32a73b27",
+      "applicability": "Adult outpatient acute bronchitis. The indexed excerpt concerns sputum and does not diagnose or exclude pneumonia.",
+      "sources": [
+        {
+          "source_id": "medical:S09",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "Adult treatment recommendations, acute uncomplicated bronchitis",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Adult outpatient acute bronchitis. The indexed excerpt concerns sputum and does not diagnose or exclude pneumonia.",
+          "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+          "catalog_sha256": "a343cc97cb725836cfa7bd6d6fa83811ba4702bc78d02373599167f854d3deb4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+          "verified_location": "Adult treatment recommendations, acute uncomplicated bronchitis",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 214,
+          "focus_end": 273
+        }
+      ],
+      "section_sha256": "767478960a4a2481e8f4ba64de0ed928d7a6c124229f1dfee2daab98a623c957",
+      "focus_start": 214,
+      "focus_end": 273,
+      "review_sha256": "2a9045ead88b956a6218ecab4623c2622e86cfce45fc9fddaeff56225d52dbce"
+    },
+    {
+      "claim_id": "medical-note.montelukast-rhinitis-alternatives",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Galitifen syrup and Alvokast tablets in Serbia",
+      "passage_sha256": "72e77ad3289c7e98a6ff35632384c275fb0b02b3d55bd54ca67b7bae31f25a68",
+      "applicability": "US FDA restriction concerns allergic rhinitis. Local indications and asthma treatment decisions require their own sources.",
+      "sources": [
+        {
+          "source_id": "medical:S808",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "Additional Information for Health Care Professionals",
+          "checked_on": "2026-11-24",
+          "reading_depth": "primary_sections",
+          "limits": "US FDA restriction concerns allergic rhinitis. Local indications and asthma treatment decisions require their own sources.",
+          "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug",
+          "catalog_sha256": "10b835a5d0057c27748bfa219912fd6290371785152750983461282a42a97286",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug",
+          "verified_location": "Additional Information for Health Care Professionals",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 122,
+          "focus_end": 235
+        }
+      ],
+      "section_sha256": "7ed19e5340bf5a51afbb12414842303b94840064b793ba2a40e8a35d78cc5021",
+      "focus_start": 122,
+      "focus_end": 235,
+      "review_sha256": "d8ca4486d2c2e6abd67a82b1da258ba39eff099b5248518ac1766cf18151aa91"
+    },
+    {
+      "claim_id": "medical-note.montelukast-behaviour-change",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Galitifen syrup and Alvokast tablets in Serbia",
+      "passage_sha256": "72e77ad3289c7e98a6ff35632384c275fb0b02b3d55bd54ca67b7bae31f25a68",
+      "applicability": "US FDA safety advice for new neuropsychiatric symptoms while taking montelukast. Reports do not estimate the event rate.",
+      "sources": [
+        {
+          "source_id": "medical:S808",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "What should patients and parents/caregivers do? and Additional Information for Health Care Professionals",
+          "checked_on": "2026-11-24",
+          "reading_depth": "primary_sections",
+          "limits": "US FDA safety advice for new neuropsychiatric symptoms while taking montelukast. Reports do not estimate the event rate.",
+          "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug",
+          "catalog_sha256": "10b835a5d0057c27748bfa219912fd6290371785152750983461282a42a97286",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug",
+          "verified_location": "What should patients and parents/caregivers do? and Additional Information for Health Care Professionals",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 236,
+          "focus_end": 407
+        }
+      ],
+      "section_sha256": "7ed19e5340bf5a51afbb12414842303b94840064b793ba2a40e8a35d78cc5021",
+      "focus_start": 236,
+      "focus_end": 407,
+      "review_sha256": "4400c21ae91346b5ec83709e29dc578c206ad117e0797f6ba947ba987e03a742"
+    },
+    {
+      "claim_id": "medical-note.a1c-average-window",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "16_LABORATORY_LITERACY.md",
+      "heading": "Four distinctions to preserve",
+      "passage_sha256": "d86c8692ad235195a37b0def2adbf246cc072bb178da41c967278c866503bb5d",
+      "applicability": "Average blood glucose across an approximate period. Red-cell turnover and assay interference can distort the result.",
+      "sources": [
+        {
+          "source_id": "medical:S99",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "What is the A1C test?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Average blood glucose across an approximate period. Red-cell turnover and assay interference can distort the result.",
+          "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+          "catalog_sha256": "d9aa92014272678afcac135694d3aeaa4c290928222d9808c22319345ad915db",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+          "verified_location": "What is the A1C test?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 26,
+          "focus_end": 85
+        }
+      ],
+      "section_sha256": "711c6b604c28255ddd35b85e7fc3329dfa0e238072626302093a7b19617a6632",
+      "focus_start": 26,
+      "focus_end": 85,
+      "review_sha256": "5e83d5747047eeca292f76f22d60dded70c30a3a924bb55990e377be71622557"
+    },
+    {
+      "claim_id": "medical-note.a1c-confirmation",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "16_LABORATORY_LITERACY.md",
+      "heading": "Four distinctions to preserve",
+      "passage_sha256": "d86c8692ad235195a37b0def2adbf246cc072bb178da41c967278c866503bb5d",
+      "applicability": "Laboratory diagnosis of type 2 diabetes or prediabetes without clear symptoms. Does not specify a gestational diabetes pathway.",
+      "sources": [
+        {
+          "source_id": "medical:S99",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "How is the A1C test used to diagnose type 2 diabetes and prediabetes?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Laboratory diagnosis of type 2 diabetes or prediabetes without clear symptoms. Does not specify a gestational diabetes pathway.",
+          "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+          "catalog_sha256": "d9aa92014272678afcac135694d3aeaa4c290928222d9808c22319345ad915db",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+          "verified_location": "How is the A1C test used to diagnose type 2 diabetes and prediabetes?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 86,
+          "focus_end": 205
+        }
+      ],
+      "section_sha256": "711c6b604c28255ddd35b85e7fc3329dfa0e238072626302093a7b19617a6632",
+      "focus_start": 86,
+      "focus_end": 205,
+      "review_sha256": "21699be123bd46e2c906600a3697b6a050de5b807f4c09e6384b037179a67c29"
+    },
+    {
+      "claim_id": "medical-note.vaccine-illness-precaution",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "17_VACCINATION.md",
+      "heading": "Contraindications and myths",
+      "passage_sha256": "9f8cb043a468db9255b2c932beee18e06f4590111acb6c8af3c33d736ba4a8dc",
+      "applicability": "US vaccine practice. Product-specific contraindications and antimicrobial exceptions remain relevant and the local schedule requires separate assessment.",
+      "sources": [
+        {
+          "source_id": "medical:S110",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "Contraindications and Precautions, general principles and Table 4-2",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "US vaccine practice. Product-specific contraindications and antimicrobial exceptions remain relevant and the local schedule requires separate assessment.",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+          "catalog_sha256": "3f55344f855bca86f3cb1ef84a248d1e7e90de825ab42a2298f7b85ed53c56b9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+          "verified_location": "Contraindications and Precautions, general principles and Table 4-2",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 164,
+          "focus_end": 318
+        }
+      ],
+      "section_sha256": "8d06fe4e6edcd9fda5f0c4ac1aa9d6704d41315ca56d7214b4f1294edd7e51f6",
+      "focus_start": 164,
+      "focus_end": 318,
+      "review_sha256": "9c2ae7b53300dd19b6beac37bcfff78f2eb6b5d577a51defc28cf72a32c1bb2d"
+    },
+    {
+      "claim_id": "medical-note.scalp-ringworm-oral",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "66_HAIR_LOSS_EVIDENCE.md",
+      "heading": "When the scalp needs an examination",
+      "passage_sha256": "4667acffd5d0d78e770ab73f4c38feb716b0d3bcb3d4f73588d11e8c8b47a321",
+      "applicability": "For suspected scalp infection seek professional assessment. The statement does not identify an organism, prescribe a drug or apply to all body sites.",
+      "sources": [
+        {
+          "source_id": "medical:S925",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "Ringworm on the scalp",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "For suspected scalp infection seek professional assessment. The statement does not identify an organism, prescribe a drug or apply to all body sites.",
+          "url": "https://www.cdc.gov/ringworm/treatment/index.html",
+          "catalog_sha256": "71170773fef10edb6980a4b6894ac5fd7512c741510545688b8923f383643065",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/ringworm/treatment/index.html",
+          "verified_location": "Ringworm on the scalp",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 1819,
+          "focus_end": 1882
+        }
+      ],
+      "section_sha256": "68252623cb7d0fc25f48662cd2289f4510fc81dccfb71fbee747d02c0ae099d6",
+      "focus_start": 1819,
+      "focus_end": 1882,
+      "review_sha256": "5ec656e4765adc6c0fc164d485bf84bd8a4dd9b829393dd21a0495ed54bef3cd"
+    },
+    {
+      "claim_id": "medical-note.ringworm-avoid-steroid",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "66_HAIR_LOSS_EVIDENCE.md",
+      "heading": "When the scalp needs an examination",
+      "passage_sha256": "4667acffd5d0d78e770ab73f4c38feb716b0d3bcb3d4f73588d11e8c8b47a321",
+      "applicability": "CDC guidance concerns suspected ringworm rash. Other causes of scalp scaling and other topical treatments require assessment.",
+      "sources": [
+        {
+          "source_id": "medical:S925",
+          "relation": "supports",
+          "version": "Official agency text accessed 2026-12-22",
+          "location": "Things to avoid",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "CDC guidance concerns suspected ringworm rash. Other causes of scalp scaling and other topical treatments require assessment.",
+          "url": "https://www.cdc.gov/ringworm/treatment/index.html",
+          "catalog_sha256": "71170773fef10edb6980a4b6894ac5fd7512c741510545688b8923f383643065",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/ringworm/treatment/index.html",
+          "verified_location": "Things to avoid",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 1920,
+          "focus_end": 1983
+        }
+      ],
+      "section_sha256": "68252623cb7d0fc25f48662cd2289f4510fc81dccfb71fbee747d02c0ae099d6",
+      "focus_start": 1920,
+      "focus_end": 1983,
+      "review_sha256": "be5f8ccdfab495011b3700882b9cdaddabfad7de4ca30808801127facc342631"
+    }
+  ]
+}

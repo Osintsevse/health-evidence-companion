@@ -34,6 +34,7 @@ docs/blood-pressure-review.md
 docs/broad-curriculum-depth-audit.md
 docs/clinical-audit-baseline-1.md
 docs/clinical-audit-baseline-2.md
+docs/clinical-audit-expanded-sections.md
 docs/clinical-audit-family.md
 docs/clinical-audit-medicines.md
 docs/clinical-audit-urgent.md
@@ -77,6 +78,7 @@ docs/longevity-study-plan.md
 docs/maintainer-setup.md
 docs/medical-expansion-forward-checks.md
 docs/medical-expansion-review.md
+docs/medical-section-review.json
 docs/medical-source-attribution.md
 docs/migration.md
 docs/open-source-audit-2026-10-17.md
@@ -273,6 +275,7 @@ knowledge/longevity/60_FUNCTION_AND_COGNITION.md
 knowledge/longevity/claim-review.json
 knowledge/longevity/evidence-ledger.json
 knowledge/longevity/statistics.json
+knowledge/numbered-claim-review.json
 knowledge/psychology/00_COMMON_INDEX.md
 knowledge/psychology/01_EVIDENCE_MAP.md
 knowledge/psychology/02_ETHICS_AND_DIALOGUE.md
@@ -2277,6 +2280,7 @@ tests/test_longevity_packet.py
 tests/test_medication_chart.py
 tests/test_medication_reconciliation.py
 tests/test_medication_timeline.py
+tests/test_numbered_claims.py
 tests/test_package.py
 tests/test_platforms.py
 tests/test_portable_facts.py

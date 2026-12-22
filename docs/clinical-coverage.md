@@ -12,19 +12,25 @@ Use `reverse_source_mentions` with a qualified ID (for example, `medical:S879`) 
 
 `review_queue` lists the 386 sections with no lexical source ID candidate, including 75 in navigation modules. The queue includes locators, topic IDs and any selected claim IDs. Its `no_inline_source_id_candidate` status means the lexical scan found no matching identifier. Evidence may exist elsewhere or be linked through a claim record. The queue does not establish absence of evidence or that every listed section requires a clinical citation.
 
-## Initial coverage
+## Coverage by module group
 
 | Scope | Modules | Sections | Sections containing source mentions |
 | --- | ---: | ---: | ---: |
 | Clinical navigation topics | 47 | 525 | 450 |
 | Other canonical medical search notes | 78 | 614 | 303 |
 
-The other notes include workflows, maintenance, methodology and the existing longevity packet. Their sections are inventory candidates and require scope assessment before assigning clinical claim IDs. The 47 topics include all current navigation entries. The source IDs attached to each topic remain navigation pointers. The source IDs mentioned on individual lines are lexical matches, including bibliographic lists or illustrative identifiers, and establish neither support nor permission.
+The other notes include workflows, maintenance, methods and the longevity packet. Topic-level source IDs guide navigation. A lexical match on an individual line can refer to a bibliography, an example or an evidence source. Its role and permissions require inspection.
 
-Existing longevity records provide 30 statistical claims linked to topics and 16 canonical sections. The expanded clinical manifest contains 127 selected claim records across all 47 navigation modules and 131 source relations. Of these records, 125 have recorded locators in 100 canonical sections and two have policy-held links. Source relations distinguish 113 primary locator verifications and 18 historical-only reviews. Every navigation module has at least one recorded locator. Several records concern terminology, service navigation or bibliographic provenance. The inventory records the status of each claim ID. Only usable locator records receive section mappings. Topic-level claim IDs may refer to another canonical module (for example, a longevity claim mapped to medicines). They do not certify the topic module or its sections. Sections without an exact claim mapping are marked unassessed. Sections with recorded claims still require review of the remaining statements. The inventory has no claim-level completeness denominator.
+The clinical manifest contains 201 records across 47 navigation modules. Of those, 199 map to 167 sections and two have policy-held links. Its 205 source relations comprise 187 verified primary locators and 18 historical-only reviews. The source checkout also contains 21 records mapped to 16 sections of numbered notes and 30 longevity statistics mapped to 16 sections of the longevity packet. Use `python scripts/knowledge_search.py claims --topic expanded-movement --include-numbered` to include numbered-note evidence in an interactive lookup. The coverage inventory includes it automatically.
 
-At section granularity, 425 of 525 sections in navigation modules and 598 of 614 sections in the other notes lack a mapped claim. Some are headings, methods, source lists, or workflows. A section with a mapped claim can also contain unappraised statements.
+Together, 250 active claim locators cover 199 distinct sections. Compared with the preceding inventory, 31 sections gained their first locator and four previously mapped sections gained additional claim records. Of the 940 sections without exact mappings, 358 are in the navigation modules and 582 are in the other notes. Some contain headings, methods, source lists or workflows. Sections with mapped claims can also contain unappraised statements. The total number of individual assertions requiring evidence remains unknown.
+
+The [expanded section audit](clinical-audit-expanded-sections.md) documents the preceding review. For current claim locators and applicability limits, query the relevant claim manifest.
 
 ## Follow-up
+
+The [editorial section review](medical-section-review.json) records a scope assessment and a limitation or outstanding question for each of the 1,139 sections in the 125 canonical modules. Each record identifies one primary role. A workflow section may also contain medical statements. The generated clinical index is classified as navigation throughout.
+
+To retrieve current evidence mappings, match `section_id`, `canonical_module` and `content_sha256` to the generated inventory and read its `recorded_claim_ids`. The registry omits claim IDs so a withdrawn, changed or policy-held record cannot persist there as active evidence. Editorial review covers the sections. Individual assertions still require applicable sources and independent clinical appraisal.
 
 Select a decision-critical passage from a canonical section, inspect its citation role and existing source-review entry, check the provider's current terms and permitted primary evidence, and add an exact claim-level record with preserved qualifiers. Prioritize consequential claims concerning urgent actions, dosing, treatment contraindications and vulnerable populations. A missing citation, an unverified lexical mention, a policy-held source or an unknown ID requires appraisal before use. Keep existing historical reading dates and distinguish newly reviewed evidence from inherited provenance.

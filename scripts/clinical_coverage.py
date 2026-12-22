@@ -15,7 +15,7 @@ SOURCE = re.compile(r'(?<![\w:])(?:(medical|psychology):)?(S\d+)(?!\w)')
 def inventory(root):
     navigation = json.loads((root / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))
     topics = navigation['topics']
-    links = claim_links(root)['links']
+    links = claim_links(root, include_numbered=True)['links']
     catalog = json.loads((root / 'knowledge/source-catalog.json').read_text(encoding='utf-8'))
     known_ids = {record['qualified_id'] for record in catalog['records']}
     module_topics = defaultdict(set)
@@ -30,11 +30,12 @@ def inventory(root):
         for topic in link.get('topic_ids', []):
             topic_links[topic].add(link['claim_id'])
         record = link.get('record') or {}
+        if link.get('status') != 'locator_recorded':
+            continue
         if link.get('module') and record.get('section_sha256'):
             key = ('knowledge/' + link['module'], record['section_sha256'])
             section_links[key].add(link['claim_id'])
-        elif (link.get('status') == 'locator_recorded'
-              and (link.get('note_section') or '').startswith('longevity/')):
+        elif (link.get('note_section') or '').startswith('longevity/'):
             module, heading = link['note_section'].split(' / ', 1)
             legacy_links['knowledge/' + module].add((heading, link['claim_id']))
 
