@@ -4165,6 +4165,706 @@
       "focus_start": 516,
       "focus_end": 559,
       "review_sha256": "1efc58dde975215bc0bc114ae6eacf1940612ed4f077f04e813afc2abd4b9598"
+    },
+    {
+      "claim_id": "evidence.er100-phase-one-safety",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/30_RADICAL_EXTENSION_EVIDENCE.md",
+      "heading": "R2. ER-100: preliminary human observations are available",
+      "passage_sha256": "f70a062d64cf0ddad9c6ca968d542747f2381c60aa763cb3321184ac60f8cb3a",
+      "applicability": "The sponsor-submitted phase 1 protocol evaluates clinical safety and tolerability. This design does not verify interim adverse events, efficacy claims or durability.",
+      "sources": [
+        {
+          "source_id": "medical:S787",
+          "relation": "supports",
+          "version": "ClinicalTrials.gov NCT07290244; posted 2026-05-19, processed 2026-12-22",
+          "location": "Study purpose narrative, phase and primary safety outcome fields",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "The sponsor-submitted phase 1 protocol evaluates clinical safety and tolerability. This design does not verify interim adverse events, efficacy claims or durability.",
+          "url": "https://clinicaltrials.gov/study/NCT07290244",
+          "catalog_sha256": "53bb8ab3c043fd167bad5b8b0931ac80e1974464e8f70a6a9aaf620d40fd6e5a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://clinicaltrials.gov/api/v2/studies/NCT07290244",
+          "verified_location": "Study purpose narrative, phase and primary safety outcome fields",
+          "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 164,
+          "focus_end": 209
+        }
+      ],
+      "section_sha256": "10188ff5e8511a43206461294983bc006d8269f7e7e2c4488582f1482e0f8a56",
+      "focus_start": 164,
+      "focus_end": 209,
+      "review_sha256": "189c8b1eb12e8098867c05653d3a60238be54a6afb27787a0cd9ead3866f392f"
+    },
+    {
+      "claim_id": "evidence.aspree-sensory-domain-missing",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/50_RESEARCH_UPDATE.md",
+      "heading": "Aspirin and a measure of physical and mental capacity",
+      "passage_sha256": "e162699dd7487d9dbb1432735209949c49b09f08ad68f4c8289f4af21f6a3e96",
+      "applicability": "The main score used four domains. The sensory domain was captured only at baseline and year three in a subset. This measurement limitation does not establish sex-specific aspirin effects or justify prescribing.",
+      "sources": [
+        {
+          "source_id": "medical:S830",
+          "relation": "supports",
+          "version": "Ryan et al., GeroScience, 2026, doi:10.1007/s11357-026-02624-x",
+          "location": "Methods, primary composite and sensitivity analysis incorporating sensory data",
+          "checked_on": "2026-11-25",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "The main score used four domains. The sensory domain was captured only at baseline and year three in a subset. This measurement limitation does not establish sex-specific aspirin effects or justify prescribing.",
+          "url": "https://link.springer.com/article/10.1007/s11357-026-02624-x",
+          "catalog_sha256": "d57e6003f29a0de4ea5a0d3f803ad7ad96e4a5bebc98f04cfb3ee2a659b958eb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://link.springer.com/article/10.1007/s11357-026-02624-x",
+          "verified_location": "Methods, primary composite and sensitivity analysis incorporating sensory data",
+          "terms_url": "https://api.crossref.org/works/10.1007/s11357-026-02624-x",
+          "focus_start": 325,
+          "focus_end": 406
+        }
+      ],
+      "section_sha256": "549b6bf799919c8798ac306d4b5b9b5bf35df9a69cd38db67349806a6bacafbf",
+      "focus_start": 325,
+      "focus_end": 406,
+      "review_sha256": "ac42bc3cea0e8cea9c8ee40fa29206e89f6ffe1807761ada220e8d3b0e956b8a"
+    },
+    {
+      "claim_id": "evidence.cosmos-factorial-enrollment",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/50_RESEARCH_UPDATE.md",
+      "heading": "Supplements and patient-reported function",
+      "passage_sha256": "42f7c39e595d7e1ce66178212e470056bd5c4284c058884fa6bf7bf8677795a3",
+      "applicability": "The US COSMOS parent study registered this factorial design, enrollment and minimum ages. Its record does not verify the 2026 secondary questionnaire estimates, missing data, harms or clinical importance.",
+      "sources": [
+        {
+          "source_id": "medical:S1284",
+          "relation": "supports",
+          "version": "ClinicalTrials.gov NCT02422745; posted 2026-07-13, processed 2026-12-22",
+          "location": "Protocol design, actual enrollment and eligibility criteria",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "The US COSMOS parent study registered this factorial design, enrollment and minimum ages. Its record does not verify the 2026 secondary questionnaire estimates, missing data, harms or clinical importance.",
+          "url": "https://clinicaltrials.gov/study/NCT02422745",
+          "catalog_sha256": "a9141678bc3b77c94d14613d3dbbb122f4dd71d3c0d02d073793fa9c345e19c2",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://clinicaltrials.gov/api/v2/studies/NCT02422745",
+          "verified_location": "Protocol design, actual enrollment and eligibility criteria",
+          "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 132,
+          "focus_end": 227
+        }
+      ],
+      "section_sha256": "5c4b91278e32fa0af9843aadad7a4abb58149778d7cee88730cd1aa7e94f115a",
+      "focus_start": 132,
+      "focus_end": 227,
+      "review_sha256": "76a036410d8a7392090d8b41caad9c5f9d83cffed4108ce52ca491a91e0e2313"
+    },
+    {
+      "claim_id": "evidence.achieve-cognitive-primary-outcome",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/60_FUNCTION_AND_COGNITION.md",
+      "heading": "Hearing aids and cognitive decline: interpreting ACHIEVE",
+      "passage_sha256": "5aaa88a822d7b5478d5792e219c7eea649bd3767bbc2919f289e19911c732496",
+      "applicability": "The sponsor-submitted primary outcome is the three-year change in a global cognitive factor score. Subgroup contrasts, composite impairment events and dementia incidence require separately defined outcomes.",
+      "sources": [
+        {
+          "source_id": "medical:S907",
+          "relation": "supports",
+          "version": "ClinicalTrials.gov NCT03243422; results posted 2024-02-01, processed 2026-12-22",
+          "location": "Posted results, first primary outcome measure, definition and time frame",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "The sponsor-submitted primary outcome is the three-year change in a global cognitive factor score. Subgroup contrasts, composite impairment events and dementia incidence require separately defined outcomes.",
+          "url": "https://clinicaltrials.gov/study/NCT03243422?tab=results",
+          "catalog_sha256": "7d7231d2aecc2266f2136c8432e7c80762724e557e2051f8b415fca3de02a97b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://clinicaltrials.gov/api/v2/studies/NCT03243422",
+          "verified_location": "Posted results, first primary outcome measure, definition and time frame",
+          "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 194,
+          "focus_end": 309
+        }
+      ],
+      "section_sha256": "66a028ea7fc6b22191e16dc10feba6c4e4c32288e999a03814c2fa66929e7457",
+      "focus_start": 194,
+      "focus_end": 309,
+      "review_sha256": "54f684ed5543e89b0cba94543ccdf5dc1afa0698c1091700d784cca6dd475c7a"
+    },
+    {
+      "claim_id": "followup.asthma-assessment",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "05_ALLERGY_SKIN_EYES.md",
+      "heading": "Cough and asthma",
+      "passage_sha256": "d458af324ddc891ecc5e622056d171cd10d76a99427ba92239238113231cfa63",
+      "applicability": "England patient guidance describes symptom variation alongside assessment using breathing tests and sometimes serial peak flow. It does not establish spirometric thresholds, quality criteria or a GINA treatment pathway.",
+      "sources": [
+        {
+          "source_id": "medical:S297",
+          "relation": "supports",
+          "version": "NHS asthma, reviewed 7 April 2025",
+          "location": "Symptoms of asthma; How asthma is diagnosed",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England patient guidance describes symptom variation alongside assessment using breathing tests and sometimes serial peak flow. It does not establish spirometric thresholds, quality criteria or a GINA treatment pathway.",
+          "url": "https://www.nhs.uk/conditions/asthma/",
+          "catalog_sha256": "3d680de8b7f782edba59bb4eb33e5732cf9ff501d0f1e1ddeef6a91a040cc55a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/asthma/",
+          "verified_location": "Symptoms of asthma; How asthma is diagnosed",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 87
+        }
+      ],
+      "section_sha256": "4fe2365a7dac3e00bd279388ab2d36611bdc68cd70be490f28585efbadfe8f92",
+      "focus_start": 0,
+      "focus_end": 87,
+      "review_sha256": "d8660102b8fc3434899a4a5300dc2aeec09f8c5ba94263d2fa6965cb9f3a271e"
+    },
+    {
+      "claim_id": "followup.sertraline-serious-reaction",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "06_PSYCHIATRY.md",
+      "heading": "Interactions and driving",
+      "passage_sha256": "290d40b5c534d517c667ffc09a869e1d01c8eea17856453cc61727fcc116165b",
+      "applicability": "England advice directs suspected anaphylaxis to emergency help and other suspected serious effects to urgent help. Product-specific NSAID and serotonergic coadministration warnings still require an applicable current label.",
+      "sources": [
+        {
+          "source_id": "medical:S72",
+          "relation": "supports",
+          "version": "NHS sertraline, reviewed 8 September 2025",
+          "location": "Serious side effects; Immediate action required",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "England advice directs suspected anaphylaxis to emergency help and other suspected serious effects to urgent help. Product-specific NSAID and serotonergic coadministration warnings still require an applicable current label.",
+          "url": "https://www.nhs.uk/medicines/sertraline/",
+          "catalog_sha256": "2667262eead1f8c2aa3632270b739d1829501e9ca1f8853ff92dad5709a6832e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/sertraline/",
+          "verified_location": "Serious side effects; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 228,
+          "focus_end": 281
+        }
+      ],
+      "section_sha256": "fa0d04a560e3bbc4859a88deb508225190e37a57a011780b809de03a966efc23",
+      "focus_start": 228,
+      "focus_end": 281,
+      "review_sha256": "71d7c8bdaf4a8f17c235ed1b57e0610e2e15268e985c9f60347d229cfc25f712"
+    },
+    {
+      "claim_id": "followup.peanut-specific-ige",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "A peanut-specific example of test interpretation",
+      "passage_sha256": "374d6af0b7b88c779cb49997194fe8cb5a2c0fe0c61e78c1a3618fead15743e2",
+      "applicability": "Peanut is an example of an allergen on this NLM test page. A high specific-IgE result can reflect sensitization without clinical allergy. The blood-test focus excludes skin testing and does not assign peanut-specific thresholds or the 2020 parameter’s evidence grades.",
+      "sources": [
+        {
+          "source_id": "medical:S690",
+          "relation": "supports",
+          "version": "NLM MedlinePlus Allergy Blood Test, updated 19 November 2024",
+          "location": "What do the results mean?; Is there anything else I need to know?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Peanut is an example of an allergen on this NLM test page. A high specific-IgE result can reflect sensitization without clinical allergy. The blood-test focus excludes skin testing and does not assign peanut-specific thresholds or the 2020 parameter’s evidence grades.",
+          "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "catalog_sha256": "9ee9577282063b8122cf23310a2fcbb11061752d1d7b66482e6402679f205008",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "verified_location": "What do the results mean?; Is there anything else I need to know?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 190,
+          "focus_end": 249
+        }
+      ],
+      "section_sha256": "9361c7658fdf54e57a7ea337d0e8da3b0384bc4847433129fc1bc21968c4bd88",
+      "focus_start": 190,
+      "focus_end": 249,
+      "review_sha256": "504368ecd815a3eaaf363d00121a472f60e0e89689be38a200527364f6bcc114"
+    },
+    {
+      "claim_id": "followup.who-national-schedule",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "17_VACCINATION.md",
+      "heading": "Choose the jurisdiction and version",
+      "passage_sha256": "f8fd72ea974741f76c433544b2f68b0af54cac31608e27bf1c67abc365e6e62d",
+      "applicability": "WHO directs clinicians to the national programme and describes its tables as aids for policymakers. The Russian age landmarks and Serbian birth-dose timing need current jurisdiction-specific guidance, including exceptions for birth outside a maternity facility.",
+      "sources": [
+        {
+          "source_id": "medical:S109",
+          "relation": "supports",
+          "version": "WHO summary table 3, December 2025",
+          "location": "Table 3, explanatory notes page 4: purpose and national schedules",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "WHO directs clinicians to the national programme and describes its tables as aids for policymakers. The Russian age landmarks and Serbian birth-dose timing need current jurisdiction-specific guidance, including exceptions for birth outside a maternity facility.",
+          "url": "https://cdn.who.int/media/docs/default-source/immunization/immunization_schedules/immunization-summary-table-3.pdf?download=true&sfvrsn=7c2de9f9_12",
+          "catalog_sha256": "5fdde76186b39e09a57417d578ea0582858a72edb3a687971301147bd4432a57",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://cdn.who.int/media/docs/default-source/immunization/immunization_schedules/immunization-summary-table-3.pdf?download=true",
+          "verified_location": "Table 3, explanatory notes page 4: purpose and national schedules",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 165,
+          "focus_end": 258
+        }
+      ],
+      "section_sha256": "3ce1a74d507a9150e48e40162b66640a31e81579e3d433a9ec6fb1c6bc8277f0",
+      "focus_start": 165,
+      "focus_end": 258,
+      "review_sha256": "f802786d59cc63db4d41cd87ba832d34a3a48210fe2df45f42dcf12a7853c1bf"
+    },
+    {
+      "claim_id": "followup.mri-radiation-screening",
+      "topic_ids": [
+        "expanded-imaging"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Radiology, MRI and X-ray",
+      "passage_sha256": "f10ea6bcdf4e6f50ffe4949800721a7bfaa7b6528753b10a1ed167381288cfdb",
+      "applicability": "The FDA identifies magnetic fields and radiofrequency energy, including heating and device risks, and the need to screen before scanning. This cannot clear any particular implant or establish an individual CT dose.",
+      "sources": [
+        {
+          "source_id": "medical:S1281",
+          "relation": "supports",
+          "version": "FDA MRI Benefits and Risks, agency page checked 22 December 2026",
+          "location": "Benefits; Risks; Patients with implants, external and accessory devices",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "The FDA identifies magnetic fields and radiofrequency energy, including heating and device risks, and the need to screen before scanning. This cannot clear any particular implant or establish an individual CT dose.",
+          "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+          "catalog_sha256": "d20f4cae39610c0d5d2aa3baa53d8503e0f0f919778cdc1c6076cb7c3078a00a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+          "verified_location": "Benefits; Risks; Patients with implants, external and accessory devices",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 150
+        }
+      ],
+      "section_sha256": "ad701600eb32c12d6f644dccacf8ca5f6ca5177c4db60adc09d95f0b806ce1ce",
+      "focus_start": 0,
+      "focus_end": 150,
+      "review_sha256": "6c1e706e7238fa925693639e99b94ef2ff83d97e999d4b7ef1e668449324e2ac"
+    },
+    {
+      "claim_id": "followup.vaccination-pregnancy-immunocompromise",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Vaccination and country versions",
+      "passage_sha256": "454416dd0502a35e3f4e1d4b1bb779d54006563ff112fd8b00193d7ccc96fdfd",
+      "applicability": "US guidance identifies pregnancy and severe immunodeficiency as relevant contraindications to specific live vaccines. It supplies no Serbian or Russian schedule, funding or indication for a particular individual.",
+      "sources": [
+        {
+          "source_id": "medical:S110",
+          "relation": "supports",
+          "version": "CDC Contraindications and Precautions, 25 July 2024",
+          "location": "Table 4-1, MMR and varicella rows",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "US guidance identifies pregnancy and severe immunodeficiency as relevant contraindications to specific live vaccines. It supplies no Serbian or Russian schedule, funding or indication for a particular individual.",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+          "catalog_sha256": "3f55344f855bca86f3cb1ef84a248d1e7e90de825ab42a2298f7b85ed53c56b9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+          "verified_location": "Table 4-1, MMR and varicella rows",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 181,
+          "focus_end": 247
+        }
+      ],
+      "section_sha256": "c977bed4eb858499fbeb135828a88c38a2b2c17fb798e0c2ca0542a849b8ad17",
+      "focus_start": 181,
+      "focus_end": 247,
+      "review_sha256": "aef8d9d94015759a7b9aa6702dffa1c0d661c0c7663c6851f13f2ac100e65ef9"
+    },
+    {
+      "claim_id": "followup.sleep-cohort-associations",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Sleep",
+      "passage_sha256": "86b4f5c5ab51febaa65fbb887b917dfd114d16be145a36b8932f601b6b927464",
+      "applicability": "The prospective-cohort meta-analysis reports associations in generally healthy populations. Its search cutoff was 1 December 2016. The article carries CC BY-NC; record only original factual scope and locator. It does not establish benefit from altering sleep duration or validate wearable scores.",
+      "sources": [
+        {
+          "source_id": "medical:S192",
+          "relation": "supports",
+          "version": "Yin et al., JAHA 2017;6:e005947, DOI 10.1161/JAHA.117.005947",
+          "location": "Abstract: methods, results and conclusions; search strategy",
+          "checked_on": "2026-10-08",
+          "reading_depth": "primary_sections",
+          "limits": "The prospective-cohort meta-analysis reports associations in generally healthy populations. Its search cutoff was 1 December 2016. The article carries CC BY-NC; record only original factual scope and locator. It does not establish benefit from altering sleep duration or validate wearable scores.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28889101/",
+          "catalog_sha256": "e93f387143da8fdfd9814cb3d6a1cc459d2690a2b628d52cace907a7754720a9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634263/pdf/",
+          "verified_location": "Abstract: methods, results and conclusions; search strategy",
+          "terms_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634263/pdf/",
+          "focus_start": 0,
+          "focus_end": 111
+        }
+      ],
+      "section_sha256": "2d4cc82524dff20f09d370a6e44108788817815046da43e250302c42de395889",
+      "focus_start": 0,
+      "focus_end": 111,
+      "review_sha256": "b2fa9ce6ba484453455bee6d08889d88f9d7a6e4a846f27e36ba6e1b73767712"
+    },
+    {
+      "claim_id": "followup.serbia-screening-age-profile",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Serbian organized-screening example",
+      "passage_sha256": "e1916f559eee2876afef5525b025ad638e8cf0d7d943fdbb202fb9308f58bd72",
+      "applicability": "The 2021 WHO country profile independently identifies 25 to 64 as the historical programme target. The profile does not establish the two-test sequence, intervals, subsequent policy, current local provision or individual eligibility.",
+      "sources": [
+        {
+          "source_id": "medical:S1282",
+          "relation": "supports",
+          "version": "WHO Cervical Cancer Country Profiles, Serbia, 2021",
+          "location": "Secondary prevention, target age range of programme, 2021",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "The 2021 WHO country profile independently identifies 25 to 64 as the historical programme target. The profile does not establish the two-test sequence, intervals, subsequent policy, current local provision or individual eligibility.",
+          "url": "https://cdn.who.int/media/docs/default-source/country-profiles/cervical-cancer/cervical-cancer-srb-2021-country-profile-en.pdf",
+          "catalog_sha256": "55f516c9bf5569387871dc60cdef8d168c8f5d33b2e2af1c3b9c8a73e5cce6d9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://cdn.who.int/media/docs/default-source/country-profiles/cervical-cancer/cervical-cancer-srb-2021-country-profile-en.pdf",
+          "verified_location": "Secondary prevention, target age range of programme, 2021",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 52,
+          "focus_end": 89
+        }
+      ],
+      "section_sha256": "b72d80fc3599c75e121503cd11a7578776fc959065e3cffca45e44798864de4a",
+      "focus_start": 52,
+      "focus_end": 89,
+      "review_sha256": "3fc2166a3bea925d094a8ba24a7817101b122bfea8bcb70208f4d898795ba0b7"
+    },
+    {
+      "claim_id": "followup.apoe-susceptibility",
+      "topic_ids": [
+        "adult-dementia"
+      ],
+      "module": "34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "heading": "APOE and Alzheimer's disease",
+      "passage_sha256": "d56ab47f829e30580578d27eb5b2e9c4ddc23223a8ae248874d9b466e0e0d3df",
+      "applicability": "FDA describes epsilon4 on this specified US consumer test as risk information that cannot determine overall risk. This focus does not validate onset forecasts, rare haplotypes or treatment eligibility.",
+      "sources": [
+        {
+          "source_id": "medical:S198",
+          "relation": "supports",
+          "version": "FDA Direct-to-Consumer Tests, accessed 2026-12-22",
+          "location": "23andMe PGS Genetic Health Risk Report for Late-onset Alzheimer's Disease",
+          "checked_on": "2026-10-08",
+          "reading_depth": "primary_sections",
+          "limits": "FDA describes epsilon4 on this specified US consumer test as risk information that cannot determine overall risk. This focus does not validate onset forecasts, rare haplotypes or treatment eligibility.",
+          "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests",
+          "catalog_sha256": "1e6dd5c07e47d394bf839b018d7409776be155f169d8ccc05b20ec536a56dcd9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests",
+          "verified_location": "23andMe PGS Genetic Health Risk Report for Late-onset Alzheimer's Disease",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 72
+        }
+      ],
+      "section_sha256": "621d7a1adc92e07268475a3e45a59bc7dda1e95f56b7e53c0aeb417887289f95",
+      "focus_start": 0,
+      "focus_end": 72,
+      "review_sha256": "7ff8d0a4fe46a99836a65a3f508d81d4154848ce08a4639277b84418edaf3a19"
+    },
+    {
+      "claim_id": "followup.hiv-testing-genetic-result",
+      "topic_ids": [
+        "expanded-sexual-health"
+      ],
+      "module": "34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "heading": "CCR5: resistance is not immunity",
+      "passage_sha256": "656697623dba7333bdadac0437bb2a0f9b3b91d9d63e26dbb6c52dae830f9a89",
+      "applicability": "CDC states that HIV testing establishes status and describes prevention after a negative result. This public prevention statement does not interpret any host genotype or establish an individual indication for post-exposure medication.",
+      "sources": [
+        {
+          "source_id": "medical:S1105",
+          "relation": "supports",
+          "version": "CDC Getting Tested for HIV, accessed 2026-12-22",
+          "location": "Key points and overview, testing is the only way to know HIV status",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "CDC states that HIV testing establishes status and describes prevention after a negative result. This public prevention statement does not interpret any host genotype or establish an individual indication for post-exposure medication.",
+          "url": "https://www.cdc.gov/hiv/testing/",
+          "catalog_sha256": "ec9b385a666b5054696065b11d6b255f3bcb97ee317d5363400078114fa8be4f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/hiv/testing/",
+          "verified_location": "Key points and overview, testing is the only way to know HIV status",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 403,
+          "focus_end": 484
+        }
+      ],
+      "section_sha256": "092fb1ef0592e617c874d2afbfc2787c24f1f2bdc6ae659d10d90e51be1e7df7",
+      "focus_start": 403,
+      "focus_end": 484,
+      "review_sha256": "e05427771c2a9aa263602531d2fd01b04a8abf42b86c5b70a9feffef0d042b6f"
+    },
+    {
+      "claim_id": "followup.consumer-pgx-treatment-changes",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "heading": "Pharmacogenomics: incomplete alleles are not complete phenotypes",
+      "passage_sha256": "340fc49daff0bc1393dad9fe2386f5e036bb9441bb4fdd5599a4fb1a574b7902",
+      "applicability": "FDA explicitly says the authorized pharmacogenetic report must not determine treatment changes. Unreviewed raw calls provide no stronger basis for prescribing. Structural-variant interpretation still needs a validated laboratory assay.",
+      "sources": [
+        {
+          "source_id": "medical:S198",
+          "relation": "supports",
+          "version": "FDA Direct-to-Consumer Tests, accessed 2026-12-22",
+          "location": "23andMe PGS Pharmacogenetic Reports, limitations on use",
+          "checked_on": "2026-10-08",
+          "reading_depth": "primary_sections",
+          "limits": "FDA explicitly says the authorized pharmacogenetic report must not determine treatment changes. Unreviewed raw calls provide no stronger basis for prescribing. Structural-variant interpretation still needs a validated laboratory assay.",
+          "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests",
+          "catalog_sha256": "1e6dd5c07e47d394bf839b018d7409776be155f169d8ccc05b20ec536a56dcd9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests",
+          "verified_location": "23andMe PGS Pharmacogenetic Reports, limitations on use",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 538,
+          "focus_end": 616
+        }
+      ],
+      "section_sha256": "4f62f9c0f70ea0588ec1001338c0457231550d2531b98e7e58ee135ee4495a2e",
+      "focus_start": 538,
+      "focus_end": 616,
+      "review_sha256": "f2a70c33ba8b32298100c9683b396b4ee7016a84e25792b26c580dec4b6c1e20"
+    },
+    {
+      "claim_id": "followup.dementia-activity-cognition-grades",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md",
+      "heading": "D1 — Dementia risk guidance has population, outcome and update limits",
+      "passage_sha256": "0a1f2dc56563b0867f18e448763ad5f9481e239572686a3a9b601663be41db20",
+      "applicability": "WHO gives different strengths and certainty for normal cognition and mild cognitive impairment. The outcome is cognitive decline, without an individual dementia-prevention guarantee. WHO's CC BY-NC-SA 3.0 IGO applies to its work; this entry records bibliographic facts and an original scope note.",
+      "sources": [
+        {
+          "source_id": "medical:S247",
+          "relation": "supports",
+          "version": "WHO second edition 2026, ISBN 9789240123557",
+          "location": "Recommendations, Physical activity, validated recommendations for adults with normal cognition and with mild cognitive impairment (reader lines 238 to 251)",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "WHO gives different strengths and certainty for normal cognition and mild cognitive impairment. The outcome is cognitive decline, without an individual dementia-prevention guarantee. WHO's CC BY-NC-SA 3.0 IGO applies to its work; this entry records bibliographic facts and an original scope note.",
+          "url": "https://www.who.int/publications/i/item/9789240123557",
+          "catalog_sha256": "cff3c7b3f524dd996ee1653404733e3272fb36871c8a23fe0ff1e87a550762bc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK623908/?report=reader",
+          "verified_location": "Recommendations, Physical activity, validated recommendations for adults with normal cognition and with mild cognitive impairment (reader lines 238 to 251)",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 292
+        }
+      ],
+      "section_sha256": "6fcda6bf76725524e28355d604fdde3b4ad0a697f558587f7fdaaf4473deb4cb",
+      "focus_start": 0,
+      "focus_end": 292,
+      "review_sha256": "cca13f5b26eaf0d30ee6048c57a044a39bf52b01134e42da0729ee23dfdc2f76"
+    },
+    {
+      "claim_id": "followup.palace-six-month-self-report",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "44_LABS_BP_ALLERGY_CHILDREN.md",
+      "heading": "AR3 — A tested tolerance result, understanding and record correction are different outcomes",
+      "passage_sha256": "9d9563a70a76be6a01afbccfdbe60baacacb1dd1c75365c9545199ee9bd9ed4c",
+      "applicability": "At six months, 351 low-risk adults completed follow-up after delabeling. Continued belief about allergy and avoidance are separate self-reported outcomes. No record audit, permanent protection or causal explanation was established. The article declares CC BY.",
+      "sources": [
+        {
+          "source_id": "medical:S747",
+          "relation": "supports",
+          "version": "Copaescu et al., JAMA Network Open 2024, doi:10.1001/jamanetworkopen.2024.29621",
+          "location": "Secondary analysis, Results, telephone contact and participant-reported outcomes",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "At six months, 351 low-risk adults completed follow-up after delabeling. Continued belief about allergy and avoidance are separate self-reported outcomes. No record audit, permanent protection or causal explanation was established. The article declares CC BY.",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2822413",
+          "catalog_sha256": "535841620935337fc9d765ea035b5926149fe499761f8af4a6536a72b433339f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11327879/",
+          "verified_location": "Secondary analysis, Results, telephone contact and participant-reported outcomes",
+          "terms_url": "https://jamanetwork.com/pages/cc-by-license-permissions",
+          "focus_start": 75,
+          "focus_end": 171
+        }
+      ],
+      "section_sha256": "653a167aa36fb773ab00963e827eea23503aae704c094a2bef982d7402c24e20",
+      "focus_start": 75,
+      "focus_end": 171,
+      "review_sha256": "6539174f89a31a1a935474841f4c990ee4d4c5a7cae8dad1ec64c9dce3c6facc"
+    },
+    {
+      "claim_id": "followup.dandruff-shampoo-trial-population",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "46_EXERCISE_VISION_AND_SCALP.md",
+      "heading": "H2 — Match the exact product, age and jurisdiction before discussing evidence",
+      "passage_sha256": "b1b013e72d429af898d19a68166b05bdc090777217965e4739692caff1166761",
+      "applicability": "The published abstract identifies ketoconazole 2% and zinc pyrithione 1% and the severe dandruff or seborrhoeic dermatitis population. Only trial metadata and scope are pinned. Obtain an independently usable product label for age restrictions and the full trial for comparative effects.",
+      "sources": [
+        {
+          "source_id": "medical:S704",
+          "relation": "supports",
+          "version": "Piérard-Franchimont et al., 2002, PubMed 12476017",
+          "location": "Authors' abstract, objective and open randomized parallel-group comparison",
+          "checked_on": "2026-10-17",
+          "reading_depth": "abstract",
+          "limits": "The published abstract identifies ketoconazole 2% and zinc pyrithione 1% and the severe dandruff or seborrhoeic dermatitis population. Only trial metadata and scope are pinned. Obtain an independently usable product label for age restrictions and the full trial for comparative effects.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12476017/",
+          "catalog_sha256": "89ebf2e0207483fbc969cd8b687289bcfbaaeeaf633509f162b373a29d5df5fb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/12476017",
+          "verified_location": "Authors' abstract, objective and open randomized parallel-group comparison",
+          "terms_url": "https://www.nlm.nih.gov/copyright.html",
+          "focus_start": 0,
+          "focus_end": 105
+        }
+      ],
+      "section_sha256": "2ac070e205ad082dd31ac02e3c3046b44d06cb6dd430efcecf3f900717a2bd0c",
+      "focus_start": 0,
+      "focus_end": 105,
+      "review_sha256": "ab90a86b9b774d6f5b0ea7ed94198bb0ebdc969f40b20c90e9fc5f1d2cc33442"
+    },
+    {
+      "claim_id": "followup.scalp-scaling-broken-hairs",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "61_HAIR_SCALP_AND_DANDRUFF.md",
+      "heading": "What changes the assessment of hair loss?",
+      "passage_sha256": "0f3d174338edc63b9edba4cb8ba3d19601ce5a84168162985951d53d83ec3dfb",
+      "applicability": "Short broken hairs and perifollicular scaling were observed on trichoscopy in children with diagnosed tinea capitis. These findings support considering infection. They do not validate remote diagnosis, prove specificity, or establish adult diagnostic accuracy. The article marks CC BY-NC-ND; only original factual scope and a locator are recorded.",
+      "sources": [
+        {
+          "source_id": "medical:S1285",
+          "relation": "supports",
+          "version": "Dalal et al., Asian Journal of Medical Sciences 2022, DOI 10.71152/ajms.v13i10.3898",
+          "location": "Abstract, Results, 100 children with tinea capitis in northern India",
+          "checked_on": "2026-12-22",
+          "reading_depth": "abstract",
+          "limits": "Short broken hairs and perifollicular scaling were observed on trichoscopy in children with diagnosed tinea capitis. These findings support considering infection. They do not validate remote diagnosis, prove specificity, or establish adult diagnostic accuracy. The article marks CC BY-NC-ND; only original factual scope and a locator are recorded.",
+          "url": "https://ajmsjournal.info/index.php/AJMS/article/view/3898",
+          "catalog_sha256": "0d719c2e00da4e9f144b684a75cb6efdd81df40de0ab12071b4df8c2f2566b62",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://ajmsjournal.info/index.php/AJMS/article/view/3898",
+          "verified_location": "Abstract, Results, 100 children with tinea capitis in northern India",
+          "terms_url": "https://ajmsjournal.info/index.php/AJMS/article/view/3898",
+          "focus_start": 291,
+          "focus_end": 357
+        }
+      ],
+      "section_sha256": "41db2753f3fa35e3bedf6623092e8c6364c027fb3eb54a78389922810934eb2a",
+      "focus_start": 291,
+      "focus_end": 357,
+      "review_sha256": "970ff71f993411674dc7780e715fdc4a4640c90e514696b004d40fa78eb46c6e"
+    },
+    {
+      "claim_id": "followup.minoxidil-sponsor-margin",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "66_HAIR_LOSS_EVIDENCE.md",
+      "heading": "Topical minoxidil for pattern hair loss",
+      "passage_sha256": "ec83f860878a2ad3147e0c7789ac23296858b69367cb0ee44c7de9f124977e11",
+      "applicability": "In this female pattern hair loss trial the sponsor specified that the lower 95% confidence limit needed to exceed minus 6.565. This is a registry analysis criterion, not an independently established clinical margin or Serbian product authorization. US registry terms do not transfer any third-party rights.",
+      "sources": [
+        {
+          "source_id": "medical:S933",
+          "relation": "supports",
+          "version": "ClinicalTrials.gov results as retrieved 2026-12-22, NCT01145625",
+          "location": "Results section, outcomeMeasuresModule, ANCOVA nonInferiorityComment",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "In this female pattern hair loss trial the sponsor specified that the lower 95% confidence limit needed to exceed minus 6.565. This is a registry analysis criterion, not an independently established clinical margin or Serbian product authorization. US registry terms do not transfer any third-party rights.",
+          "url": "https://clinicaltrials.gov/study/NCT01145625?tab=results",
+          "catalog_sha256": "99485e828b3c89e82b72799379fd6c8a6bd5b26f9ae674782bdf55a3c2828c18",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://clinicaltrials.gov/api/v2/studies/NCT01145625",
+          "verified_location": "Results section, outcomeMeasuresModule, ANCOVA nonInferiorityComment",
+          "terms_url": "https://www.clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 477,
+          "focus_end": 552
+        }
+      ],
+      "section_sha256": "4d108ad32d983e564f2518f22b529a4b79e87e3c6fd60691e5196a220cb26387",
+      "focus_start": 477,
+      "focus_end": 552,
+      "review_sha256": "79551e0da39ee32a85363ef8a069d82b23238d43bed2e8dccc860635555678e2"
     }
   ]
 }

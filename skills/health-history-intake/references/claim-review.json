@@ -12234,6 +12234,146 @@
       "focus_start": 118,
       "focus_end": 146,
       "review_sha256": "3a801c19f3342d60452abbbfa63378e9085761aded188e54bef1bb01d2d6fef5"
+    },
+    {
+      "claim_id": "evidence.praised-daily-function-sample",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "HEALTHY_AGEING.md",
+      "heading": "AGE-3 — Does better performance on cognitive tests show that rehabilitation preserves independence in early dementia?",
+      "passage_sha256": "daf66efc958853f06d2594f8294db7e32f970ec558fe55338df4dff17944a4b0",
+      "applicability": "Of 365 randomized, 149 intervention and 141 control participants contributed the informant-rated daily function outcome. Missingness and secondary cognitive results need separate interpretation.",
+      "sources": [
+        {
+          "source_id": "medical:S991",
+          "relation": "supports",
+          "version": "BMJ 2023;382:e074787",
+          "location": "Primary outcome, participants with DAD data at month 12",
+          "checked_on": "2026-12-15",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "Of 365 randomized, 149 intervention and 141 control participants contributed the informant-rated daily function outcome. Missingness and secondary cognitive results need separate interpretation.",
+          "url": "https://www.bmj.com/content/382/bmj-2023-074787.full",
+          "catalog_sha256": "d9830565bf0fae6e36a842da78b840a299c1ca8970aa9a819580feed6ae5a27a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.bmj.com/content/382/bmj-2023-074787",
+          "verified_location": "Primary outcome, participants with DAD data at month 12",
+          "terms_url": "https://api.crossref.org/works/10.1136/bmj-2023-074787",
+          "focus_start": 105,
+          "focus_end": 194
+        }
+      ],
+      "section_sha256": "6cf375eefea27f56dcbe75fedcec343d4135d1f150347c293037af5beb604155",
+      "focus_start": 105,
+      "focus_end": 194,
+      "review_sha256": "85a359fa4e056e9e8bdd86ac25ae43b819a6b9b33c38b6c0333ca2bb9fe69d62"
+    },
+    {
+      "claim_id": "evidence.mci-function-progression",
+      "topic_ids": [
+        "neuro"
+      ],
+      "module": "NEURO.md",
+      "heading": "Memory complaints, MCI, and dementia",
+      "passage_sha256": "3577d2d864f3332770f3d33a92e928aff1497014c6deb8deb87532d09f821438",
+      "applicability": "NIA describes typical preserved daily function and variable progression. Individual trajectory, reversible contributors and subtype require assessment.",
+      "sources": [
+        {
+          "source_id": "medical:S972",
+          "relation": "supports",
+          "version": "NIA, What Is Mild Cognitive Impairment?, public guidance",
+          "location": "Symptoms and progression of mild cognitive impairment",
+          "checked_on": "2026-12-15",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "NIA describes typical preserved daily function and variable progression. Individual trajectory, reversible contributors and subtype require assessment.",
+          "url": "https://www.nia.nih.gov/alzheimers/topics/mild-cognitive-impairment",
+          "catalog_sha256": "5f0cccf397e8a9717ac04b2641da28b859118f0ca6805acc2864b3e7df7bf8e4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nia.nih.gov/alzheimers/topics/mild-cognitive-impairment",
+          "verified_location": "Symptoms and progression of mild cognitive impairment",
+          "terms_url": "https://www.nia.nih.gov/newsroom/media-frequently-asked-questions",
+          "focus_start": 91,
+          "focus_end": 222
+        }
+      ],
+      "section_sha256": "567b09bb19d007d90b821b81914cceb1dc711b1f5e6dd82be5fd37e7babf66f6",
+      "focus_start": 91,
+      "focus_end": 222,
+      "review_sha256": "704d359d669d09a279dd8f3ab99159e25b3536537869eeeb675f488546ce7dae"
+    },
+    {
+      "claim_id": "evidence.heart-transplant-infection-long-term",
+      "topic_ids": [
+        "expanded-perioperative"
+      ],
+      "module": "PERIOPERATIVE.md",
+      "heading": "PERI-9 — Why keep heart transplant follow-up years after surgery?",
+      "passage_sha256": "c997b705319d0957bc951535577d98807d6dfa35449a037767b2bcd61375edae",
+      "applicability": "NHLBI states lifelong immunosuppression raises infection risk. Centre-specific surveillance intervals, biopsies and UK warning-sign routes require independent review.",
+      "sources": [
+        {
+          "source_id": "medical:S1283",
+          "relation": "supports",
+          "version": "NHLBI, Heart Treatments and Procedures, Heart transplant",
+          "location": "Heart transplant, risks and lifelong immunosuppression",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "NHLBI states lifelong immunosuppression raises infection risk. Centre-specific surveillance intervals, biopsies and UK warning-sign routes require independent review.",
+          "url": "https://www.nhlbi.nih.gov/health/heart-treatments-procedures",
+          "catalog_sha256": "d7681b316ef7c7a6f3d740c27b5b44cdd40ac4dc91c1d78a6c67020541a1a44a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/heart-treatments-procedures",
+          "verified_location": "Heart transplant, risks and lifelong immunosuppression",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 0,
+          "focus_end": 87
+        }
+      ],
+      "section_sha256": "d8756ef7794a1f37ad132faa300d736e35ddd3982a46aea8fa626bace8ac4804",
+      "focus_start": 0,
+      "focus_end": 87,
+      "review_sha256": "abb6f6fe8af9028fac8a2b0e45e8159f72f195611f44c4f3d8d11568915b4765"
+    },
+    {
+      "claim_id": "evidence.abdominal-pain-bleeding-emergency",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Abdominal pain",
+      "passage_sha256": "c7aa63345d1a5daf694e284394e429849cccfa771b281ae0cd69c357d7d5bed5",
+      "applicability": "England directs emergency evaluation for these bleeding signs. Its onset-and-severity wording differs from the broader original precaution. NHS inform in Scotland uses very sudden onset OR severe pain. Retain clinical review of the onset qualifier and local emergency pathway.",
+      "sources": [
+        {
+          "source_id": "medical:S461",
+          "relation": "supports",
+          "version": "NHS England, Stomach ache, live page",
+          "location": "Immediate action required, vomiting blood and black sticky stool",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England directs emergency evaluation for these bleeding signs. Its onset-and-severity wording differs from the broader original precaution. NHS inform in Scotland uses very sudden onset OR severe pain. Retain clinical review of the onset qualifier and local emergency pathway.",
+          "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+          "catalog_sha256": "b3b927b36c838306ff83b7b2a5199a558c3104377ed9ed85ab3e5d72103867d1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/stomach-ache/",
+          "verified_location": "Immediate action required, vomiting blood and black sticky stool",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 101,
+          "focus_end": 162
+        }
+      ],
+      "section_sha256": "cbebd8f7fd41999e494bc85fa81d6ecfdf578daf23d41f43acee1239c2eb15ee",
+      "focus_start": 101,
+      "focus_end": 162,
+      "review_sha256": "eda04ba36b4cc609404e86f2820b6ad2076101fd691446831a731aacec5d5d29"
     }
   ]
 }
