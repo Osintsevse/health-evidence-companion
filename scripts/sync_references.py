@@ -109,7 +109,7 @@ CLINICAL_TOPICS = ['EMERGENCY','MEDICINES','NUTRITION','ANATOMY','CHRONIC','NEUR
                    'YOGA', 'HABITS', 'HARMFUL_HABITS']
 CLINICAL_PACK = ['knowledge/clinical/'+name+'.md' for name in CLINICAL_TOPICS] + [
     'knowledge/clinical/VERIFY_EVIDENCE.md', 'knowledge/clinical/CLINICAL_INDEX.md','knowledge/clinical/navigation.json',
-    'knowledge/clinical/routes.json','knowledge/clinical/source-review.json',
+    'knowledge/clinical/routes.json','knowledge/clinical/source-review.json','knowledge/clinical/claim-review.json',
     'knowledge/clinical/intake-question-bank.json','knowledge/clinical/terminology.json',
     'knowledge/clinical/source-use-policy.json','docs/medical-source-attribution.md',
     'knowledge/53_TREATMENT_OUTCOMES_AND_DIAGNOSTIC_REASONING.md']

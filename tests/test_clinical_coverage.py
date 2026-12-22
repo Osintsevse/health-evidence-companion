@@ -1,0 +1,92 @@
+"""Verify clinical coverage discovers locators without treating mentions as evidence."""
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import clinical_coverage
+
+
+class ClinicalCoverageTests(unittest.TestCase):
+    def test_real_inventory_includes_all_topics_and_legacy_locator(self):
+        data = clinical_coverage.inventory(ROOT)
+        nav = json.loads((ROOT / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))
+        self.assertEqual({row['topic_id'] for row in data['topics']},
+                         {row['id'] for row in nav['topics']})
+        other = {row['canonical_module']: row['sections']
+                 for row in data['other_canonical_medical_notes']}
+        geroscience = other['knowledge/longevity/20_GEROSCIENCE_EVIDENCE.md']
+        mapped = [section for section in geroscience if 'geroscience-5' in section['recorded_claim_ids']]
+        self.assertEqual(len(mapped), 1)
+        self.assertTrue(mapped[0]['heading_path'][-1].startswith('medical:S779 '))
+        self.assertNotIn('text', mapped[0])
+        self.assertFalse(any(path.startswith(('knowledge/templates/', 'knowledge/psychology/'))
+                             for path in other))
+        statuses = data['claim_link_statuses']
+        for topic in data['topics']:
+            for section in topic['sections']:
+                self.assertTrue(all(statuses[cid] == 'locator_recorded'
+                                    for cid in section['recorded_claim_ids']))
+        held = {cid for cid, status in statuses.items() if status == 'policy_hold'}
+        self.assertTrue(held)
+        topic_ids = {cid for topic in data['topics'] for cid in topic['recorded_topic_claim_ids']}
+        self.assertTrue(held <= topic_ids)
+
+    def test_mixed_domains_unknown_ids_and_metadata_mentions(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            clinical = root / 'knowledge/clinical'
+            psychology = root / 'knowledge/psychology'
+            templates = root / 'knowledge/templates'
+            for folder in (clinical, psychology, templates):
+                folder.mkdir(parents=True)
+            (root / 'knowledge/00_KNOWLEDGE_POLICY.md').write_text('# Policy\n', encoding='utf-8')
+            (clinical / 'TEST.md').write_text(
+                '# Example\n\nS100 psychology:S100 medical:S99999 https://example.org/S200\n',
+                encoding='utf-8')
+            (psychology / 'TEST.md').write_text('# Psychology\nS100\n', encoding='utf-8')
+            (templates / 'TEST.md').write_text('# Template\nS100\n', encoding='utf-8')
+            (clinical / 'navigation.json').write_text(json.dumps({'topics': [{
+                'id': 'example', 'module': 'knowledge/clinical/TEST.md',
+                'source_ids': ['S100'], 'route_ids': [],
+            }]}), encoding='utf-8')
+            (root / 'knowledge/source-catalog.json').write_text(json.dumps({'records': [
+                {'qualified_id': 'medical:S100'}, {'qualified_id': 'psychology:S100'},
+            ]}), encoding='utf-8')
+            with patch.object(clinical_coverage, 'claim_links', return_value={'links': []}):
+                data = clinical_coverage.inventory(root)
+        section = data['topics'][0]['sections'][0]
+        mention = section['source_mentions'][0]
+        self.assertEqual(mention['line'], 3)
+        self.assertEqual(mention['source_ids'], ['medical:S100', 'medical:S99999', 'psychology:S100'])
+        self.assertEqual(mention['unknown_source_ids'], ['medical:S99999'])
+        self.assertEqual(mention['status'], 'lexical_mentions_unverified')
+        self.assertEqual(section['recorded_claim_ids'], [])
+        self.assertEqual(section['claim_mapping_status'], 'individual_claim_mapping_unassessed')
+        self.assertEqual(len(data['other_canonical_medical_notes']), 1)
+        reverse = data['reverse_source_mentions']
+        self.assertEqual(set(reverse), {'medical:S100', 'medical:S99999', 'psychology:S100'})
+        for sid in reverse:
+            locator = reverse[sid][0]
+            self.assertEqual(locator['topic_ids'], ['example'])
+            self.assertEqual(locator['canonical_module'], 'knowledge/clinical/TEST.md')
+            self.assertEqual(locator['section_id'], section['section_id'])
+            self.assertEqual(locator['content_sha256'], section['content_sha256'])
+            self.assertEqual(locator['line'], mention['line'])
+            self.assertEqual(locator['line_sha256'], mention['sha256'])
+            self.assertEqual(locator['status'], 'lexical_mentions_unverified')
+        self.assertFalse(reverse['medical:S99999'][0]['known_source_id'])
+        self.assertTrue(reverse['psychology:S100'][0]['known_source_id'])
+        self.assertEqual(len(data['review_queue']), 1)
+        gap = data['review_queue'][0]
+        self.assertEqual(gap['canonical_module'], 'knowledge/00_KNOWLEDGE_POLICY.md')
+        self.assertEqual(gap['status'], 'no_inline_source_id_candidate')
+        self.assertEqual(gap['evidence_status'], 'unassessed')
+
+
+if __name__ == '__main__':
+    unittest.main()

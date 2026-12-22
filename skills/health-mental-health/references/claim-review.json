@@ -1,0 +1,685 @@
+{
+  "schema": "clinical-claim-review-v1",
+  "claims": [
+    {
+      "claim_id": "medicines.dual-ras-ckd",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Cardiovascular, lipids and thrombosis",
+      "passage_sha256": "c5c15b8c8a38cd0bbb1f4076eea4ac37d43b46e2257ee84916979775fd3bb69b",
+      "applicability": "CKD with or without diabetes; dual RAS blockade safety and label-reported VA NEPHRON-D. No autonomous medication withdrawal or general hypertension recommendation.",
+      "sources": [
+        {
+          "source_id": "medical:S396",
+          "relation": "supports",
+          "version": "March2024; current portal upload path2026/04 is not a new edition",
+          "location": "Recommendation 3.6.4",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. Regional applicability, clinical judgment and exact product labels matter. Reading limited to stated sections; retrieval date does not establish edition date. New selected reading is text-only; not individual trial appraisal or a general initial-diabetes regimen. See cycle012 review. Supports the CKD combination-avoidance recommendation only.",
+          "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf",
+          "catalog_sha256": "4c9b0bd58e66d33ca11c71010faf318095d4adad1bfb338bbf6f0efbe559a69a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 0,
+          "focus_end": 122
+        },
+        {
+          "source_id": "medical:S745",
+          "relation": "supports",
+          "version": "Revised July 2026; published 2026-07-13, version1",
+          "location": "Section 7.4, Dual Blockade of the Renin-Angiotensin System (RAS)",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. Selected original reading, population and unresolved details in docs/goal-study-cycle-012-review.md; no full-source or clinical-validation claim. Supports selected US losartan-label safety and its report of VA NEPHRON-D; original study was not reread.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f39f7f9-edac-45ca-9ee2-c2ecad0915ab",
+          "catalog_sha256": "e48a73a7954c4d2a57dd9546d6ad5f389d6ba76508c78ea6425e59b92718cc6f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 123,
+          "focus_end": 411
+        }
+      ],
+      "section_sha256": "259bf9d8b444f0ed6e78688039fcd30ed2b577a7d2ab7b8957311070e47c2e42",
+      "review_sha256": "ebfd50cec184a8ce9e1d12376868926d331fbb1825dfb457ba9defd941bcf605",
+      "focus_start": 0,
+      "focus_end": 411
+    },
+    {
+      "claim_id": "medicines.ckd-diabetes-medication",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Endocrine, diabetes, renal, reproductive and bone",
+      "passage_sha256": "4457887d25a83ebd1717f460c6900c462da6198b30ce75a0464dae68304a7d49",
+      "applicability": "Type 2 diabetes with CKD; SGLT2 kidney protection, GLP1 escalation and ketosis-risk planning. No general initial-diabetes regimen or individual hold/restart schedule.",
+      "sources": [
+        {
+          "source_id": "medical:S396",
+          "relation": "supports",
+          "version": "March2024; current portal upload path2026/04 is not a new edition",
+          "location": "Recommendations 3.7.1 and 3.9.1; related SGLT2 practice points",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. Regional applicability, clinical judgment and exact product labels matter. Reading limited to stated sections; retrieval date does not establish edition date. New selected reading is text-only; not individual trial appraisal or a general initial-diabetes regimen. See cycle012 review. Supports the scoped CKD recommendations; selected sections only.",
+          "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf",
+          "catalog_sha256": "4c9b0bd58e66d33ca11c71010faf318095d4adad1bfb338bbf6f0efbe559a69a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 0,
+          "focus_end": 427
+        },
+        {
+          "source_id": "medical:S97",
+          "relation": "qualifies",
+          "version": "2024 published guideline;2027 medication chapter public-review draft through2026-11-04",
+          "location": "Guideline portal, 2027 medication chapter public-review draft status notice",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. Guideline PDF not fully read Supports historical status through 2026-11-04, not any draft treatment recommendation. Portal status is historical only.",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+          "catalog_sha256": "e7c7745dae7678dc8e122ff1ca9563feaa70a463428e19c51ff6f07560e3f8e2",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 527,
+          "focus_end": 623
+        }
+      ],
+      "section_sha256": "e9af4f31f68a883cdc73c34e6215764546c53ff7fee723c5ac8da8dff6210fc3",
+      "review_sha256": "3d61296307acc3832709619b23553e78b47ab5dc7e66105d045f81eb372869b7",
+      "focus_start": 0,
+      "focus_end": 623
+    },
+    {
+      "claim_id": "medicines.penicillin-assessment",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Structured review, errors and reactions",
+      "passage_sha256": "50be0a4843c6be3959da895e233fb02d541cc8e5c0b55637cd61c6d1d2cc4d5f",
+      "applicability": "Professional assessment of suspected penicillin allergy, including severe delayed reaction exclusion. No home exposure or universal allergy confirmation.",
+      "sources": [
+        {
+          "source_id": "medical:S746",
+          "relation": "supports",
+          "version": "2025-08-25",
+          "location": "Overview, assessment and supervised testing sections; severe delayed reactions",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Selected original reading, population and unresolved details in docs/goal-study-cycle-012-review.md; no full-source or clinical-validation claim. Penicillin-specific evidence; generic record workflow is editorial.",
+          "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-signs/index.html",
+          "catalog_sha256": "d654c31abf82cd54dc8354b404791a28fb63266d9f7b15261c704f8e3b943749",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-signs/index.html",
+          "verified_location": "Clinical Assessment, severe delayed hypersensitivity and Direct oral challenge",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 306,
+          "focus_end": 466
+        }
+      ],
+      "section_sha256": "a244b4ada43573dfe9762889c69a2bb0a199b47ba86b5e439e1b567f61dc134a",
+      "review_sha256": "3fb7b0d1ce76a29adc52235550fa63db3c99b9713824cc618926cd3c4f5551d6",
+      "focus_start": 306,
+      "focus_end": 466
+    },
+    {
+      "claim_id": "medicines.serbia-adr-report",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Reporting a suspected adverse drug reaction to ALIMS in Serbia",
+      "passage_sha256": "78942e5217f12c90a18bfb09b2892515985436e336a4fa6a6965e9307c0e3f4e",
+      "applicability": "Patient reporting suspected human-medicine adverse reactions in Serbia; suspicion does not establish causality.",
+      "sources": [
+        {
+          "source_id": "medical:S1273",
+          "relation": "supports",
+          "version": "Page timestamp 2024-12-30",
+          "location": "Spontaneous reports, patient reporting steps and reporting channels",
+          "checked_on": "2026-12-20",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. Human medicines only. No form submission or test of delivery. Supports direct reporting, not a causality judgment or medicine-specific advice.",
+          "url": "https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/",
+          "catalog_sha256": "20fdf2c97b03f431fabd98e9887075c9497504c7cee633d8c4d672500a2f8805",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 102,
+          "focus_end": 163,
+          "review_hold": "policy_hold",
+          "terms_url": "https://www.alims.gov.rs/english/terms-of-use/",
+          "terms_checked_on": "2026-12-21",
+          "hold_reason": "Provider limits unlicensed use of copyrighted material to private non-commercial purposes. Public plugin processing permission has not been established."
+        }
+      ],
+      "section_sha256": "167d17d9bfcba5275c365703fb50b40d7f461568109090ec2ead23b67c01df7d",
+      "review_sha256": "fa544a06f2e3d3e880368dad08605cd80f04a13417ca2d2b2c84249de63bcdb4",
+      "focus_start": 102,
+      "focus_end": 163
+    },
+    {
+      "claim_id": "medicines.methotrexate-schedule-error",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Structured review, errors and reactions",
+      "passage_sha256": "47bb71d808613c10c6b1eee0e0628ea5674e4ea8ab8bb0e2b97096b8cb937781",
+      "applicability": "Historical label excerpt on inflammatory and oncology schedules. Urgent care routing is an editorial action outside this pin.",
+      "sources": [
+        {
+          "source_id": "medical:S317",
+          "relation": "supports",
+          "version": "SPL sections 2026-02-23/27",
+          "location": "Indications and warning concerning fatal dosing schedule errors",
+          "checked_on": "2026-10-09",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. No personal prescription or full label reading Supports methotrexate component only; unrelated cold-product duplication and NSAID examples are outside this label.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=948e0bab-6524-4b87-9853-1799d4415558",
+          "catalog_sha256": "756953478680a55f9edee3212a73cbdeee21acca56f2c30d034f1bb37d3003bd",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 220,
+          "focus_end": 358
+        }
+      ],
+      "section_sha256": "a244b4ada43573dfe9762889c69a2bb0a199b47ba86b5e439e1b567f61dc134a",
+      "review_sha256": "dc76586257795662f45b0b27cdad5753455c0208e624a0fc158a5320a31a3ea5",
+      "focus_start": 220,
+      "focus_end": 358
+    },
+    {
+      "claim_id": "medicines.fda-homeopathy-status",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Evidence status and new treatments",
+      "passage_sha256": "820f66fd578163b3709ab7bab0c11b320fd7afea886c707f2e992e1e0c1b6502",
+      "applicability": "US homeopathic product regulatory status and FDA safety concern; no worldwide authorization or comprehensive efficacy inference.",
+      "sources": [
+        {
+          "source_id": "medical:S112",
+          "relation": "supports",
+          "version": "Live page; 2022 enforcement guidance referenced",
+          "location": "FDA homeopathic products page; approval and safety/manufacturing concerns",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Regulatory status separate from exhaustive indication-efficacy review Supports US regulatory status and risk concern only; does not establish all efficacy conclusions.",
+          "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/homeopathic-products",
+          "catalog_sha256": "1a662bb17b8bfc7fadfc639d11e4f37d95b401296c37d710679b551e2f0fe134",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/homeopathic-products",
+          "verified_location": "Product safety concerns and approval status",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 70,
+          "focus_end": 199
+        }
+      ],
+      "section_sha256": "16236fbe36d80c2e9531ffa59ff445bf60a86798f842c7bad5b5905a41b98355",
+      "review_sha256": "15458e14334c4deb5bb0a07b054ad8dec77c80a446f280ad228be3334cd51c05",
+      "focus_start": 70,
+      "focus_end": 199
+    },
+    {
+      "claim_id": "medicines.opioid-outpatient-scope",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Practical interpretation examples and professional decision facts",
+      "passage_sha256": "79991af5148c08337734d39971c57bf54f2ab1d3f69343d39052a41c7b1d2592",
+      "applicability": "Adult outpatient opioid prescribing guidance; cancer-related pain, sickle cell disease, palliative and end-of-life care exclusions; individual judgment.",
+      "sources": [
+        {
+          "source_id": "medical:S311",
+          "relation": "supports",
+          "version": "2022 guideline; page 2024-05-07",
+          "location": "CDC 2022 Clinical Practice Guideline at-a-glance page: scope and principles",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Full guideline not read; excluded cancer/sickle/palliative/end-of-life settings Supports opioid component only; does not establish the paragraph's NSAID assessment.",
+          "url": "https://www.cdc.gov/overdose-prevention/hcp/clinical-guidance/index.html",
+          "catalog_sha256": "96a0bcf1eb27b26bac4ab7effa1df68d6624199b0b250ff4588ca9216b8c574a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/overdose-prevention/hcp/clinical-guidance/index.html",
+          "verified_location": "Guideline principles and outpatient scope exclusions",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 372,
+          "focus_end": 479
+        }
+      ],
+      "section_sha256": "d02eb81c8d6a98b4bfcacecf269afcaf211b97f309b4dbf741ad8aee85a92af5",
+      "review_sha256": "9293e20eaa376088bf72df9944367bb907383115018a6cf926aca91f789de012",
+      "focus_start": 372,
+      "focus_end": 479
+    },
+    {
+      "claim_id": "medicines.missed-dose-high-risk",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Structured review, errors and reactions",
+      "passage_sha256": "66c97b7feb4d2cbe4e9f04cec5e769fc3f21c3ddb7d999d2fe2b90736be128fe",
+      "applicability": "Occasional omitted or delayed doses and high-risk exceptions; requires exact leaflet or professional plan.",
+      "sources": [
+        {
+          "source_id": "medical:S309",
+          "relation": "supports",
+          "version": "Updated 2025-03-04",
+          "location": "High-risk scope and general missed or delayed dose advice",
+          "checked_on": "2026-10-09",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. General rules not transferred to personal cases Supports distinction and referral; no personal schedule.",
+          "url": "https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/",
+          "catalog_sha256": "53c914066105035aa50484d3416a4e11995143d62eeca370e21ee85d584f5e77",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 402,
+          "focus_end": 480,
+          "review_hold": "policy_hold",
+          "terms_url": "https://sps.nhs.uk/home/about-sps/using-our-advice/",
+          "terms_checked_on": "2026-12-21",
+          "hold_reason": "Provider restricts commercial and marketing uses and identifies NHS healthcare professionals in England as intended users. Public plugin use conditions remain unverified. Historical reading used an indexed excerpt."
+        }
+      ],
+      "section_sha256": "a244b4ada43573dfe9762889c69a2bb0a199b47ba86b5e439e1b567f61dc134a",
+      "review_sha256": "34f6ffa6e4220f142775852fb25c2d77c4de78b3f04e4ac8ba41a339f3c5f429",
+      "focus_start": 402,
+      "focus_end": 480
+    },
+    {
+      "claim_id": "medicines.cyp-table-limit",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Exposure and cumulative risk",
+      "passage_sha256": "308742329630b8ccb599a3776d16a86a084d21bef3a25fb4fb66e06ce15a706b",
+      "applicability": "CYP/transporter interaction examples and limits; no comprehensive regimen clearance.",
+      "sources": [
+        {
+          "source_id": "medical:S69",
+          "relation": "supports",
+          "version": "Live table",
+          "location": "Introductory limitations and selected FDA interaction table entries",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Not comprehensive; absorption/pharmacodynamic mechanisms omitted Supports CYP/transporter mechanism and limits only; no proof of every timing rule.",
+          "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+          "catalog_sha256": "b4e099a9c0664f685eabc5475a9c8ce5cd9a1f19ee8a6236cbafc3b9fd9ccd2e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+          "verified_location": "Introduction preceding Table 1",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 357,
+          "focus_end": 415
+        }
+      ],
+      "section_sha256": "5a033ae9749e66c32f47dadc682c7631eba49bc9d5dc1398288851b79d5dd7fc",
+      "review_sha256": "d17ce1a456c7201fccdca274142b54595d2eed1391c7ddfc568b01520c685f79",
+      "focus_start": 357,
+      "focus_end": 415
+    },
+    {
+      "claim_id": "medicines.counter-not-proof",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Inhaler identification and dose counter",
+      "passage_sha256": "8c5e1cd8a17ca0b5cf0246a05a97694106ee617adacd258ff9fd1bc4f0e24369",
+      "applicability": "Editorial inference from the counting mechanisms of two US albuterol devices. A changed counter cannot confirm inhalation. No measured adherence outcome or direction to redose.",
+      "sources": [
+        {
+          "source_id": "medical:S1276",
+          "relation": "supports",
+          "version": "Instructions for Use revised April 2024",
+          "location": "Section 2.3, 16, 17 and Instructions for Use, spraying and dose counter",
+          "checked_on": "2026-12-20",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. No personal dose, effectiveness comparison or extrapolation to other devices. Supports counting priming sprays; cannot be generalized to other aerosol models.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967",
+          "catalog_sha256": "bc3503500e440dbb472ad0f6b5d4884b9f3f6c34008d98e964d86f9ba64e2238",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 0,
+          "focus_end": 59,
+          "claim_basis": "inference_from_device_instructions"
+        },
+        {
+          "source_id": "medical:S1277",
+          "relation": "supports",
+          "version": "Prescribing information revised September 2022, Instructions for Use revised September 2020",
+          "location": "Sections 2.3, 2.4, 17 and Instructions for Use, opening and closing cap",
+          "checked_on": "2026-12-20",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review record; no new reading or rights review in this linkage cycle. No stock claim or recommendation to switch products. Supports counter operation without successful inhalation; no transfer to other devices.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9324e2eb-26fd-4f14-9f10-e5aa467306f4",
+          "catalog_sha256": "3212dd4f22fecfe580fac8f3caba063f920a6cebe98292824402ecf511bf11f8",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 0,
+          "focus_end": 59,
+          "claim_basis": "inference_from_device_instructions"
+        }
+      ],
+      "section_sha256": "0c0ede5a2d37e328c40e9d72487c20fc80234eaf31b489377c522c12a92e155f",
+      "review_sha256": "b67caa6f37b545be67853b93e862ce09d9167f0843943e62fb7df2d0c6915903",
+      "focus_start": 0,
+      "focus_end": 59
+    },
+    {
+      "claim_id": "activities.walk-run-effort",
+      "topic_ids": [
+        "expanded-activities"
+      ],
+      "module": "CHOOSING_ACTIVITIES.md",
+      "heading": "SPORT-4 — Should a brisk walker start running to improve fitness?",
+      "passage_sha256": "8fb11b9e109d8a52969322af76e51d1fd543aecac8fb9057d153033e605fd79c",
+      "applicability": "Relative intensity of walking and running only. Training progression and symptom management are outside this source.",
+      "sources": [
+        {
+          "source_id": "medical:S879",
+          "relation": "supports",
+          "version": "CDC page dated 2025-12-04",
+          "location": "Measuring physical activity intensity, Relative intensity and Tip",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Relative intensity of walking and running only. Training progression and symptom management are outside this source.",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+          "catalog_sha256": "feeb31641f1536b2bd8aef71a31c3a31359d98d0e9edd807dcdcc3609ba909a7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+          "verified_location": "Examples of moderate and vigorous activity, Relative intensity and Tip (talk test)",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 221
+        }
+      ],
+      "section_sha256": "a5a758af8e12eefeaa43135d5c12d88185d8a2279b55abf05f9a405d59187523",
+      "review_sha256": "21a4d603b9111bfa14a0425ca7921f15b00701b8c20839eefa039b4007523f2d",
+      "focus_start": 0,
+      "focus_end": 221
+    },
+    {
+      "claim_id": "yoga.aerobic-effort",
+      "topic_ids": [
+        "expanded-yoga"
+      ],
+      "module": "YOGA.md",
+      "heading": "YOGA-2 — Does an hour of yoga count as an hour of cardio or a strength session?",
+      "passage_sha256": "d6b3d0b09c26eedfddc57fecfc88938831dcfb8d2cba441560bbc2399c310e56",
+      "applicability": "Moderate aerobic effort in active Vinyasa or power yoga and the talk test only. Weekly targets, strength and balance require separate evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S1245",
+          "relation": "supports",
+          "version": "CDC page dated 2025-12-04",
+          "location": "Measuring physical activity intensity, Relative intensity and Tip",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Moderate aerobic effort in active Vinyasa or power yoga and the talk test only. Weekly targets, strength and balance require separate evidence.",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+          "catalog_sha256": "e773c39ee4d507c2b625b7bb0b44f54875c678d0060233900c4fd3495db042dc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+          "verified_location": "Examples of moderate and vigorous activity, Relative intensity and Tip (talk test)",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 292,
+          "focus_end": 408
+        }
+      ],
+      "section_sha256": "4aab7db648d0309efe2e1e1e68d33964a93e3c76099937a927ed990f489c30f9",
+      "review_sha256": "de214db9c8d0b42663b6bc51c4109a26ea79a4204c608bf60344f6da2f610010",
+      "focus_start": 292,
+      "focus_end": 408
+    },
+    {
+      "claim_id": "movement.brisk-errand-intensity",
+      "topic_ids": [
+        "expanded-movement"
+      ],
+      "module": "WEEKLY_ACTIVITY.md",
+      "heading": "MOVE-2 — How can a mostly seated household start with chores and short walks?",
+      "passage_sha256": "0294b76cd3ca1064b98441088abf5eb019cc04eecac05c0676582f8de21008af",
+      "applicability": "Talk test for estimating relative moderate effort during a brisk errand. The example weekly progression is outside this pin.",
+      "sources": [
+        {
+          "source_id": "medical:S879",
+          "relation": "supports",
+          "version": "CDC page dated 2025-12-04",
+          "location": "Measuring physical activity intensity, Relative intensity and Tip",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Talk test for estimating relative moderate effort during a brisk errand. The example weekly progression is outside this pin.",
+          "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+          "catalog_sha256": "feeb31641f1536b2bd8aef71a31c3a31359d98d0e9edd807dcdcc3609ba909a7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+          "verified_location": "Examples of moderate and vigorous activity, Relative intensity and Tip (talk test)",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 245,
+          "focus_end": 356
+        }
+      ],
+      "section_sha256": "883099621098c47ac30fae765f731c1d0d3a6b2b034612a201296f54e4116aaa",
+      "review_sha256": "2126565855648972d7aae65b698dd8dd84c11b11103137f802d831add4552271",
+      "focus_start": 245,
+      "focus_end": 356
+    },
+    {
+      "claim_id": "emergency.co-ordinary-oximeter",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Suspected carbon monoxide poisoning or a CO alarm",
+      "passage_sha256": "49631be1e6b783af43e407f7eae85f0b2f4d5bfee9971c21dbedc29394fa7d82",
+      "applicability": "Suspected carbon monoxide exposure; conventional two-wavelength pulse oximeter cannot exclude poisoning. No diagnostic concentration or device-specific treatment advice.",
+      "sources": [
+        {
+          "source_id": "medical:S1272",
+          "relation": "supports",
+          "version": "CDC page reviewed 2026-08-21",
+          "location": "Confirmation of Diagnosis",
+          "checked_on": "2026-12-20",
+          "reading_depth": "primary_sections",
+          "limits": "Supports ordinary oximeter limitation only. Specialized CO-oximetry and clinical testing are separate. No figures or clinical treatment thresholds copied.",
+          "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+          "catalog_sha256": "cf41ce7c6643e82a93d4912f1df61e866a00d3bf17b51c0bddf6f4d98608b0ee",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+          "verified_location": "Confirmation of Diagnosis",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 209,
+          "focus_end": 295
+        }
+      ],
+      "section_sha256": "ab923586af78ccc0703f19fb7f4e8102f1d53849e191167fbc14c31f80662cee",
+      "focus_start": 209,
+      "focus_end": 295,
+      "review_sha256": "8f5c7134c7dd7d495baa1ed28600722ea24f021df415a37663ede8ff11fc4353"
+    },
+    {
+      "claim_id": "urgent.stroke-recognition",
+      "topic_ids": [
+        "expanded-urgent"
+      ],
+      "module": "URGENT_SIGNS.md",
+      "heading": "SOS-1 — Can a stroke happen with a normal smile, arm lift and speech, or symptoms that stopped?",
+      "passage_sha256": "c826c15576eae5bc7a2f2b3c3dba4d798fedcf614233bf4dd1ed87b4186e355f",
+      "applicability": "Recognizing possible stroke, taking emergency action and noting onset. The separate post-resolution ambulance instruction lies outside this pin.",
+      "sources": [
+        {
+          "source_id": "medical:S1048",
+          "relation": "supports",
+          "version": "CDC page dated 2026-05-19",
+          "location": "Signs and symptoms; When to seek emergency help; transient ischemic attack",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US public recognition page; no transfer of local number or treatment windows. TIA requires urgent medical attention. No graphic, diagnosis or complete differential. The source advises urgent attention after symptoms resolve. The specific post-resolution ambulance route is outside this span.",
+          "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+          "catalog_sha256": "81b008e89dd25adbf3c5bc643d984de8f3ec9d6e190e51a102e9c09351fd6645",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+          "verified_location": "Signs and symptoms; When to seek emergency help; transient ischemic attack",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 78,
+          "focus_end": 381
+        }
+      ],
+      "section_sha256": "3aba0d55a2318b31a1012f11ed661f357a7893e04edccc05209407eb2166fdde",
+      "focus_start": 78,
+      "focus_end": 381,
+      "review_sha256": "f368c2184965c2e99b73c57874afd78392a50f15d9e0871a324d72c2ea29a7f2"
+    },
+    {
+      "claim_id": "interactions.acetaminophen-overdose",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-2 — Can a cold remedy and a pain tablet duplicate paracetamol?",
+      "passage_sha256": "7f7c3b43daee26a9e8d7488301fcdaafaec1b1c3ed26497ec0ee0aa0104e5ef9",
+      "applicability": "Suspected excessive acetaminophen exposure, even without symptoms; immediate professional/poison help. No toxic dose or delay calculation.",
+      "sources": [
+        {
+          "source_id": "medical:S1024",
+          "relation": "supports",
+          "version": "Live FDA safety page; no date visible",
+          "location": "Safe Use of Acetaminophen; Acetaminophen and risk of liver damage",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Supports immediate medical or poison service contact when an overdose is suspected. Local service and pediatric dosing differ.",
+          "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+          "catalog_sha256": "29dfa01e71f37517ea0420f62e716497976443159136125e11c01b01b9779d8f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+          "verified_location": "Safe Use of Acetaminophen; Acetaminophen and risk of liver damage",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 77
+        },
+        {
+          "source_id": "medical:S1025",
+          "relation": "supports",
+          "version": "Live FDA consumer update; no date visible",
+          "location": "Opening safety paragraphs, overdose manifestations",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Supports potentially delayed or absent symptoms and severe liver injury. No clinical severity or timing threshold.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen",
+          "catalog_sha256": "980cb81d5a5191b99f8c3a13f630aa1c8326581efed4042660c082ef85a149ae",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen",
+          "verified_location": "Opening safety paragraphs, overdose manifestations",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 103,
+          "focus_end": 166
+        }
+      ],
+      "section_sha256": "4ea5cd19ce12fd2733a8220522b0ece3d987cfc39da902664789de45a6e42f9c",
+      "focus_start": 0,
+      "focus_end": 166,
+      "review_sha256": "b2797e861ba4c81c0d702e8149cf084478880c2e0faa741325d9ddc68367fd16"
+    },
+    {
+      "claim_id": "interactions.acetaminophen-duplicate-identity",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-2 — Can a cold remedy and a pain tablet duplicate paracetamol?",
+      "passage_sha256": "7f7c3b43daee26a9e8d7488301fcdaafaec1b1c3ed26497ec0ee0aa0104e5ef9",
+      "applicability": "Ingredient identity and checking combined products. No individual dosing or advice to combine products.",
+      "sources": [
+        {
+          "source_id": "medical:S1024",
+          "relation": "supports",
+          "version": "Live FDA safety page; no date visible",
+          "location": "What is Acetaminophen?; Safe Use of Acetaminophen",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Supports ingredient aliases, checking labels for duplicate exposure, and avoiding multiple acetaminophen products.",
+          "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+          "catalog_sha256": "29dfa01e71f37517ea0420f62e716497976443159136125e11c01b01b9779d8f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+          "verified_location": "What is Acetaminophen?; Safe Use of Acetaminophen",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 355,
+          "focus_end": 520
+        }
+      ],
+      "section_sha256": "4ea5cd19ce12fd2733a8220522b0ece3d987cfc39da902664789de45a6e42f9c",
+      "focus_start": 355,
+      "focus_end": 520,
+      "review_sha256": "3d4e6990560fdb1dd00b53c1ec33e97832d59a92fea100386ca24435ddd60570"
+    },
+    {
+      "claim_id": "self-check.home-bp-technique",
+      "topic_ids": [
+        "expanded-self-check"
+      ],
+      "module": "SELF_CHECKS.md",
+      "heading": "CHK-1 — How should a stable adult recheck blood pressure at home?",
+      "passage_sha256": "719b8bb73b26be8d0f481c7f9631a2076486463a1e68cf5dac69b9113fd6b855",
+      "applicability": "Routine home blood pressure measurement technique; posture, rest, cuff placement, repeat measurement and recording. No emergency threshold, diagnosis or dosing advice.",
+      "sources": [
+        {
+          "source_id": "medical:S1053",
+          "relation": "supports",
+          "version": "CDC page updated and reviewed 2026-10-13",
+          "location": "How to measure your blood pressure at home; Tips for an accurate blood pressure reading",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Selected routine home technique only; adjacent emergency thresholds and management use other sources.",
+          "url": "https://www.cdc.gov/high-blood-pressure/measure/index.html",
+          "catalog_sha256": "819ac80206e738b9b354cb0b1adfc5a07f33fa3fa58ff15dc3c3716fa87dddae",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/high-blood-pressure/measure/index.html",
+          "verified_location": "How to measure your blood pressure at home; Tips for an accurate blood pressure reading",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 251,
+          "focus_end": 490
+        }
+      ],
+      "section_sha256": "254ac53a5eda19ba41c6adf2f093ed7919c3a194d64d7f546f4668e1afa357e2",
+      "focus_start": 251,
+      "focus_end": 490,
+      "review_sha256": "2af2afc365db693a499a8c17c64f1c416514c5f75101559d90c7a4d5ea7566c5"
+    }
+  ]
+}

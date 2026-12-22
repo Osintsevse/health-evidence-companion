@@ -137,16 +137,17 @@ class LongevityPacketTests(unittest.TestCase):
         self.assertEqual(topic, trace(ROOT / 'skills/health-explain', '--topic', 'medicines'))
         self.assertEqual(trace(ROOT, '--id', 'synthetic-unknown')['links'], [])
         self.assertEqual(trace(ROOT / 'skills/health-family-care', '--topic', 'nutrition')['scope'],
-                         'packet_unavailable')
+                         'clinical/claim-review.json')
 
     def test_complete_and_consistent_packet(self):
         sys.path.insert(0, str(ROOT / 'scripts'))
         self.addCleanup(sys.path.pop, 0)
         from knowledge_search import claim_links
         links = claim_links(ROOT)['links']
-        self.assertEqual(len({r['claim_id'] for r in links}), 30)
+        statistical = [r for r in links if 'module' not in r]
+        self.assertEqual(len({r['claim_id'] for r in statistical}), 30)
         self.assertTrue(all(r['location_check'] == 'pinned' and r['topic_ids'] and r['source_location']
-                            and r['record'] is not None for r in links))
+                            and r['record'] is not None for r in statistical))
         for skill in ('health-explain', 'health-prevention', 'health-research', 'health-contribute', 'health-nutrition'):
             self.assertEqual(links, claim_links(ROOT / 'skills' / skill / 'references')['links'])
 
@@ -229,6 +230,73 @@ class LongevityPacketTests(unittest.TestCase):
                 '--root',str(skill/'references'),'search',query,'--limit','5'],check=True,capture_output=True,text=True,encoding='utf-8')
             result=json.loads(completed.stdout)
             self.assertIn(expected,json.dumps(result))
+
+    def test_clinical_claim_bidirectional_and_holds(self):
+        import tempfile
+        import shutil
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        self.addCleanup(sys.path.pop, 0)
+        from knowledge_search import clinical_claim_links, clinical_digest, fetch
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(ROOT / 'knowledge/clinical', root / 'clinical')
+            shutil.copyfile(ROOT / 'knowledge/source-catalog.json', root / 'source-catalog.json')
+            manifest_path = root / 'clinical/claim-review.json'
+            manifest = json.loads(manifest_path.read_bytes())
+            claim = manifest['claims'][0]
+            key = claim['claim_id']
+            def lookup():
+                return clinical_claim_links(root, claim_id=key)['links'][0]
+            original = lookup()
+            self.assertEqual(original['status'], 'locator_recorded')
+            self.assertEqual(original['focused_text'], original['passage'][claim['focus_start']:claim['focus_end']])
+            fetched = fetch(ROOT, original['section_id'], index_path=root / 'fetch.sqlite',
+                            expected_sha256=original['section_sha256'])
+            self.assertIn(original['passage'], fetched['text'])
+            for source in original['sources']:
+                self.assertEqual(source['focused_text'], original['passage'][source['focus_start']:source['focus_end']])
+            self.assertIn(original, clinical_claim_links(root, topic=claim['topic_ids'][0])['links'])
+            for source in claim['sources']:
+                self.assertIn(original, clinical_claim_links(root, source['source_id'])['links'])
+            self.assertFalse(clinical_claim_links(root, claim_id='synthetic-missing')['links'])
+            note = root / 'clinical' / claim['module']
+            content = note.read_text(encoding='utf-8')
+            note.write_text(content.replace(original['passage'], 'synthetic changed passage', 1), encoding='utf-8')
+            self.assertEqual(lookup()['status'], 'review_stale')
+            self.assertIsNone(lookup()['passage'])
+            note.write_text(content, encoding='utf-8')
+            previous_end = claim['focus_end']
+            claim['focus_end'] = len(original['passage']) + 1
+            manifest_path.write_text(json.dumps(manifest), encoding='utf-8')
+            self.assertEqual(lookup()['status'], 'review_stale')
+            claim['focus_end'] = previous_end
+            claim['sources'][0]['relation'] = 'conflicts'
+            manifest_path.write_text(json.dumps(manifest), encoding='utf-8')
+            self.assertEqual(lookup()['status'], 'review_stale')
+            claim['review_sha256'] = clinical_digest({k:v for k,v in claim.items() if k != 'review_sha256'})
+            manifest_path.write_text(json.dumps(manifest), encoding='utf-8')
+            self.assertEqual(lookup()['status'], 'conflict_hold')
+            self.assertTrue(lookup()['has_disagreement'])
+            self.assertIsNone(lookup()['passage'])
+            claim['sources'][0]['review_hold'] = 'policy_hold'
+            claim['sources'][0]['terms_url'] = 'https://example.invalid/terms'
+            claim['sources'][0]['terms_checked_on'] = '2026-12-21'
+            claim['sources'][0]['hold_reason'] = 'Synthetic unknown permission'
+            claim['review_sha256'] = clinical_digest({k:v for k,v in claim.items() if k != 'review_sha256'})
+            manifest_path.write_text(json.dumps(manifest), encoding='utf-8')
+            self.assertEqual(lookup()['status'], 'policy_hold')
+            self.assertTrue(lookup()['reviewed_policy_holds'])
+            self.assertIsNone(lookup()['focused_text'])
+            policy_path = root / 'clinical/source-use-policy.json'
+            policy = json.loads(policy_path.read_bytes())
+            from urllib.parse import urlparse
+            policy['rules'].append({'id': 'synthetic-hold', 'host_suffix': urlparse(claim['sources'][0]['url']).hostname,
+                                    'action': 'exclude'})
+            policy_path.write_text(json.dumps(policy), encoding='utf-8')
+            self.assertEqual(lookup()['status'], 'policy_hold')
+            self.assertFalse(lookup()['sources'])
+            self.assertTrue(lookup()['review_stale'])
+            self.assertFalse(lookup()['reviewed_policy_holds'])
 
     def test_no_provisional_keys_or_private_project_links_in_packet(self):
         for path in (ROOT/'knowledge/longevity').glob('*'):
