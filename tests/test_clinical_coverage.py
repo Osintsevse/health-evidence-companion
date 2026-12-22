@@ -9,9 +9,22 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import clinical_coverage
+import knowledge_search
 
 
 class ClinicalCoverageTests(unittest.TestCase):
+    def test_emergency_source_focus_keeps_age_and_diagnostic_limits(self):
+        links = knowledge_search.clinical_claim_links(ROOT, claim_id='emergency.sepsis-recognition')['links']
+        self.assertEqual(len(links), 1)
+        link = links[0]
+        self.assertEqual(link['status'], 'locator_recorded')
+        self.assertEqual(link['source_ids'], ['medical:S286'])
+        evidence, = link['sources']
+        self.assertIn('ages five and older', evidence['limits'])
+        self.assertIn('No score', evidence['limits'])
+        self.assertIn('confusion', evidence['focused_text'])
+        self.assertNotIn('pregnancy', evidence['focused_text'])
+
     def test_real_inventory_includes_all_topics_and_legacy_locator(self):
         data = clinical_coverage.inventory(ROOT)
         nav = json.loads((ROOT / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))

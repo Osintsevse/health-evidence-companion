@@ -4464,6 +4464,1896 @@
       "focus_start": 638,
       "focus_end": 778,
       "review_sha256": "a6e750ed03666b5791b6e744696a9d8a7cc999be525a3282d0fe63d0130523fe"
+    },
+    {
+      "claim_id": "emergency.heart-call",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Suspected heart attack and concerning chest symptoms",
+      "passage_sha256": "5136ed55ada48363cbcd3dd584b369de08101bd8e942b50136e75e8d7ad38e9f",
+      "applicability": "England public emergency triage. Spreading pain refers to chest pain radiating to arms, neck or jaw. No drug instruction.",
+      "sources": [
+        {
+          "source_id": "medical:S276",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required: Call 999 if",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England public emergency triage. Spreading pain refers to chest pain radiating to arms, neck or jaw. No drug instruction.",
+          "url": "https://www.nhs.uk/conditions/heart-attack/",
+          "catalog_sha256": "2ee3fc265d24f1ba3ec8838324ee7509a0509db403627dfe124f9558a0fb90cf",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/heart-attack/",
+          "verified_location": "Immediate action required: Call 999 if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 17,
+          "focus_end": 137
+        }
+      ],
+      "section_sha256": "42fa307877f3a7687f5de24e2836e4e8ab3ac7f897a7937d313523c2afd5d55c",
+      "focus_start": 17,
+      "focus_end": 137,
+      "review_sha256": "c95ab353f5edabad8829f94572d51f10c5651c2d3475f0267a4753581df0eb9e"
+    },
+    {
+      "claim_id": "emergency.asthma-recovery",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Help with the person's asthma rescue plan",
+      "passage_sha256": "afd9917535f44b555f710e753042a2cebc1098b02d3fb4e26cb0df4c6d760bde",
+      "applicability": "England advice specifies GP review within two days of recovery to discuss treatment and prevention. No rescue dosing.",
+      "sources": [
+        {
+          "source_id": "medical:S297",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Urgent advice: Ask for an urgent GP appointment if",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England advice specifies GP review within two days of recovery to discuss treatment and prevention. No rescue dosing.",
+          "url": "https://www.nhs.uk/conditions/asthma/",
+          "catalog_sha256": "3d680de8b7f782edba59bb4eb33e5732cf9ff501d0f1e1ddeef6a91a040cc55a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/asthma/",
+          "verified_location": "Urgent advice: Ask for an urgent GP appointment if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 489,
+          "focus_end": 566
+        }
+      ],
+      "section_sha256": "e1eab13c7b5fb712d740984220e444c54a214f7e7f6cc1846285a35bfecb6c2e",
+      "focus_start": 489,
+      "focus_end": 566,
+      "review_sha256": "7a4f44a3dddc4d126ecf551575b56389a4a7b1a61745add851a686444ec3fcc8"
+    },
+    {
+      "claim_id": "emergency.sepsis-recognition",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Possible sepsis and rapid deterioration",
+      "passage_sha256": "b090811fcd333e50a43b3eb1fdf78a82dc3bc75afd11ec4045d11b1544554a40",
+      "applicability": "England recognition for ages five and older. Source specifically describes very fast breathing. No score or rule-out criterion.",
+      "sources": [
+        {
+          "source_id": "medical:S286",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required, adult or child aged 5 years or over",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England recognition for ages five and older. Source specifically describes very fast breathing. No score or rule-out criterion.",
+          "url": "https://www.nhs.uk/conditions/sepsis/",
+          "catalog_sha256": "53ddf481e79cfe294135eb0950d4598afee0f2b2cbcebf2c6176e6c443018ef5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/sepsis/",
+          "verified_location": "Immediate action required, adult or child aged 5 years or over",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 17,
+          "focus_end": 140
+        }
+      ],
+      "section_sha256": "9dfd9f8983d1cd907e618aeb7103d5dc8cdd8f38b87a3338439d1536e0ca686f",
+      "focus_start": 17,
+      "focus_end": 140,
+      "review_sha256": "e74c86f3854cd4f946955499770d8b922d488dc7d9a42ce002fab01f036efffd"
+    },
+    {
+      "claim_id": "dermatology.red-eye-emergency",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "DERMATOLOGY.md",
+      "heading": "SKIN-10 — When can facial flushing and bumps involve the eyes?",
+      "passage_sha256": "1c3eee02cded7afde8d05cc543abbf034a02db50b743930903e582250b3fdbc5",
+      "applicability": "England red-eye triage. The cause cannot be established from these symptoms, including in someone with rosacea.",
+      "sources": [
+        {
+          "source_id": "medical:S478",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England red-eye triage. The cause cannot be established from these symptoms, including in someone with rosacea.",
+          "url": "https://www.nhs.uk/symptoms/red-eye/",
+          "catalog_sha256": "a88b798f6308d7c7289f147223bee319fb2693e3abdabf2f7a28f97025eba0aa",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/red-eye/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 89
+        }
+      ],
+      "section_sha256": "f62e8fe4f2bb685becafc5c61c3fb2bb3c5797dbf8ddc0b4ba567f1daa7f6485",
+      "focus_start": 0,
+      "focus_end": 89,
+      "review_sha256": "ce5cd82e315f4d261881e53fbd83d4b153081186071e5bc5c58dd47ddbf01e76"
+    },
+    {
+      "claim_id": "dermatology.suspected-anaphylaxis",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "DERMATOLOGY.md",
+      "heading": "SKIN-2 — Are hives and angioedema equally urgent?",
+      "passage_sha256": "c8335eac6e318afd45c622ba93e6b04dfc9ccb79039de7fb34fecefb457f062f",
+      "applicability": "Suspected anaphylaxis, using a prescribed auto-injector. Local ambulance route and device instructions apply. No product-specific dose or device hold time.",
+      "sources": [
+        {
+          "source_id": "medical:S177",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "What to do if you have anaphylaxis",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected anaphylaxis, using a prescribed auto-injector. Local ambulance route and device instructions apply. No product-specific dose or device hold time.",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "catalog_sha256": "abdf9d5ef71b78d5bbf798162634d6c4a50e3a49a7e3c6f49ba6523987d0357c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "verified_location": "What to do if you have anaphylaxis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 197,
+          "focus_end": 339
+        }
+      ],
+      "section_sha256": "6832e1f50657bb5a6eaddbfaa301b16827c2c8bfac71afbd54fbf91a47104c7e",
+      "focus_start": 197,
+      "focus_end": 339,
+      "review_sha256": "83ef6b10264f17c8af58bdd964e10eeb6b335602b26f726e1c758f2e0449afb9"
+    },
+    {
+      "claim_id": "dermatology.drug-rash-emergency",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "DERMATOLOGY.md",
+      "heading": "SKIN-1 — What if a new medicine is followed by a spreading rash and mouth sores?",
+      "passage_sha256": "13715e7f53c16dcbf9b80267dbb8ccb1e10dc57e2032235739f0810c6f0b9d48",
+      "applicability": "England emergency assessment for a spreading eruption after a new medicine, with skin or mucosal involvement. Does not establish drug causality or a diagnosis.",
+      "sources": [
+        {
+          "source_id": "medical:S488",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Symptoms of Stevens-Johnson syndrome; Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency assessment for a spreading eruption after a new medicine, with skin or mucosal involvement. Does not establish drug causality or a diagnosis.",
+          "url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+          "catalog_sha256": "f704f2b21e1f094e0fff9c045bb48181e0870b9ee163f42f971badc75a17ce94",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+          "verified_location": "Symptoms of Stevens-Johnson syndrome; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 157
+        }
+      ],
+      "section_sha256": "b90f43ecc300dcd10627edba64bc0d449e794a21096ff98e8305686d79a710b5",
+      "focus_start": 0,
+      "focus_end": 157,
+      "review_sha256": "bce056c92cd7f6c4e6de8481b6c4e3ec9e2a15d41acd101878b599fe7e001cb8"
+    },
+    {
+      "claim_id": "after-surgery.appendix-stump",
+      "topic_ids": [
+        "expanded-surgery"
+      ],
+      "module": "AFTER_SURGERY.md",
+      "heading": "POST-2 — Does living without an appendix require a permanent diet or exercise restriction?",
+      "passage_sha256": "a86cd765c68ee451340c885f04df1bd08c2223ac4472eff037178d138fa592e0",
+      "applicability": "After appendectomy, retained appendix tissue can become inflamed. No incidence estimate or individual diagnosis.",
+      "sources": [
+        {
+          "source_id": "medical:S1068",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Possible complications of surgery for appendicitis",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "After appendectomy, retained appendix tissue can become inflamed. No incidence estimate or individual diagnosis.",
+          "url": "https://www.nhs.uk/conditions/appendicitis/",
+          "catalog_sha256": "8415c1e3e0540aaeb54cf5fa87cfce8424294340793e208022244d28cca33182",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/appendicitis/",
+          "verified_location": "Possible complications of surgery for appendicitis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 468,
+          "focus_end": 520
+        }
+      ],
+      "section_sha256": "b8d97c1af4172ed2b971cfa23f4107b9800857640d742d40d38629daf3a20532",
+      "focus_start": 468,
+      "focus_end": 520,
+      "review_sha256": "7b0214cf0fe530b1625b0016e023fe65961cfcc19d8559dc3f8e95186ba4c1a0"
+    },
+    {
+      "claim_id": "after-surgery.appendix-adhesions",
+      "topic_ids": [
+        "expanded-surgery"
+      ],
+      "module": "AFTER_SURGERY.md",
+      "heading": "POST-3 — Can bowel obstruction occur years after an abdominal operation?",
+      "passage_sha256": "a300e79c563be9d871d4fbac94dadc2ff2d6a34ee2268fa31552a47b5dce2b5c",
+      "applicability": "The source names postoperative adhesions and possible intestinal blockage. No estimate of personal risk.",
+      "sources": [
+        {
+          "source_id": "medical:S1068",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Possible complications of surgery for appendicitis",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "The source names postoperative adhesions and possible intestinal blockage. No estimate of personal risk.",
+          "url": "https://www.nhs.uk/conditions/appendicitis/",
+          "catalog_sha256": "8415c1e3e0540aaeb54cf5fa87cfce8424294340793e208022244d28cca33182",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/appendicitis/",
+          "verified_location": "Possible complications of surgery for appendicitis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 469,
+          "focus_end": 534
+        }
+      ],
+      "section_sha256": "40a793943b53443a51e9dd15f7bd8a01b497d95c326317935851745fb1b6c23e",
+      "focus_start": 469,
+      "focus_end": 534,
+      "review_sha256": "325a57667fbdf1192bd272f627f7ccc4beacde5689c1f3f7e783e61026ba8166"
+    },
+    {
+      "claim_id": "after-surgery.retained-stone",
+      "topic_ids": [
+        "expanded-surgery"
+      ],
+      "module": "AFTER_SURGERY.md",
+      "heading": "POST-5 — Which symptoms after cholecystectomy need more than a diet change?",
+      "passage_sha256": "912f875c1f48e9bbee7400c696c3de41f917ff93934bf111a98ab6ce9a7f14f2",
+      "applicability": "Postoperative retained stones can occur. Symptoms alone cannot establish a retained stone.",
+      "sources": [
+        {
+          "source_id": "medical:S1070",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Complications of gallbladder removal, possible complications",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Postoperative retained stones can occur. Symptoms alone cannot establish a retained stone.",
+          "url": "https://www.nhs.uk/tests-and-treatments/gallbladder-removal/complications/",
+          "catalog_sha256": "16faa1caa2f8e0d40b903f323a007e0f49a840702d69c5f395cf2a56c2d6e54a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/tests-and-treatments/gallbladder-removal/complications/",
+          "verified_location": "Complications of gallbladder removal, possible complications",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 324,
+          "focus_end": 393
+        }
+      ],
+      "section_sha256": "b2efbd992a1bf5547e0f449e000b96154180ae8ea815b3a076f8bcb822a9b13f",
+      "focus_start": 324,
+      "focus_end": 393,
+      "review_sha256": "662a8261546bd4cda8df92f78e7627f1ac093ddf069709438ca9993510f24e51"
+    },
+    {
+      "claim_id": "after-surgery.gastrectomy-meals",
+      "topic_ids": [
+        "expanded-surgery"
+      ],
+      "module": "AFTER_SURGERY.md",
+      "heading": "POST-8 — How can meals work after part or all of the stomach is removed?",
+      "passage_sha256": "82b8e92b78795e61f4a354ba39b9c1f3d23e74d534f9a9503a67fa07f13df3b5",
+      "applicability": "Selected dietary advice following gastrectomy. Adapt meal size and frequency to individual dietitian guidance.",
+      "sources": [
+        {
+          "source_id": "medical:S1077",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Lifestyle changes and life after a gastrectomy, Do",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Selected dietary advice following gastrectomy. Adapt meal size and frequency to individual dietitian guidance.",
+          "url": "https://www.nhs.uk/tests-and-treatments/gastrectomy/recovery/",
+          "catalog_sha256": "5f8eb0ec9d82d4ad45b5679b639269bf8dec84fa44d1d8807fa7137c98ccc3d4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/tests-and-treatments/gastrectomy/recovery/",
+          "verified_location": "Lifestyle changes and life after a gastrectomy, Do",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 52,
+          "focus_end": 96
+        }
+      ],
+      "section_sha256": "cd482c468a14246e507c3844d3983b542839a13524f4709884eeb2cb1cec208d",
+      "focus_start": 52,
+      "focus_end": 96,
+      "review_sha256": "502df33364b89622041179474264f218182077dda22fb526e1a7d4c98dcc553a"
+    },
+    {
+      "claim_id": "after-surgery.partial-thyroid",
+      "topic_ids": [
+        "expanded-surgery"
+      ],
+      "module": "AFTER_SURGERY.md",
+      "heading": "POST-9 — What changes after total versus partial thyroid removal for cancer?",
+      "passage_sha256": "6ef2fd559ff1aa463bcc07f8f7ba768cf099924422a7904586811853ed49a473",
+      "applicability": "After partial thyroidectomy for thyroid cancer, some people need thyroid hormone replacement. No dose, laboratory target or surveillance interval.",
+      "sources": [
+        {
+          "source_id": "medical:S1078",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Hormone therapy",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "After partial thyroidectomy for thyroid cancer, some people need thyroid hormone replacement. No dose, laboratory target or surveillance interval.",
+          "url": "https://www.nhs.uk/conditions/thyroid-cancer/treatment/",
+          "catalog_sha256": "9695481b180506e68b1b43b38aa17d6d5000b4e2b6e7e6417c61a07fc4fb8a20",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/thyroid-cancer/treatment/",
+          "verified_location": "Hormone therapy",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 123,
+          "focus_end": 170
+        }
+      ],
+      "section_sha256": "3242c274d4f8a3460707a6079d8e031f83b34d01e9a47fed7314258ed327a7c3",
+      "focus_start": 123,
+      "focus_end": 170,
+      "review_sha256": "c20de4c83d6c4757fe4e9b30bbfbe3f52c845b87ef924252f3eba1376279bf0b"
+    },
+    {
+      "claim_id": "urology.visible-blood",
+      "topic_ids": [
+        "adult-urology"
+      ],
+      "module": "UROLOGY.md",
+      "heading": "URO-3 — What if urine looked pink only once and there was no pain?",
+      "passage_sha256": "e3cc9abecb75fa7c5b836cb8ea7afe8a21c4d3bc226b5d20433cda2828440a6f",
+      "applicability": "Adults with possible visible blood who can pass urine. England urgent assessment even if the amount is small or uncertain. No microscopic haematuria threshold.",
+      "sources": [
+        {
+          "source_id": "medical:S472",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "When and where to get medical help",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Adults with possible visible blood who can pass urine. England urgent assessment even if the amount is small or uncertain. No microscopic haematuria threshold.",
+          "url": "https://www.nhs.uk/symptoms/blood-in-urine/",
+          "catalog_sha256": "5ec4a75d3a15bc7843d86c68a6ab474543740f8a5d265816fd23bc17b09e400b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/blood-in-urine/",
+          "verified_location": "When and where to get medical help",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 298,
+          "focus_end": 395
+        }
+      ],
+      "section_sha256": "3993e78197ab4a00e0abce66c427f1e53675ae02a40da3bdd9b5d54b11eab33f",
+      "focus_start": 298,
+      "focus_end": 395,
+      "review_sha256": "29c7f1293af898521a478cc87ab30d56e00df2690bd668b7dd50c2aab388e832"
+    },
+    {
+      "claim_id": "urology.uti-neurological-signs",
+      "topic_ids": [
+        "adult-urology"
+      ],
+      "module": "UROLOGY.md",
+      "heading": "URO-4 — When does painful urination raise concern about infection beyond the bladder?",
+      "passage_sha256": "d27af182ce9d5db69ccfcfaf467612e7258caf3cb17daee24afd2d81d35dc031",
+      "applicability": "Adult suspected UTI, England emergency routing. These signs do not establish the cause.",
+      "sources": [
+        {
+          "source_id": "medical:S471",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Adult suspected UTI, England emergency routing. These signs do not establish the cause.",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "catalog_sha256": "e55bef694ee5b755a79d1a7e673c4aa3cc0209fb8bc5859a48e78e21d989a684",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 106
+        }
+      ],
+      "section_sha256": "87862a337a7dc61c87e3892474c0e0af7ccbdc1c679fa9f8753cee500a28dc01",
+      "focus_start": 0,
+      "focus_end": 106,
+      "review_sha256": "2de08eb466e33e3967778f15713545847ecf4a4bda9ff63280cb0fa9539d22e3"
+    },
+    {
+      "claim_id": "urology.testicular-pain",
+      "topic_ids": [
+        "adult-urology"
+      ],
+      "module": "UROLOGY.md",
+      "heading": "URO-5 — Can sudden severe testicular pain wait for a routine appointment?",
+      "passage_sha256": "153ccee817a9df7dda6b59945d78bd160d68aecc7e4ebb437d7a508557fbb6b5",
+      "applicability": "England emergency triage. Sudden severe pain needs immediate assessment irrespective of duration. No remote diagnosis of torsion.",
+      "sources": [
+        {
+          "source_id": "medical:S168",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency triage. Sudden severe pain needs immediate assessment irrespective of duration. No remote diagnosis of torsion.",
+          "url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "catalog_sha256": "18f2526f0ee3cb63ff7f855ef80e78273c6a6a97cb56b369932cade48100df4b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 120
+        }
+      ],
+      "section_sha256": "020493ec58ed8dcfa25cfbe271fdd0ff7768f382fd7496ae1e856df7176987a3",
+      "focus_start": 0,
+      "focus_end": 120,
+      "review_sha256": "79c95d33726d3134e56883cae82c97bbd8a936ebf3032693550a8a9378972666"
+    },
+    {
+      "claim_id": "dentistry.abscess-urgent",
+      "topic_ids": [
+        "expanded-dentistry"
+      ],
+      "module": "DENTISTRY.md",
+      "heading": "DENT-2 — When does swelling with a toothache need emergency care?",
+      "passage_sha256": "325d446ffc08ae9c5094a03f04a78cfca603417fd062adbcf58a0c8bb65e4b2f",
+      "applicability": "Suspected dental abscess without emergency signs. Airway or swallowing difficulty requires emergency assessment.",
+      "sources": [
+        {
+          "source_id": "medical:S170",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Urgent advice: Ask for an urgent dentist appointment",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected dental abscess without emergency signs. Airway or swallowing difficulty requires emergency assessment.",
+          "url": "https://www.nhs.uk/conditions/dental-abscess/",
+          "catalog_sha256": "1e54baab25b415d21166f4c07731c0fb2ee450772f0ad5c0b09720e2c961bbe9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/dental-abscess/",
+          "verified_location": "Urgent advice: Ask for an urgent dentist appointment",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 381,
+          "focus_end": 465
+        }
+      ],
+      "section_sha256": "a7761a027f4d1219a95cb881d765576d87535bd17ccb9bec5b82b41715803503",
+      "focus_start": 381,
+      "focus_end": 465,
+      "review_sha256": "20b471702d8b69d81ba0466965c37f74f5df551b2fe43cde4736b02a88d39287"
+    },
+    {
+      "claim_id": "dentistry.baby-tooth",
+      "topic_ids": [
+        "expanded-dentistry"
+      ],
+      "module": "DENTISTRY.md",
+      "heading": "DENT-3 — What changes if a knocked-out tooth is permanent, a baby tooth or just a broken piece?",
+      "passage_sha256": "a627e48e7905bd557a8d2d45eca92ae397f5d68fc05f9f5126b95337c3aa9eef",
+      "applicability": "Known primary tooth only. Urgent dental assessment still needed; severe trauma or airway danger takes precedence.",
+      "sources": [
+        {
+          "source_id": "medical:S1036",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "What to do if a tooth has been knocked out",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Known primary tooth only. Urgent dental assessment still needed; severe trauma or airway danger takes precedence.",
+          "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+          "catalog_sha256": "fdc25b6d7fd3c115318d60f7c622dbc26f40e6e367f42f8c3662d56d2e81fd64",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+          "verified_location": "What to do if a tooth has been knocked out",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 109,
+          "focus_end": 185
+        }
+      ],
+      "section_sha256": "f1e375745f1ec068136c1528f771a855f3ede824b6ceb23d89703462640a05ab",
+      "focus_start": 109,
+      "focus_end": 185,
+      "review_sha256": "dcf4ccf7a939c0c097e0117e0bfb72c0b059dc3d93a8acbfdec2e870c9c915a6"
+    },
+    {
+      "claim_id": "dentistry.gum-bleeding",
+      "topic_ids": [
+        "expanded-dentistry"
+      ],
+      "module": "DENTISTRY.md",
+      "heading": "DENT-4 — Do bleeding gums mean that bone has already been lost?",
+      "passage_sha256": "df8bfd51de841ef8571f7af1e7a563683ebb159bbb3edd530958e2dc6280c2b3",
+      "applicability": "Routine gum bleeding with brushing. No inference about bone loss. Heavy uncontrolled bleeding requires separate triage.",
+      "sources": [
+        {
+          "source_id": "medical:S1037",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Non-urgent advice: See a dentist if",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Routine gum bleeding with brushing. No inference about bone loss. Heavy uncontrolled bleeding requires separate triage.",
+          "url": "https://www.nhs.uk/conditions/gum-disease/",
+          "catalog_sha256": "8607ad204923324d0fc6eddad36612101ed0840c74f0aeaa8a024717cbff928a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/gum-disease/",
+          "verified_location": "Non-urgent advice: See a dentist if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 49
+        }
+      ],
+      "section_sha256": "b0e9dd9eeb83a7e34da9b78b8e759a57e659ffe5e4eddbfc0cb4cdd716347a5d",
+      "focus_start": 0,
+      "focus_end": 49,
+      "review_sha256": "0ac78a29d04785633b1f7c4986bb40c68b8ed340edf7c6d99e61759752b39356"
+    },
+    {
+      "claim_id": "fontanels.toddler-dairy",
+      "topic_ids": [
+        "fontanels"
+      ],
+      "module": "FONTANELS.md",
+      "heading": "Meeting normal calcium needs through food",
+      "passage_sha256": "d530161a9251591f6ad692d5d845dcc57d24910b272b4bd6bb2bbfdb841e9d39",
+      "applicability": "US dietary guidance from 12 months in a varied diet. No treatment or supplement advice for fontanel closure.",
+      "sources": [
+        {
+          "source_id": "medical:S817",
+          "relation": "supports",
+          "version": "CDC updated 2026-12-11",
+          "location": "How much and how often",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "US dietary guidance from 12 months in a varied diet. No treatment or supplement advice for fontanel closure.",
+          "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html",
+          "catalog_sha256": "9b8d0c7788a747510ab21ad4ed0a14bc1b1d6ad882a9aca1d022bcf42887c312",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html",
+          "verified_location": "How much and how often",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 339,
+          "focus_end": 539
+        }
+      ],
+      "section_sha256": "a9f11f89920305fce6244ab4144fbb1360e1dae40bd95b2bba1b4530860ae9eb",
+      "focus_start": 339,
+      "focus_end": 539,
+      "review_sha256": "c854355c02cae27c3a7cfc0b36d0499615bd63203126b104ea9b1eca4d6e10f1"
+    },
+    {
+      "claim_id": "fontanels.incomplete-meningitis-signs",
+      "topic_ids": [
+        "fontanels"
+      ],
+      "module": "FONTANELS.md",
+      "heading": "First establish urgency",
+      "passage_sha256": "246e36704c0f22d3b9410acf130cbe4ce96648fd58d4b418b755fddab2161135",
+      "applicability": "Young children with suspected meningitis require emergency assessment. Bulging can occur and is not universally present. No remote diagnosis.",
+      "sources": [
+        {
+          "source_id": "medical:S635",
+          "relation": "supports",
+          "version": "Current NHS public guidance",
+          "location": "Symptoms of meningitis, babies and children under 5",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Young children with suspected meningitis require emergency assessment. Bulging can occur and is not universally present. No remote diagnosis.",
+          "url": "https://www.nhs.uk/conditions/meningitis/",
+          "catalog_sha256": "8353b52018cec5025bfe7840f5c645db57f3cd30da05d17b9589aff5d403bad2",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/meningitis/",
+          "verified_location": "Symptoms of meningitis, babies and children under 5",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 481,
+          "focus_end": 571
+        }
+      ],
+      "section_sha256": "0d3c65946cd5e717548f3dc153921ff482ce31f4966a6dd658e79c28f35669ee",
+      "focus_start": 481,
+      "focus_end": 571,
+      "review_sha256": "6f67861fcab56ac89ac3e280d25a1886d611300bc676ca59782ea62ce87d5d20"
+    },
+    {
+      "claim_id": "pediatrics.selective-eating",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Feeding from one to four years",
+      "passage_sha256": "864e0d8bda0d3c71a270596a359337b5e0c477b524f8eec20a3ed8a7c86da0e1",
+      "applicability": "General guidance for selective eating, not painful feeding, faltering growth or swallowing difficulty.",
+      "sources": [
+        {
+          "source_id": "medical:S584",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Tips for parents of fussy eaters",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "General guidance for selective eating, not painful feeding, faltering growth or swallowing difficulty.",
+          "url": "https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/",
+          "catalog_sha256": "37914fa4ec6b90451eb6aada339f00a409e60401b1dd60f47b26489c91031d9e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/",
+          "verified_location": "Tips for parents of fussy eaters",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 173,
+          "focus_end": 263
+        }
+      ],
+      "section_sha256": "82d5b4c1188ab7e6ffc5593f4827796fa976be87ef7d40b8c72c50b04769c54a",
+      "focus_start": 173,
+      "focus_end": 263,
+      "review_sha256": "e0bb5adccfbc2417e884ef4192338614f0214153649592ebedba6083d8a07fc1"
+    },
+    {
+      "claim_id": "sexual-health.contraception-window",
+      "topic_ids": [
+        "expanded-sexual-health"
+      ],
+      "module": "SEXUAL_HEALTH.md",
+      "heading": "SH-1 — What needs action today if a condom broke?",
+      "passage_sha256": "6fe4f5cfb2e4b5a9881495995a4950543162bbb0372c3ce9acd3381952153aeb",
+      "applicability": "England emergency contraception after sex: levonorgestrel within 72 h, ulipristal within 120 h, copper IUD within 120 h. Clinical eligibility is individual.",
+      "sources": [
+        {
+          "source_id": "medical:S1104",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "IUD; Emergency contraceptive pill",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency contraception after sex: levonorgestrel within 72 h, ulipristal within 120 h, copper IUD within 120 h. Clinical eligibility is individual.",
+          "url": "https://www.nhs.uk/contraception/emergency-contraception/",
+          "catalog_sha256": "087c95e36d505071d62fe5f534daa45f873a42a75f468d97aacaddec235f92b0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/contraception/emergency-contraception/",
+          "verified_location": "IUD; Emergency contraceptive pill",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 616,
+          "focus_end": 712
+        }
+      ],
+      "section_sha256": "5e8837e0811e53be25e00b6a94ee7386db2388d3fd1de3c9ecbd6c0160a2ae40",
+      "focus_start": 616,
+      "focus_end": 712,
+      "review_sha256": "4e3cf897263a8167aa55969c008f29c6676f44ea9b14f47e89a57b03a4f10ed9"
+    },
+    {
+      "claim_id": "sexual-health.gonorrhoea-site",
+      "topic_ids": [
+        "expanded-sexual-health"
+      ],
+      "module": "SEXUAL_HEALTH.md",
+      "heading": "SH-3 — Does a urine STI test cover the throat and rectum?",
+      "passage_sha256": "a5ec40c585b814f577ea4829529479220a63be9ad31697af2ed60532b5feba6b",
+      "applicability": "Adult gonorrhoea assessment, specimen choice depends on affected sites; no window or individual test selection.",
+      "sources": [
+        {
+          "source_id": "medical:S1106",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "What happens at your appointment",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Adult gonorrhoea assessment, specimen choice depends on affected sites; no window or individual test selection.",
+          "url": "https://www.nhs.uk/conditions/gonorrhoea/",
+          "catalog_sha256": "8aa314d883c26eac5adcc06cf060e4731bde5304c2e74aec5f3d767100b158bb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/gonorrhoea/",
+          "verified_location": "What happens at your appointment",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 67
+        }
+      ],
+      "section_sha256": "bfd3d37d8c5afb3860318bedbdeac645797e12cb51f9f307e89effc88d83d9b6",
+      "focus_start": 0,
+      "focus_end": 67,
+      "review_sha256": "c496eeb4d0c7a83409487df5d9ed553395750665fe07b46594b38b6a4335444b"
+    },
+    {
+      "claim_id": "sexual-health.latex-lubricants",
+      "topic_ids": [
+        "expanded-sexual-health"
+      ],
+      "module": "SEXUAL_HEALTH.md",
+      "heading": "SH-4 — What protection is still useful when taking HIV PrEP?",
+      "passage_sha256": "7ecb7377b7580e205aa59cd8c7cbb5c2ce8019a2266e745edceced17e12dc2ac",
+      "applicability": "Latex external condoms and compatible lubricants only.",
+      "sources": [
+        {
+          "source_id": "medical:S1108",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Using a condom, Don’t",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Latex external condoms and compatible lubricants only.",
+          "url": "https://www.nhs.uk/contraception/methods-of-contraception/condoms/",
+          "catalog_sha256": "39b7854613cf3b1b59b373d524136a0b12824b0c83837fa0e5d60b5a3f071656",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/contraception/methods-of-contraception/condoms/",
+          "verified_location": "Using a condom, Don’t",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 335,
+          "focus_end": 430
+        }
+      ],
+      "section_sha256": "cfb8da5486767a3db3d0236274f88c18719bada4987c48c3eb774874a7a8acc9",
+      "focus_start": 335,
+      "focus_end": 430,
+      "review_sha256": "2715cc7b60794b7b28a94eec615f7c43b092eb67e9f75aa7b961a84dd7aa533c"
+    },
+    {
+      "claim_id": "sexual-health.syphilis-ulcer",
+      "topic_ids": [
+        "expanded-sexual-health"
+      ],
+      "module": "SEXUAL_HEALTH.md",
+      "heading": "SH-5 — Does a painless genital sore that disappeared still need checking?",
+      "passage_sha256": "d6b0f1433168eaf76eb01f716410616c06e4cb2230e4acaddf39c9582730b63a",
+      "applicability": "Untreated infection can persist after symptoms disappear; individual symptoms do not diagnose syphilis.",
+      "sources": [
+        {
+          "source_id": "medical:S1110",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Symptoms of syphilis",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Untreated infection can persist after symptoms disappear; individual symptoms do not diagnose syphilis.",
+          "url": "https://www.nhs.uk/conditions/syphilis/",
+          "catalog_sha256": "778b6343530bf95306ec7893958f5e5a1bc8e3c683800260f553b50f20ecb4fe",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/syphilis/",
+          "verified_location": "Symptoms of syphilis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 58,
+          "focus_end": 162
+        }
+      ],
+      "section_sha256": "1f1a2ffb3df868eec13ff71fe0e3aa7cad92c7700229dd3daeaf830528e0d33a",
+      "focus_start": 58,
+      "focus_end": 162,
+      "review_sha256": "248c9a8454b52fdfc1306db52d94a395884d14dbe122988792475ef7ed1c9c2c"
+    },
+    {
+      "claim_id": "sexual-health.pid-tests",
+      "topic_ids": [
+        "expanded-sexual-health"
+      ],
+      "module": "SEXUAL_HEALTH.md",
+      "heading": "SH-6 — When does pelvic pain with unusual discharge need urgent care?",
+      "passage_sha256": "fa126e4b105a56d41fc6365ef4636f5bd8d4d08dd8199a90fba9094b8894c06e",
+      "applicability": "Possible PID under clinical assessment. No diagnosis or implication that every test is required.",
+      "sources": [
+        {
+          "source_id": "medical:S1111",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Tests for pelvic inflammatory disease (PID)",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Possible PID under clinical assessment. No diagnosis or implication that every test is required.",
+          "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
+          "catalog_sha256": "35cffa9517a007956e423b71b74da0bc56a20f1aee3a40704b291ae248df48a1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
+          "verified_location": "Tests for pelvic inflammatory disease (PID)",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 401,
+          "focus_end": 464
+        }
+      ],
+      "section_sha256": "d6b7676212ca34307807cc115c6f92738b52eaf96ea09bf7206af8fd5ca32943",
+      "focus_start": 401,
+      "focus_end": 464,
+      "review_sha256": "316c66f08cdddb4d7122560913dd966f24f22a41f09e6cc93d0c0dc00c9e0ff2"
+    },
+    {
+      "claim_id": "dementia.sudden-change",
+      "topic_ids": [
+        "adult-dementia"
+      ],
+      "module": "DEMENTIA.md",
+      "heading": "DEM-1 — Which gradual memory changes warrant evaluation for dementia or Alzheimer’s disease?",
+      "passage_sha256": "08cb9ea332963e02537297dd1485af850c3d8072aaece1cd4b7d12db00e68e15",
+      "applicability": "Sudden confusion irrespective of prior cognition; no diagnosis of the cause.",
+      "sources": [
+        {
+          "source_id": "medical:S793",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Sudden confusion irrespective of prior cognition; no diagnosis of the cause.",
+          "url": "https://www.nhs.uk/symptoms/confusion/",
+          "catalog_sha256": "4f1b79c39a93d8c875bb607adf8ac6f4f60e3a84a129b6e0a6091ef112dd0489",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/confusion/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 934,
+          "focus_end": 978
+        }
+      ],
+      "section_sha256": "e6e5b3222659f18466a9edf1c634e78e982e7a168930a72368366ccee8b711cb",
+      "focus_start": 934,
+      "focus_end": 978,
+      "review_sha256": "6aa47034633944c890e9f749e204e3197d57d9097b99a261d697bb5480d8a04f"
+    },
+    {
+      "claim_id": "dementia.carer-break",
+      "topic_ids": [
+        "adult-dementia"
+      ],
+      "module": "DEMENTIA.md",
+      "heading": "DEM-3 — How can someone support daily care without taking over every task?",
+      "passage_sha256": "e0cb327e5d0cd3fe5dbc4a79cb221dc95599fbd26925e78108d2f01114e17256",
+      "applicability": "England options for unpaid adult carers. Individual help depends on assessed needs.",
+      "sources": [
+        {
+          "source_id": "medical:S973",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Support for you as a carer; Get a carer's assessment",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "England options for unpaid adult carers. Individual help depends on assessed needs.",
+          "url": "https://www.nhs.uk/conditions/dementia/living-with-dementia/looking-after-someone/",
+          "catalog_sha256": "11177496e769cc9a4b989362fa96cb38d2c9176976d631ca318c0c551a1c5d58",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/dementia/living-with-dementia/looking-after-someone/",
+          "verified_location": "Support for you as a carer; Get a carer's assessment",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 387,
+          "focus_end": 422
+        }
+      ],
+      "section_sha256": "3e472fd3e2442ca3e8dd76200d07f9da6b260b4f1a37066778b8b1173306625b",
+      "focus_start": 387,
+      "focus_end": 422,
+      "review_sha256": "011d13784ff3f615fb379229cd9748e13c7f2eb9674a592eda77af8594156d09"
+    },
+    {
+      "claim_id": "geriatrics.fall-ambulance",
+      "topic_ids": [
+        "adult-geriatrics"
+      ],
+      "module": "GERIATRICS.md",
+      "heading": "GER-2 — When does a fall require an emergency call even if the person can talk?",
+      "passage_sha256": "34708c57394c2a25c8c4b6a0240ae30e0bc9b4206786c993e3b032201d6bc839",
+      "applicability": "England urgent action after a fall, including inability to rise or possible specified injury.",
+      "sources": [
+        {
+          "source_id": "medical:S796",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required: Call 999 if",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "England urgent action after a fall, including inability to rise or possible specified injury.",
+          "url": "https://www.nhs.uk/conditions/falls/",
+          "catalog_sha256": "30acb00ffb4c9dbbf4845890771764c59e304df8eba149d2203cb1fb4a18faec",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/falls/",
+          "verified_location": "Immediate action required: Call 999 if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 133
+        }
+      ],
+      "section_sha256": "3fa09ef0d2e6d5ac3686e9b5c09c845371acdf799067fe7d319599b3e3428e9f",
+      "focus_start": 0,
+      "focus_end": 133,
+      "review_sha256": "1168ceac930587bdf0bfb06cf40f8dc1eab5dc05ef89bfe781d30b338d7cfeb0"
+    },
+    {
+      "claim_id": "geriatrics.delirium-wait",
+      "topic_ids": [
+        "adult-geriatrics"
+      ],
+      "module": "GERIATRICS.md",
+      "heading": "GER-4 — Can delirium look quiet in someone who already has dementia?",
+      "passage_sha256": "ddfabc1caa7d88cc27d94ab736e847e12a6bbede047c2715f0a74faf174c3c99",
+      "applicability": "Emergency help already requested for sudden confusion. UK public first response while awaiting help.",
+      "sources": [
+        {
+          "source_id": "medical:S793",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Things you can do while waiting for an ambulance",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Emergency help already requested for sudden confusion. UK public first response while awaiting help.",
+          "url": "https://www.nhs.uk/symptoms/confusion/",
+          "catalog_sha256": "4f1b79c39a93d8c875bb607adf8ac6f4f60e3a84a129b6e0a6091ef112dd0489",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/confusion/",
+          "verified_location": "Things you can do while waiting for an ambulance",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 111,
+          "focus_end": 221
+        }
+      ],
+      "section_sha256": "4501188f9e103688f6cb55d8234ad37108c78b2656df45876d369fa461f816a6",
+      "focus_start": 111,
+      "focus_end": 221,
+      "review_sha256": "4e252d828986140d85826583ca2bc27573ad66fe2417361a2cfba13a31314407"
+    },
+    {
+      "claim_id": "gynaecology.cyclical-pain-urgent",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "GYNAECOLOGY.md",
+      "heading": "GYN-1 — Can pain with bowel movements or urination around periods point to endometriosis?",
+      "passage_sha256": "7fe8943a991362bf7c4d7769a26091ef7fac4b5d164fb00ff4260967c6127165",
+      "applicability": "Severe or worsening pelvic pain irrespective of presumed cause. England service routing.",
+      "sources": [
+        {
+          "source_id": "medical:S368",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required: Call 999 or go to A&E if",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Severe or worsening pelvic pain irrespective of presumed cause. England service routing.",
+          "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+          "catalog_sha256": "31a3971c23a004d625fe2c58b7517d9cf7fc23533ad7ae0abd37ba8614a66a47",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+          "verified_location": "Immediate action required: Call 999 or go to A&E if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 575,
+          "focus_end": 628
+        }
+      ],
+      "section_sha256": "0b1e991ab0a69b5ee1ae7bb543bca83ca5e3aae942fc901e033270b09d8bcffe",
+      "focus_start": 575,
+      "focus_end": 628,
+      "review_sha256": "eb707bf5c93313984ec1ffc689f2f510e80b3982502bb34f2ba72d26a1ac93fd"
+    },
+    {
+      "claim_id": "ageing-rehab.acute-testicular-pain",
+      "topic_ids": [
+        "ageing-rehab"
+      ],
+      "module": "AGEING_REHAB.md",
+      "heading": "Urology, continence and reproductive concerns",
+      "passage_sha256": "f993b2328de72502e27064ce15c998b8bf496941effe541e7b07e8a83efbd4b0",
+      "applicability": "Sudden severe testicular pain requires emergency assessment. Torsion is one possible cause.",
+      "sources": [
+        {
+          "source_id": "medical:S168",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Sudden severe testicular pain requires emergency assessment. Torsion is one possible cause.",
+          "url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "catalog_sha256": "18f2526f0ee3cb63ff7f855ef80e78273c6a6a97cb56b369932cade48100df4b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 114,
+          "focus_end": 198
+        }
+      ],
+      "section_sha256": "347fc1350fee59f96f13d2abfea062501f5cd06930af151ba51414892fbccff4",
+      "focus_start": 114,
+      "focus_end": 198,
+      "review_sha256": "81637bb1193c7179dbc0f7c46c100718f87fa904d506eb00f2e5b6ef0dd4d449"
+    },
+    {
+      "claim_id": "immune.distinct-tests",
+      "topic_ids": [
+        "adult-immunity"
+      ],
+      "module": "IMMUNE_HEALTH.md",
+      "heading": "IMM-2 — Can total immunoglobulin levels certify that the immune system works normally?",
+      "passage_sha256": "938a8a23b332a7c5b36e4893e7e9e87218ec4fbeb3f7340fd22f2966e3657ebd",
+      "applicability": "CDC vaccine guidance uses separate categories of tests for quantitative and specific humoral immunity and cellular immunity. This narrow scope supplies no testing panel or vaccination schedule.",
+      "sources": [
+        {
+          "source_id": "medical:S980",
+          "relation": "supports",
+          "version": "CDC web guidance accessed 2026-12-22",
+          "location": "General Principles",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "CDC vaccine guidance uses separate categories of tests for quantitative and specific humoral immunity and cellular immunity. This narrow scope supplies no testing panel or vaccination schedule.",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html",
+          "catalog_sha256": "609498cca4643f036d6be971182158d1869e3708fc1f0c60564aa287e4a64e84",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html",
+          "verified_location": "General Principles",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 315,
+          "focus_end": 414
+        }
+      ],
+      "section_sha256": "89e1518cc0bc09e54e49aa0dcb8f3d931c6c6cec38244fbbebf3b514278adabc",
+      "focus_start": 315,
+      "focus_end": 414,
+      "review_sha256": "0f6e7a6b40d0fde4acda1db2a5dc4eea5e68f8784c63a72daf6b17d0e8c00bb8"
+    },
+    {
+      "claim_id": "shunt.difficulty-waking",
+      "topic_ids": [
+        "pediatric-neurosonography"
+      ],
+      "module": "PEDIATRIC_NEUROSONOGRAPHY.md",
+      "heading": "Suspected shunt malfunction despite a report of stable ventricles",
+      "passage_sha256": "e45d470b289147d3c6773ef43e142da784e99dbfb1e55b3655c577caee9679fc",
+      "applicability": "General under-five emergency recognition applied to a child with a shunt. Source supports difficulty waking only. It does not address shunt malfunction, older children, ETV or imaging.",
+      "sources": [
+        {
+          "source_id": "medical:S565",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Immediate action required: Call 999 or go to A&E if",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "General under-five emergency recognition applied to a child with a shunt. Source supports difficulty waking only. It does not address shunt malfunction, older children, ETV or imaging.",
+          "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "catalog_sha256": "fc9bcf67e2734037efbf80df27da6666c2c07c5d96c50904ed27e6934f1a19fc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "verified_location": "Immediate action required: Call 999 or go to A&E if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 222,
+          "focus_end": 273
+        }
+      ],
+      "section_sha256": "f08765c108012dc850c6a54bc267730ca69a2bb474077cf5bc7e6887a3e2b9e0",
+      "focus_start": 222,
+      "focus_end": 273,
+      "review_sha256": "a7f62e69f9f8e8e844d0023914ea90f655bb6ebd9b175aec91294a4cf04fc8cf"
+    },
+    {
+      "claim_id": "endometriosis.treatment-options",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "What treatment can achieve",
+      "passage_sha256": "59360052789cd856623d24d28822fc0f2e30aff54ea6db58c0b02482272d55df",
+      "applicability": "Available treatments may manage symptoms including pain. No universal cure or individual effectiveness guarantee.",
+      "sources": [
+        {
+          "source_id": "medical:S968",
+          "relation": "supports",
+          "version": "Live NHS guidance accessed 2026-12-22",
+          "location": "Treatments for endometriosis",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Available treatments may manage symptoms including pain. No universal cure or individual effectiveness guarantee.",
+          "url": "https://www.nhs.uk/conditions/endometriosis/",
+          "catalog_sha256": "c8a322b950da160a67563fb26561c528fa10f7e57cea9e4e3365d4661fdaffd5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/endometriosis/",
+          "verified_location": "Treatments for endometriosis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 46
+        }
+      ],
+      "section_sha256": "dbf06a47c2638bc12ea99b4639eaf27540f070872ae102a8e44ac598285b2496",
+      "focus_start": 0,
+      "focus_end": 46,
+      "review_sha256": "51f0cc1e5b0c56c8cce47ba4cc2de2cfecabfe9115daab405d77089675db5a1a"
+    },
+    {
+      "claim_id": "chronic.dka-emergency",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "CHRONIC.md",
+      "heading": "Sick days and crises",
+      "passage_sha256": "8ef33389f3367c8adec97eeb6fca821c811f972464c0ebfbe774493db3431132",
+      "applicability": "Suspected DKA including a first presentation. Symptoms and emergency assessment only. Excludes HHS, correction doses and thresholds.",
+      "sources": [
+        {
+          "source_id": "medical:S395",
+          "relation": "supports",
+          "version": "Page reviewed 2026-12-04",
+          "location": "Symptoms of diabetic ketoacidosis (DKA); When and where to get medical help, Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected DKA including a first presentation. Symptoms and emergency assessment only. Excludes HHS, correction doses and thresholds.",
+          "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+          "catalog_sha256": "299bc34a125f74715a7d88f0ecf2c4b24602440d6f92997e51fefa27b51f3663",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+          "verified_location": "Symptoms of diabetic ketoacidosis (DKA); When and where to get medical help, Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 206
+        }
+      ],
+      "section_sha256": "35e5333f3fa182b886fc1bdb86119c3f9a578a05f16ae3ae33c4e94ff9f53abf",
+      "focus_start": 0,
+      "focus_end": 206,
+      "review_sha256": "1cf80a4f818846260be65a6f2deb92e9fd784d183587e2d815c8400a57d902a6"
+    },
+    {
+      "claim_id": "chronic.illness-insulin",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "CHRONIC.md",
+      "heading": "Sick days and crises",
+      "passage_sha256": "80baf5c87fc59145978502c904b96219b5725fb1ef5357ad426271c8be6508b6",
+      "applicability": "Continuity of insulin when unable to eat, using the agreed care plan or team advice. No adjustment schedule, pump backup or instructions for other medicines.",
+      "sources": [
+        {
+          "source_id": "medical:S395",
+          "relation": "supports",
+          "version": "Page reviewed 2026-12-04",
+          "location": "How to reduce your risk of diabetic ketoacidosis (DKA), Do and Don’t",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Continuity of insulin when unable to eat, using the agreed care plan or team advice. No adjustment schedule, pump backup or instructions for other medicines.",
+          "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+          "catalog_sha256": "299bc34a125f74715a7d88f0ecf2c4b24602440d6f92997e51fefa27b51f3663",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+          "verified_location": "How to reduce your risk of diabetic ketoacidosis (DKA), Do and Don’t",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 207,
+          "focus_end": 349
+        }
+      ],
+      "section_sha256": "35e5333f3fa182b886fc1bdb86119c3f9a578a05f16ae3ae33c4e94ff9f53abf",
+      "focus_start": 207,
+      "focus_end": 349,
+      "review_sha256": "e1f1035720ca901cec5ddbf293845883fa96cf74d8aa064db121de8c435e3c91"
+    },
+    {
+      "claim_id": "medicines.acetaminophen-class",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "GI, pain, psychiatric, neurologic and specialist care",
+      "passage_sha256": "91165159eb8476a322240122d86c22c7e66b2f71799529e26511eda5c39283fa",
+      "applicability": "Acetaminophen: account for all products and potential delayed toxicity. No dose threshold or individualized liver risk.",
+      "sources": [
+        {
+          "source_id": "medical:S1025",
+          "relation": "supports",
+          "version": "Live FDA consumer update",
+          "location": "Opening safety information; Acetaminophen Is in Many Products",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Acetaminophen: account for all products and potential delayed toxicity. No dose threshold or individualized liver risk.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen",
+          "catalog_sha256": "980cb81d5a5191b99f8c3a13f630aa1c8326581efed4042660c082ef85a149ae",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen",
+          "verified_location": "Opening safety information; Acetaminophen Is in Many Products",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 1030,
+          "focus_end": 1085
+        }
+      ],
+      "section_sha256": "3eff4c5e6a6d067e9d2498cc881472345d8b27ecabacde754925eb44f55f012d",
+      "focus_start": 1030,
+      "focus_end": 1085,
+      "review_sha256": "1d687865090489a6a42eea9f2ac47b96bbd4c4f189fa1ebb7a6012a79e5fe21d"
+    },
+    {
+      "claim_id": "expanded-habits.replace-routine",
+      "topic_ids": [
+        "expanded-habits"
+      ],
+      "module": "HABITS.md",
+      "heading": "HAB-4 — How can someone break an unwanted routine without losing the useful break?",
+      "passage_sha256": "50007a48018291375b39f8ed1ae74058cabc75f93cdbeaa395b991181b1d8afa",
+      "applicability": "Educational self-management suggestions about triggers and replacement behaviors. No expected effect size or addiction treatment.",
+      "sources": [
+        {
+          "source_id": "medical:S1254",
+          "relation": "supports",
+          "version": "January 2012",
+          "location": "Breaking Bad Habits, cues and replacement activities",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Educational self-management suggestions about triggers and replacement behaviors. No expected effect size or addiction treatment.",
+          "url": "https://newsinhealth.nih.gov/2012/01/breaking-bad-habits",
+          "catalog_sha256": "08d0a2e3afe39bee6c144b783aecd4641a0dab651b29b1494d9a1a4436cf74be",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://newsinhealth.nih.gov/2012/01/breaking-bad-habits",
+          "verified_location": "Breaking Bad Habits, cues and replacement activities",
+          "terms_url": "https://newsinhealth.nih.gov/about-us",
+          "focus_start": 59,
+          "focus_end": 138
+        }
+      ],
+      "section_sha256": "1ba2c543dc767589dc87f970f283d87e0cf185adbb66c6eb814213da4f614a10",
+      "focus_start": 59,
+      "focus_end": 138,
+      "review_sha256": "de8e1fa29bf23af3bb8578e2643f21cae4a3ab120590cf5b3396ffbc05594623"
+    },
+    {
+      "claim_id": "expanded-organs.resolved-stroke",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-13 — Can new weakness during a headache be assumed to be migraine aura?",
+      "passage_sha256": "8f305093c16d59351aabbdd070986490d86edb42234ae8c2f5e75e3706b7d793",
+      "applicability": "Emergency response for symptoms during the previous 24 hours, including resolved symptoms. No time-based exclusion.",
+      "sources": [
+        {
+          "source_id": "medical:S275",
+          "relation": "supports",
+          "version": "Live NHS stroke page",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Emergency response for symptoms during the previous 24 hours, including resolved symptoms. No time-based exclusion.",
+          "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "catalog_sha256": "88579c9a5bce807700f956cb7472b53986a43acfc4909f6407708ceb01936553",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 184,
+          "focus_end": 263
+        }
+      ],
+      "section_sha256": "d8c3344c146a9a4bd43052fe732db9f3f418554e1fbbe2edb8f630607c4f2b68",
+      "focus_start": 184,
+      "focus_end": 263,
+      "review_sha256": "b46a98fc1d793af1c959e6b51aac240587a884f82d9846b5b2daf66c1638464d"
+    },
+    {
+      "claim_id": "expanded-organs.urgent-floaters",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-15 — When are flashes or floaters a retinal warning?",
+      "passage_sha256": "806e06ee4ac11fa06d7120308450bff4722003b403647205dfc38070abf3f71d",
+      "applicability": "New or changing floaters or flashes, curtain or blurred vision. No retinal diagnosis.",
+      "sources": [
+        {
+          "source_id": "medical:S480",
+          "relation": "supports",
+          "version": "Live NHS eye guidance",
+          "location": "Urgent advice for new floaters or flashes",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "New or changing floaters or flashes, curtain or blurred vision. No retinal diagnosis.",
+          "url": "https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/",
+          "catalog_sha256": "74566e62e62bd4f5988947c0e14dd0dea9c8f510aee2d8abad4b04b342ff7f31",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/",
+          "verified_location": "Urgent advice for new floaters or flashes",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 161,
+          "focus_end": 289
+        }
+      ],
+      "section_sha256": "0aff8c597074eef409ad9f7a1a383756b683a4ba19777d228ddf97505185e5b5",
+      "focus_start": 161,
+      "focus_end": 289,
+      "review_sha256": "3d43a8629a1705fcf1b0dd9fbefd908e7712e62a4fc7307491ed01c088b623ce"
+    },
+    {
+      "claim_id": "nutrition.vegan-nutrients",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "NUTRITION.md",
+      "heading": "Conditions and life stages that change advice",
+      "passage_sha256": "dd0fb6158336e5dbbafe78d70936eedaf22a64cd4d24826c001809b41c8cc45e",
+      "applicability": "Nutrient adequacy in vegan diets. No supplement dose or life-stage prescription.",
+      "sources": [
+        {
+          "source_id": "medical:S332",
+          "relation": "supports",
+          "version": "Live NHS vegan diet page",
+          "location": "Getting the right nutrients from a vegan diet; Vegan sources of vitamin B12",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Nutrient adequacy in vegan diets. No supplement dose or life-stage prescription.",
+          "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+          "catalog_sha256": "17271eeed78a89203ca13df2fa72d783fe334a068d83aee82ee95101b367c646",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+          "verified_location": "Getting the right nutrients from a vegan diet; Vegan sources of vitamin B12",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 124,
+          "focus_end": 215
+        }
+      ],
+      "section_sha256": "056571a3831d0df07e2531284aac3c6174246afa68cbf1150844be619c2e9b35",
+      "focus_start": 124,
+      "focus_end": 215,
+      "review_sha256": "3a6fc58a27abb19556bff5b25db8f00b844cacdc9c93d3eaebbf557c42c24f79"
+    },
+    {
+      "claim_id": "expanded-self-check.oximeter-accuracy",
+      "topic_ids": [
+        "expanded-self-check"
+      ],
+      "module": "SELF_CHECKS.md",
+      "heading": "CHK-2 — Can a normal pulse oximeter reading outweigh severe breathlessness?",
+      "passage_sha256": "4341c9013fe4ff5ceb2a11478e036a8ce9cf4ded5447d56eb52af1059c53b04f",
+      "applicability": "Home pulse oximetry limitations only. No emergency threshold.",
+      "sources": [
+        {
+          "source_id": "medical:S1055",
+          "relation": "supports",
+          "version": "Live FDA consumer update",
+          "location": "Pulse oximeter accuracy and limitations",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Home pulse oximetry limitations only. No emergency threshold.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
+          "catalog_sha256": "4e635e27d26612dc44e185ae2a0c37d66c85669328677d5fddf07630fdf64ee6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
+          "verified_location": "Pulse oximeter accuracy and limitations",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 402,
+          "focus_end": 461
+        }
+      ],
+      "section_sha256": "8b09ecdff67821aa731b729fb8a7f2d360e2a0d9da57cbad9d05b24d4b24aa80",
+      "focus_start": 402,
+      "focus_end": 461,
+      "review_sha256": "dbeaa3ae758744498846a742fd11bb29caf8c2a78bc48e2781e35369936b0494"
+    },
+    {
+      "claim_id": "expanded-self-check.glucose-sampling",
+      "topic_ids": [
+        "expanded-self-check"
+      ],
+      "module": "SELF_CHECKS.md",
+      "heading": "CHK-4 — What if a home blood glucose result conflicts with symptoms?",
+      "passage_sha256": "4d665580f7894ff5235d59ac300ac3c96172465b2825c67a2f89935a5c25d605",
+      "applicability": "Approved alternative sites only. No individual dosing or delay of urgent care.",
+      "sources": [
+        {
+          "source_id": "medical:S1056",
+          "relation": "supports",
+          "version": "Live FDA consumer guidance",
+          "location": "Note on Alternative Site Testing",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Approved alternative sites only. No individual dosing or delay of urgent care.",
+          "url": "https://www.fda.gov/medical-devices/home-health-and-consumer-devices/home-healthcare-medical-devices-blood-glucose-meters-getting-most-out-your-meter",
+          "catalog_sha256": "1d3c0bccb3c82450b00858d29fdff059f4a987d15708d04ae8aa4bde27ad89cb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/medical-devices/home-health-and-consumer-devices/home-healthcare-medical-devices-blood-glucose-meters-getting-most-out-your-meter",
+          "verified_location": "Note on Alternative Site Testing",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 315,
+          "focus_end": 459
+        }
+      ],
+      "section_sha256": "d1786fd8f133e64b6f20d6c4fcea7652a219aa2fe120e760024eeab4af1d70ef",
+      "focus_start": 315,
+      "focus_end": 459,
+      "review_sha256": "2dea5d25e1a6f90ce1cb72ad29e532a9c34634dc2027eb2ab0945f4080439a30"
+    },
+    {
+      "claim_id": "expanded-self-check.adult-thermometer",
+      "topic_ids": [
+        "expanded-self-check"
+      ],
+      "module": "SELF_CHECKS.md",
+      "heading": "CHK-3 — How can an adult check a fever with a digital thermometer?",
+      "passage_sha256": "22523a6fbcd1f130a168bbf43ebefddfb0dc88cb2b8798f42a4aa3a543c51500",
+      "applicability": "Routine adult digital oral and axillary technique. No sepsis exclusion or paediatric guidance.",
+      "sources": [
+        {
+          "source_id": "medical:S459",
+          "relation": "supports",
+          "version": "Live NHS adult fever page",
+          "location": "Taking your temperature; digital thermometer",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Routine adult digital oral and axillary technique. No sepsis exclusion or paediatric guidance.",
+          "url": "https://www.nhs.uk/symptoms/fever-in-adults/",
+          "catalog_sha256": "ca99573ca59bf3b078d5412ebecf0354b3ca22a2d96fc016e9608d434ce11097",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/fever-in-adults/",
+          "verified_location": "Taking your temperature; digital thermometer",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 159,
+          "focus_end": 377
+        }
+      ],
+      "section_sha256": "77b15fdf98200a87b9b1a3af6d3b8ff21e47b7e4f8b15edd9f6d8a3dba3f5c6a",
+      "focus_start": 159,
+      "focus_end": 377,
+      "review_sha256": "6dcde05cdaa1200cc568f21c38aab90197af642e77c24f1eef171f6d5386f760"
+    },
+    {
+      "claim_id": "expanded-multiple.kidney-tests",
+      "topic_ids": [
+        "expanded-multiple"
+      ],
+      "module": "MULTIMORBIDITY.md",
+      "heading": "MULTI-3 — Why check urine and blood separately in diabetes with high blood pressure?",
+      "passage_sha256": "fb6cc3bec54715a4f8fb7e1475ee9e4dc4b06091c7f563c78dd47afb52abc721",
+      "applicability": "Adult kidney assessment with diabetes and high blood pressure. No diagnostic cutoff or chronicity established.",
+      "sources": [
+        {
+          "source_id": "medical:S1064",
+          "relation": "supports",
+          "version": "2024-05-15",
+          "location": "Urine tests; Serum creatinine; Glomerular filtration rate (GFR)",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Adult kidney assessment with diabetes and high blood pressure. No diagnostic cutoff or chronicity established.",
+          "url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "catalog_sha256": "6bd0a3567f5505ae9b00a2184eefc5d18e33e084c2fc05c7c604248b511d85ef",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "verified_location": "Urine tests; Serum creatinine; Glomerular filtration rate (GFR)",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 275,
+          "focus_end": 402
+        }
+      ],
+      "section_sha256": "b001f6724db97fd95d0296c1e328715cbdd8739adb0e3b85d8b5c7939e8b5f2b",
+      "focus_start": 275,
+      "focus_end": 402,
+      "review_sha256": "46361a866b6bc8043d70f95465a23aead86b1624163ec1d4d193afcd66fcd969"
+    },
+    {
+      "claim_id": "diagnostics.kidney-markers",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "DIAGNOSTICS.md",
+      "heading": "Chemistry, kidneys and liver",
+      "passage_sha256": "6c24cbaff9512050f444afc1e1f36b0e7e332320e5c2d1d573c7253a94319e0b",
+      "applicability": "Test purposes only. No equation, staging or chronicity criterion.",
+      "sources": [
+        {
+          "source_id": "medical:S1064",
+          "relation": "supports",
+          "version": "2024-05-15",
+          "location": "Urine tests; Serum creatinine; Glomerular filtration rate (GFR)",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Test purposes only. No equation, staging or chronicity criterion.",
+          "url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "catalog_sha256": "6bd0a3567f5505ae9b00a2184eefc5d18e33e084c2fc05c7c604248b511d85ef",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "verified_location": "Urine tests; Serum creatinine; Glomerular filtration rate (GFR)",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 75
+        }
+      ],
+      "section_sha256": "e8f83fde42550ad66325d78dce13a2358a53ffc192f9f79e0eef08b5cab269e4",
+      "focus_start": 0,
+      "focus_end": 75,
+      "review_sha256": "14b7a165ef6f6f112df0e30df599cbbdc71f87cc6e7d56cadbfeaabc5fe00c77"
+    },
+    {
+      "claim_id": "chronic.ckd-assessment",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "CHRONIC.md",
+      "heading": "Kidney and cardiovascular routes",
+      "passage_sha256": "a312adcfc79f332b33b51ec97aa76edc397cbd0a0155d805b9eae253d2141a8d",
+      "applicability": "Role of blood and urine tests only. No diagnostic cutoff or monitoring interval.",
+      "sources": [
+        {
+          "source_id": "medical:S1064",
+          "relation": "supports",
+          "version": "2024-05-15",
+          "location": "Urine tests; Serum creatinine; Glomerular filtration rate (GFR)",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Role of blood and urine tests only. No diagnostic cutoff or monitoring interval.",
+          "url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "catalog_sha256": "6bd0a3567f5505ae9b00a2184eefc5d18e33e084c2fc05c7c604248b511d85ef",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "verified_location": "Urine tests; Serum creatinine; Glomerular filtration rate (GFR)",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 51
+        }
+      ],
+      "section_sha256": "7f0c80a08769fbca6eb237cde388fbeb32f5907bfa8decc612fb45094eba2145",
+      "focus_start": 0,
+      "focus_end": 51,
+      "review_sha256": "adbfcc0298ea4fd6ebabeeb8136e6836c16fb3fe7febf633847490a571f06cef"
+    },
+    {
+      "claim_id": "nutrition.food-emergency",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "NUTRITION.md",
+      "heading": "Begin with the decision and the minimum questions",
+      "passage_sha256": "9e50dbdfe8dfb28b4dfc77b233f16ade4df2a3ff5c549fd7ed896f5d12e871ce",
+      "applicability": "Suspected serious food reaction only. Emergency route depends on jurisdiction.",
+      "sources": [
+        {
+          "source_id": "medical:S333",
+          "relation": "supports",
+          "version": "Live NHS food allergy page",
+          "location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected serious food reaction only. Emergency route depends on jurisdiction.",
+          "url": "https://www.nhs.uk/conditions/food-allergy/",
+          "catalog_sha256": "e005f042b5a0ea5e8395223f36300ab34ca105ed26841abf9c7aa56c3ab5b2de",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/food-allergy/",
+          "verified_location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 73
+        }
+      ],
+      "section_sha256": "c0e746b42618e356ae0939484bd7e15bcfca9f72b2d7eac07788fea1083701a3",
+      "focus_start": 0,
+      "focus_end": 73,
+      "review_sha256": "6a2e317bcc54156a86873bb76bfc9b90071e71d72fc1d8e3b8b86c7a786ab1ae"
+    },
+    {
+      "claim_id": "nutrition.anaphylaxis",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "NUTRITION.md",
+      "heading": "Allergy, intolerance and restrictive eating",
+      "passage_sha256": "7ff1fca0963191df0dcf0d2371533339472e3a10a48dc170b42e79bb619cbb56",
+      "applicability": "Emergency escalation in suspected severe food allergy. No dosing or diagnostic criteria.",
+      "sources": [
+        {
+          "source_id": "medical:S333",
+          "relation": "supports",
+          "version": "Live NHS food allergy page",
+          "location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Emergency escalation in suspected severe food allergy. No dosing or diagnostic criteria.",
+          "url": "https://www.nhs.uk/conditions/food-allergy/",
+          "catalog_sha256": "e005f042b5a0ea5e8395223f36300ab34ca105ed26841abf9c7aa56c3ab5b2de",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/food-allergy/",
+          "verified_location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 482,
+          "focus_end": 539
+        }
+      ],
+      "section_sha256": "3a9d3c0aa8738a6cbd72ea87fc69d085db123a6d271c9e7af021d3704f748fc6",
+      "focus_start": 482,
+      "focus_end": 539,
+      "review_sha256": "36d6a67016e18e680a824844f1d023b0850d589d598fc692702f465c638811e2"
+    },
+    {
+      "claim_id": "expanded-multiple.anaphylaxis",
+      "topic_ids": [
+        "expanded-multiple"
+      ],
+      "module": "MULTIMORBIDITY.md",
+      "heading": "MULTI-1 — Could sudden wheezing after food just be asthma if there is no rash?",
+      "passage_sha256": "58822a72ebcdfb22b293a9341b37f1d024ccc8a7cfb18874eb02eed4fe3946fd",
+      "applicability": "Suspected anaphylaxis with respiratory symptoms after food. Use prescribed device if available. No device-specific instructions.",
+      "sources": [
+        {
+          "source_id": "medical:S333",
+          "relation": "supports",
+          "version": "Live NHS food allergy page",
+          "location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected anaphylaxis with respiratory symptoms after food. Use prescribed device if available. No device-specific instructions.",
+          "url": "https://www.nhs.uk/conditions/food-allergy/",
+          "catalog_sha256": "e005f042b5a0ea5e8395223f36300ab34ca105ed26841abf9c7aa56c3ab5b2de",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/food-allergy/",
+          "verified_location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 142
+        }
+      ],
+      "section_sha256": "2c35b4e9ef691274c1c04a5a5dd8c1a09bed4098d64b02a66a9162d2cb8c07c6",
+      "focus_start": 0,
+      "focus_end": 142,
+      "review_sha256": "437534c0627832f7a54f9146c6e920b582cdf4b6d7974a3f8e48132eebcaa6e8"
+    },
+    {
+      "claim_id": "expanded-living.food-dining",
+      "topic_ids": [
+        "expanded-living"
+      ],
+      "module": "LIVING_WITH_CONDITIONS.md",
+      "heading": "LIFE-3 — How can someone with food allergy prepare for restaurant meals and flights?",
+      "passage_sha256": "8be2b2e258dc2aaeabb96859fb4a8abd9bf345851ebbfdaf37022698817f1681",
+      "applicability": "Known food allergy in a restaurant. No claim about airline or medication policies.",
+      "sources": [
+        {
+          "source_id": "medical:S333",
+          "relation": "supports",
+          "version": "Live NHS food allergy page",
+          "location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Known food allergy in a restaurant. No claim about airline or medication policies.",
+          "url": "https://www.nhs.uk/conditions/food-allergy/",
+          "catalog_sha256": "e005f042b5a0ea5e8395223f36300ab34ca105ed26841abf9c7aa56c3ab5b2de",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/food-allergy/",
+          "verified_location": "Immediate action required; If you have an adrenaline auto-injector or nasal spray; Living with a food allergy",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 141
+        }
+      ],
+      "section_sha256": "7f7909221cfe47982885767b3db8abd6a4a2b6dfda0106aef872859dc5255d96",
+      "focus_start": 0,
+      "focus_end": 141,
+      "review_sha256": "d66273361d0a508f0cea2ae25135ca86084f9263490433058387ffac19ae3d21"
+    },
+    {
+      "claim_id": "expanded-living.sick-day-insulin",
+      "topic_ids": [
+        "expanded-living"
+      ],
+      "module": "LIVING_WITH_CONDITIONS.md",
+      "heading": "LIFE-8 — What if an illness makes eating difficult with type 1 diabetes?",
+      "passage_sha256": "a814e8583342d952f60b3fc501411d6ed24731c6979d04faaf1871063570a784",
+      "applicability": "People on insulin following their existing plan. No correction scale or reassurance from normal ketones.",
+      "sources": [
+        {
+          "source_id": "medical:S395",
+          "relation": "supports",
+          "version": "2026-12-04",
+          "location": "Urgent advice; How to reduce your risk of DKA, Do and Don’t",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "People on insulin following their existing plan. No correction scale or reassurance from normal ketones.",
+          "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+          "catalog_sha256": "299bc34a125f74715a7d88f0ecf2c4b24602440d6f92997e51fefa27b51f3663",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+          "verified_location": "Urgent advice; How to reduce your risk of DKA, Do and Don’t",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 439,
+          "focus_end": 683
+        }
+      ],
+      "section_sha256": "ee817c44a00a5e2be7d0df2eb3658182dfe8b94088bb5c7834b4e5e50d6e5213",
+      "focus_start": 439,
+      "focus_end": 683,
+      "review_sha256": "11d8907262d21a76658e89fbfbe7b6a6ca3699c5095d3b4e2733abb06b24b9eb"
+    },
+    {
+      "claim_id": "expanded-organs.gluten-testing",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-9 — Should gluten be removed before testing for coeliac disease?",
+      "passage_sha256": "592a4e646f654d9bec3784a77d61cbd677f40174e4260589ce9e07b07e358489",
+      "applicability": "Adults considering diagnostic tests. No home gluten challenge.",
+      "sources": [
+        {
+          "source_id": "medical:S229",
+          "relation": "supports",
+          "version": "Live NIDDK diagnostic page",
+          "location": "What tests do doctors use to diagnose celiac disease?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Adults considering diagnostic tests. No home gluten challenge.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+          "catalog_sha256": "845e1d7c493f90a5be2d5fedfd2919e3f5217d94073d9c5d67efaceee701c3d1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+          "verified_location": "What tests do doctors use to diagnose celiac disease?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 0,
+          "focus_end": 113
+        }
+      ],
+      "section_sha256": "3669ed172b31b7702c5f9948ace6cb7398dd34a5013748704ec946468a11f5ac",
+      "focus_start": 0,
+      "focus_end": 113,
+      "review_sha256": "9a5e1ce6d9b8bc924d43a507cc12858e341ab3a3ff4eed1938c17aa16721785a"
+    },
+    {
+      "claim_id": "nutrition.gluten-testing",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "NUTRITION.md",
+      "heading": "Allergy, intolerance and restrictive eating",
+      "passage_sha256": "fc14d2bffcf0168efc24d2ab9f5d98059cdd376c9799079edfe142f3d1f85ab4",
+      "applicability": "Possible celiac disease before dietary change. No individual challenge instruction.",
+      "sources": [
+        {
+          "source_id": "medical:S229",
+          "relation": "supports",
+          "version": "Live NIDDK diagnostic page",
+          "location": "What tests do doctors use to diagnose celiac disease?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Possible celiac disease before dietary change. No individual challenge instruction.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+          "catalog_sha256": "845e1d7c493f90a5be2d5fedfd2919e3f5217d94073d9c5d67efaceee701c3d1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+          "verified_location": "What tests do doctors use to diagnose celiac disease?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 223,
+          "focus_end": 308
+        }
+      ],
+      "section_sha256": "3a9d3c0aa8738a6cbd72ea87fc69d085db123a6d271c9e7af021d3704f748fc6",
+      "focus_start": 223,
+      "focus_end": 308,
+      "review_sha256": "200cdbc025eb3dffc65170406f11d4dd7e12581934aa1888dad3dd6be3aa84b5"
     }
   ]
 }
