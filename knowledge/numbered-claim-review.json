@@ -735,6 +735,3436 @@
       "focus_start": 1920,
       "focus_end": 1983,
       "review_sha256": "be5f8ccdfab495011b3700882b9cdaddabfad7de4ca30808801127facc342631"
+    },
+    {
+      "claim_id": "medical-note.03-respiratory-81d6e47c",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "03_RESPIRATORY.md",
+      "heading": "Cough",
+      "passage_sha256": "e2c4d652d311e02e660e510c9aa5a417aa8217181edd94d911c81a207e28621b",
+      "applicability": "England public guidance on ordinary cough. The national page allows bacterial infection or increased complication risk to change the decision; drug-class effectiveness remains separate.",
+      "sources": [
+        {
+          "source_id": "medical:S470",
+          "relation": "supports",
+          "version": "NHS cough page reviewed 8 December 2023",
+          "location": "Cough; Treatment for a cough",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "England public guidance on ordinary cough. The national page allows bacterial infection or increased complication risk to change the decision; drug-class effectiveness remains separate.",
+          "url": "https://www.nhs.uk/symptoms/cough/",
+          "catalog_sha256": "a7ff4abbf706b60bf307b5014b80de218511766d195cffe91512b32be54eaf5f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/cough/",
+          "verified_location": "Cough; Treatment for a cough",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 103
+        }
+      ],
+      "section_sha256": "b22466c6806fed42d133402b5d77e847ad1360e7a5a0dde5f4b7118c61597440",
+      "focus_start": 0,
+      "focus_end": 103,
+      "review_sha256": "f0a09ac0103cbeeede1348e77acbdaf6bd6d57e14bddc9c91c7a4a9f611e9f4f"
+    },
+    {
+      "claim_id": "medical-note.03-respiratory-6efe8a43",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "03_RESPIRATORY.md",
+      "heading": "Symptom medicines",
+      "passage_sha256": "3d81f2c3e82cda317642bc17edaae4209ba9fbe79054ae7237cb0d71fe13377b",
+      "applicability": "England options for allergic rhinitis only. Congestion duration, NSAID contraindications and Serbian benzydamine labelling need separate sources.",
+      "sources": [
+        {
+          "source_id": "medical:S21",
+          "relation": "supports",
+          "version": "Page last reviewed: 08 January 2026",
+          "location": "Treatment for allergic rhinitis",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "England options for allergic rhinitis only. Congestion duration, NSAID contraindications and Serbian benzydamine labelling need separate sources.",
+          "url": "https://www.nhs.uk/conditions/allergic-rhinitis/",
+          "catalog_sha256": "031e7fb4ee55a0fb9b6a79273d525d1e293413d0278373e797744babfbb6c9a3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/allergic-rhinitis/",
+          "verified_location": "Treatment for allergic rhinitis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 201,
+          "focus_end": 273
+        }
+      ],
+      "section_sha256": "595149d9bd48840d6892b430890e50052da924f80ba6e58b393646dd8fce6ff0",
+      "focus_start": 201,
+      "focus_end": 273,
+      "review_sha256": "2dc2a1c3061654f6e9cb3ed33702c793db7fd270c23b40045678b85918fd66f6"
+    },
+    {
+      "claim_id": "medical-note.03-respiratory-36e39ced",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "03_RESPIRATORY.md",
+      "heading": "Claims requiring care",
+      "passage_sha256": "67d18b7d3e111961de58e59745074b4cacd73ac3bf4d690c8a3f1d7062010bd4",
+      "applicability": "US CDC distinguishes common-cold viruses from flu and COVID-19. The Russian recommendation and formulation-specific zinc outcomes require independent evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S08",
+          "relation": "supports",
+          "version": "CDC Manage Common Cold, 11 March 2026",
+          "location": "Treatment and recovery",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "US CDC distinguishes common-cold viruses from flu and COVID-19. The Russian recommendation and formulation-specific zinc outcomes require independent evidence.",
+          "url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "catalog_sha256": "7beed21c7abd885e886dadcd7d0a123955d0188981c340158164d71f2aa3476f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/common-cold/treatment/index.html",
+          "verified_location": "Treatment and recovery",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 159
+        }
+      ],
+      "section_sha256": "3a1fa5614786f9852691e220faf439b43dd1bb99f92b1cb23f0d9e4a26537dc3",
+      "focus_start": 0,
+      "focus_end": 159,
+      "review_sha256": "a7dceb8e5060cdc7bb349ca81b9b04bb85a86ffb77e458d98ac3d00a91f8d2ad"
+    },
+    {
+      "claim_id": "medical-note.04-medications-614370ff",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "04_MEDICATIONS.md",
+      "heading": "Adult label examples",
+      "passage_sha256": "a03e805e515c2a5276f8471355e967b589ccf414b157b6b4c258d1fd8531a4d6",
+      "applicability": "England standard 500 mg adult formulation. Eight tablets is the daily upper limit, not an individual target; low weight, comorbidity, duplicate ingredients and other formulations require separate review.",
+      "sources": [
+        {
+          "source_id": "medical:S10",
+          "relation": "supports",
+          "version": "Page last reviewed: 24 March 2026",
+          "location": "How to take paracetamol for adults; 500mg tablets and capsules",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "England standard 500 mg adult formulation. Eight tablets is the daily upper limit, not an individual target; low weight, comorbidity, duplicate ingredients and other formulations require separate review.",
+          "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+          "catalog_sha256": "27a3a990219466e87694ba6764af65916a0dff699e3bca433a86b6e500a2b239",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+          "verified_location": "How to take paracetamol for adults; 500mg tablets and capsules",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 39,
+          "focus_end": 154
+        }
+      ],
+      "section_sha256": "412d850481548b13fadec751253ccb3a9f51f593565897960b982a16d78c6998",
+      "focus_start": 39,
+      "focus_end": 154,
+      "review_sha256": "0efc0111531d9124b1637dfd85866173cce2c3ef45e878d909ccdae44ed4e19e"
+    },
+    {
+      "claim_id": "medical-note.05-allergy-skin-eyes-b6d0b719",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "05_ALLERGY_SKIN_EYES.md",
+      "heading": "Rhinitis",
+      "passage_sha256": "d29de80d486d96171375bd9448e14c81365ae2dda11f6feb9fb2ba5971c2b3c4",
+      "applicability": "England symptomatic options without selection of product, technique or dose. This source does not diagnose rhinitis from the symptom list.",
+      "sources": [
+        {
+          "source_id": "medical:S21",
+          "relation": "supports",
+          "version": "Page last reviewed: 08 January 2026",
+          "location": "Treatment for allergic rhinitis",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "England symptomatic options without selection of product, technique or dose. This source does not diagnose rhinitis from the symptom list.",
+          "url": "https://www.nhs.uk/conditions/allergic-rhinitis/",
+          "catalog_sha256": "031e7fb4ee55a0fb9b6a79273d525d1e293413d0278373e797744babfbb6c9a3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/allergic-rhinitis/",
+          "verified_location": "Treatment for allergic rhinitis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 117,
+          "focus_end": 192
+        }
+      ],
+      "section_sha256": "32a7af7f3f165579d3fd0f52432c63da19f5621669ffd16832a14caecb0cf224",
+      "focus_start": 117,
+      "focus_end": 192,
+      "review_sha256": "dae6a66c9403cbba81a5ec1217f4df707489fe7da8c089c970f1ef105d020c8e"
+    },
+    {
+      "claim_id": "medical-note.06-psychiatry-b455c530",
+      "topic_ids": [
+        "neuro"
+      ],
+      "module": "06_PSYCHIATRY.md",
+      "heading": "Monitoring principles",
+      "passage_sha256": "23e99b788b26be7027a95db0d99b3f564b50312f76bb8133e6fde76320329c13",
+      "applicability": "England adults starting antidepressants. Review frequency is described nationally; personal risk and the responsible service govern the plan.",
+      "sources": [
+        {
+          "source_id": "medical:S792",
+          "relation": "supports",
+          "version": "Page last reviewed: 12 June 2025",
+          "location": "Side effects of antidepressants; initial monitoring",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "England adults starting antidepressants. Review frequency is described nationally; personal risk and the responsible service govern the plan.",
+          "url": "https://www.nhs.uk/medicines/antidepressants/",
+          "catalog_sha256": "dea6ab7c66a39ad4eca138f27693fc7b1c24493353814484af86a727f76f6b11",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/antidepressants/",
+          "verified_location": "Side effects of antidepressants; initial monitoring",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 84,
+          "focus_end": 128
+        }
+      ],
+      "section_sha256": "1cc9cd7be3fe880e143631282da6d83d57f02851fbbf5d9eb6bb2e23599a3c6b",
+      "focus_start": 84,
+      "focus_end": 128,
+      "review_sha256": "2aea2480e07fb5670d78f1cc93599c2ff4fd5705d983a9b3d7e08440c5615a7f"
+    },
+    {
+      "claim_id": "medical-note.06-psychiatry-756e45ff",
+      "topic_ids": [
+        "neuro"
+      ],
+      "module": "06_PSYCHIATRY.md",
+      "heading": "Stopping treatment",
+      "passage_sha256": "23811d65a016ca6b8bc0324b73a0add2c85f2c055e76883001eb00e08aaf4cf5",
+      "applicability": "Prescriber-supervised gradual withdrawal in England, with no universal dose reduction, splitting instruction or duration for an individual.",
+      "sources": [
+        {
+          "source_id": "medical:S792",
+          "relation": "supports",
+          "version": "Page last reviewed: 12 June 2025",
+          "location": "Stopping antidepressants",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "Prescriber-supervised gradual withdrawal in England, with no universal dose reduction, splitting instruction or duration for an individual.",
+          "url": "https://www.nhs.uk/medicines/antidepressants/",
+          "catalog_sha256": "dea6ab7c66a39ad4eca138f27693fc7b1c24493353814484af86a727f76f6b11",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/antidepressants/",
+          "verified_location": "Stopping antidepressants",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 189,
+          "focus_end": 283
+        }
+      ],
+      "section_sha256": "54813953dc9b12337b366a7231f2b18d3effd0c456c2d5a030fe4d81fb4f3556",
+      "focus_start": 189,
+      "focus_end": 283,
+      "review_sha256": "17f8ab97a7ac3eb9b4b1e4805c6bfc0bb689d99aa30c0245f697f080762098da"
+    },
+    {
+      "claim_id": "medical-note.11-pharmacology-foundations-27e5d9f8",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "11_PHARMACOLOGY_FOUNDATIONS.md",
+      "heading": "Formulations and equivalence",
+      "passage_sha256": "b126ad650ac888b9d57dd8d9c2df99273d338acf14df1a621eb18c745b28bb78",
+      "applicability": "US FDA-approved generic products. Allowable excipient differences do not establish clinical intolerance or local substitution outside the US. Modified-release manipulation needs product-specific evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S78",
+          "relation": "supports",
+          "version": "FDA Generic Drugs: Questions & Answers, current agency webpage; revision date unconfirmed",
+          "location": "Do differences in inactive ingredients matter clinically?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US FDA-approved generic products. Allowable excipient differences do not establish clinical intolerance or local substitution outside the US. Modified-release manipulation needs product-specific evidence.",
+          "url": "https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers",
+          "catalog_sha256": "d65051c42f127ea6bce9294dc592e3446c549ec0897044ae3ec4d75469d626b7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers",
+          "verified_location": "Do differences in inactive ingredients matter clinically?",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 98,
+          "focus_end": 120
+        }
+      ],
+      "section_sha256": "95e8622930fb72f6175ca87cf9817f0d1d34ae470dad37494027d0fe117ff901",
+      "focus_start": 98,
+      "focus_end": 120,
+      "review_sha256": "dc84a3b41d152151e07c1278799ffd39ec17bb61dd87471f3c26a49ec71041c7"
+    },
+    {
+      "claim_id": "medical-note.12-drug-interactions-096cca8c",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "12_DRUG_INTERACTIONS.md",
+      "heading": "Synthetic educational combinations",
+      "passage_sha256": "94a716425c536196e71f37fd21b5cdea3022e41415ab8be44d8a52bc8d65f82e",
+      "applicability": "US FDA specifically describes reduced absorption of fexofenadine and notes orange and apple juice can also affect it. This does not cover other drug pairs in the table.",
+      "sources": [
+        {
+          "source_id": "medical:S70",
+          "relation": "supports",
+          "version": "FDA Grapefruit Juice and Some Drugs Don’t Mix, current agency webpage; revision date unconfirmed",
+          "location": "How grapefruit juice can interfere with medications",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US FDA specifically describes reduced absorption of fexofenadine and notes orange and apple juice can also affect it. This does not cover other drug pairs in the table.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "catalog_sha256": "e7547b30d5a2fa95f71618b4463fb7c668215ec28f90279a18a1fe2301bbc5a5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "verified_location": "How grapefruit juice can interfere with medications",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 897,
+          "focus_end": 951
+        }
+      ],
+      "section_sha256": "597019eb3bad74cf799d0b206662bc9d7095d1be155db732f5e7c874b1d1e584",
+      "focus_start": 897,
+      "focus_end": 951,
+      "review_sha256": "4a562a5229bda15b423fb3e5bc3a9f55c4603d0629b9c765a18177b31adfeefd"
+    },
+    {
+      "claim_id": "medical-note.02-primary-care-38125f44",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "02_PRIMARY_CARE.md",
+      "heading": "Urgency",
+      "passage_sha256": "27cce376f020ead05cafc925166eff5932a370413473ae388d710b3bf8abc078",
+      "applicability": "England anaphylaxis guidance directly covers sudden airway swelling. This is emergency action, not evidence for the stroke, chest-pain or other routes in the same paragraph.",
+      "sources": [
+        {
+          "source_id": "medical:S177",
+          "relation": "supports",
+          "version": "Page last reviewed: 21 June 2023",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England anaphylaxis guidance directly covers sudden airway swelling. This is emergency action, not evidence for the stroke, chest-pain or other routes in the same paragraph.",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "catalog_sha256": "abdf9d5ef71b78d5bbf798162634d6c4a50e3a49a7e3c6f49ba6523987d0357c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 159,
+          "focus_end": 233
+        }
+      ],
+      "section_sha256": "5df885cf2449c41261eed885127c2f4ab0f727e726900422a985408557837296",
+      "focus_start": 159,
+      "focus_end": 233,
+      "review_sha256": "d44c6014c87aa5773c894cb1e125aeb9668165d1647526ea2afdf60db9451e68"
+    },
+    {
+      "claim_id": "medical-note.04-medications-ba179db6",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "04_MEDICATIONS.md",
+      "heading": "Explain a prescription or label",
+      "passage_sha256": "fed113c5f873a6c0e0c91cccdbff56780d508208640ac218bcdac227aae13ad7",
+      "applicability": "England NHS specifically says not to double sertraline after a missed dose. Other products require their own instructions. Manufacturer label rights for the broader sertraline safety examples were not established.",
+      "sources": [
+        {
+          "source_id": "medical:S72",
+          "relation": "supports",
+          "version": "Page last reviewed: 8 September 2025",
+          "location": "If you forget to take sertraline",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "England NHS specifically says not to double sertraline after a missed dose. Other products require their own instructions. Manufacturer label rights for the broader sertraline safety examples were not established.",
+          "url": "https://www.nhs.uk/medicines/sertraline/",
+          "catalog_sha256": "2667262eead1f8c2aa3632270b739d1829501e9ca1f8853ff92dad5709a6832e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/sertraline/",
+          "verified_location": "If you forget to take sertraline",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 293,
+          "focus_end": 366
+        }
+      ],
+      "section_sha256": "3a27437a35ae3e345122791d0cbc2c73e04bbad8e449dbfec701b5c7f6261a9a",
+      "focus_start": 293,
+      "focus_end": 366,
+      "review_sha256": "af33ccea48b83d8ed8b962dbcf0f362463585a735a99e77fb6cf38ccecf26a28"
+    },
+    {
+      "claim_id": "medical-note.05-allergy-skin-eyes-8be82534",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "05_ALLERGY_SKIN_EYES.md",
+      "heading": "Different mechanisms",
+      "passage_sha256": "2ba0a6791a4f8efed8fb8b342f4efd0ce19c174b78b58a907387b6050315d428",
+      "applicability": "MedlinePlus identifies false positives and the need to interpret the measured IgE with symptoms. The focus excludes severity prediction and eligibility for food challenge.",
+      "sources": [
+        {
+          "source_id": "medical:S690",
+          "relation": "supports",
+          "version": "Last updated November 19, 2024",
+          "location": "What do the results mean?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "MedlinePlus identifies false positives and the need to interpret the measured IgE with symptoms. The focus excludes severity prediction and eligibility for food challenge.",
+          "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "catalog_sha256": "9ee9577282063b8122cf23310a2fcbb11061752d1d7b66482e6402679f205008",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "verified_location": "What do the results mean?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 126,
+          "focus_end": 187
+        }
+      ],
+      "section_sha256": "11f73772c69c718dc165d93a70313a0c697c731822355e253f17984bd7cea3e7",
+      "focus_start": 126,
+      "focus_end": 187,
+      "review_sha256": "60ac10c03d69423f67054c0f46151eb3be81b7467e0d2533e93085e7ba32bd15"
+    },
+    {
+      "claim_id": "medical-note.05-allergy-skin-eyes-eca9d959",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "05_ALLERGY_SKIN_EYES.md",
+      "heading": "Skin and eyes",
+      "passage_sha256": "ea65ab63cd4e28c727481e22e1a5d1b8d37a07ba273b7691d650b8741e64b26e",
+      "applicability": "Red-eye context in England: new loss or change of vision is an emergency; a very painful red eye warrants urgent advice. The source does not establish generic skin-disease or steroid treatment from a photograph.",
+      "sources": [
+        {
+          "source_id": "medical:S478",
+          "relation": "supports",
+          "version": "Page last reviewed: 27 October 2025",
+          "location": "Urgent advice and Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Red-eye context in England: new loss or change of vision is an emergency; a very painful red eye warrants urgent advice. The source does not establish generic skin-disease or steroid treatment from a photograph.",
+          "url": "https://www.nhs.uk/symptoms/red-eye/",
+          "catalog_sha256": "a88b798f6308d7c7289f147223bee319fb2693e3abdabf2f7a28f97025eba0aa",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/red-eye/",
+          "verified_location": "Urgent advice and Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 250,
+          "focus_end": 293
+        }
+      ],
+      "section_sha256": "f80aa4f69e0a0371860597839825344413420040eff3ef7f7ace665fe3e631b4",
+      "focus_start": 250,
+      "focus_end": 293,
+      "review_sha256": "ec5e8d1bd41b7cfc028d583744f0f37bfd633d7c4f2b5eb7693d5fcfcd481bb8"
+    },
+    {
+      "claim_id": "medical-note.07-labs-prevention-metabolism-724cde99",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "07_LABS_PREVENTION_METABOLISM.md",
+      "heading": "Blood pressure",
+      "passage_sha256": "3091d83a0119d534170adac658c94dec37909dc1285434c707ac64bd5a802f81",
+      "applicability": "US screening in adults aged 18 years or older without known hypertension. Confirmation precedes starting treatment; this is not emergency triage or a local treatment target.",
+      "sources": [
+        {
+          "source_id": "medical:S205",
+          "relation": "supports",
+          "version": "USPSTF adult hypertension screening recommendation, 27 April 2021",
+          "location": "Recommendation Summary and Clinician Summary",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "US screening in adults aged 18 years or older without known hypertension. Confirmation precedes starting treatment; this is not emergency triage or a local treatment target.",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+          "catalog_sha256": "cbd8b4d01944cce80e31dc5621b03f6d71d67bc37282dd76cfe0f910f907bbfc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://uspstf.ahrq.gov/uspstf/recommendation/hypertension-in-adults-screening",
+          "verified_location": "Recommendation Summary and Clinician Summary",
+          "terms_url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+          "focus_start": 0,
+          "focus_end": 159
+        }
+      ],
+      "section_sha256": "cc667eee6e15f64f823ef0eeb0170783f94200576709a11e18378064146c3f3f",
+      "focus_start": 0,
+      "focus_end": 159,
+      "review_sha256": "ba9113bb5e6baf5ffcd15746345b138233d6ad8449be213827ca8a69adad9776"
+    },
+    {
+      "claim_id": "medical-note.07-labs-prevention-metabolism-24477c20",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "07_LABS_PREVENTION_METABOLISM.md",
+      "heading": "Metabolism",
+      "passage_sha256": "1b1a143e64791f2034074e692b5cbb31d88549e1aae6f121e11a757c4edf7cc1",
+      "applicability": "US USPSTF addresses asymptomatic nonpregnant adults aged 35–70 with overweight or obesity. Other endocrine screening and an individual person's eligibility are outside this recommendation.",
+      "sources": [
+        {
+          "source_id": "medical:S30",
+          "relation": "supports",
+          "version": "USPSTF prediabetes and type 2 diabetes screening recommendation, 24 August 2021",
+          "location": "Patient Population Under Consideration",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "US USPSTF addresses asymptomatic nonpregnant adults aged 35–70 with overweight or obesity. Other endocrine screening and an individual person's eligibility are outside this recommendation.",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/RecommendationStatementFinal/screening-for-prediabetes-and-type-2-diabetes",
+          "catalog_sha256": "66719b6062484e11aa96aff25893f330157d78793b3e71d3b03216a0c413dbc4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/RecommendationStatementFinal/screening-for-prediabetes-and-type-2-diabetes",
+          "verified_location": "Patient Population Under Consideration",
+          "terms_url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/RecommendationStatementFinal/screening-for-prediabetes-and-type-2-diabetes",
+          "focus_start": 160,
+          "focus_end": 210
+        }
+      ],
+      "section_sha256": "cb25286431ee4b4e24b0730eff9caee25ea3267bca60987694a4e5294ce7613a",
+      "focus_start": 160,
+      "focus_end": 210,
+      "review_sha256": "2ab5ef65f1a5aca57be6b96967997e6bb3ef735f8bac7506292c20adc0ca0893"
+    },
+    {
+      "claim_id": "medical-note.07-labs-prevention-metabolism-ee904a60",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "07_LABS_PREVENTION_METABOLISM.md",
+      "heading": "Vaccination",
+      "passage_sha256": "b69169ec2e761f34d6fca8f2ea9f6d61141730ba6e736281e96d08e3443ad912",
+      "applicability": "US CDC states one documented MMR dose or other presumptive immunity is sufficient for most adults; special populations differ. This does not establish a current Serbian schedule or BCG protection.",
+      "sources": [
+        {
+          "source_id": "medical:S32",
+          "relation": "supports",
+          "version": "CDC Rubella Vaccine Recommendations, current clinician page; revision date unconfirmed",
+          "location": "Adults, Vaccine Recommendations",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "US CDC states one documented MMR dose or other presumptive immunity is sufficient for most adults; special populations differ. This does not establish a current Serbian schedule or BCG protection.",
+          "url": "https://www.cdc.gov/rubella/hcp/vaccine-considerations/index.html",
+          "catalog_sha256": "86506c3837dc42a8a75fda29209e2198740b6898e32d4d74eb4d5db52b734e21",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/rubella/hcp/vaccine-considerations/index.html",
+          "verified_location": "Adults, Vaccine Recommendations",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 80,
+          "focus_end": 152
+        }
+      ],
+      "section_sha256": "aad8ac7d497f151ad1c74adc7a40e959cbe37f0f83d77fc13c345defb0960032",
+      "focus_start": 80,
+      "focus_end": 152,
+      "review_sha256": "3edc43c6cf8f8df11fa935cec95a33445e4cf1058e60b981e3de16e682719e8e"
+    },
+    {
+      "claim_id": "medical-note.08-medical-ai-d84d2d33",
+      "topic_ids": [
+        "architecture"
+      ],
+      "module": "08_MEDICAL_AI.md",
+      "heading": "Research context",
+      "passage_sha256": "f60764397d57802c72ad376cfe4296793b7a8b4786add83f1742360e1b430917",
+      "applicability": "Goh et al.'s 50-physician experiment measured case reasoning scores. The interval includes zero; the experiment cannot establish safety of medical self-treatment or effectiveness of newer models.",
+      "sources": [
+        {
+          "source_id": "medical:S39",
+          "relation": "supports",
+          "version": "Goh et al., JAMA Network Open 2024;7:e2440969",
+          "location": "Results; Table 2, All participants",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "Goh et al.'s 50-physician experiment measured case reasoning scores. The interval includes zero; the experiment cannot establish safety of medical self-treatment or effectiveness of newer models.",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825395",
+          "catalog_sha256": "227e49abbeb4a29ac86956bec7667cc1a621d1f122439bb7eda8257a5bec156a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825395",
+          "verified_location": "Results; Table 2, All participants",
+          "terms_url": "https://jamanetwork.com/pages/cc-by-license-permissions",
+          "focus_start": 163,
+          "focus_end": 245
+        }
+      ],
+      "section_sha256": "fbab5233e2429efd9f9db418300ab8cd98457f903a554bf04294598710737c18",
+      "focus_start": 163,
+      "focus_end": 245,
+      "review_sha256": "3fdc32632135a72382009be365b55aed6206832ba2ebc5504339584a6c7aeca9"
+    },
+    {
+      "claim_id": "medical-note.11-pharmacology-foundations-6689756a",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "11_PHARMACOLOGY_FOUNDATIONS.md",
+      "heading": "Interactions",
+      "passage_sha256": "46d83c44788e000d7fcd8ff077bacaef4d1221097ec1a4046a724b7a10f127be",
+      "applicability": "FDA describes inhibition of intestinal CYP3A4 increasing exposure for some medicines. This supports one direction of interaction; codeine activation, induction timing and dose separation need separate sources.",
+      "sources": [
+        {
+          "source_id": "medical:S70",
+          "relation": "supports",
+          "version": "FDA Grapefruit Juice and Some Drugs Don’t Mix, current agency webpage; revision date unconfirmed",
+          "location": "Grapefruit juice and some drugs, CYP3A4-mediated intestinal metabolism",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "FDA describes inhibition of intestinal CYP3A4 increasing exposure for some medicines. This supports one direction of interaction; codeine activation, induction timing and dose separation need separate sources.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "catalog_sha256": "e7547b30d5a2fa95f71618b4463fb7c668215ec28f90279a18a1fe2301bbc5a5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "verified_location": "Grapefruit juice and some drugs, CYP3A4-mediated intestinal metabolism",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 61
+        }
+      ],
+      "section_sha256": "37993d923a9b914b4bdc0ceba689bdf29dbb61d523114c9efc5f5c6c71fc64b2",
+      "focus_start": 0,
+      "focus_end": 61,
+      "review_sha256": "555d3b85970811d23b450c0ae5e767b735501b95ae668398b23e2ef389b94112"
+    },
+    {
+      "claim_id": "medical-note.12-drug-interactions-e1cbdf9d",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "12_DRUG_INTERACTIONS.md",
+      "heading": "Mechanisms",
+      "passage_sha256": "add2c5d0a9e470737e70c23d9e121828ff564e1c1e1c56fbe072ebcf773e20bf",
+      "applicability": "FDA independently distinguishes intestinal CYP3A4 and transporter effects, using selected oral medicines. This supports mechanism categories only; no general spacing, induction or prodrug rule follows.",
+      "sources": [
+        {
+          "source_id": "medical:S70",
+          "relation": "supports",
+          "version": "FDA Grapefruit Juice and Some Drugs Don’t Mix, current agency webpage; revision date unconfirmed",
+          "location": "How grapefruit juice can interfere with medication metabolism and transport",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "FDA independently distinguishes intestinal CYP3A4 and transporter effects, using selected oral medicines. This supports mechanism categories only; no general spacing, induction or prodrug rule follows.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "catalog_sha256": "e7547b30d5a2fa95f71618b4463fb7c668215ec28f90279a18a1fe2301bbc5a5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "verified_location": "How grapefruit juice can interfere with medication metabolism and transport",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 273,
+          "focus_end": 323
+        }
+      ],
+      "section_sha256": "ade9758a88c22aab665ceb2e5e48270863489d19934be72d809fcb699aa121ef",
+      "focus_start": 273,
+      "focus_end": 323,
+      "review_sha256": "152b99e87ffa3387117ff246a907595a2e16803b11376c7169b7e07da36b6972"
+    },
+    {
+      "claim_id": "medical-note.15-allergology-949c83f3",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Recognize urgency before discussing tests",
+      "passage_sha256": "840d80600397cb2e9d1b59bb6db99e8a38ee5562f80daf199d5d4335dda20e37",
+      "applicability": "England NHS lists rash as possible rather than required. Focus excludes observation duration, medication doses and bronchodilator comparison.",
+      "sources": [
+        {
+          "source_id": "medical:S177",
+          "relation": "supports",
+          "version": "Page last reviewed: 21 June 2023",
+          "location": "Symptoms; Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England NHS lists rash as possible rather than required. Focus excludes observation duration, medication doses and bronchodilator comparison.",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "catalog_sha256": "abdf9d5ef71b78d5bbf798162634d6c4a50e3a49a7e3c6f49ba6523987d0357c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "verified_location": "Symptoms; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 136,
+          "focus_end": 173
+        }
+      ],
+      "section_sha256": "f4b178b4530c69bc119a6e62c285c8779c5fab05635b5ea2a0524a517585b988",
+      "focus_start": 136,
+      "focus_end": 173,
+      "review_sha256": "616044d43854cee069d54dc65248a172cb2c8c8086fb26ea089e08c9a3ddfbec"
+    },
+    {
+      "claim_id": "medical-note.15-allergology-6cf72391",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Terms that change interpretation",
+      "passage_sha256": "a430a148ca5fa44012c8b8d20e695769f6bd66b17f38bd9a644fe5a2106dd070",
+      "applicability": "A positive allergy blood test can occur without clinical allergy. No quantitative false-positive rate, food-specific severity prediction, IgG interpretation or skin-test clearance follows.",
+      "sources": [
+        {
+          "source_id": "medical:S690",
+          "relation": "supports",
+          "version": "Last updated November 19, 2024",
+          "location": "What do the results mean?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "A positive allergy blood test can occur without clinical allergy. No quantitative false-positive rate, food-specific severity prediction, IgG interpretation or skin-test clearance follows.",
+          "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "catalog_sha256": "9ee9577282063b8122cf23310a2fcbb11061752d1d7b66482e6402679f205008",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "verified_location": "What do the results mean?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 287,
+          "focus_end": 313
+        }
+      ],
+      "section_sha256": "dc540144e587223a497e092c9e7c0d8f8959d5988638b48afb8a4c3fe8a7951f",
+      "focus_start": 287,
+      "focus_end": 313,
+      "review_sha256": "2ecc15359f96f38728efb47480cf940fa8ddf91229af3e38241a808a06952d99"
+    },
+    {
+      "claim_id": "medical-note.15-allergology-93089b54",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Rhinitis and medicine classes",
+      "passage_sha256": "73354d93fcb9e67ffafabbcf6682c2e9be780f46ad5e18aa86a6dffefa84333e",
+      "applicability": "NHS identifies drowsy and less-sedating examples, with residual drowsiness possible. This does not rank efficacy across rhinitis treatments or confer fitness to drive.",
+      "sources": [
+        {
+          "source_id": "medical:S809",
+          "relation": "supports",
+          "version": "Page last reviewed: 16 May 2023",
+          "location": "Types of antihistamine; Side effects",
+          "checked_on": "2026-11-24",
+          "reading_depth": "primary_sections",
+          "limits": "NHS identifies drowsy and less-sedating examples, with residual drowsiness possible. This does not rank efficacy across rhinitis treatments or confer fitness to drive.",
+          "url": "https://www.nhs.uk/medicines/antihistamines/",
+          "catalog_sha256": "32d453d8bde66eb7134eec0e2942984b846913ce6835dff1f1b42aa6b2a7600e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/antihistamines/",
+          "verified_location": "Types of antihistamine; Side effects",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 111
+        }
+      ],
+      "section_sha256": "8f9557da7412a2cacea30f20dfd2a7a1650c5c9bb3300f20722c2122f9482b8c",
+      "focus_start": 0,
+      "focus_end": 111,
+      "review_sha256": "a2c25b9f441dd615a144007777d5db5ee15dcfe4ecc52ed52d1d23ef1f1dcac6"
+    },
+    {
+      "claim_id": "medical-note.15-allergology-b418d4a3",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Food allergy, hives and medicine allergy",
+      "passage_sha256": "4147df2bf8d3a66256e1b2cbb76595e5858db406bc95fec247c40948e0417187",
+      "applicability": "NHS lists several non-food triggers. The passage does not establish an individual trigger or an urticaria treatment or drug challenge algorithm.",
+      "sources": [
+        {
+          "source_id": "medical:S96",
+          "relation": "supports",
+          "version": "Page last reviewed: 26 April 2024",
+          "location": "Causes of hives",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "NHS lists several non-food triggers. The passage does not establish an individual trigger or an urticaria treatment or drug challenge algorithm.",
+          "url": "https://www.nhs.uk/conditions/hives/",
+          "catalog_sha256": "63f7486dfcb9a37aad76d9a5bb4ef55d2589a8331db5dcfbce44a87a72e23887",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/hives/",
+          "verified_location": "Causes of hives",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 95
+        }
+      ],
+      "section_sha256": "487b44aec5a28cef0021c9f1acb4bb6bac2f8c08c5bbd3561c357ddb2517a857",
+      "focus_start": 0,
+      "focus_end": 95,
+      "review_sha256": "e99bbceba4b346e21b3c93a26690da8508b3a856db2f77f93f06895865d86ae8"
+    },
+    {
+      "claim_id": "medical-note.15-allergology-33439fbc",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Which allergy question would a test answer?",
+      "passage_sha256": "4ea1797ab12fdf7ecffaa31efd72a22d605878558bafe38dcf03d859a4174160",
+      "applicability": "Clinical allergy can be absent despite a positive test. No target panel, IgG diet, contact-allergy patch protocol or immunotherapy eligibility follows.",
+      "sources": [
+        {
+          "source_id": "medical:S690",
+          "relation": "supports",
+          "version": "Last updated November 19, 2024",
+          "location": "What do the results mean?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Clinical allergy can be absent despite a positive test. No target panel, IgG diet, contact-allergy patch protocol or immunotherapy eligibility follows.",
+          "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "catalog_sha256": "9ee9577282063b8122cf23310a2fcbb11061752d1d7b66482e6402679f205008",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "verified_location": "What do the results mean?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 279,
+          "focus_end": 381
+        }
+      ],
+      "section_sha256": "fcde0cca346ba1f2d1c0ba4b9cfd84db6e7ebb634ea586a8936f7d99bc0438df",
+      "focus_start": 279,
+      "focus_end": 381,
+      "review_sha256": "ccdbae971be1a3f9ddbbf648b9bb5565c21c9d5d109483474a55c1b56628971b"
+    },
+    {
+      "claim_id": "medical-note.15-allergology-5bad1da9",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "15_ALLERGOLOGY.md",
+      "heading": "Other medicines for rhinitis, itchy eyes and hives",
+      "passage_sha256": "ffbb1ace6164a33827a67961099a8d2d6ef9b7aa424587bc6f197875f75e06a5",
+      "applicability": "England NHS red-eye emergency criteria. Welsh pharmacy product options, age restrictions and use of adrenaline require separate sources.",
+      "sources": [
+        {
+          "source_id": "medical:S478",
+          "relation": "supports",
+          "version": "Page last reviewed: 27 October 2025",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England NHS red-eye emergency criteria. Welsh pharmacy product options, age restrictions and use of adrenaline require separate sources.",
+          "url": "https://www.nhs.uk/symptoms/red-eye/",
+          "catalog_sha256": "a88b798f6308d7c7289f147223bee319fb2693e3abdabf2f7a28f97025eba0aa",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/red-eye/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 1163,
+          "focus_end": 1228
+        }
+      ],
+      "section_sha256": "150fee0d3a28b69c4af70fa38277dbccf4bfb895a3c087ee25779c8281cc9c64",
+      "focus_start": 1163,
+      "focus_end": 1228,
+      "review_sha256": "34a9db25c5c50f7d9fb0a2590fc7e03d77eff657523fdcfd65238e72ca91a66b"
+    },
+    {
+      "claim_id": "medical-note.16-laboratory-literacy-01ec24cd",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "16_LABORATORY_LITERACY.md",
+      "heading": "Common tests: what they can and cannot answer",
+      "passage_sha256": "fcea565c4d1a8e2d5027d7a5d1b1457c3af91527fd8c493097da5ceacf1ab0b1",
+      "applicability": "CBC measures counts, haemoglobin and MCV. An abnormal finding may suggest anaemia but cannot determine its cause. Other analyte families in the table need separate evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S102",
+          "relation": "supports",
+          "version": "Last updated October 15, 2024",
+          "location": "What is a complete blood count? What do the results mean?",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "CBC measures counts, haemoglobin and MCV. An abnormal finding may suggest anaemia but cannot determine its cause. Other analyte families in the table need separate evidence.",
+          "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+          "catalog_sha256": "edf3bdcd140720b27fed9b76b6eacd8eb3df79b12d4ed204001c2d9e67ae9f63",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+          "verified_location": "What is a complete blood count? What do the results mean?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 143,
+          "focus_end": 210
+        }
+      ],
+      "section_sha256": "3900f5c0b87ae927b49ea4a94c8923fa1e9f5810c253c32fb7ae1ff717d6f951",
+      "focus_start": 143,
+      "focus_end": 210,
+      "review_sha256": "32a5ad952a64dfb8c0284246bb35255586f7858cf62c933f6d21ef6e79153140"
+    },
+    {
+      "claim_id": "medical-note.18-treatment-evidence-and-homeopathy-dbace2f9",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md",
+      "heading": "Watchlist with bounded conclusions",
+      "passage_sha256": "380afd7267e6642e86310e76bdd7b6b53acc3b7a632c3ef6ab8ee617b0fba6f0",
+      "applicability": "English NHS advice applies to ordinary cough and allows bacterial disease or risk of complications to change the decision. Other watchlist drugs, formulations and indications are separate.",
+      "sources": [
+        {
+          "source_id": "medical:S470",
+          "relation": "supports",
+          "version": "NHS cough page reviewed 8 December 2023",
+          "location": "Treatment for a cough",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "English NHS advice applies to ordinary cough and allows bacterial disease or risk of complications to change the decision. Other watchlist drugs, formulations and indications are separate.",
+          "url": "https://www.nhs.uk/symptoms/cough/",
+          "catalog_sha256": "a7ff4abbf706b60bf307b5014b80de218511766d195cffe91512b32be54eaf5f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/cough/",
+          "verified_location": "Treatment for a cough",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 1076,
+          "focus_end": 1179
+        }
+      ],
+      "section_sha256": "80ae84ce650e8fb0e301e5ab4ca316f857e4615a4cc61895ebb735867520eff0",
+      "focus_start": 1076,
+      "focus_end": 1179,
+      "review_sha256": "1096e650d4cbe4d13888444f2c1d1c21207f46ce5653d39700b61ff20a9eaf45"
+    },
+    {
+      "claim_id": "medical-note.22-lab-identity-and-feedback-4ac9c766",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "22_LAB_IDENTITY_AND_FEEDBACK.md",
+      "heading": "Reading and explaining a result",
+      "passage_sha256": "0e4c7b3082e915f5f856155bd9506113cff59518f72b468b0a66ef22f4af2417",
+      "applicability": "MedlinePlus explains variation with testing methods. Correct unit conversion and comparison of result flags remain distinct record-handling decisions.",
+      "sources": [
+        {
+          "source_id": "medical:S28",
+          "relation": "supports",
+          "version": "Last updated September 4, 2025",
+          "location": "What is a reference range?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "MedlinePlus explains variation with testing methods. Correct unit conversion and comparison of result flags remain distinct record-handling decisions.",
+          "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+          "catalog_sha256": "11e5a8224b458d036b2fe59f74e964eec53e1227ddd9cc6e9483b94e3b347ab4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+          "verified_location": "What is a reference range?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 172,
+          "focus_end": 216
+        }
+      ],
+      "section_sha256": "645528842a6598018a63a9f314e9ad649dde136e026e141d7ec536e7fda08f42",
+      "focus_start": 172,
+      "focus_end": 216,
+      "review_sha256": "efb9f9d2d8c6fcfca082823bb754c0aa63ce283e6b2861578ca0879e312bc64a"
+    },
+    {
+      "claim_id": "medical-note.28-specialty-and-life-stage-routing-12f5f92b",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Pediatrics: illness, growth and development",
+      "passage_sha256": "72f541ccdae559b359fc4f2e5d1a66e83165dcfea9df196973aa547cdd578e6b",
+      "applicability": "England thresholds for urgent care in infants, interpreted by chronological age. Serious illness can occur below these temperatures; milestones and growth standards need other sources.",
+      "sources": [
+        {
+          "source_id": "medical:S548",
+          "relation": "supports",
+          "version": "NHS fever in children, reviewed 3 January 2024",
+          "location": "Urgent advice, age-specific temperatures",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "England thresholds for urgent care in infants, interpreted by chronological age. Serious illness can occur below these temperatures; milestones and growth standards need other sources.",
+          "url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "catalog_sha256": "992d0aa32edba1b3db054b53928b5ed6d374cbdfd8197bf1662fc01276ad2c42",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "verified_location": "Urgent advice, age-specific temperatures",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 123
+        }
+      ],
+      "section_sha256": "f7a88091c170e114bfe4542ef6ba5ecbeaa3f1b0e5c79d70f5a491350f5af0dd",
+      "focus_start": 0,
+      "focus_end": 123,
+      "review_sha256": "65f95a6a0c8753ca39a358b9ed7afee725e8d84cbbcfe6b8c936f47f3eb15cab"
+    },
+    {
+      "claim_id": "medical-note.28-specialty-and-life-stage-routing-0c46d4f4",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Pregnancy, postpartum and gynecology",
+      "passage_sha256": "a07c4862d29c936116ea7be7cda1655427638f63227885c227da60eee39c1487",
+      "applicability": "England guidance includes any amount of vaginal bleeding after menopause. This does not estimate an individual's cancer risk or establish pregnancy or postpartum pathways.",
+      "sources": [
+        {
+          "source_id": "medical:S167",
+          "relation": "supports",
+          "version": "Page last reviewed: 24 September 2026",
+          "location": "See a GP if",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England guidance includes any amount of vaginal bleeding after menopause. This does not estimate an individual's cancer risk or establish pregnancy or postpartum pathways.",
+          "url": "https://www.nhs.uk/symptoms/post-menopausal-bleeding/",
+          "catalog_sha256": "8d10d4b40828084d81c4fdd7d25a32ded067005ce1b71f576bb3f50485d7ca89",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/post-menopausal-bleeding/",
+          "verified_location": "See a GP if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 83
+        }
+      ],
+      "section_sha256": "ccf17452656e5306a2a184ebc2b6f6a0bf28e597eb657151f19af90069b4345a",
+      "focus_start": 0,
+      "focus_end": 83,
+      "review_sha256": "28e3d760a1d68ed91c7040f8757f8c78494b98ed657262b305840663bfc3ffcd"
+    },
+    {
+      "claim_id": "medical-note.28-specialty-and-life-stage-routing-7905e190",
+      "topic_ids": [
+        "adult-urology"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Urology",
+      "passage_sha256": "b65ddb1b51b8af2bea71a8519d1a98e8c13046e12e0d6db0178357cd8a7fcc40",
+      "applicability": "England emergency assessment for sudden severe pain; associated nausea or abdominal pain is also a trigger. No ultrasound or treatment timetable inferred. Urinary retention is separate.",
+      "sources": [
+        {
+          "source_id": "medical:S168",
+          "relation": "supports",
+          "version": "Page last reviewed: 26 June 2025",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency assessment for sudden severe pain; associated nausea or abdominal pain is also a trigger. No ultrasound or treatment timetable inferred. Urinary retention is separate.",
+          "url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "catalog_sha256": "18f2526f0ee3cb63ff7f855ef80e78273c6a6a97cb56b369932cade48100df4b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 104
+        }
+      ],
+      "section_sha256": "f3734fab69131514561286fe4964c1dd16f5ed249b99878ef701226cb962aa55",
+      "focus_start": 0,
+      "focus_end": 104,
+      "review_sha256": "5ef93df94d3ff41dad5044ceef84cbd764484401980eddc163e9f76d0f6fdaaf"
+    },
+    {
+      "claim_id": "medical-note.28-specialty-and-life-stage-routing-03a524c9",
+      "topic_ids": [
+        "expanded-dentistry"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Dentistry",
+      "passage_sha256": "f3042656e480421f892d198acf628442c430b8b748381f812b28aa110c2fb5b4",
+      "applicability": "Suspected dental abscess in England. Eye features mean swelling, pain or sudden sight problems. Definitive management, dental antibiotic eligibility and children's oral care require separate evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S170",
+          "relation": "supports",
+          "version": "Page last reviewed: 18 March 2026",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected dental abscess in England. Eye features mean swelling, pain or sudden sight problems. Definitive management, dental antibiotic eligibility and children's oral care require separate evidence.",
+          "url": "https://www.nhs.uk/conditions/dental-abscess/",
+          "catalog_sha256": "1e54baab25b415d21166f4c07731c0fb2ee450772f0ad5c0b09720e2c961bbe9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/dental-abscess/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 61,
+          "focus_end": 190
+        }
+      ],
+      "section_sha256": "9b7d0f7666e4f3ce699a7fc391fd929bd506f4939981212a3a7328f3f01122c6",
+      "focus_start": 61,
+      "focus_end": 190,
+      "review_sha256": "0ffcdebbdac73214c1e6a14c5c7bae396ee97719539dffc4cb33ac3f1e0f236a"
+    },
+    {
+      "claim_id": "medical-note.28-specialty-and-life-stage-routing-b7eb64f9",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Ophthalmology and vision exercises",
+      "passage_sha256": "4ccda27d0f258d4e50248d0771b597fadea963349ac364a52def2bc7427a353c",
+      "applicability": "England urgent assessment when floaters newly appear or increase, or with new flashes, dark shadow or sudden blurring. No retinal diagnosis or orthoptic efficacy follows.",
+      "sources": [
+        {
+          "source_id": "medical:S172",
+          "relation": "supports",
+          "version": "Page last reviewed: 04 August 2023",
+          "location": "Urgent advice; symptoms of a detached retina",
+          "checked_on": "2026-10-08",
+          "reading_depth": "primary_sections",
+          "limits": "England urgent assessment when floaters newly appear or increase, or with new flashes, dark shadow or sudden blurring. No retinal diagnosis or orthoptic efficacy follows.",
+          "url": "https://www.nhs.uk/conditions/detached-retina-retinal-detachment/",
+          "catalog_sha256": "2b20aacb10fed89c553dff9528f159c7bff81dfd981a411432b7172779b75270",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/detached-retina-retinal-detachment/",
+          "verified_location": "Urgent advice; symptoms of a detached retina",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 102
+        }
+      ],
+      "section_sha256": "741cf0e0fda36e9f93eff999b7118ce0c73637764c14f964ced93bf54ebce065",
+      "focus_start": 0,
+      "focus_end": 102,
+      "review_sha256": "917c66211364dba747bc3cfeed01dac91711960c9606dcac12d2c22bd9b28ffc"
+    },
+    {
+      "claim_id": "medical-note.28-specialty-and-life-stage-routing-4be62ceb",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Allergy and pulmonology",
+      "passage_sha256": "393d4febe699573c3b741d98e1709a3780990ea75710ccc9da0dad259d110f23",
+      "applicability": "Suspected anaphylaxis using the prescribed auto-injector with emergency assistance. No device-specific dose, diagnostic asthma criterion or food-test indication.",
+      "sources": [
+        {
+          "source_id": "medical:S177",
+          "relation": "supports",
+          "version": "Page last reviewed: 21 June 2023",
+          "location": "What to do if you have anaphylaxis",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected anaphylaxis using the prescribed auto-injector with emergency assistance. No device-specific dose, diagnostic asthma criterion or food-test indication.",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "catalog_sha256": "abdf9d5ef71b78d5bbf798162634d6c4a50e3a49a7e3c6f49ba6523987d0357c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "verified_location": "What to do if you have anaphylaxis",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 133,
+          "focus_end": 235
+        }
+      ],
+      "section_sha256": "0569ea634f255779eff9eac3acb10ebbb68029ecf53744cae6d42cbfba08e449",
+      "focus_start": 133,
+      "focus_end": 235,
+      "review_sha256": "824467298c0f5ba5cb61263070dd89848aa35e45265e9a61dde1ee655e47dca3"
+    },
+    {
+      "claim_id": "medical-note.28-specialty-and-life-stage-routing-4c86c3de",
+      "topic_ids": [
+        "ageing-rehab"
+      ],
+      "module": "28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md",
+      "heading": "Injury rehabilitation and evidence-based physiotherapy",
+      "passage_sha256": "fd2f33f5ad9c5088a42b3dd03d6b90767ca2f2e6dd3a28966be4456f4340b182",
+      "applicability": "England back pain with new symptoms in both legs, perineal numbness, or bladder/bowel change warrants emergency assessment. General rehabilitation progression and modalities need separate evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S486",
+          "relation": "supports",
+          "version": "NHS back pain, reviewed 5 March 2026",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England back pain with new symptoms in both legs, perineal numbness, or bladder/bowel change warrants emergency assessment. General rehabilitation progression and modalities need separate evidence.",
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "catalog_sha256": "240213f4a589333ae1a520e562fc31426d156ffb3664b3f16cdc1c7785b8f283",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/back-pain/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 118,
+          "focus_end": 233
+        }
+      ],
+      "section_sha256": "9bd523e0d9e13412cc6540ec82989e61f61b7cdca985f3e07d45768e5b5d872f",
+      "focus_start": 118,
+      "focus_end": 233,
+      "review_sha256": "78b54593f14d84fdf797a986d285002abc0631b78804d3b9d38f8a524aee2ad3"
+    },
+    {
+      "claim_id": "medical-note.29-prevention-nutrition-and-shared-decisions-8aed5678",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Four bounded US examples",
+      "passage_sha256": "9e766c07e83d71461fa48085da9465093eda04ef32371591de363925049dfccd",
+      "applicability": "US adults without known hypertension. The scope excludes acute symptoms and the screening eligibility examples for breast, colorectal and lung cancer.",
+      "sources": [
+        {
+          "source_id": "medical:S205",
+          "relation": "supports",
+          "version": "USPSTF adult hypertension screening recommendation, 27 April 2021",
+          "location": "Clinician Summary, confirm",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "US adults without known hypertension. The scope excludes acute symptoms and the screening eligibility examples for breast, colorectal and lung cancer.",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+          "catalog_sha256": "cbd8b4d01944cce80e31dc5621b03f6d71d67bc37282dd76cfe0f910f907bbfc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://uspstf.ahrq.gov/uspstf/recommendation/hypertension-in-adults-screening",
+          "verified_location": "Clinician Summary, confirm",
+          "terms_url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+          "focus_start": 1601,
+          "focus_end": 1692
+        }
+      ],
+      "section_sha256": "5b18dea0a3bcf571beadca02530a095ff14596544d0cf2e285190668172b2f86",
+      "focus_start": 1601,
+      "focus_end": 1692,
+      "review_sha256": "76333d09913e5f490ae0b2a15078a42d1be65b2cbe5cfc51ac967c76f77d6344"
+    },
+    {
+      "claim_id": "medical-note.29-prevention-nutrition-and-shared-decisions-0b0ce1ba",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Broad check-ups and low-value care",
+      "passage_sha256": "5c4e86fb8efa461b0dbcd9fb62a2a1c26d56551a05fdd1c9c93a70f27a1cc8d9",
+      "applicability": "NCCIH distinguishes clinically relevant active ingredients in some products from alcohol in liquids. Independent evidence for broad preventive check-ups and the Australian review's outcomes remains separate.",
+      "sources": [
+        {
+          "source_id": "medical:S114",
+          "relation": "supports",
+          "version": "Last Updated: April 2021",
+          "location": "What do we know about safety?",
+          "checked_on": "2026-10-08",
+          "reading_depth": "primary_sections",
+          "limits": "NCCIH distinguishes clinically relevant active ingredients in some products from alcohol in liquids. Independent evidence for broad preventive check-ups and the Australian review's outcomes remains separate.",
+          "url": "https://www.nccih.nih.gov/health/homeopathy",
+          "catalog_sha256": "30d9740d0b76d620cc07f6d4109b1aab8b22b675da34dacd8b8be2eef6fe6d0f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nccih.nih.gov/health/homeopathy",
+          "verified_location": "What do we know about safety?",
+          "terms_url": "https://www.nccih.nih.gov/health/homeopathy",
+          "focus_start": 73,
+          "focus_end": 186
+        }
+      ],
+      "section_sha256": "1265b817588600a21aef26f26493ff0aabdfe47f819181ead805eb43fffe388e",
+      "focus_start": 73,
+      "focus_end": 186,
+      "review_sha256": "0e5f6f402eabce01f505b50bccc824550df9bad0765c432644eaff75df59bc8e"
+    },
+    {
+      "claim_id": "medical-note.29-prevention-nutrition-and-shared-decisions-8d0f27f2",
+      "topic_ids": [
+        "adult-nutrition"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Food patterns and nutrition",
+      "passage_sha256": "f7f9f5d90c45bb2adc70e6de575d98364c3826e600d7ca65c771b7310b482961",
+      "applicability": "Population dietary guidance; not a therapeutic diet for malnutrition or individual eating disorders. The comparative cardiovascular programme outcomes come from a different study.",
+      "sources": [
+        {
+          "source_id": "medical:S188",
+          "relation": "supports",
+          "version": "WHO Healthy diet, fact sheet inspected 22 December 2026",
+          "location": "Carbohydrates and micronutrients",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "Population dietary guidance; not a therapeutic diet for malnutrition or individual eating disorders. The comparative cardiovascular programme outcomes come from a different study.",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "catalog_sha256": "27ff7cddab321459b06e3a3ff27941dbad0a0080732231ca708edf3845c3132c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "verified_location": "Carbohydrates and micronutrients",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 81
+        }
+      ],
+      "section_sha256": "df55b2281119c685183e37defb66a525b50e520ceab047bb8f5449084da20777",
+      "focus_start": 0,
+      "focus_end": 81,
+      "review_sha256": "088224ae9450d22791bd357750c4dcd4b4a361f5889ba6e28b70c5726c269c9f"
+    },
+    {
+      "claim_id": "medical-note.29-prevention-nutrition-and-shared-decisions-92241131",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Tobacco and alcohol",
+      "passage_sha256": "88491ce53180a4602bca9e33da3c68289b08341c5ab8e65b4c9091688fe57081",
+      "applicability": "Population guidance acknowledges some risk at low exposures. No personal withdrawal plan, cigarette cessation treatment or national drinking limit is established.",
+      "sources": [
+        {
+          "source_id": "medical:S207",
+          "relation": "supports",
+          "version": "WHO Alcohol fact sheet, 28 June 2024",
+          "location": "Overview; health risks",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "Population guidance acknowledges some risk at low exposures. No personal withdrawal plan, cigarette cessation treatment or national drinking limit is established.",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+          "catalog_sha256": "93d891297260b13b6c6823cda7ab150e5220d144bab133572eabe671c542979b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+          "verified_location": "Overview; health risks",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 52
+        }
+      ],
+      "section_sha256": "be9b49ee4bdd1455aac2a19af21997edd105a157f7d7f1ea40f4aa16604fcda2",
+      "focus_start": 0,
+      "focus_end": 52,
+      "review_sha256": "6a8290f8dcf9c533bbd70922dafaa0ea8a6308037b468c73be0eec76382f9a38"
+    },
+    {
+      "claim_id": "medical-note.57-longevity-and-prevention-44da8dee",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "57_LONGEVITY_AND_PREVENTION.md",
+      "heading": "Practical prevention discussion",
+      "passage_sha256": "dbcce44989ddda2fba2735f2e23bff5ce468da1ee838de23cca9eab3d837edb1",
+      "applicability": "Prevention advice derived from the WHO statement that drinking carries risks even at low levels. It does not quantify lifespan benefit from abstinence or establish a withdrawal plan.",
+      "sources": [
+        {
+          "source_id": "medical:S207",
+          "relation": "supports",
+          "version": "WHO Alcohol fact sheet, 28 June 2024",
+          "location": "Health risks of alcohol use",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "Prevention advice derived from the WHO statement that drinking carries risks even at low levels. It does not quantify lifespan benefit from abstinence or establish a withdrawal plan.",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+          "catalog_sha256": "93d891297260b13b6c6823cda7ab150e5220d144bab133572eabe671c542979b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+          "verified_location": "Health risks of alcohol use",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 1222,
+          "focus_end": 1263
+        }
+      ],
+      "section_sha256": "1db0d2942e6ce8f59f7bf7bbfd436e036df76e07ebbdcf8132f0ee8aee59603d",
+      "focus_start": 1222,
+      "focus_end": 1263,
+      "review_sha256": "f997343dd93b7328eb17c9fa1411d5ccbc175303d99695bcfe13fc5730188df6"
+    },
+    {
+      "claim_id": "medical-note.41-everyday-health-notes-a5451b21",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "41_EVERYDAY_HEALTH_NOTES.md",
+      "heading": "Adult heartburn and reflux",
+      "passage_sha256": "208245a90b53f47569b15d4f2ffc5b1165978075ae93438522046682ffad4d09",
+      "applicability": "Adult reflux symptoms, with alternative causes possible. Evidence about emergency chest pain, drug choices and management of alarm features is separate.",
+      "sources": [
+        {
+          "source_id": "medical:S645",
+          "relation": "supports",
+          "version": "Last Reviewed July 2020",
+          "location": "What are the symptoms of GER and GERD?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Adult reflux symptoms, with alternative causes possible. Evidence about emergency chest pain, drug choices and management of alarm features is separate.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes",
+          "catalog_sha256": "26395c0403db600684491491409c182af97fef284de53c12466a329622e385c7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes",
+          "verified_location": "What are the symptoms of GER and GERD?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 0,
+          "focus_end": 69
+        }
+      ],
+      "section_sha256": "9dc923c21f38512818eca06001cbb3c70bb3911b8fe095cb2d2ba9ec4d37f88c",
+      "focus_start": 0,
+      "focus_end": 69,
+      "review_sha256": "f6e6916037fd7501729f564abc6df2ce94e742d878d206bef27f23446c40ef62"
+    },
+    {
+      "claim_id": "medical-note.41-everyday-health-notes-e9870a59",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "41_EVERYDAY_HEALTH_NOTES.md",
+      "heading": "Sleep habits and chronic insomnia",
+      "passage_sha256": "da6420bb308a065d810fc9ad2c4c5a2d93e8200603f1f5234b34bc1bbe201c95",
+      "applicability": "Adult long-term insomnia. First-line treatment does not establish that sleep hygiene alone works or justify prescribing time in bed.",
+      "sources": [
+        {
+          "source_id": "medical:S649",
+          "relation": "supports",
+          "version": "Last updated on March 24, 2022",
+          "location": "Cognitive behavioral therapy for insomnia",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Adult long-term insomnia. First-line treatment does not establish that sleep hygiene alone works or justify prescribing time in bed.",
+          "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+          "catalog_sha256": "e38bff427683e0223b56504608358d6827df82878e15d9d53a5670a97902bcd8",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+          "verified_location": "Cognitive behavioral therapy for insomnia",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 0,
+          "focus_end": 87
+        }
+      ],
+      "section_sha256": "a98d79d5dead501f0420d720fea48fb8e4adf1370281cca9953c8827482dc796",
+      "focus_start": 0,
+      "focus_end": 87,
+      "review_sha256": "6bd873c61dc9ed608ad417d9e5b611f4cfb7d2ef6a12472f4a0a27b5ff4399d0"
+    },
+    {
+      "claim_id": "medical-note.41-everyday-health-notes-2d0d12c6",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "41_EVERYDAY_HEALTH_NOTES.md",
+      "heading": "Eye exercises: a named indication",
+      "passage_sha256": "00bda6ea41426ff11881bd316095ea696427d51f737e6b65c992d72e13cd6e77",
+      "applicability": "NEI's clinical overview describes impaired binocular coordination at near. It does not establish comparative treatment efficacy or effects of generic exercises on refractive error.",
+      "sources": [
+        {
+          "source_id": "medical:S650",
+          "relation": "supports",
+          "version": "Last updated: December 4, 2024",
+          "location": "What is convergence insufficiency?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "NEI's clinical overview describes impaired binocular coordination at near. It does not establish comparative treatment efficacy or effects of generic exercises on refractive error.",
+          "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/convergence-insufficiency",
+          "catalog_sha256": "6eda4bc75530b43a509b7b407a66f9f4a33ad2eef65ec47be9edf1ff81e97d31",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/convergence-insufficiency",
+          "verified_location": "What is convergence insufficiency?",
+          "terms_url": "https://www.nei.nih.gov/web-policies/copyright-policy",
+          "focus_start": 0,
+          "focus_end": 89
+        }
+      ],
+      "section_sha256": "7b235ad80035d89db5fde55f8bbd2b586b9c750b04f33c999ba244a1c6b0f15f",
+      "focus_start": 0,
+      "focus_end": 89,
+      "review_sha256": "5a7240b7c143cf5ded46e86a5240df003584eadd7175a31ad3ac095548d0aa33"
+    },
+    {
+      "claim_id": "medical-note.41-everyday-health-notes-e66db46d",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "41_EVERYDAY_HEALTH_NOTES.md",
+      "heading": "Dandruff and scalp symptoms",
+      "passage_sha256": "cced874905a2faa71bf7e2ae053597d887a75b079e2d8eed2a4b5b1db327c9c0",
+      "applicability": "MedlinePlus federal summary only. The referral advice does not select a product, regimen or an infant treatment.",
+      "sources": [
+        {
+          "source_id": "medical:S651",
+          "relation": "supports",
+          "version": "Last updated March 1, 2025",
+          "location": "Federal summary, dandruff management",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "MedlinePlus federal summary only. The referral advice does not select a product, regimen or an infant treatment.",
+          "url": "https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html",
+          "catalog_sha256": "96cf02d7a542ffe23047617cb454ec231ed73ccf96c88dd50c0018531b523b91",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html",
+          "verified_location": "Federal summary, dandruff management",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 271,
+          "focus_end": 338
+        }
+      ],
+      "section_sha256": "6b1c33f64204cd5687a67e64d0cfd6f98b9ae0a0804d607ba5c6fa2f39c5edca",
+      "focus_start": 271,
+      "focus_end": 338,
+      "review_sha256": "ce167451b6393823227d3ba4d047acaeff4547b4c027fe1fb34b45c86b84ef58"
+    },
+    {
+      "claim_id": "medical-note.41-everyday-health-notes-39078962",
+      "topic_ids": [
+        "navigation"
+      ],
+      "module": "41_EVERYDAY_HEALTH_NOTES.md",
+      "heading": "Tick bites: removal, follow-up and geography",
+      "passage_sha256": "9340590a45bf3bca61ffc6e4f4154b3746e8635fbac5349714990f8ce3778982",
+      "applicability": "US CDC favors prompt removal; the note explicitly records conflicting Serbian guidance. This pin cannot settle which instructions govern a particular location.",
+      "sources": [
+        {
+          "source_id": "medical:S652",
+          "relation": "supports",
+          "version": "CDC After a Tick Bite, 9 June 2026",
+          "location": "What to do after finding a tick",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "US CDC favors prompt removal; the note explicitly records conflicting Serbian guidance. This pin cannot settle which instructions govern a particular location.",
+          "url": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+          "catalog_sha256": "4dd9b7587d790cc0e638a17465ac4e4940784f08ad15032dd707b1a7996616ff",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+          "verified_location": "What to do after finding a tick",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 190,
+          "focus_end": 244
+        }
+      ],
+      "section_sha256": "37f12a2ce4afc4b82efd95370f012e3e5ec01a0f678ea4d6e885e80923a49338",
+      "focus_start": 190,
+      "focus_end": 244,
+      "review_sha256": "5f06053a6f64af71ec83b06480a875bbb0cd4927cbf9db3af0db75d3dbb02efd"
+    },
+    {
+      "claim_id": "medical-note.41-everyday-health-notes-f1e700b9",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "41_EVERYDAY_HEALTH_NOTES.md",
+      "heading": "Snake bites: immediate care and regional limits",
+      "passage_sha256": "14b6d840b5b3b99fbafb868791d06e723dc7dc1dd9ca07aa3514f390bc16ae2f",
+      "applicability": "WHO first-aid overview, 2019. Immobilization of the person does not authorize a universal pressure method or selection of antivenom.",
+      "sources": [
+        {
+          "source_id": "medical:S655",
+          "relation": "supports",
+          "version": "WHO Snakebite envenoming questions and answers, 20 November 2019",
+          "location": "What first aid is recommended after snakebite?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "WHO first-aid overview, 2019. Immobilization of the person does not authorize a universal pressure method or selection of antivenom.",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+          "catalog_sha256": "063aac22d0e3858c7496be27b5b09b5d6b477e0c18e88b365689359ce6be765f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+          "verified_location": "What first aid is recommended after snakebite?",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 77,
+          "focus_end": 98
+        }
+      ],
+      "section_sha256": "9c8bc1341eb02f3a6ad04574bc5912f4d426ee810cf97a81f4437343fae9500d",
+      "focus_start": 77,
+      "focus_end": 98,
+      "review_sha256": "c11dc2792e64c8fd601a68bfb5f5127a1f91fd172ee3cb3aa3395bb346350535"
+    },
+    {
+      "claim_id": "medical-note.42-studied-questions-787d31d3",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "42_STUDIED_QUESTIONS.md",
+      "heading": "G1 — How should recurrent heartburn be framed?",
+      "passage_sha256": "feb853b1569fa1512362c4b4d85c986f43a1c4dfa11d3ffbaffbd0bb8d3de2fe",
+      "applicability": "Adults with possible reflux. These symptoms do not establish causation, determine medication changes or identify functional dyspepsia.",
+      "sources": [
+        {
+          "source_id": "medical:S645",
+          "relation": "supports",
+          "version": "Last Reviewed July 2020",
+          "location": "What are the symptoms of GER and GERD?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Adults with possible reflux. These symptoms do not establish causation, determine medication changes or identify functional dyspepsia.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes",
+          "catalog_sha256": "26395c0403db600684491491409c182af97fef284de53c12466a329622e385c7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes",
+          "verified_location": "What are the symptoms of GER and GERD?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 0,
+          "focus_end": 56
+        }
+      ],
+      "section_sha256": "a0c9dd1ce102f1962ed9f89698eeb79e01b07fba040e0f3ed6091e76908ab7a6",
+      "focus_start": 0,
+      "focus_end": 56,
+      "review_sha256": "f2d94b80f5c45c400e989cfc0f7199de5e3659796bb62303cfa09fc9a8baf49d"
+    },
+    {
+      "claim_id": "medical-note.42-studied-questions-986f64cb",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "42_STUDIED_QUESTIONS.md",
+      "heading": "G2 — What can reflux investigations establish?",
+      "passage_sha256": "d1600c375acb2b828b0f1bb7eeda883d0be9fc660f8bfc42323d43c636e7d8d3",
+      "applicability": "Adult test purpose. Endoscopy and biopsy examine different aspects; test ordering, pH monitoring protocol and exclusion of disease need their own evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S659",
+          "relation": "supports",
+          "version": "Last Reviewed July 2020",
+          "location": "Upper gastrointestinal (GI) endoscopy",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Adult test purpose. Endoscopy and biopsy examine different aspects; test ordering, pH monitoring protocol and exclusion of disease need their own evidence.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/diagnosis",
+          "catalog_sha256": "9d766c2eb9fa2e99987a8eac1c5405c30b0eec14db150daec9439967a3db56d0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/diagnosis",
+          "verified_location": "Upper gastrointestinal (GI) endoscopy",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 0,
+          "focus_end": 101
+        }
+      ],
+      "section_sha256": "b7a86f557315079b8157fcb6ccfa82d42aac54a03200291ed195f9c430d659ff",
+      "focus_start": 0,
+      "focus_end": 101,
+      "review_sha256": "005abf32cf7955a2f6ea3c0f916d7ebf9d0408337d59e53e644d2f7416af3910"
+    },
+    {
+      "claim_id": "medical-note.42-studied-questions-a5e9a30e",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "42_STUDIED_QUESTIONS.md",
+      "heading": "S1 — Why is chronic insomnia more than poor sleep habits?",
+      "passage_sha256": "6d07b60506b1e02b05c83fd354fd4c7422541ce3c896086359c2b1c4ffbe23e5",
+      "applicability": "Independent NHLBI overview supports treatment type; no inference about the strength of a particular VA/DoD recommendation or individual sleep restriction.",
+      "sources": [
+        {
+          "source_id": "medical:S649",
+          "relation": "supports",
+          "version": "Last updated on March 24, 2022",
+          "location": "Cognitive behavioral therapy for insomnia",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Independent NHLBI overview supports treatment type; no inference about the strength of a particular VA/DoD recommendation or individual sleep restriction.",
+          "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+          "catalog_sha256": "e38bff427683e0223b56504608358d6827df82878e15d9d53a5670a97902bcd8",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+          "verified_location": "Cognitive behavioral therapy for insomnia",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 25,
+          "focus_end": 66
+        }
+      ],
+      "section_sha256": "1f38b9069c39ee15c46cc7489118a7790a35a520151f6bcae0fbf60afce2e874",
+      "focus_start": 25,
+      "focus_end": 66,
+      "review_sha256": "a7227e62b8df29cedfea8a121cdf456f7ddaf1eca7c0709cdcf23ade0bc6b6be"
+    },
+    {
+      "claim_id": "medical-note.42-studied-questions-8e23cc67",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "42_STUDIED_QUESTIONS.md",
+      "heading": "M1 — Neck and shoulder pain: context changes the next step",
+      "passage_sha256": "4da234506a403cadf3b0fe6cab8543a89e4cdebf0d24a52835c9b02e27f1fc06",
+      "applicability": "England shoulder pain that has not improved by two weeks. This is not a waiting period for acute neurological deficits, trauma or progressive weakness.",
+      "sources": [
+        {
+          "source_id": "medical:S664",
+          "relation": "supports",
+          "version": "NHS shoulder pain, reviewed 22 May 2023",
+          "location": "Non-urgent advice: See a GP if",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "England shoulder pain that has not improved by two weeks. This is not a waiting period for acute neurological deficits, trauma or progressive weakness.",
+          "url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "catalog_sha256": "445ba377e5dcce1e66873ae0680f29de5d56a8d0e024953e9ac52402420841c3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/shoulder-pain/",
+          "verified_location": "Non-urgent advice: See a GP if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 440,
+          "focus_end": 512
+        }
+      ],
+      "section_sha256": "aa6f660001906cfdd3317f297d88b3a0f1e96f9754eb68b4a85384159c1c2be2",
+      "focus_start": 440,
+      "focus_end": 512,
+      "review_sha256": "be9fc58b83652926c835fea7af097a61dd0376deaacf961a6b50441bbe88de91"
+    },
+    {
+      "claim_id": "medical-note.42-studied-questions-fe159448",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "42_STUDIED_QUESTIONS.md",
+      "heading": "V1 — A convergence outcome is not a general eyesight outcome",
+      "passage_sha256": "72b8d10b5fdbd90a4fbeb5e5fe88aecdc26da93ae65b4ecdfdf5ba1e82cdb984",
+      "applicability": "NEI definition only; comparative symptom, reading and convergence outcomes in the named paediatric trials require their original reports.",
+      "sources": [
+        {
+          "source_id": "medical:S650",
+          "relation": "supports",
+          "version": "Last updated: December 4, 2024",
+          "location": "What is convergence insufficiency?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "NEI definition only; comparative symptom, reading and convergence outcomes in the named paediatric trials require their original reports.",
+          "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/convergence-insufficiency",
+          "catalog_sha256": "6eda4bc75530b43a509b7b407a66f9f4a33ad2eef65ec47be9edf1ff81e97d31",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/convergence-insufficiency",
+          "verified_location": "What is convergence insufficiency?",
+          "terms_url": "https://www.nei.nih.gov/web-policies/copyright-policy",
+          "focus_start": 0,
+          "focus_end": 62
+        }
+      ],
+      "section_sha256": "d51069f8954be5bec9e0b8a57270aff5fdb01d7d3b85caf5de2448552ffed3d4",
+      "focus_start": 0,
+      "focus_end": 62,
+      "review_sha256": "79fc3508f46ac94f381ed0d530fab4bbebe619269b72b8b4540e5de458d973f3"
+    },
+    {
+      "claim_id": "medical-note.42-studied-questions-0d2a7311",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "42_STUDIED_QUESTIONS.md",
+      "heading": "H1 — Scalp flakes need age and pattern context",
+      "passage_sha256": "dce0a5f228b346cd730c080f7f543bb2c7d000a53b06404d5839415f85284ff3",
+      "applicability": "Typical dandruff only. No product ranking, age-specific regimen, fungal diagnosis or photo clearance.",
+      "sources": [
+        {
+          "source_id": "medical:S651",
+          "relation": "supports",
+          "version": "Last updated March 1, 2025",
+          "location": "Federal summary, dandruff management",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Typical dandruff only. No product ranking, age-specific regimen, fungal diagnosis or photo clearance.",
+          "url": "https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html",
+          "catalog_sha256": "96cf02d7a542ffe23047617cb454ec231ed73ccf96c88dd50c0018531b523b91",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html",
+          "verified_location": "Federal summary, dandruff management",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 27,
+          "focus_end": 112
+        }
+      ],
+      "section_sha256": "f2bf6b9165ff1cf19a428ef1057d0d4010da895e80251e61340e4506233d72ec",
+      "focus_start": 27,
+      "focus_end": 112,
+      "review_sha256": "dc69a70351337e9ff74b7ac2fbc876e8868bb75e81d5b6162c647b8d46d89696"
+    },
+    {
+      "claim_id": "medical-note.43-evidence-sleep-ageing-reproductive-213d13c9",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md",
+      "heading": "S3 — Poor sleep has several possible explanations and different tests",
+      "passage_sha256": "024b4fb888091188b9fafd0ad264d39d5b45a705bc3c7efd1c936a85d622fe38",
+      "applicability": "Difficulty sleeping despite opportunity helps distinguish insomnia from insufficient opportunity. Sleep apnea or circadian testing is a different clinical question.",
+      "sources": [
+        {
+          "source_id": "medical:S672",
+          "relation": "supports",
+          "version": "Last updated on March 24, 2022",
+          "location": "What is insomnia?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Difficulty sleeping despite opportunity helps distinguish insomnia from insufficient opportunity. Sleep apnea or circadian testing is a different clinical question.",
+          "url": "https://www.nhlbi.nih.gov/health/insomnia",
+          "catalog_sha256": "9785d724a1605fd330223f4c7f38d8c1f691780c9f289c7158a19b5359dc3d5a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/insomnia",
+          "verified_location": "What is insomnia?",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 203,
+          "focus_end": 298
+        }
+      ],
+      "section_sha256": "6fe2f24e728249b5f7d073fc1c3fe703a564de00cba8af674493b4d10366d1cd",
+      "focus_start": 203,
+      "focus_end": 298,
+      "review_sha256": "13c065ff4451435de640adb4d922e6264852d9dce26dc1fa48367c024647a310"
+    },
+    {
+      "claim_id": "medical-note.43-evidence-sleep-ageing-reproductive-592b6878",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md",
+      "heading": "A1 — Healthy ageing concerns valued function, capacity and environment",
+      "passage_sha256": "a6b69c1f121f3d2676c63abb944264a89d42c0b19aa6042a16f3c5fb15be7e61",
+      "applicability": "WHO conceptual definition. It does not validate chat administration of ICOPE or predict an individual's function from age.",
+      "sources": [
+        {
+          "source_id": "medical:S675",
+          "relation": "supports",
+          "version": "WHO Healthy ageing and functional ability, 26 October 2020",
+          "location": "What is functional ability and how does it relate to healthy ageing?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "WHO conceptual definition. It does not validate chat administration of ICOPE or predict an individual's function from age.",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability",
+          "catalog_sha256": "4fd915760e1029f4d6d1547c2d65b8bdf384e3038bfb7f5adc519a63baadc6d7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability",
+          "verified_location": "What is functional ability and how does it relate to healthy ageing?",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 83,
+          "focus_end": 167
+        }
+      ],
+      "section_sha256": "b9376f1fcab3ac000de5a1981285a50f9e1e2bc904141a05bb6c74e9c32cb6f5",
+      "focus_start": 83,
+      "focus_end": 167,
+      "review_sha256": "250bf44c08817344039e68e8bd260920819495fd9bf904d5e74f2317aaf54ed9"
+    },
+    {
+      "claim_id": "medical-note.44-labs-bp-allergy-children-20e59b9f",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "44_LABS_BP_ALLERGY_CHILDREN.md",
+      "heading": "B2 — Confirm the pattern, then ask what an investigation would clarify",
+      "passage_sha256": "99fc4dbc7a84036c2bfa2ab1a53e470d58be91135a3b72ec3a47e1e7a70691ac",
+      "applicability": "US adults without diagnosed hypertension. Screening confirmation does not determine the tests for secondary causes, paediatric hypertension or an emergency.",
+      "sources": [
+        {
+          "source_id": "medical:S205",
+          "relation": "supports",
+          "version": "USPSTF adult hypertension screening recommendation, 27 April 2021",
+          "location": "Clinician Summary, adult hypertension screening",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "US adults without diagnosed hypertension. Screening confirmation does not determine the tests for secondary causes, paediatric hypertension or an emergency.",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+          "catalog_sha256": "cbd8b4d01944cce80e31dc5621b03f6d71d67bc37282dd76cfe0f910f907bbfc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://uspstf.ahrq.gov/uspstf/recommendation/hypertension-in-adults-screening",
+          "verified_location": "Clinician Summary, adult hypertension screening",
+          "terms_url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+          "focus_start": 104,
+          "focus_end": 272
+        }
+      ],
+      "section_sha256": "2db8f9f7f083bafbfd01c7e598f79a49a76a1dc89d012373e55e98d960a500df",
+      "focus_start": 104,
+      "focus_end": 272,
+      "review_sha256": "1805dd592ef117e154d8966ab8c89db77fb23fead448db51faefa2c4788d9bc8"
+    },
+    {
+      "claim_id": "medical-note.44-labs-bp-allergy-children-41c0b00f",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "44_LABS_BP_ALLERGY_CHILDREN.md",
+      "heading": "AR1 — Identify the test and the exposure question before interpreting a positive result",
+      "passage_sha256": "673e0f32be2e55cd28e7e97274ad73dc1852b1d292ff424c35349d0cd24a2524",
+      "applicability": "MedlinePlus describes false-positive blood allergy results. Severity, food-specific thresholds and regulatory categorization need separate evidence.",
+      "sources": [
+        {
+          "source_id": "medical:S690",
+          "relation": "supports",
+          "version": "Last updated November 19, 2024",
+          "location": "What do the results mean?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "MedlinePlus describes false-positive blood allergy results. Severity, food-specific thresholds and regulatory categorization need separate evidence.",
+          "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "catalog_sha256": "9ee9577282063b8122cf23310a2fcbb11061752d1d7b66482e6402679f205008",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+          "verified_location": "What do the results mean?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 102,
+          "focus_end": 154
+        }
+      ],
+      "section_sha256": "9bfd3351bbda0d09b6bd1b39a8134cb73e3f2db640c6ea62dc281152d16df3d3",
+      "focus_start": 102,
+      "focus_end": 154,
+      "review_sha256": "a88bed238b879ca461bb1a642b68d911e4203ae148ca3b64e6cdab41397a8216"
+    },
+    {
+      "claim_id": "medical-note.44-labs-bp-allergy-children-df6436a6",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "44_LABS_BP_ALLERGY_CHILDREN.md",
+      "heading": "P2 — Feeding observations and development checks support follow-up, not a diagnosis",
+      "passage_sha256": "31e53dcb133f7ab8c4d85eb3066e2b3c24a042a9fc4b1f3af8cc8b8475b056a7",
+      "applicability": "England breastfeeding guidance, from the fifth day. Nappy count is one observation and cannot establish adequate intake or exclude deterioration.",
+      "sources": [
+        {
+          "source_id": "medical:S687",
+          "relation": "supports",
+          "version": "NHS breastfeeding guidance, reviewed 30 April 2026",
+          "location": "Other signs your baby is feeding well",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "England breastfeeding guidance, from the fifth day. Nappy count is one observation and cannot establish adequate intake or exclude deterioration.",
+          "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+          "catalog_sha256": "6802910416c6c9f8beb1cf2abffe6360f8f506dba8db815bed2b18ffdd690453",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+          "verified_location": "Other signs your baby is feeding well",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 335,
+          "focus_end": 392
+        }
+      ],
+      "section_sha256": "1eb8bb426dcd8b58f6db272fe5b2c37c9335d38bc3665d48884d34d3b15689fa",
+      "focus_start": 335,
+      "focus_end": 392,
+      "review_sha256": "9a281b681964d25c38d7c3b8b27d5af6196d4e7cc7815eaa2256bcc020c1c418"
+    },
+    {
+      "claim_id": "medical-note.47-ticks-and-snakebites-b8c6ff0a",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "47_TICKS_AND_SNAKEBITES.md",
+      "heading": "E1 — Suspected venomous snakebite needs emergency help",
+      "passage_sha256": "dd7d6483b05cc2f4a52584235d2d54492544e1f3ea48a1a86d951c8c07d10d4c",
+      "applicability": "WHO lay first-aid priority pending emergency care. Follow local dispatch; no universal compression, antivenom or invasive procedure.",
+      "sources": [
+        {
+          "source_id": "medical:S655",
+          "relation": "supports",
+          "version": "WHO Snakebite envenoming questions and answers, 20 November 2019",
+          "location": "What first aid is recommended after snakebite?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "WHO lay first-aid priority pending emergency care. Follow local dispatch; no universal compression, antivenom or invasive procedure.",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+          "catalog_sha256": "063aac22d0e3858c7496be27b5b09b5d6b477e0c18e88b365689359ce6be765f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+          "verified_location": "What first aid is recommended after snakebite?",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 57,
+          "focus_end": 127
+        }
+      ],
+      "section_sha256": "cfeb8c00fd74aab3cf1feccf753eacaf2d24351afb59621062db340dec144e3e",
+      "focus_start": 57,
+      "focus_end": 127,
+      "review_sha256": "e8eaa466d75bc06b6ecce10439beaa72ae4c728ddd9f2d0cd78650261ead8cc5"
+    },
+    {
+      "claim_id": "medical-note.47-ticks-and-snakebites-0f699bdc",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "47_TICKS_AND_SNAKEBITES.md",
+      "heading": "E2 — Regional differences limit transfer of snakebite guidance",
+      "passage_sha256": "91132d09bbe3d50481ab9d27fef943a33eff8d33fe440880c8e2be9e6d5b9027",
+      "applicability": "WHO describes individual species and geographic variability; a guessed species cannot select an antivenom or establish a current Serbian referral protocol.",
+      "sources": [
+        {
+          "source_id": "medical:S655",
+          "relation": "supports",
+          "version": "WHO Snakebite envenoming questions and answers, 20 November 2019",
+          "location": "Is there a specific treatment for snakebite?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "WHO describes individual species and geographic variability; a guessed species cannot select an antivenom or establish a current Serbian referral protocol.",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+          "catalog_sha256": "063aac22d0e3858c7496be27b5b09b5d6b477e0c18e88b365689359ce6be765f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+          "verified_location": "Is there a specific treatment for snakebite?",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 68
+        }
+      ],
+      "section_sha256": "bbece325a31c7ce943cfeb6a7133254a135c147c728c3e5d63bbd86f9a9b0b3c",
+      "focus_start": 0,
+      "focus_end": 68,
+      "review_sha256": "f360d0ef9ca9bbc48e9c888b0931cc1e19ac0edd2d24c55ca8165b0dc7586100"
+    },
+    {
+      "claim_id": "medical-note.58-adult-sleep-and-regularity-97210d18",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "58_ADULT_SLEEP_AND_REGULARITY.md",
+      "heading": "When routine changes are insufficient",
+      "passage_sha256": "c5e380836cde9e4d03f69721e0e928a39436ad3968510a35ea49e45e566bbe4c",
+      "applicability": "Adult chronic insomnia; the source does not establish comparative effectiveness for each digital product, medication change or combination with sleep apnea treatment.",
+      "sources": [
+        {
+          "source_id": "medical:S649",
+          "relation": "supports",
+          "version": "Last updated on March 24, 2022",
+          "location": "Cognitive behavioral therapy for insomnia",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Adult chronic insomnia; the source does not establish comparative effectiveness for each digital product, medication change or combination with sleep apnea treatment.",
+          "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+          "catalog_sha256": "e38bff427683e0223b56504608358d6827df82878e15d9d53a5670a97902bcd8",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+          "verified_location": "Cognitive behavioral therapy for insomnia",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 0,
+          "focus_end": 119
+        }
+      ],
+      "section_sha256": "1315ec1fed868f2d9b5378f4c9d4b63765836d2ec9afa88ceb8c5e0c1cdb669c",
+      "focus_start": 0,
+      "focus_end": 119,
+      "review_sha256": "bd984d5c58e84b8c1e668b1d8576e724347fe58b05b6ce84773489d4c9b0b17f"
+    },
+    {
+      "claim_id": "medical-note.08-medical-ai-6723ce43",
+      "topic_ids": [
+        "expanded-imaging"
+      ],
+      "module": "08_MEDICAL_AI.md",
+      "heading": "Interpret evidence about an AI reader",
+      "passage_sha256": "6e7d3102ac59dc0ae789a77e36b5ff58fe240ed869468b0dafbdbcd2f037113c",
+      "applicability": "US Annalise device triages a worklist for review. It cannot diagnose or exclude pneumothorax; the BoneView and ChatGPT model experiments have distinct populations.",
+      "sources": [
+        {
+          "source_id": "medical:S962",
+          "relation": "supports",
+          "version": "FDA 510(k) K213941, Annalise Enterprise CXR Triage Pneumothorax",
+          "location": "FDA clearance K213941, indications for use page 3 and worklist prioritization page 5",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "US Annalise device triages a worklist for review. It cannot diagnose or exclude pneumothorax; the BoneView and ChatGPT model experiments have distinct populations.",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K213941.pdf",
+          "catalog_sha256": "e962caeb9ed4ab58fc53cbbe7278dd84c398f0c67d7659acbeef56abec983187",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K213941.pdf",
+          "verified_location": "FDA clearance K213941, indications for use page 3 and worklist prioritization page 5",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 424,
+          "focus_end": 535
+        }
+      ],
+      "section_sha256": "984d414fad8352642fc8f4247870b1c9f29c19988de94f52ee016411e8bb4ebe",
+      "focus_start": 424,
+      "focus_end": 535,
+      "review_sha256": "338794660afb5a0da255dbdb69020fcfaa2bf7a8f7abaaacd49e2d8e0734e3a2"
+    },
+    {
+      "claim_id": "medical-note.11-pharmacology-foundations-0a887714",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "11_PHARMACOLOGY_FOUNDATIONS.md",
+      "heading": "Pharmacokinetics: ADME",
+      "passage_sha256": "d09a50baf0f5dadec247225e2da127ea0c4193908f67a22cb0620bc2efff93da",
+      "applicability": "WisTech Open's educational unit defines excretion as elimination. This focus does not establish renal dose adjustment, total-body clearance assumptions or half-life models.",
+      "sources": [
+        {
+          "source_id": "medical:S544",
+          "relation": "supports",
+          "version": "WisTech Open Nursing Pharmacology, second edition, section 1.2",
+          "location": "Nursing Pharmacology, second edition, section 1.2 overview",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "WisTech Open's educational unit defines excretion as elimination. This focus does not establish renal dose adjustment, total-body clearance assumptions or half-life models.",
+          "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-2-pharmacokinetics/",
+          "catalog_sha256": "316adbcd56602008ca643bc9010f6cc5205ed4ffccaceb3fc289ed91a9165fac",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-2-pharmacokinetics/",
+          "verified_location": "Nursing Pharmacology, second edition, section 1.2 overview",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 333,
+          "focus_end": 372
+        }
+      ],
+      "section_sha256": "9405fb385ac01edd2086adbe7b05024d36cfe5a86602393222e6da69fb1163c8",
+      "focus_start": 333,
+      "focus_end": 372,
+      "review_sha256": "c91170ece61dceafffcdc967e355e3455166b93182c9beef9a2ca60ebb9d706e"
+    },
+    {
+      "claim_id": "medical-note.11-pharmacology-foundations-a3ec342c",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "11_PHARMACOLOGY_FOUNDATIONS.md",
+      "heading": "Pharmacodynamics",
+      "passage_sha256": "88603d7821d22cdb0103db2a60736f9fe1f3239df384aae537a1e69ebe6537fc",
+      "applicability": "The example supports a binding-induced response for receptor-mediated drugs only. No quantitative concentration-effect relation across agents, doses or pathophysiology was reviewed.",
+      "sources": [
+        {
+          "source_id": "medical:S547",
+          "relation": "supports",
+          "version": "WisTech Open Nursing Pharmacology, second edition, section 1.7",
+          "location": "Nursing Pharmacology, second edition, section 1.7 overview of drug-receptor effects",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "The example supports a binding-induced response for receptor-mediated drugs only. No quantitative concentration-effect relation across agents, doses or pathophysiology was reviewed.",
+          "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-7-pharmacodynamics/",
+          "catalog_sha256": "82aa78e7592e0d2ff8eb810e18c75fa28f341777d423645b02a80bedfc267c4b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-7-pharmacodynamics/",
+          "verified_location": "Nursing Pharmacology, second edition, section 1.7 overview of drug-receptor effects",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 47,
+          "focus_end": 85
+        }
+      ],
+      "section_sha256": "225e4cf534cc300a7524ccd6afd4abd8c946d70423f99c6736a3276f6b996033",
+      "focus_start": 47,
+      "focus_end": 85,
+      "review_sha256": "c76eb884baad5c7e97c03149c0aa31e0c277bcde2b633248927f64d63e87952b"
+    },
+    {
+      "claim_id": "medical-note.16-laboratory-literacy-63874043",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "16_LABORATORY_LITERACY.md",
+      "heading": "Probability, urgency and useful follow-up",
+      "passage_sha256": "4afcbcad549de74f6ef09cdae504e54b0f108d5562907ba77fd28d4d717679c9",
+      "applicability": "General medical test literacy: certain positive results require further testing. Decision thresholds and D-dimer performance in eligible VTE pathways need guideline-specific verification.",
+      "sources": [
+        {
+          "source_id": "medical:S28",
+          "relation": "supports",
+          "version": "Last updated September 4, 2025",
+          "location": "What do positive and negative results mean?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "General medical test literacy: certain positive results require further testing. Decision thresholds and D-dimer performance in eligible VTE pathways need guideline-specific verification.",
+          "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+          "catalog_sha256": "11e5a8224b458d036b2fe59f74e964eec53e1227ddd9cc6e9483b94e3b347ab4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+          "verified_location": "What do positive and negative results mean?",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 0,
+          "focus_end": 57
+        }
+      ],
+      "section_sha256": "ecd41a2d2e3f4e7ff2d76e2ef3e40343c2af5e638e39f6c98c2ea59f2b72394c",
+      "focus_start": 0,
+      "focus_end": 57,
+      "review_sha256": "d7ff5c80760d4e32f4cdc70e577efdf6eadf4af2f3c69f80bb547cdfac205e72"
+    },
+    {
+      "claim_id": "medical-note.17-vaccination-59c910cb",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "17_VACCINATION.md",
+      "heading": "Catch-up and transfer between countries",
+      "passage_sha256": "15a5cd43f7fb49fcd841cc8a6b3ae663fb25dcc69dd2178d58df0fe74641d740",
+      "applicability": "WHO's resume-without-repeating rows concern specified antigens and intervals. They do not determine eligibility after interrupted travel vaccination or substitute for local catch-up assessment.",
+      "sources": [
+        {
+          "source_id": "medical:S109",
+          "relation": "supports",
+          "version": "WHO interrupted or delayed routine immunization summary table 3, December 2025",
+          "location": "WHO recommendations for interrupted or delayed routine immunization, Table 3",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "WHO's resume-without-repeating rows concern specified antigens and intervals. They do not determine eligibility after interrupted travel vaccination or substitute for local catch-up assessment.",
+          "url": "https://cdn.who.int/media/docs/default-source/immunization/immunization_schedules/immunization-summary-table-3.pdf?download=true&sfvrsn=7c2de9f9_12",
+          "catalog_sha256": "5fdde76186b39e09a57417d578ea0582858a72edb3a687971301147bd4432a57",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://cdn.who.int/media/docs/default-source/immunization/immunization_schedules/immunization-summary-table-3.pdf?download=true",
+          "verified_location": "WHO recommendations for interrupted or delayed routine immunization, Table 3",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 126,
+          "focus_end": 189
+        }
+      ],
+      "section_sha256": "d73d6965e4c18b432590b3bd9d95e36282f86d905fcafb64c97bc7a3d3d2fd64",
+      "focus_start": 126,
+      "focus_end": 189,
+      "review_sha256": "1bda7c0479acc987609dcac008c11cc2b2b3369732b246e22cfd1e09a5678748"
+    },
+    {
+      "claim_id": "medical-note.18-treatment-evidence-and-homeopathy-7a210beb",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md",
+      "heading": "Homeopathy",
+      "passage_sha256": "fc62b94d0d5944b35633d2b934a83fbb85778a5d8ecdf13a99537835b8ad1da0",
+      "applicability": "US regulatory status only. Effects by condition, dilution or comparator require independent efficacy evidence; safety cannot be inferred from the absence of approval.",
+      "sources": [
+        {
+          "source_id": "medical:S112",
+          "relation": "supports",
+          "version": "FDA Homeopathic Products, US regulatory status; accessed 22 December 2026",
+          "location": "Are there any homeopathic products approved by the FDA?",
+          "checked_on": "2026-10-06",
+          "reading_depth": "primary_sections",
+          "limits": "US regulatory status only. Effects by condition, dilution or comparator require independent efficacy evidence; safety cannot be inferred from the absence of approval.",
+          "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/homeopathic-products",
+          "catalog_sha256": "1a662bb17b8bfc7fadfc639d11e4f37d95b401296c37d710679b551e2f0fe134",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/homeopathic-products",
+          "verified_location": "Are there any homeopathic products approved by the FDA?",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 198,
+          "focus_end": 245
+        }
+      ],
+      "section_sha256": "13e6d42a74666b3534388d51da0c20aa5f7d82d7d38176f4212f1f36ec67fee0",
+      "focus_start": 198,
+      "focus_end": 245,
+      "review_sha256": "a0adf0cd868b33c580a022167543523ce4e94f5fdcbcb04270d95345b000c89b"
+    },
+    {
+      "claim_id": "medical-note.29-prevention-nutrition-and-shared-decisions-78c3f962",
+      "topic_ids": [
+        "expanded-movement"
+      ],
+      "module": "29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "heading": "Activity, strength and sedentary time",
+      "passage_sha256": "c6a08202e72b8ff2463e928df9319b0954cb78d9fcc26f50280a959cbf60ba01",
+      "applicability": "Population recommendation accommodates equivalent combinations. It does not quantify individual mortality benefit or clear people with pregnancy, disability or symptoms for exercise.",
+      "sources": [
+        {
+          "source_id": "medical:S770",
+          "relation": "supports",
+          "version": "WHO Europe Physical activity fact sheet, 1 September 2021",
+          "location": "WHO Europe, Adults aged 18–64 years",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Population recommendation accommodates equivalent combinations. It does not quantify individual mortality benefit or clear people with pregnancy, disability or symptoms for exercise.",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+          "catalog_sha256": "f5a5025b9f23d5ba6b01d88857d4908415deb2a8978f7814ee6d4f3d1f014f5b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+          "verified_location": "WHO Europe, Adults aged 18–64 years",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 33,
+          "focus_end": 169
+        }
+      ],
+      "section_sha256": "1584dfc14e222e9aef3e0b9ac108c7835f3dd7fbf28559f6d6590e459ed0116d",
+      "focus_start": 33,
+      "focus_end": 169,
+      "review_sha256": "b878dfaaac54b0556aa1d08e3c0872b38d086ea1cc948e33682851454a80a158"
+    },
+    {
+      "claim_id": "medical-note.34-genetic-annotation-and-interpretation-e7ed9090",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "heading": "Rare pathogenic candidates and clinical confirmation",
+      "passage_sha256": "43f074d279c11a90016e27228f539aba702eb3eba5c5a9f8241ae6b377d7740c",
+      "applicability": "Tandy-Connor et al., 2018. The 40% refers to variants submitted for clinical confirmation, not any consumer's genotype accuracy or predictive value. Confirmation assay choice is a separate decision.",
+      "sources": [
+        {
+          "source_id": "medical:S225",
+          "relation": "supports",
+          "version": "Tandy-Connor et al., Genetics in Medicine 2018;20:1515–1521, PMID 29565420",
+          "location": "Abstract, Results",
+          "checked_on": "2026-10-08",
+          "reading_depth": "abstract",
+          "limits": "Tandy-Connor et al., 2018. The 40% refers to variants submitted for clinical confirmation, not any consumer's genotype accuracy or predictive value. Confirmation assay choice is a separate decision.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29565420/",
+          "catalog_sha256": "630210a939b20820075a91639d5ea990e93e92b756d89a584ba3dd516a918f6a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/29565420/",
+          "verified_location": "Abstract, Results",
+          "terms_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6301953/",
+          "focus_start": 0,
+          "focus_end": 136
+        }
+      ],
+      "section_sha256": "42e64c395d6cf9b916dd6e560c34db35fb92789cb91ad849a9ec7acdb659a090",
+      "focus_start": 0,
+      "focus_end": 136,
+      "review_sha256": "63491ee1d07ab35738c2a8f0a1121a7d53ca500245a9b0b508a279e657cea264"
+    },
+    {
+      "claim_id": "medical-note.34-genetic-annotation-and-interpretation-7656f51f",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "heading": "AMD: ARMS2 and CFH",
+      "passage_sha256": "9c27a6fe1870c56b357e10f6297828a5ac119b9d9ea318ad26da33b2a788dacd",
+      "applicability": "NEI reports that trial benefit concerned intermediate or late AMD. This claim does not validate supplements for carriers of an ARMS2 or CFH variant without established retinal disease.",
+      "sources": [
+        {
+          "source_id": "medical:S227",
+          "relation": "supports",
+          "version": "Last updated: November 19, 2020",
+          "location": "Who should take the AREDS/AREDS2 supplements?",
+          "checked_on": "2026-10-08",
+          "reading_depth": "primary_sections",
+          "limits": "NEI reports that trial benefit concerned intermediate or late AMD. This claim does not validate supplements for carriers of an ARMS2 or CFH variant without established retinal disease.",
+          "url": "https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/aredsareds2-frequently-asked-questions",
+          "catalog_sha256": "cf105051c68518ec7aef6823410ae7256d789f1e19032370d38b4e286de925f0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/aredsareds2-frequently-asked-questions",
+          "verified_location": "Who should take the AREDS/AREDS2 supplements?",
+          "terms_url": "https://www.nei.nih.gov/web-policies/copyright-policy",
+          "focus_start": 494,
+          "focus_end": 566
+        }
+      ],
+      "section_sha256": "691ab1c9137214932df9162ee4af85beb14e3c1fffcfd89d157fdcc075bdd636",
+      "focus_start": 494,
+      "focus_end": 566,
+      "review_sha256": "8207991e8a62fba3fb1bf70073aec24ffab5c38240f4bf6d22a501f907634781"
+    },
+    {
+      "claim_id": "medical-note.34-genetic-annotation-and-interpretation-fc3692db",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "heading": "Celiac HLA tags",
+      "passage_sha256": "c340a7294059e8a13613ada867c8f0e060ea0672a2e8840c05b29ba45913953f",
+      "applicability": "NIDDK describes clinical HLA testing. A single consumer tag does not inherit the exclusion value of comprehensive typing. The pin does not establish tag performance across ancestries.",
+      "sources": [
+        {
+          "source_id": "medical:S229",
+          "relation": "supports",
+          "version": "Last Reviewed October 2020",
+          "location": "Genetic testing",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "NIDDK describes clinical HLA testing. A single consumer tag does not inherit the exclusion value of comprehensive typing. The pin does not establish tag performance across ancestries.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+          "catalog_sha256": "845e1d7c493f90a5be2d5fedfd2919e3f5217d94073d9c5d67efaceee701c3d1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+          "verified_location": "Genetic testing",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 129,
+          "focus_end": 212
+        }
+      ],
+      "section_sha256": "f604b7358efc0909a519ee1bbfc78cd221f785a59635855aa4ea817ef91c3682",
+      "focus_start": 129,
+      "focus_end": 212,
+      "review_sha256": "f5fa6e7f8ad354ace550c6bd2c617346a870852e8cf08d56bec7fa4b24a8ad16"
+    },
+    {
+      "claim_id": "medical-note.43-evidence-sleep-ageing-reproductive-ff4896e2",
+      "topic_ids": [
+        "adult-dementia"
+      ],
+      "module": "43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md",
+      "heading": "D2 — Diagnostic tools and marketed prevention claims answer different questions",
+      "passage_sha256": "e4280d2ce86ddfe698d293316a718905471a1971f5a07904c7399348114ab56a",
+      "applicability": "US Lumipulse pTau217/beta-amyloid 1-42 plasma ratio. The formal FDA indication is distinct from the 55-year news-release wording and excludes screening people without symptoms. The lot correction requires its own record.",
+      "sources": [
+        {
+          "source_id": "medical:S998",
+          "relation": "supports",
+          "version": "FDA 510(k) K242706, Lumipulse G pTau217/beta-amyloid 1-42 plasma ratio, May 2025",
+          "location": "K242706, formal Indications for Use, page 4",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US Lumipulse pTau217/beta-amyloid 1-42 plasma ratio. The formal FDA indication is distinct from the 55-year news-release wording and excludes screening people without symptoms. The lot correction requires its own record.",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242706.pdf",
+          "catalog_sha256": "43269f08661fba1577681cb3ef674cf7c07b1b17ee5995caf989528efac1d505",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242706.pdf",
+          "verified_location": "K242706, formal Indications for Use, page 4",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 316,
+          "focus_end": 397
+        }
+      ],
+      "section_sha256": "8017475f0f3a6b997b4947d245acaa45e70acf4cde29ca31fe9498034b061f58",
+      "focus_start": 316,
+      "focus_end": 397,
+      "review_sha256": "f1269b99d7392bd0ecc1534e7dffbf28fa24fa49528c76a6919f67a7430f314d"
+    },
+    {
+      "claim_id": "medical-note.44-labs-bp-allergy-children-c459c1e7",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "44_LABS_BP_ALLERGY_CHILDREN.md",
+      "heading": "P1 — Young infants need age-specific assessment; missing fever is not reassurance",
+      "passage_sha256": "de159488c85ab4442fb102677e5363a1b7c12cc5fe4f3950dcbb4347ece96147",
+      "applicability": "England age-qualified fever referral. Severe breathing difficulty or inability to wake also needs immediate assessment without a measured fever; this temperature does not classify every age group.",
+      "sources": [
+        {
+          "source_id": "medical:S565",
+          "relation": "supports",
+          "version": "Page last reviewed: 6 August 2026",
+          "location": "When to get urgent medical help for babies and children under 5, serious signs",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "England age-qualified fever referral. Severe breathing difficulty or inability to wake also needs immediate assessment without a measured fever; this temperature does not classify every age group.",
+          "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "catalog_sha256": "fc9bcf67e2734037efbf80df27da6666c2c07c5d96c50904ed27e6934f1a19fc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "verified_location": "When to get urgent medical help for babies and children under 5, serious signs",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 426,
+          "focus_end": 468
+        }
+      ],
+      "section_sha256": "f3bc38c4fb1b9fe9489100b3fe85452035b342ee2544733f18d2b2b069fcfeae",
+      "focus_start": 426,
+      "focus_end": 468,
+      "review_sha256": "e1e57385ab35fd056f84ec2839dd7a2e30f6a26bd2a0b6828054dc37c049b431"
+    },
+    {
+      "claim_id": "medical-note.46-exercise-vision-and-scalp-eecdc2e1",
+      "topic_ids": [
+        "ageing-rehab"
+      ],
+      "module": "46_EXERCISE_VISION_AND_SCALP.md",
+      "heading": "M2 — Pain reduction does not establish restoration of everyday function",
+      "passage_sha256": "2d9be97b66a461eae74f5957de5f7803e5bdcc96eaf28ade32fa3e1d229a4729",
+      "applicability": "Johnston et al. 2021 Australian workplace trial. Complete pain data are not a disability outcome; missing follow-up and low adherence limit transfer beyond the observed times.",
+      "sources": [
+        {
+          "source_id": "medical:S695",
+          "relation": "supports",
+          "version": "Johnston et al., BMC Musculoskeletal Disorders 2021;22:68",
+          "location": "Results, participants with neck pain data at all three time points",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Johnston et al. 2021 Australian workplace trial. Complete pain data are not a disability outcome; missing follow-up and low adherence limit transfer beyond the observed times.",
+          "url": "https://bmcmusculoskeletdisord.biomedcentral.com/articles/10.1186/s12891-021-03945-y",
+          "catalog_sha256": "fa7d0e24d50186a77a50564af04c149e48a5b50c50a8213e80e6b3f2af05fa22",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://link.springer.com/article/10.1186/s12891-021-03945-y",
+          "verified_location": "Results, participants with neck pain data at all three time points",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 270,
+          "focus_end": 331
+        }
+      ],
+      "section_sha256": "f43cb990c27fdaf7930e5f49b694ee587e252e41b7ebb0cfae4dee8c120f9d52",
+      "focus_start": 270,
+      "focus_end": 331,
+      "review_sha256": "3e947a8d047d7f0815c692f1defbb3de108b467a83d6f4d39da37a0e953e87c8"
+    },
+    {
+      "claim_id": "medical-note.47-ticks-and-snakebites-676bfe6f",
+      "topic_ids": [
+        "navigation"
+      ],
+      "module": "47_TICKS_AND_SNAKEBITES.md",
+      "heading": "T2 — Geography and pathogen change the prevention question",
+      "passage_sha256": "93e6c215a18510a6a2d0757649f574170a8e3c0aeb668541eeb68c9b2e311b7d",
+      "applicability": "US travel advice considers destination, activities and expected tick exposure; this does not determine a Serbian resident's schedule, local availability or need for antibiotics after a bite.",
+      "sources": [
+        {
+          "source_id": "medical:S710",
+          "relation": "supports",
+          "version": "CDC Travelers’ Health, Serbia, current TBE table; reviewed for US travelers",
+          "location": "CDC Travelers' Health, Serbia: tick-borne encephalitis vaccine",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "US travel advice considers destination, activities and expected tick exposure; this does not determine a Serbian resident's schedule, local availability or need for antibiotics after a bite.",
+          "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/serbia",
+          "catalog_sha256": "f2e182ccd7d0949914db59d35dfae3a75212801ee6078f1bbc7855f773e941d3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/serbia",
+          "verified_location": "CDC Travelers' Health, Serbia: tick-borne encephalitis vaccine",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 240,
+          "focus_end": 327
+        }
+      ],
+      "section_sha256": "bb7d30afcb30fcfa5a7d755badb1272156ab1b501a16b66a4f553d928198bb3e",
+      "focus_start": 240,
+      "focus_end": 327,
+      "review_sha256": "2419d4fbece724c56df8bb303a579ed15bc5de61110e4085baf6739ed4ee9704"
+    },
+    {
+      "claim_id": "medical-note.43-evidence-sleep-ageing-reproductive-23e840f1",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md",
+      "heading": "EN1 — Endometriosis diagnosis is an inference with limits",
+      "passage_sha256": "f46208a48de3b6a8ec46cff475b9e303e16ee6f7991da701af4513c0d794ae47",
+      "applicability": "WHO's 2025 public overview permits clinical diagnosis on symptoms and imaging without surgery as a prerequisite for treatment. It does not verify ESHRE's detailed negative histology, negative imaging or deep-lesion criteria.",
+      "sources": [
+        {
+          "source_id": "medical:S361",
+          "relation": "supports",
+          "version": "WHO Endometriosis fact sheet, 2025",
+          "location": "Diagnosis of endometriosis",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "WHO's 2025 public overview permits clinical diagnosis on symptoms and imaging without surgery as a prerequisite for treatment. It does not verify ESHRE's detailed negative histology, negative imaging or deep-lesion criteria.",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+          "catalog_sha256": "a2d8504e8629e9a832be8d40b17ca670834f4a986d163f9c19ee6de8ff867305",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+          "verified_location": "Diagnosis of endometriosis",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 337,
+          "focus_end": 408
+        }
+      ],
+      "section_sha256": "1417e4e7f978e0f1a0df4149fafb115b2d2f6739806460e6104ce84f50a6bc31",
+      "focus_start": 337,
+      "focus_end": 408,
+      "review_sha256": "81287e928091d64deb3dd8606d9f0af9f5e2d057a71f1688ae918fbd1e458bed"
+    },
+    {
+      "claim_id": "medical-note.43-evidence-sleep-ageing-reproductive-173dab59",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "43_EVIDENCE_SLEEP_AGEING_REPRODUCTIVE.md",
+      "heading": "EN2 — Pain, organ function, fertility, recurrence and test utility differ",
+      "passage_sha256": "bad99a28e8a9fec9bef1d94b96118db9b1442bd5d5f554d532af3354602b66ef",
+      "applicability": "WHO independently describes surgery for selected symptoms and variable pain outcomes. This is not a reread or reproduction of ESHRE's recommendation grade, deep-disease protocol or fertility outcome estimates.",
+      "sources": [
+        {
+          "source_id": "medical:S361",
+          "relation": "supports",
+          "version": "WHO Endometriosis fact sheet, 2025",
+          "location": "Treatment; success in reducing pain symptoms",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "WHO independently describes surgery for selected symptoms and variable pain outcomes. This is not a reread or reproduction of ESHRE's recommendation grade, deep-disease protocol or fertility outcome estimates.",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+          "catalog_sha256": "a2d8504e8629e9a832be8d40b17ca670834f4a986d163f9c19ee6de8ff867305",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+          "verified_location": "Treatment; success in reducing pain symptoms",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 16,
+          "focus_end": 56
+        }
+      ],
+      "section_sha256": "88f3112d89328aed773ab6ae64f50a5a74bae996d8016b45abcb5b4740353d41",
+      "focus_start": 16,
+      "focus_end": 56,
+      "review_sha256": "ecff8b7f8e991b9c25051ad4b999f44f6d587b752046fe26c33de4a457d48afb"
+    },
+    {
+      "claim_id": "medical-note.mhgap-anxiety-brief-cbt",
+      "topic_ids": [
+        "neuro"
+      ],
+      "module": "45_PSYCHOLOGICAL_METHODS_AND_OUTCOMES.md",
+      "heading": "PS1 — Fit the evidence and method to the actual problem",
+      "passage_sha256": "8772b98eee456d7cc1c88404fc2bc8baf4b5e1bde77c419cabd622cf6a700808",
+      "applicability": "WHO mhGAP 2023, non-specialist care: the strong ANX2 recommendation has moderate-certainty evidence for adults with GAD or panic disorder. Format preferences, ACT/MCT comparisons and CBT app effectiveness are separate questions.",
+      "sources": [
+        {
+          "source_id": "psychology:S02",
+          "relation": "supports",
+          "version": "WHO mhGAP, third edition (2023), ANX2",
+          "location": "Brief, structured psychological interventions; recommendation ANX2 (2023)",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "WHO mhGAP 2023, non-specialist care: the strong ANX2 recommendation has moderate-certainty evidence for adults with GAD or panic disorder. Format preferences, ACT/MCT comparisons and CBT app effectiveness are separate questions.",
+          "url": "https://www.who.int/publications/i/item/9789240084278",
+          "catalog_sha256": "4a4df14f6f46ac9844b24eccea76e67186335d6da1be82d7e0ce7ca506147588",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/anxiety/brief-structured-psychological-interventions",
+          "verified_location": "Brief, structured psychological interventions; recommendation ANX2 (2023)",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 186
+        }
+      ],
+      "section_sha256": "c1c73d5725dbe920fa165fcff1f1ac258a075e0154a6134b8b1ef88b422a6ca9",
+      "focus_start": 0,
+      "focus_end": 186,
+      "review_sha256": "3a6b87c5d4de426aa5a32ba0a771339b6bf6b41969ceb355064b1f594c8d0931"
+    },
+    {
+      "claim_id": "medical-review.tobacco-medication-options-who",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/10_PREVENTION_EVIDENCE.md",
+      "heading": "medical:S768 — Smoking cessation: practical tobacco support",
+      "passage_sha256": "57592b31b2c226c5ea8d033ed79014e14141c04c0e9f1dbf65f2020f57da7fb5",
+      "applicability": "WHO lists four therapies and endorses combination with behavioural support for adults. Local licences, contraindications and pregnancy prescribing require separate sources.",
+      "sources": [
+        {
+          "source_id": "medical:S768",
+          "relation": "supports",
+          "version": "Source inspected 2026-12-22",
+          "location": "WHO July 2024 tobacco cessation guideline announcement, effective therapies",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "WHO lists four therapies and endorses combination with behavioural support for adults. Local licences, contraindications and pregnancy prescribing require separate sources.",
+          "url": "https://www.who.int/news/item/02-07-2024-who-releases-first-ever-clinical-treatment-guideline-for-tobacco-cessation-in-adults",
+          "catalog_sha256": "a55a47f49d661d727ad3594b82a29be0ab02ede0e34570587f18c3fef87c9431",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news/item/02-07-2024-who-releases-first-ever-clinical-treatment-guideline-for-tobacco-cessation-in-adults",
+          "verified_location": "WHO July 2024 tobacco cessation guideline announcement, effective therapies",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 100,
+          "focus_end": 273
+        }
+      ],
+      "section_sha256": "9e13d08cfb7387c341afe295f3a8ce4d2652d9b71889f590f60fe253e9ff03ee",
+      "focus_start": 100,
+      "focus_end": 273,
+      "review_sha256": "9425b04dd6d2dc3d0035ac93c14bcf536d99da39fe4982b119b09eaf485cbc75"
+    },
+    {
+      "claim_id": "medical-review.adult-aerobic-strength-guideline",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/10_PREVENTION_EVIDENCE.md",
+      "heading": "medical:S770 — Activity recommendations and function",
+      "passage_sha256": "d41c0d976f30d63df3e870f55acd15e9b33fb212e6d2f93b40eca6e2c3a8b560",
+      "applicability": "These adult guideline targets are distinct from an activity effect estimate. Older-adult balance work and adaptations to disability and pregnancy need population-specific interpretation.",
+      "sources": [
+        {
+          "source_id": "medical:S770",
+          "relation": "supports",
+          "version": "Source inspected 2026-12-22",
+          "location": "Adults aged 18–64 years, aerobic and strengthening recommendations",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "These adult guideline targets are distinct from an activity effect estimate. Older-adult balance work and adaptations to disability and pregnancy need population-specific interpretation.",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+          "catalog_sha256": "f5a5025b9f23d5ba6b01d88857d4908415deb2a8978f7814ee6d4f3d1f014f5b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+          "verified_location": "Adults aged 18–64 years, aerobic and strengthening recommendations",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 210
+        }
+      ],
+      "section_sha256": "c7c0ee72ce6b8d889192e92e013ed232cbb6bd81e1f88abf0676a594b3eb3ca6",
+      "focus_start": 0,
+      "focus_end": 210,
+      "review_sha256": "c3f0f85e6817c30fabf69140eb7d910317e763caf894f365e4780c485fd31637"
+    },
+    {
+      "claim_id": "medical-review.statin-initiation-older-evidence",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/10_PREVENTION_EVIDENCE.md",
+      "heading": "medical:S773 — Statin recommendations require a risk discussion",
+      "passage_sha256": "f8f733cc51ec47416b7a042857a0bdbaa5a96932af24d84409a24ee7519ee72b",
+      "applicability": "The US task force finds insufficient evidence for starting primary prevention at this age. Continuation, established CVD and familial hypercholesterolaemia are separate decisions.",
+      "sources": [
+        {
+          "source_id": "medical:S773",
+          "relation": "supports",
+          "version": "Source inspected 2026-12-22",
+          "location": "Recommendation summary, adults 76 years or older, I statement",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "The US task force finds insufficient evidence for starting primary prevention at this age. Continuation, established CVD and familial hypercholesterolaemia are separate decisions.",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/statin-use-in-adults-preventive-medication",
+          "catalog_sha256": "7ad0b3975525532121962a3d87363f9810f47944698314e03102c1fb8a547f97",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/statin-use-in-adults-preventive-medication",
+          "verified_location": "Recommendation summary, adults 76 years or older, I statement",
+          "terms_url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/statin-use-in-adults-preventive-medication",
+          "focus_start": 216,
+          "focus_end": 290
+        }
+      ],
+      "section_sha256": "84fa2bf373f76e60a7f9a2055789417f96baf67f52e7640b4f4b35385bee3b6f",
+      "focus_start": 216,
+      "focus_end": 290,
+      "review_sha256": "efb4c02cea31db106aa961496f1fd67eb8226eec1f346ad1b68eba0e015e785d"
+    },
+    {
+      "claim_id": "medical-review.dietary-fibre-produce-age-band",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/10_PREVENTION_EVIDENCE.md",
+      "heading": "medical:S188 — A practical dietary foundation",
+      "passage_sha256": "36aa7b662705a335ad09ef7365240758d7f238e9f8d678f4b472de23c465328e",
+      "applicability": "WHO sets these two dietary targets for people older than ten. They do not specify an individual calorie allowance or a nutrition plan for frailty.",
+      "sources": [
+        {
+          "source_id": "medical:S188",
+          "relation": "supports",
+          "version": "Source inspected 2026-12-22",
+          "location": "Carbohydrates, fruit and vegetable and fibre targets by age",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "WHO sets these two dietary targets for people older than ten. They do not specify an individual calorie allowance or a nutrition plan for frailty.",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "catalog_sha256": "27ff7cddab321459b06e3a3ff27941dbad0a0080732231ca708edf3845c3132c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "verified_location": "Carbohydrates, fruit and vegetable and fibre targets by age",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 128,
+          "focus_end": 240
+        }
+      ],
+      "section_sha256": "051a821bc34618c73528ac410ab5adc9a5629f384f4d7d43354fd8f1156be5dd",
+      "focus_start": 128,
+      "focus_end": 240,
+      "review_sha256": "2671fbaf32b4cc744bd9dde1d3c917dbdfb884d9b4087c60606d0ec14b7fddf9"
+    },
+    {
+      "claim_id": "medical-review.alcohol-low-intake-risk",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/10_PREVENTION_EVIDENCE.md",
+      "heading": "medical:S207 — Alcohol prevention guidance",
+      "passage_sha256": "89b30bf86db9b9d6aec40c2903ae2f716ce604b5e61abdcc92e5441588b6e39b",
+      "applicability": "WHO distinguishes low-intake health risk from where most harms arise. This population statement supplies no personal safe dose or withdrawal plan.",
+      "sources": [
+        {
+          "source_id": "medical:S207",
+          "relation": "supports",
+          "version": "Source inspected 2026-12-22",
+          "location": "WHO Alcohol, key facts on levels and patterns of use",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "WHO distinguishes low-intake health risk from where most harms arise. This population statement supplies no personal safe dose or withdrawal plan.",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+          "catalog_sha256": "93d891297260b13b6c6823cda7ab150e5220d144bab133572eabe671c542979b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+          "verified_location": "WHO Alcohol, key facts on levels and patterns of use",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 112
+        }
+      ],
+      "section_sha256": "848898190c0b53bea842437e7ef5c861102ede679801c181ce197635cf4079a7",
+      "focus_start": 0,
+      "focus_end": 112,
+      "review_sha256": "9092c570eaf4bc71cac3f9be22f6fb9dbdedf2dd8d2e54bda9659feb369f07c9"
+    },
+    {
+      "claim_id": "medical-review.adult-sleep-opportunity",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/10_PREVENTION_EVIDENCE.md",
+      "heading": "medical:S776 — Sleep: adequate opportunity and appropriate evaluation",
+      "passage_sha256": "65e1f5ea71f2cdae923822a74c7ae80aa24077b71f1ed055dc7e2036f046020a",
+      "applicability": "NHLBI gives a typical adult duration and recognizes exceptions during recovery and illness. Sleeping outside the range does not by itself diagnose a disorder.",
+      "sources": [
+        {
+          "source_id": "medical:S776",
+          "relation": "supports",
+          "version": "Source inspected 2026-12-22",
+          "location": "How much sleep is enough, adults",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "NHLBI gives a typical adult duration and recognizes exceptions during recovery and illness. Sleeping outside the range does not by itself diagnose a disorder.",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep",
+          "catalog_sha256": "67e76273befe8b3bb8532193d14c4c6dc2d6299c8daac8253bd4b2cc018a3800",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep",
+          "verified_location": "How much sleep is enough, adults",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 0,
+          "focus_end": 55
+        }
+      ],
+      "section_sha256": "c6764dbe996d3f9f0ff10f04528b084a43e57b519c69fac5a77e1ddbb5b33e4e",
+      "focus_start": 0,
+      "focus_end": 55,
+      "review_sha256": "235e5eddffff1be5a53b3bc944ede85300d71a7fb89d96399c6ced19db8c8e05"
+    },
+    {
+      "claim_id": "medical-review.xenograft-early-rejection",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/30_RADICAL_EXTENSION_EVIDENCE.md",
+      "heading": "R3. Organ replacement: early clinical translation, distinct from ageing reversal",
+      "passage_sha256": "ea231e0daea4865688e884a5b8c09b241696b1072944b876ea3c30ae5335ec49",
+      "applicability": "The case report supports the first-week rejection and its clinical course in one recipient. It supplies no comparative estimate for graft survival, ageing or chronic safety.",
+      "sources": [
+        {
+          "source_id": "medical:S788",
+          "relation": "supports",
+          "version": "Nature Medicine, 2026, doi:10.1038/s41591-025-04053-3",
+          "location": "Original report, abstract and description of rejection in the single recipient",
+          "checked_on": "2026-10-18",
+          "reading_depth": "abstract",
+          "limits": "The case report supports the first-week rejection and its clinical course in one recipient. It supplies no comparative estimate for graft survival, ageing or chronic safety.",
+          "url": "https://doi.org/10.1038/s41591-025-04053-3",
+          "catalog_sha256": "9743c4f42a1576a8e4691776b68bfda55fd07e5a745a4f52c29428a6009965e0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nature.com/articles/s41591-025-04053-3?error=cookies_not_supported",
+          "verified_location": "Original report, abstract and description of rejection in the single recipient",
+          "terms_url": "https://www.nature.com/articles/s41591-025-04053-3?error=cookies_not_supported",
+          "focus_start": 20,
+          "focus_end": 165
+        }
+      ],
+      "section_sha256": "b45b7ecb76e215ca8598095382e64616907b90d7ee1738b0b3bcbe93e8ac5e31",
+      "focus_start": 20,
+      "focus_end": 165,
+      "review_sha256": "2c52179fdf55e99f6e44367aa277f2b3854b3aa84fe93a9c94fb8c3431c43623"
+    },
+    {
+      "claim_id": "medical-review.sprintt-baseline-mobility",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/50_RESEARCH_UPDATE.md",
+      "heading": "Preserving mobility in older adults with frailty",
+      "passage_sha256": "ab643f68504667c21055555edf04cb1167bef7d5114c72a84f9a440339a8e6dd",
+      "applicability": "The frailty trial required independent baseline walking and low muscle mass plus impaired physical performance. Eligibility cannot establish the effects of any one component or resolve possible differences in fall ascertainment.",
+      "sources": [
+        {
+          "source_id": "medical:S829",
+          "relation": "supports",
+          "version": "BMJ 2022;377:e068788",
+          "location": "SPRINTT, Participants and inclusion criteria",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "The frailty trial required independent baseline walking and low muscle mass plus impaired physical performance. Eligibility cannot establish the effects of any one component or resolve possible differences in fall ascertainment.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9092831/",
+          "catalog_sha256": "f1ed405efea599f8866f5fa5f685e855150636f998d5f6056e31121ca4ea2da7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.bmj.com/content/377/bmj-2021-068788.full",
+          "verified_location": "SPRINTT, Participants and inclusion criteria",
+          "terms_url": "https://www.bmj.com/content/377/bmj-2021-068788.full",
+          "focus_start": 96,
+          "focus_end": 190
+        }
+      ],
+      "section_sha256": "5a6d5ea79027b26e04eeba0f7a0a66987e84aa119058bc581f2feae4c4ea6d10",
+      "focus_start": 96,
+      "focus_end": 190,
+      "review_sha256": "e23eb845f82b82be63502d96d2e4aff532a2e5d541e137a6d1e798cb2eef7f2b"
+    },
+    {
+      "claim_id": "medical-review.cohort-diet-ageing-definition",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/50_RESEARCH_UPDATE.md",
+      "heading": "Nutrition: define what counts as healthy ageing",
+      "passage_sha256": "057161b76c461ed2afe619641046b9e8bc6b904f0ae8daf78b47645ab98bdcca",
+      "applicability": "The US cohorts' composite definition applies to this paper. The UK diabetes outcome and mediation analysis answer a different question, and neither comparison assigns diets at random.",
+      "sources": [
+        {
+          "source_id": "medical:S834",
+          "relation": "supports",
+          "version": "Nature Medicine, 2025, doi:10.1038/s41591-025-03570-5",
+          "location": "Tessier et al., outcomes and definition of healthy ageing in the US cohorts",
+          "checked_on": "2026-11-25",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "The US cohorts' composite definition applies to this paper. The UK diabetes outcome and mediation analysis answer a different question, and neither comparison assigns diets at random.",
+          "url": "https://www.nature.com/articles/s41591-025-03570-5",
+          "catalog_sha256": "41ae918c620a539b3a1715555c0ac663c1c59ac2c5aad549c3ada165ff02edc3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nature.com/articles/s41591-025-03570-5",
+          "verified_location": "Tessier et al., outcomes and definition of healthy ageing in the US cohorts",
+          "terms_url": "https://www.nature.com/articles/s41591-025-03570-5",
+          "focus_start": 86,
+          "focus_end": 220
+        }
+      ],
+      "section_sha256": "914c30846253afc0bfe01cf465af5655cf1a791c0da33da04fc1d7851184b543",
+      "focus_start": 86,
+      "focus_end": 220,
+      "review_sha256": "cbae9ddd18df0563e5d43be3b95bd5b0959c4e2ad08eb1000d8177b8075f5f6a"
+    },
+    {
+      "claim_id": "medical-review.choice-dementia-progression-endpoint",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/60_FUNCTION_AND_COGNITION.md",
+      "heading": "CHOICE: existing mild cognitive impairment is a different population",
+      "passage_sha256": "d6d7de582892c9dcef3a25335129225f173ccfd256d35051875d65efd6eb13e1",
+      "applicability": "The prospectively defined endpoint is distinguishable from a return to normal on a rating scale. The protocol cannot establish the reported event counts or reversal of underlying disease.",
+      "sources": [
+        {
+          "source_id": "medical:S910",
+          "relation": "supports",
+          "version": "Trials, 2023, doi:10.1186/s13063-023-07813-z",
+          "location": "CHOICE protocol, primary outcome and clinical dementia rating",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "The prospectively defined endpoint is distinguishable from a return to normal on a rating scale. The protocol cannot establish the reported event counts or reversal of underlying disease.",
+          "url": "https://link.springer.com/article/10.1186/s13063-023-07813-z",
+          "catalog_sha256": "e3f9dedc8bebeffb311b328be815ea9dac22433a689779e0f581d5c880aac34d",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://link.springer.com/article/10.1186/s13063-023-07813-z",
+          "verified_location": "CHOICE protocol, primary outcome and clinical dementia rating",
+          "terms_url": "https://link.springer.com/article/10.1186/s13063-023-07813-z",
+          "focus_start": 133,
+          "focus_end": 262
+        }
+      ],
+      "section_sha256": "0d42f218482791ddfa4b01b725f57fd8421ddf68ddaa5e893aaa9aeaa9836daa",
+      "focus_start": 133,
+      "focus_end": 262,
+      "review_sha256": "6730d61f610a65505e44ee5ad4480965f95bbaab598f6bb17d0eeff76fa3350c"
+    },
+    {
+      "claim_id": "medical-review.sense-cog-device-discomfort",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/60_FUNCTION_AND_COGNITION.md",
+      "heading": "Communication, falls and quality of life",
+      "passage_sha256": "18a68536d6c744387d794670241f3c71cb59c1a211b2b2f4ca91dc71590ee126",
+      "applicability": "In SENSE-Cog, identified intervention-related events included discomfort, ear pain and eye symptoms. The noise survey and recalled falls in ACHIEVE concerned different populations and outcomes.",
+      "sources": [
+        {
+          "source_id": "medical:S913",
+          "relation": "supports",
+          "version": "Lancet Healthy Longevity, 2024, SENSE-Cog randomized trial",
+          "location": "SENSE-Cog, abstract Findings, intervention-related adverse events",
+          "checked_on": "2026-11-25",
+          "reading_depth": "abstract",
+          "limits": "In SENSE-Cog, identified intervention-related events included discomfort, ear pain and eye symptoms. The noise survey and recalled falls in ACHIEVE concerned different populations and outcomes.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39389083/",
+          "catalog_sha256": "c9cc25e4bcee58c92e51cd58d613664efac4672b68f0e25c6832e9863194be48",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.sciencedirect.com/science/article/pii/S2666756824001417",
+          "verified_location": "SENSE-Cog, abstract Findings, intervention-related adverse events",
+          "terms_url": "https://research.cumbria.ac.uk/en/publications/hearing-and-vision-rehabilitation-for-people-with-dementia-in-fiv/",
+          "focus_start": 1644,
+          "focus_end": 1715
+        }
+      ],
+      "section_sha256": "f5a2bb0fc1415f7da79dc485af3a04739a009ded6b1c56ee4a553edb3f6e9d0f",
+      "focus_start": 1644,
+      "focus_end": 1715,
+      "review_sha256": "25fc7bee11a9d91b71ba0a77da457fe667d71807bb04fd8584b2f70d7510a831"
+    },
+    {
+      "claim_id": "medical-review.cataract-cohort-severity-unavailable",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "longevity/60_FUNCTION_AND_COGNITION.md",
+      "heading": "Cataract surgery: functional outcomes and dementia associations",
+      "passage_sha256": "930e1facc16bfc7328283f788b48bf2c41cc9fca84b4066efe97c70e8a0ef018",
+      "applicability": "The US cohort lacked these measures when comparing people who did and did not undergo surgery. This hampers causal interpretation and does not settle the Korean claims comparison or the separate trial's recurrent falls outcome.",
+      "sources": [
+        {
+          "source_id": "medical:S914",
+          "relation": "supports",
+          "version": "JAMA Internal Medicine, 2022, doi:10.1001/jamainternmed.2021.6990",
+          "location": "Lee et al., limitations of data derived from records",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "The US cohort lacked these measures when comparing people who did and did not undergo surgery. This hampers causal interpretation and does not settle the Korean claims comparison or the separate trial's recurrent falls outcome.",
+          "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2786583",
+          "catalog_sha256": "546a90c247589e7e197fe7d1e5da844f28fd9e23d4cf07d6a0d1479856584003",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2786583",
+          "verified_location": "Lee et al., limitations of data derived from records",
+          "terms_url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2786583",
+          "focus_start": 308,
+          "focus_end": 361
+        }
+      ],
+      "section_sha256": "22f86ad3d5da0e0ad3423997f631ac6c233612bf1e7081d34d216eacab22a0d9",
+      "focus_start": 308,
+      "focus_end": 361,
+      "review_sha256": "347b9f18b434fbb33e665fcc6c17c1824ea5b78af4a5cb4b83588161329641c6"
+    },
+    {
+      "claim_id": "evidence.sleep-watch-no-diagnosis",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "65_SLEEP_TREATMENT_AND_MEASUREMENT.md",
+      "heading": "Interpreting a watch alert",
+      "passage_sha256": "06272e801cb3d8fff67fd17684a0429ed0c7d247152957a92d88da1a0a9190e5",
+      "applicability": "FDA device clearance for an adult notification feature, not a treatment or replacement for diagnostic testing.",
+      "sources": [
+        {
+          "source_id": "medical:S901",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "Indications for Use, sleep apnea notification feature",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "FDA device clearance for an adult notification feature, not a treatment or replacement for diagnostic testing.",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240929.pdf",
+          "catalog_sha256": "3a852d1e8ef5a97c5d2cd69d9bc146b65673b2b2f6d8318389cb7595b944c0e5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240929.pdf",
+          "verified_location": "Indications for Use, sleep apnea notification feature",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 280,
+          "focus_end": 385
+        }
+      ],
+      "section_sha256": "e773aa5d6b4a80b90b1166c3fe4036dc37752ed0e655517e8c0914abe2268a2b",
+      "focus_start": 280,
+      "focus_end": 385,
+      "review_sha256": "6d0bfa8b26b1e05876590f6090528db3fa5db51b5046da401f2016dd29b0e8c7"
+    },
+    {
+      "claim_id": "evidence.diarrhea-rehydration-conditions",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "60_DIGESTION_AND_FOOD_TOLERANCE.md",
+      "heading": "When diarrhea needs a different response",
+      "passage_sha256": "b2baed43c2cd5374494a28dc59b7b0154330193672401719aed6d24b07ea9470",
+      "applicability": "NIDDK addresses oral rehydration solutions in people with kidney disease or diabetes; existing prescribed fluid restrictions require individual advice.",
+      "sources": [
+        {
+          "source_id": "medical:S857",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "Hydrate and replace electrolytes",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "NIDDK addresses oral rehydration solutions in people with kidney disease or diabetes; existing prescribed fluid restrictions require individual advice.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/treatment",
+          "catalog_sha256": "b89a8eeb4c8c2be7aa06832511d1a7c357d214d634d1f32e93ad55b80d2ee1f0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/treatment",
+          "verified_location": "Hydrate and replace electrolytes",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 153,
+          "focus_end": 275
+        }
+      ],
+      "section_sha256": "c7934c314ef16d0426d6e1a19e45163e416602e5971585d43dcfad9adee74c4b",
+      "focus_start": 153,
+      "focus_end": 275,
+      "review_sha256": "be09aace43ee656d3ed601a2dc0622a1b2f587062fd073f1dca8ff4405ff2bba"
+    },
+    {
+      "claim_id": "evidence.shift-caffeine-early",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "58_ADULT_SLEEP_AND_REGULARITY.md",
+      "heading": "Adapting to night shifts",
+      "passage_sha256": "3d81470a21769b5191bd8903e7cb8a8fc93c2f9a4e583c8d34859f92473d3e21",
+      "applicability": "NHLBI sleep-habits guidance for shift workers. No dose or fixed bedtime interval.",
+      "sources": [
+        {
+          "source_id": "medical:S648",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "Strategies for shift workers",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "NHLBI sleep-habits guidance for shift workers. No dose or fixed bedtime interval.",
+          "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+          "catalog_sha256": "a205d8f8f98dffc69aeea7324b2f6f0e450cb735321eff16d4484c08693549aa",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+          "verified_location": "Strategies for shift workers",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 189,
+          "focus_end": 291
+        }
+      ],
+      "section_sha256": "126e6f80d378e2dfbb1191bd6660331ae6899aa2443c58de57ce79fc35c2a26a",
+      "focus_start": 189,
+      "focus_end": 291,
+      "review_sha256": "f0452ddd827c7591ef4835f13a7462fa81631373b1dfaed2235f1e879feec9f9"
+    },
+    {
+      "claim_id": "evidence.lactose-breath-symptoms",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "60_DIGESTION_AND_FOOD_TOLERANCE.md",
+      "heading": "When a meal seems to trigger bloating",
+      "passage_sha256": "b882e9e3d5d0fce838eb318d6de3abbcf9b6663ed695efc6373a72be313beea7",
+      "applicability": "Lactose malabsorption and symptomatic intolerance require distinguishing breath hydrogen from symptoms during the challenge.",
+      "sources": [
+        {
+          "source_id": "medical:S241",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "Hydrogen breath test",
+          "checked_on": "2026-10-08",
+          "reading_depth": "primary_sections",
+          "limits": "Lactose malabsorption and symptomatic intolerance require distinguishing breath hydrogen from symptoms during the challenge.",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/diagnosis",
+          "catalog_sha256": "c5684f0113d53636a495ad9b8ad332b17ccb47bacbe7a9172386e550ad91fda5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/diagnosis",
+          "verified_location": "Hydrogen breath test",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 131,
+          "focus_end": 264
+        }
+      ],
+      "section_sha256": "dd47102860684c309f3c4cd2d88f0b34ede32ad456949820925942738862b27b",
+      "focus_start": 131,
+      "focus_end": 264,
+      "review_sha256": "90b405ebf6f250d12f67fee25fe7b876ea546339354874eab0f6f737bde62655"
+    },
+    {
+      "claim_id": "evidence.who-smoking-cessation-options",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "62_TOBACCO_VAPING_AND_ALCOHOL.md",
+      "heading": "Smoking cessation: a plan the person chooses",
+      "passage_sha256": "c8743bf6f74a864da6f85cb98fd13d059b6a823922ae5fe62a27836162cb7bcb",
+      "applicability": "WHO-recommended pharmacological options in adults. Product availability and eligibility vary.",
+      "sources": [
+        {
+          "source_id": "medical:S768",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "WHO recommends effective treatments and behavioral interventions to help tobacco users quit",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "WHO-recommended pharmacological options in adults. Product availability and eligibility vary.",
+          "url": "https://www.who.int/news/item/02-07-2024-who-releases-first-ever-clinical-treatment-guideline-for-tobacco-cessation-in-adults",
+          "catalog_sha256": "a55a47f49d661d727ad3594b82a29be0ab02ede0e34570587f18c3fef87c9431",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.who.int/news/item/02-07-2024-who-releases-first-ever-clinical-treatment-guideline-for-tobacco-cessation-in-adults",
+          "verified_location": "WHO recommends effective treatments and behavioral interventions to help tobacco users quit",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 115
+        }
+      ],
+      "section_sha256": "af2533eb0b8293d5deb3fce095cd327388bf924a09b0bd2dede6cfdb15f5d82a",
+      "focus_start": 0,
+      "focus_end": 115,
+      "review_sha256": "b6c24687dea8e86ba8b2dd566bf6c0f8b58494ca3bbf5ee0d975c32cbdfa2216"
+    },
+    {
+      "claim_id": "evidence.exercise-chest-danger",
+      "topic_ids": [
+        "expanded-movement"
+      ],
+      "module": "63_ACTIVITY_FOR_HEALTH.md",
+      "heading": "When the approach needs to change",
+      "passage_sha256": "0619a3b79d71e454a9bd62135baffb114903d8cb6aa64800bf0554cc2006ad47",
+      "applicability": "England emergency routing when chest pain accompanies sweating or breathlessness; not exercise clearance.",
+      "sources": [
+        {
+          "source_id": "medical:S460",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "Immediate action required, chest pain",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency routing when chest pain accompanies sweating or breathlessness; not exercise clearance.",
+          "url": "https://www.nhs.uk/symptoms/chest-pain/",
+          "catalog_sha256": "17bf5deae56f486bf1116f2e92fc84241d4110d615ce571db07b67444cb295b6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/chest-pain/",
+          "verified_location": "Immediate action required, chest pain",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 737,
+          "focus_end": 779
+        }
+      ],
+      "section_sha256": "87424812f928e61ae8880482c6f89aec48b616af90f7f3feef249cfcaa1774e2",
+      "focus_start": 737,
+      "focus_end": 779,
+      "review_sha256": "eb79b4f1b5e3174db674f36a1fb6b64609d483e71535cb50fdb802c230932fe0"
+    },
+    {
+      "claim_id": "evidence.topical-compounded-finasteride",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "66_HAIR_LOSS_EVIDENCE.md",
+      "heading": "Tablets, compounded sprays and prescription treatment",
+      "passage_sha256": "5e18e16ac9e5a64fe2f906ca3b0116a2abbe4fba3f861349c85f21cf82d982ee",
+      "applicability": "US compounded topical finasteride. Spontaneous reports describe harms and do not provide an incidence estimate.",
+      "sources": [
+        {
+          "source_id": "medical:S935",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "FDA alert, Safety concerns about compounded topical finasteride products",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "US compounded topical finasteride. Spontaneous reports describe harms and do not provide an incidence estimate.",
+          "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-consumers-potential-risks-associated-compounded",
+          "catalog_sha256": "30c5ed83678090bfe164140b43b7024c7c9f08547212412fe3f07abc0225ea7a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-consumers-potential-risks-associated-compounded",
+          "verified_location": "FDA alert, Safety concerns about compounded topical finasteride products",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 17,
+          "focus_end": 173
+        }
+      ],
+      "section_sha256": "01669d727a0a02da6f8cfb0dc2ddf2318e432210b11c6acd90051c468e71bb05",
+      "focus_start": 17,
+      "focus_end": 173,
+      "review_sha256": "a9345581697fa4b5ac8786ac191c682d2a1ad9adc7fe976fae4701182640dae9"
+    },
+    {
+      "claim_id": "evidence.potassium-salt-exclusions",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "64_HEALTHY_EATING_IN_PRACTICE.md",
+      "heading": "Is a potassium-based salt substitute suitable for a shared meal?",
+      "passage_sha256": "f5c6c454b555c532b5642b9d37a7448aeb543b1a1f8a0311833af3bf63012478",
+      "applicability": "General adult population only. Guideline excludes people with conditions or medicines affecting potassium excretion; excludes children and pregnant women.",
+      "sources": [
+        {
+          "source_id": "medical:S888",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "WHO guideline executive summary, recommendation and remarks, Bookshelf NBK612036",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "General adult population only. Guideline excludes people with conditions or medicines affecting potassium excretion; excludes children and pregnant women.",
+          "url": "https://www.who.int/publications/i/item/9789240105591",
+          "catalog_sha256": "9f0f1e62750edce49c5530a1190fa83011a6f67377459e15a3dbe1a35d1ac897",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK612036/",
+          "verified_location": "WHO guideline executive summary, recommendation and remarks, Bookshelf NBK612036",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 0,
+          "focus_end": 159
+        }
+      ],
+      "section_sha256": "aa642aa8bd29c6176bacf9f7c5378cc1b5a24eba379f6353fa7b91c2c7bafa8a",
+      "focus_start": 0,
+      "focus_end": 159,
+      "review_sha256": "c0d2c9645632ec4deaae96ff5809b93beb391aa4a797761dd8d0e3271de1c02c"
+    },
+    {
+      "claim_id": "evidence.infant-cradle-cap",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "61_HAIR_SCALP_AND_DANDRUFF.md",
+      "heading": "What to do about flakes",
+      "passage_sha256": "f4cac7ed59091d0853235cacdc75c61e356e5e749e652b40dd33bc87958827bd",
+      "applicability": "Infant seborrheic dermatitis is distinct from adolescent and adult dandruff care. No dosing or regimen.",
+      "sources": [
+        {
+          "source_id": "medical:S651",
+          "relation": "supports",
+          "version": "Publisher page checked 2026-12-22",
+          "location": "Scalp conditions, cradle cap",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Infant seborrheic dermatitis is distinct from adolescent and adult dandruff care. No dosing or regimen.",
+          "url": "https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html",
+          "catalog_sha256": "96cf02d7a542ffe23047617cb454ec231ed73ccf96c88dd50c0018531b523b91",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html",
+          "verified_location": "Scalp conditions, cradle cap",
+          "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+          "focus_start": 516,
+          "focus_end": 559
+        }
+      ],
+      "section_sha256": "8001257b0188a63fbcfc8edd0bea2426ece3c75575807d00192f568120cc108f",
+      "focus_start": 516,
+      "focus_end": 559,
+      "review_sha256": "1efc58dde975215bc0bc114ae6eacf1940612ed4f077f04e813afc2abd4b9598"
     }
   ]
 }

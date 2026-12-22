@@ -1,0 +1,3222 @@
+{
+  "schema": "clinical-271-review-v1",
+  "baseline_commit": "2697554",
+  "cohort": "Clinical-role sections without an active exact claim locator at baseline. Join section_id and content_sha256 to docs/medical-section-review.json for the canonical module and editorial scope.",
+  "interpretation": "Historical editorial review decisions. Source IDs identify sources considered. Each listed claim refers only to its specified focus and applicability. Use the live coverage inventory to check current locator status. No clinical signoff.",
+  "decisions": [
+    {
+      "section_id": "38125f44bf39f1351888fea6",
+      "content_sha256": "5df885cf2449c41261eed885127c2f4ab0f727e726900422a985408557837296",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S177"
+      ],
+      "claim_ids": [
+        "medical-note.02-primary-care-38125f44"
+      ],
+      "reason": "England anaphylaxis guidance directly covers sudden airway swelling. This is emergency action, not evidence for the stroke, chest-pain or other routes in the same paragraph."
+    },
+    {
+      "section_id": "81d6e47c82949b000d3ea8bb",
+      "content_sha256": "b22466c6806fed42d133402b5d77e847ad1360e7a5a0dde5f4b7118c61597440",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S470"
+      ],
+      "claim_ids": [
+        "medical-note.03-respiratory-81d6e47c"
+      ],
+      "reason": "England public guidance on ordinary cough. The national page allows bacterial infection or increased complication risk to change the decision; drug-class effectiveness remains separate."
+    },
+    {
+      "section_id": "6efe8a43e9960fc19bff3921",
+      "content_sha256": "595149d9bd48840d6892b430890e50052da924f80ba6e58b393646dd8fce6ff0",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S21"
+      ],
+      "claim_ids": [
+        "medical-note.03-respiratory-6efe8a43"
+      ],
+      "reason": "England options for allergic rhinitis only. Congestion duration, NSAID contraindications and Serbian benzydamine labelling need separate sources."
+    },
+    {
+      "section_id": "36e39ced5b77bb346e0e8d65",
+      "content_sha256": "3a1fa5614786f9852691e220faf439b43dd1bb99f92b1cb23f0d9e4a26537dc3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S08"
+      ],
+      "claim_ids": [
+        "medical-note.03-respiratory-36e39ced"
+      ],
+      "reason": "US CDC distinguishes common-cold viruses from flu and COVID-19. The Russian recommendation and formulation-specific zinc outcomes require independent evidence."
+    },
+    {
+      "section_id": "614370ff244d88bac7e693b6",
+      "content_sha256": "412d850481548b13fadec751253ccb3a9f51f593565897960b982a16d78c6998",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S10"
+      ],
+      "claim_ids": [
+        "medical-note.04-medications-614370ff"
+      ],
+      "reason": "England standard 500 mg adult formulation. Eight tablets is the daily upper limit, not an individual target; low weight, comorbidity, duplicate ingredients and other formulations require separate review."
+    },
+    {
+      "section_id": "ba179db6d1ec9e4daa519178",
+      "content_sha256": "3a27437a35ae3e345122791d0cbc2c73e04bbad8e449dbfec701b5c7f6261a9a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S72"
+      ],
+      "claim_ids": [
+        "medical-note.04-medications-ba179db6"
+      ],
+      "reason": "England NHS specifically says not to double sertraline after a missed dose. Other products require their own instructions. Manufacturer label rights for the broader sertraline safety examples were not established."
+    },
+    {
+      "section_id": "8be8253413a898bdadd68f39",
+      "content_sha256": "11f73772c69c718dc165d93a70313a0c697c731822355e253f17984bd7cea3e7",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S690"
+      ],
+      "claim_ids": [
+        "medical-note.05-allergy-skin-eyes-8be82534"
+      ],
+      "reason": "MedlinePlus identifies false positives and the need to interpret the measured IgE with symptoms. The focus excludes severity prediction and eligibility for food challenge."
+    },
+    {
+      "section_id": "b6d0b7190b7e2763faa55bae",
+      "content_sha256": "32a7af7f3f165579d3fd0f52432c63da19f5621669ffd16832a14caecb0cf224",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S21"
+      ],
+      "claim_ids": [
+        "medical-note.05-allergy-skin-eyes-b6d0b719"
+      ],
+      "reason": "England symptomatic options without selection of product, technique or dose. This source does not diagnose rhinitis from the symptom list."
+    },
+    {
+      "section_id": "035675c33310293070fb0028",
+      "content_sha256": "4fe2365a7dac3e00bd279388ab2d36611bdc68cd70be490f28585efbadfe8f92",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S23"
+      ],
+      "claim_ids": [],
+      "reason": "GINA's FAQ explicitly links variable symptoms with objective airflow variation. Its permission page requests approval for reproducing material; no applicable permission was established. The UK patient overview is not a substitute for GINA's complete diagnostic criteria."
+    },
+    {
+      "section_id": "eca9d95902a11c6154eaf62f",
+      "content_sha256": "f80aa4f69e0a0371860597839825344413420040eff3ef7f7ace665fe3e631b4",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S478"
+      ],
+      "claim_ids": [
+        "medical-note.05-allergy-skin-eyes-eca9d959"
+      ],
+      "reason": "Red-eye context in England: new loss or change of vision is an emergency; a very painful red eye warrants urgent advice. The source does not establish generic skin-disease or steroid treatment from a photograph."
+    },
+    {
+      "section_id": "b455c5300def79d2f7e5f974",
+      "content_sha256": "1cc9cd7be3fe880e143631282da6d83d57f02851fbbf5d9eb6bb2e23599a3c6b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S792"
+      ],
+      "claim_ids": [
+        "medical-note.06-psychiatry-b455c530"
+      ],
+      "reason": "England adults starting antidepressants. Review frequency is described nationally; personal risk and the responsible service govern the plan."
+    },
+    {
+      "section_id": "756e45ffaa6d1bfaca56c64d",
+      "content_sha256": "54813953dc9b12337b366a7231f2b18d3effd0c456c2d5a030fe4d81fb4f3556",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S792"
+      ],
+      "claim_ids": [
+        "medical-note.06-psychiatry-756e45ff"
+      ],
+      "reason": "Prescriber-supervised gradual withdrawal in England, with no universal dose reduction, splitting instruction or duration for an individual."
+    },
+    {
+      "section_id": "bb97494923399c12f91168cc",
+      "content_sha256": "fa0d04a560e3bbc4859a88deb508225190e37a57a011780b809de03a966efc23",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S27"
+      ],
+      "claim_ids": [],
+      "reason": "The US DailyMed label sections on serotonergic coadministration and bleeding are manufacturer-supplied; hosting does not grant the label's reuse rights. NHS public patient advice confirms interaction categories, not the exact label or driving clearance."
+    },
+    {
+      "section_id": "724cde9992b513e8a2ba4157",
+      "content_sha256": "cc667eee6e15f64f823ef0eeb0170783f94200576709a11e18378064146c3f3f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S205"
+      ],
+      "claim_ids": [
+        "medical-note.07-labs-prevention-metabolism-724cde99"
+      ],
+      "reason": "US screening in adults aged 18 years or older without known hypertension. Confirmation precedes starting treatment; this is not emergency triage or a local treatment target."
+    },
+    {
+      "section_id": "24477c20ad537b157476e7d7",
+      "content_sha256": "cb25286431ee4b4e24b0730eff9caee25ea3267bca60987694a4e5294ce7613a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S30"
+      ],
+      "claim_ids": [
+        "medical-note.07-labs-prevention-metabolism-24477c20"
+      ],
+      "reason": "US USPSTF addresses asymptomatic nonpregnant adults aged 35–70 with overweight or obesity. Other endocrine screening and an individual person's eligibility are outside this recommendation."
+    },
+    {
+      "section_id": "ee904a60ae3ab91dd45f3f81",
+      "content_sha256": "aad8ac7d497f151ad1c74adc7a40e959cbe37f0f83d77fc13c345defb0960032",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S32"
+      ],
+      "claim_ids": [
+        "medical-note.07-labs-prevention-metabolism-ee904a60"
+      ],
+      "reason": "US CDC states one documented MMR dose or other presumptive immunity is sufficient for most adults; special populations differ. This does not establish a current Serbian schedule or BCG protection."
+    },
+    {
+      "section_id": "d84d2d3341a75bc03ecf9939",
+      "content_sha256": "fbab5233e2429efd9f9db418300ab8cd98457f903a554bf04294598710737c18",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S39"
+      ],
+      "claim_ids": [
+        "medical-note.08-medical-ai-d84d2d33"
+      ],
+      "reason": "Goh et al.'s 50-physician experiment measured case reasoning scores. The interval includes zero; the experiment cannot establish safety of medical self-treatment or effectiveness of newer models."
+    },
+    {
+      "section_id": "6723ce4361c0a213f4bf49a1",
+      "content_sha256": "984d414fad8352642fc8f4247870b1c9f29c19988de94f52ee016411e8bb4ebe",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S962"
+      ],
+      "claim_ids": [
+        "medical-note.08-medical-ai-6723ce43"
+      ],
+      "reason": "US Annalise device triages a worklist for review. It cannot diagnose or exclude pneumothorax; the BoneView and ChatGPT model experiments have distinct populations."
+    },
+    {
+      "section_id": "0a887714f10184708f052c67",
+      "content_sha256": "9405fb385ac01edd2086adbe7b05024d36cfe5a86602393222e6da69fb1163c8",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S544"
+      ],
+      "claim_ids": [
+        "medical-note.11-pharmacology-foundations-0a887714"
+      ],
+      "reason": "WisTech Open's educational unit defines excretion as elimination. This focus does not establish renal dose adjustment, total-body clearance assumptions or half-life models."
+    },
+    {
+      "section_id": "a3ec342c4c479608cd2a31d0",
+      "content_sha256": "225e4cf534cc300a7524ccd6afd4abd8c946d70423f99c6736a3276f6b996033",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S547"
+      ],
+      "claim_ids": [
+        "medical-note.11-pharmacology-foundations-a3ec342c"
+      ],
+      "reason": "The example supports a binding-induced response for receptor-mediated drugs only. No quantitative concentration-effect relation across agents, doses or pathophysiology was reviewed."
+    },
+    {
+      "section_id": "27e5d9f86e0cfd11bf409a67",
+      "content_sha256": "95e8622930fb72f6175ca87cf9817f0d1d34ae470dad37494027d0fe117ff901",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S78"
+      ],
+      "claim_ids": [
+        "medical-note.11-pharmacology-foundations-27e5d9f8"
+      ],
+      "reason": "US FDA-approved generic products. Allowable excipient differences do not establish clinical intolerance or local substitution outside the US. Modified-release manipulation needs product-specific evidence."
+    },
+    {
+      "section_id": "6689756ae2a8d1721d58cfcd",
+      "content_sha256": "37993d923a9b914b4bdc0ceba689bdf29dbb61d523114c9efc5f5c6c71fc64b2",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S70"
+      ],
+      "claim_ids": [
+        "medical-note.11-pharmacology-foundations-6689756a"
+      ],
+      "reason": "FDA describes inhibition of intestinal CYP3A4 increasing exposure for some medicines. This supports one direction of interaction; codeine activation, induction timing and dose separation need separate sources."
+    },
+    {
+      "section_id": "e1cbdf9db88b04607f7fef2a",
+      "content_sha256": "ade9758a88c22aab665ceb2e5e48270863489d19934be72d809fcb699aa121ef",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S70"
+      ],
+      "claim_ids": [
+        "medical-note.12-drug-interactions-e1cbdf9d"
+      ],
+      "reason": "FDA independently distinguishes intestinal CYP3A4 and transporter effects, using selected oral medicines. This supports mechanism categories only; no general spacing, induction or prodrug rule follows."
+    },
+    {
+      "section_id": "096cca8cf007377b514f1ffb",
+      "content_sha256": "597019eb3bad74cf799d0b206662bc9d7095d1be155db732f5e7c874b1d1e584",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S70"
+      ],
+      "claim_ids": [
+        "medical-note.12-drug-interactions-096cca8c"
+      ],
+      "reason": "US FDA specifically describes reduced absorption of fexofenadine and notes orange and apple juice can also affect it. This does not cover other drug pairs in the table."
+    },
+    {
+      "section_id": "949c83f38a7429b57a1edfd5",
+      "content_sha256": "f4b178b4530c69bc119a6e62c285c8779c5fab05635b5ea2a0524a517585b988",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S177"
+      ],
+      "claim_ids": [
+        "medical-note.15-allergology-949c83f3"
+      ],
+      "reason": "England NHS lists rash as possible rather than required. Focus excludes observation duration, medication doses and bronchodilator comparison."
+    },
+    {
+      "section_id": "6cf7239124a040c4a46c1cf4",
+      "content_sha256": "dc540144e587223a497e092c9e7c0d8f8959d5988638b48afb8a4c3fe8a7951f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S690"
+      ],
+      "claim_ids": [
+        "medical-note.15-allergology-6cf72391"
+      ],
+      "reason": "A positive allergy blood test can occur without clinical allergy. No quantitative false-positive rate, food-specific severity prediction, IgG interpretation or skin-test clearance follows."
+    },
+    {
+      "section_id": "c87872b77d8c82d82f23f963",
+      "content_sha256": "9361c7658fdf54e57a7ea337d0e8da3b0384bc4847433129fc1bc21968c4bd88",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S643"
+      ],
+      "claim_ids": [],
+      "reason": "The 2020 peanut parameter's question on forecasting severity includes a conditional recommendation and low certainty. The AAAAI-hosted publisher PDF is copyrighted; the general blood-test page cannot establish that peanut-specific recommendation or its certainty. Hold the parameter-specific link pending rights review."
+    },
+    {
+      "section_id": "93089b5437c978263681a448",
+      "content_sha256": "8f9557da7412a2cacea30f20dfd2a7a1650c5c9bb3300f20722c2122f9482b8c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S809"
+      ],
+      "claim_ids": [
+        "medical-note.15-allergology-93089b54"
+      ],
+      "reason": "NHS identifies drowsy and less-sedating examples, with residual drowsiness possible. This does not rank efficacy across rhinitis treatments or confer fitness to drive."
+    },
+    {
+      "section_id": "b418d4a38325559cbd5d95e5",
+      "content_sha256": "487b44aec5a28cef0021c9f1acb4bb6bac2f8c08c5bbd3561c357ddb2517a857",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S96"
+      ],
+      "claim_ids": [
+        "medical-note.15-allergology-b418d4a3"
+      ],
+      "reason": "NHS lists several non-food triggers. The passage does not establish an individual trigger or an urticaria treatment or drug challenge algorithm."
+    },
+    {
+      "section_id": "33439fbc270712ffe79fd9c5",
+      "content_sha256": "fcde0cca346ba1f2d1c0ba4b9cfd84db6e7ebb634ea586a8936f7d99bc0438df",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S690"
+      ],
+      "claim_ids": [
+        "medical-note.15-allergology-33439fbc"
+      ],
+      "reason": "Clinical allergy can be absent despite a positive test. No target panel, IgG diet, contact-allergy patch protocol or immunotherapy eligibility follows."
+    },
+    {
+      "section_id": "5bad1da9685dd1150a7d064d",
+      "content_sha256": "150fee0d3a28b69c4af70fa38277dbccf4bfb895a3c087ee25779c8281cc9c64",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S478"
+      ],
+      "claim_ids": [
+        "medical-note.15-allergology-5bad1da9"
+      ],
+      "reason": "England NHS red-eye emergency criteria. Welsh pharmacy product options, age restrictions and use of adrenaline require separate sources."
+    },
+    {
+      "section_id": "01ec24cd7b10e6e1272b8a53",
+      "content_sha256": "3900f5c0b87ae927b49ea4a94c8923fa1e9f5810c253c32fb7ae1ff717d6f951",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S102"
+      ],
+      "claim_ids": [
+        "medical-note.16-laboratory-literacy-01ec24cd"
+      ],
+      "reason": "CBC measures counts, haemoglobin and MCV. An abnormal finding may suggest anaemia but cannot determine its cause. Other analyte families in the table need separate evidence."
+    },
+    {
+      "section_id": "63874043dd8d65fe23c58a91",
+      "content_sha256": "ecd41a2d2e3f4e7ff2d76e2ef3e40343c2af5e638e39f6c98c2ea59f2b72394c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S28"
+      ],
+      "claim_ids": [
+        "medical-note.16-laboratory-literacy-63874043"
+      ],
+      "reason": "General medical test literacy: certain positive results require further testing. Decision thresholds and D-dimer performance in eligible VTE pathways need guideline-specific verification."
+    },
+    {
+      "section_id": "f8365faa802ec88b635916b1",
+      "content_sha256": "3ce1a74d507a9150e48e40162b66640a31e81579e3d433a9ec6fb1c6bc8277f0",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S107"
+      ],
+      "claim_ids": [],
+      "reason": "Serbia's 2026 Batut PDF confirms a hepatitis B birth dose in its section 1.5. Its current reuse conditions were not established; a joint Serbian/Russian age table would also need a separately verified Russian edition and amendments."
+    },
+    {
+      "section_id": "59c910cb62fd2dd1c11ffe33",
+      "content_sha256": "d73d6965e4c18b432590b3bd9d95e36282f86d905fcafb64c97bc7a3d3d2fd64",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S109"
+      ],
+      "claim_ids": [
+        "medical-note.17-vaccination-59c910cb"
+      ],
+      "reason": "WHO's resume-without-repeating rows concern specified antigens and intervals. They do not determine eligibility after interrupted travel vaccination or substitute for local catch-up assessment."
+    },
+    {
+      "section_id": "7a210beb83c7d73d1500ca0a",
+      "content_sha256": "13e6d42a74666b3534388d51da0c20aa5f7d82d7d38176f4212f1f36ec67fee0",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S112"
+      ],
+      "claim_ids": [
+        "medical-note.18-treatment-evidence-and-homeopathy-7a210beb"
+      ],
+      "reason": "US regulatory status only. Effects by condition, dilution or comparator require independent efficacy evidence; safety cannot be inferred from the absence of approval."
+    },
+    {
+      "section_id": "dbace2f9d91fcb5665d58083",
+      "content_sha256": "80ae84ce650e8fb0e301e5ab4ca316f857e4615a4cc61895ebb735867520eff0",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S470"
+      ],
+      "claim_ids": [
+        "medical-note.18-treatment-evidence-and-homeopathy-dbace2f9"
+      ],
+      "reason": "English NHS advice applies to ordinary cough and allows bacterial disease or risk of complications to change the decision. Other watchlist drugs, formulations and indications are separate."
+    },
+    {
+      "section_id": "4ac9c76644588ff9ca31cb5b",
+      "content_sha256": "645528842a6598018a63a9f314e9ad649dde136e026e141d7ec536e7fda08f42",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S28"
+      ],
+      "claim_ids": [
+        "medical-note.22-lab-identity-and-feedback-4ac9c766"
+      ],
+      "reason": "MedlinePlus explains variation with testing methods. Correct unit conversion and comparison of result flags remain distinct record-handling decisions."
+    },
+    {
+      "section_id": "12f5f92bc198f6d5ea706a73",
+      "content_sha256": "f7a88091c170e114bfe4542ef6ba5ecbeaa3f1b0e5c79d70f5a491350f5af0dd",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S548"
+      ],
+      "claim_ids": [
+        "medical-note.28-specialty-and-life-stage-routing-12f5f92b"
+      ],
+      "reason": "England thresholds for urgent care in infants, interpreted by chronological age. Serious illness can occur below these temperatures; milestones and growth standards need other sources."
+    },
+    {
+      "section_id": "0c46d4f46a8f20bd9b2b05c8",
+      "content_sha256": "ccf17452656e5306a2a184ebc2b6f6a0bf28e597eb657151f19af90069b4345a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S167"
+      ],
+      "claim_ids": [
+        "medical-note.28-specialty-and-life-stage-routing-0c46d4f4"
+      ],
+      "reason": "England guidance includes any amount of vaginal bleeding after menopause. This does not estimate an individual's cancer risk or establish pregnancy or postpartum pathways."
+    },
+    {
+      "section_id": "7905e1906495adc85abd8255",
+      "content_sha256": "f3734fab69131514561286fe4964c1dd16f5ed249b99878ef701226cb962aa55",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S168"
+      ],
+      "claim_ids": [
+        "medical-note.28-specialty-and-life-stage-routing-7905e190"
+      ],
+      "reason": "England emergency assessment for sudden severe pain; associated nausea or abdominal pain is also a trigger. No ultrasound or treatment timetable inferred. Urinary retention is separate."
+    },
+    {
+      "section_id": "03a524c95114e32aa3a749cc",
+      "content_sha256": "9b7d0f7666e4f3ce699a7fc391fd929bd506f4939981212a3a7328f3f01122c6",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S170"
+      ],
+      "claim_ids": [
+        "medical-note.28-specialty-and-life-stage-routing-03a524c9"
+      ],
+      "reason": "Suspected dental abscess in England. Eye features mean swelling, pain or sudden sight problems. Definitive management, dental antibiotic eligibility and children's oral care require separate evidence."
+    },
+    {
+      "section_id": "b7eb64f9cb530b0e4875aab0",
+      "content_sha256": "741cf0e0fda36e9f93eff999b7118ce0c73637764c14f964ced93bf54ebce065",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S172"
+      ],
+      "claim_ids": [
+        "medical-note.28-specialty-and-life-stage-routing-b7eb64f9"
+      ],
+      "reason": "England urgent assessment when floaters newly appear or increase, or with new flashes, dark shadow or sudden blurring. No retinal diagnosis or orthoptic efficacy follows."
+    },
+    {
+      "section_id": "b1ccb23fec3b1237927c18e4",
+      "content_sha256": "ad701600eb32c12d6f644dccacf8ca5f6ca5177c4db60adc09d95f0b806ce1ce",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S175"
+      ],
+      "claim_ids": [],
+      "reason": "The ACR/RSNA page confirms MRI does not use ionizing radiation, but its terms prohibit commercial reproduction and multiple distribution. Hold the source-specific pin pending suitable permitted agency evidence; individual implant safety requires device-specific assessment."
+    },
+    {
+      "section_id": "4be62cebcc239029faf2145c",
+      "content_sha256": "0569ea634f255779eff9eac3acb10ebbb68029ecf53744cae6d42cbfba08e449",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S177"
+      ],
+      "claim_ids": [
+        "medical-note.28-specialty-and-life-stage-routing-4be62ceb"
+      ],
+      "reason": "Suspected anaphylaxis using the prescribed auto-injector with emergency assistance. No device-specific dose, diagnostic asthma criterion or food-test indication."
+    },
+    {
+      "section_id": "4c86c3de022a4a15d6195a9e",
+      "content_sha256": "9bd523e0d9e13412cc6540ec82989e61f61b7cdca985f3e07d45768e5b5d872f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S486"
+      ],
+      "claim_ids": [
+        "medical-note.28-specialty-and-life-stage-routing-4c86c3de"
+      ],
+      "reason": "England back pain with new symptoms in both legs, perineal numbness, or bladder/bowel change warrants emergency assessment. General rehabilitation progression and modalities need separate evidence."
+    },
+    {
+      "section_id": "8aed56782b2a7710fde0a0c2",
+      "content_sha256": "5b18dea0a3bcf571beadca02530a095ff14596544d0cf2e285190668172b2f86",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S205"
+      ],
+      "claim_ids": [
+        "medical-note.29-prevention-nutrition-and-shared-decisions-8aed5678"
+      ],
+      "reason": "US adults without known hypertension. The scope excludes acute symptoms and the screening eligibility examples for breast, colorectal and lung cancer."
+    },
+    {
+      "section_id": "a386f8acd6b4f3e9185a2c99",
+      "content_sha256": "c977bed4eb858499fbeb135828a88c38a2b2c17fb798e0c2ca0542a849b8ad17",
+      "decision": "not_claim",
+      "source_ids": [
+        "medical:S107"
+      ],
+      "claim_ids": [],
+      "reason": "Batut's 2026 PDF title confirms the identity of a national instruction. The paragraph documents schedule retrieval, programme version and the need to check amendments; no intervention effect, interval or eligibility is asserted for a particular vaccine."
+    },
+    {
+      "section_id": "0b0ce1ba14a8e65e49908d21",
+      "content_sha256": "1265b817588600a21aef26f26493ff0aabdfe47f819181ead805eb43fffe388e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S114"
+      ],
+      "claim_ids": [
+        "medical-note.29-prevention-nutrition-and-shared-decisions-0b0ce1ba"
+      ],
+      "reason": "NCCIH distinguishes clinically relevant active ingredients in some products from alcohol in liquids. Independent evidence for broad preventive check-ups and the Australian review's outcomes remains separate."
+    },
+    {
+      "section_id": "8d0f27f282bf2614e94156f8",
+      "content_sha256": "df55b2281119c685183e37defb66a525b50e520ceab047bb8f5449084da20777",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S188"
+      ],
+      "claim_ids": [
+        "medical-note.29-prevention-nutrition-and-shared-decisions-8d0f27f2"
+      ],
+      "reason": "Population dietary guidance; not a therapeutic diet for malnutrition or individual eating disorders. The comparative cardiovascular programme outcomes come from a different study."
+    },
+    {
+      "section_id": "78c3f962ca4bfc8d498f4f3d",
+      "content_sha256": "1584dfc14e222e9aef3e0b9ac108c7835f3dd7fbf28559f6d6590e459ed0116d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S770"
+      ],
+      "claim_ids": [
+        "medical-note.29-prevention-nutrition-and-shared-decisions-78c3f962"
+      ],
+      "reason": "Population recommendation accommodates equivalent combinations. It does not quantify individual mortality benefit or clear people with pregnancy, disability or symptoms for exercise."
+    },
+    {
+      "section_id": "acb550e3f4251c6c066371a2",
+      "content_sha256": "2d4cc82524dff20f09d370a6e44108788817815046da43e250302c42de395889",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S192"
+      ],
+      "claim_ids": [],
+      "reason": "The cited 2017 prospective-cohort meta-analysis concerns reported sleep duration and mortality. Its identified PubMed locator presented an access check, and general adult sleep guidance cannot substantiate the study-specific curve, design or search date."
+    },
+    {
+      "section_id": "9224113114a905b8a29775b4",
+      "content_sha256": "be9b49ee4bdd1455aac2a19af21997edd105a157f7d7f1ea40f4aa16604fcda2",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S207"
+      ],
+      "claim_ids": [
+        "medical-note.29-prevention-nutrition-and-shared-decisions-92241131"
+      ],
+      "reason": "Population guidance acknowledges some risk at low exposures. No personal withdrawal plan, cigarette cessation treatment or national drinking limit is established."
+    },
+    {
+      "section_id": "cdd797d42333e441ac875609",
+      "content_sha256": "b72d80fc3599c75e121503cd11a7578776fc959065e3cffca45e44798864de4a",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S213"
+      ],
+      "claim_ids": [],
+      "reason": "Batut's Serbia page directly describes ages 25–64 and the interval after two normal Pap tests, but shows an undated programme description and an all-rights-reserved footer. Matching provider reuse terms and current programme implementation remain unverified."
+    },
+    {
+      "section_id": "e7ed909049dfabcb6762012a",
+      "content_sha256": "42e64c395d6cf9b916dd6e560c34db35fb92789cb91ad849a9ec7acdb659a090",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S225"
+      ],
+      "claim_ids": [
+        "medical-note.34-genetic-annotation-and-interpretation-e7ed9090"
+      ],
+      "reason": "Tandy-Connor et al., 2018. The 40% refers to variants submitted for clinical confirmation, not any consumer's genotype accuracy or predictive value. Confirmation assay choice is a separate decision."
+    },
+    {
+      "section_id": "004744393691157816ab75b7",
+      "content_sha256": "621d7a1adc92e07268475a3e45a59bc7dda1e95f56b7e53c0aeb417887289f95",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S226"
+      ],
+      "claim_ids": [],
+      "reason": "The legacy NIA genetics URL was unavailable; the current NIA fact sheet and the Medical Genetics Summaries entry did not expose a verifiable passage here. Genotype-specific onset forecasts, ancestry effects and clinical testing scope cannot be inferred from a general dementia overview."
+    },
+    {
+      "section_id": "7656f51f73dddc919ce34030",
+      "content_sha256": "691ab1c9137214932df9162ee4af85beb14e3c1fffcfd89d157fdcc075bdd636",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S227"
+      ],
+      "claim_ids": [
+        "medical-note.34-genetic-annotation-and-interpretation-7656f51f"
+      ],
+      "reason": "NEI reports that trial benefit concerned intermediate or late AMD. This claim does not validate supplements for carriers of an ARMS2 or CFH variant without established retinal disease."
+    },
+    {
+      "section_id": "fc3692db9112465fb3df2d9c",
+      "content_sha256": "f604b7358efc0909a519ee1bbfc78cd221f785a59635855aa4ea817ef91c3682",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S229"
+      ],
+      "claim_ids": [
+        "medical-note.34-genetic-annotation-and-interpretation-fc3692db"
+      ],
+      "reason": "NIDDK describes clinical HLA testing. A single consumer tag does not inherit the exclusion value of comprehensive typing. The pin does not establish tag performance across ancestries."
+    },
+    {
+      "section_id": "ce4f37df4bb84b929c83ca34",
+      "content_sha256": "092fb1ef0592e617c874d2afbfc2787c24f1f2bdc6ae659d10d90e51be1e7df7",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S230"
+      ],
+      "claim_ids": [],
+      "reason": "The cited 1998 case report's PubMed locator presented an access check. A single selected case could support non-immunity but not its frequency; individual prevention advice and interpretation of an array proxy require different evidence."
+    },
+    {
+      "section_id": "0ce2fae92299f46f32fc4e39",
+      "content_sha256": "4f62f9c0f70ea0588ec1001338c0457231550d2531b98e7e58ee135ee4495a2e",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S231"
+      ],
+      "claim_ids": [],
+      "reason": "The 2019 atomoxetine supplement identifies CYP2D6 hybrid genes and a concrete missed-allele example. Its publisher/author reuse conditions were not established for that supplement. A single-SNP result remains inadequate for a definitive phenotype."
+    },
+    {
+      "section_id": "a5451b213f8931c191b32b6e",
+      "content_sha256": "9dc923c21f38512818eca06001cbb3c70bb3911b8fe095cb2d2ba9ec4d37f88c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S645"
+      ],
+      "claim_ids": [
+        "medical-note.41-everyday-health-notes-a5451b21"
+      ],
+      "reason": "Adult reflux symptoms, with alternative causes possible. Evidence about emergency chest pain, drug choices and management of alarm features is separate."
+    },
+    {
+      "section_id": "e9870a599c946a705a0eaa72",
+      "content_sha256": "a98d79d5dead501f0420d720fea48fb8e4adf1370281cca9953c8827482dc796",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S649"
+      ],
+      "claim_ids": [
+        "medical-note.41-everyday-health-notes-e9870a59"
+      ],
+      "reason": "Adult long-term insomnia. First-line treatment does not establish that sleep hygiene alone works or justify prescribing time in bed."
+    },
+    {
+      "section_id": "2d0d12c6e189745e4e4659a4",
+      "content_sha256": "7b235ad80035d89db5fde55f8bbd2b586b9c750b04f33c999ba244a1c6b0f15f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S650"
+      ],
+      "claim_ids": [
+        "medical-note.41-everyday-health-notes-2d0d12c6"
+      ],
+      "reason": "NEI's clinical overview describes impaired binocular coordination at near. It does not establish comparative treatment efficacy or effects of generic exercises on refractive error."
+    },
+    {
+      "section_id": "e66db46df83d43b5a32e3ffe",
+      "content_sha256": "6b1c33f64204cd5687a67e64d0cfd6f98b9ae0a0804d607ba5c6fa2f39c5edca",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S651"
+      ],
+      "claim_ids": [
+        "medical-note.41-everyday-health-notes-e66db46d"
+      ],
+      "reason": "MedlinePlus federal summary only. The referral advice does not select a product, regimen or an infant treatment."
+    },
+    {
+      "section_id": "390789622bddf10e9baa4f63",
+      "content_sha256": "37f12a2ce4afc4b82efd95370f012e3e5ec01a0f678ea4d6e885e80923a49338",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S652"
+      ],
+      "claim_ids": [
+        "medical-note.41-everyday-health-notes-39078962"
+      ],
+      "reason": "US CDC favors prompt removal; the note explicitly records conflicting Serbian guidance. This pin cannot settle which instructions govern a particular location."
+    },
+    {
+      "section_id": "f1e700b9b14b16d32cae24bd",
+      "content_sha256": "9c8bc1341eb02f3a6ad04574bc5912f4d426ee810cf97a81f4437343fae9500d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S655"
+      ],
+      "claim_ids": [
+        "medical-note.41-everyday-health-notes-f1e700b9"
+      ],
+      "reason": "WHO first-aid overview, 2019. Immobilization of the person does not authorize a universal pressure method or selection of antivenom."
+    },
+    {
+      "section_id": "787d31d3370a7321d46727a7",
+      "content_sha256": "a0c9dd1ce102f1962ed9f89698eeb79e01b07fba040e0f3ed6091e76908ab7a6",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S645"
+      ],
+      "claim_ids": [
+        "medical-note.42-studied-questions-787d31d3"
+      ],
+      "reason": "Adults with possible reflux. These symptoms do not establish causation, determine medication changes or identify functional dyspepsia."
+    },
+    {
+      "section_id": "986f64cb386bb01117fb6968",
+      "content_sha256": "b7a86f557315079b8157fcb6ccfa82d42aac54a03200291ed195f9c430d659ff",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S659"
+      ],
+      "claim_ids": [
+        "medical-note.42-studied-questions-986f64cb"
+      ],
+      "reason": "Adult test purpose. Endoscopy and biopsy examine different aspects; test ordering, pH monitoring protocol and exclusion of disease need their own evidence."
+    },
+    {
+      "section_id": "a5e9a30e164832326a337b7a",
+      "content_sha256": "1f38b9069c39ee15c46cc7489118a7790a35a520151f6bcae0fbf60afce2e874",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S649"
+      ],
+      "claim_ids": [
+        "medical-note.42-studied-questions-a5e9a30e"
+      ],
+      "reason": "Independent NHLBI overview supports treatment type; no inference about the strength of a particular VA/DoD recommendation or individual sleep restriction."
+    },
+    {
+      "section_id": "8e23cc679b172169e9e3476d",
+      "content_sha256": "aa6f660001906cfdd3317f297d88b3a0f1e96f9754eb68b4a85384159c1c2be2",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S664"
+      ],
+      "claim_ids": [
+        "medical-note.42-studied-questions-8e23cc67"
+      ],
+      "reason": "England shoulder pain that has not improved by two weeks. This is not a waiting period for acute neurological deficits, trauma or progressive weakness."
+    },
+    {
+      "section_id": "fe15944838f0b29c9a69e8be",
+      "content_sha256": "d51069f8954be5bec9e0b8a57270aff5fdb01d7d3b85caf5de2448552ffed3d4",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S650"
+      ],
+      "claim_ids": [
+        "medical-note.42-studied-questions-fe159448"
+      ],
+      "reason": "NEI definition only; comparative symptom, reading and convergence outcomes in the named paediatric trials require their original reports."
+    },
+    {
+      "section_id": "0d2a731109dd527c40d01be0",
+      "content_sha256": "f2bf6b9165ff1cf19a428ef1057d0d4010da895e80251e61340e4506233d72ec",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S651"
+      ],
+      "claim_ids": [
+        "medical-note.42-studied-questions-0d2a7311"
+      ],
+      "reason": "Typical dandruff only. No product ranking, age-specific regimen, fungal diagnosis or photo clearance."
+    },
+    {
+      "section_id": "213d13c9b24d8b3d047562e6",
+      "content_sha256": "6fe2f24e728249b5f7d073fc1c3fe703a564de00cba8af674493b4d10366d1cd",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S672"
+      ],
+      "claim_ids": [
+        "medical-note.43-evidence-sleep-ageing-reproductive-213d13c9"
+      ],
+      "reason": "Difficulty sleeping despite opportunity helps distinguish insomnia from insufficient opportunity. Sleep apnea or circadian testing is a different clinical question."
+    },
+    {
+      "section_id": "592b6878ccde16c0c344b713",
+      "content_sha256": "b9376f1fcab3ac000de5a1981285a50f9e1e2bc904141a05bb6c74e9c32cb6f5",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S675"
+      ],
+      "claim_ids": [
+        "medical-note.43-evidence-sleep-ageing-reproductive-592b6878"
+      ],
+      "reason": "WHO conceptual definition. It does not validate chat administration of ICOPE or predict an individual's function from age."
+    },
+    {
+      "section_id": "7bd9d0b86563ce3adae2b473",
+      "content_sha256": "6fcda6bf76725524e28355d604fdde3b4ad0a697f558587f7fdaaf4473deb4cb",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S247"
+      ],
+      "claim_ids": [],
+      "reason": "WHO's July 2026 second-edition landing page confirms the publication, while the official guideline download was unavailable for verifying recommendation grades and the normal cognition versus mild cognitive impairment split. Retain the historic reading without upgrading it."
+    },
+    {
+      "section_id": "ff4896e28099910bc15e7025",
+      "content_sha256": "8017475f0f3a6b997b4947d245acaa45e70acf4cde29ca31fe9498034b061f58",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S998"
+      ],
+      "claim_ids": [
+        "medical-note.43-evidence-sleep-ageing-reproductive-ff4896e2"
+      ],
+      "reason": "US Lumipulse pTau217/beta-amyloid 1-42 plasma ratio. The formal FDA indication is distinct from the 55-year news-release wording and excludes screening people without symptoms. The lot correction requires its own record."
+    },
+    {
+      "section_id": "23e840f10271041768f60494",
+      "content_sha256": "1417e4e7f978e0f1a0df4149fafb115b2d2f6739806460e6104ce84f50a6bc31",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S361"
+      ],
+      "claim_ids": [
+        "medical-note.43-evidence-sleep-ageing-reproductive-23e840f1"
+      ],
+      "reason": "WHO's 2025 public overview permits clinical diagnosis on symptoms and imaging without surgery as a prerequisite for treatment. It does not verify ESHRE's detailed negative histology, negative imaging or deep-lesion criteria."
+    },
+    {
+      "section_id": "173dab59009b03bbda72c08c",
+      "content_sha256": "88f3112d89328aed773ab6ae64f50a5a74bae996d8016b45abcb5b4740353d41",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S361"
+      ],
+      "claim_ids": [
+        "medical-note.43-evidence-sleep-ageing-reproductive-173dab59"
+      ],
+      "reason": "WHO independently describes surgery for selected symptoms and variable pain outcomes. This is not a reread or reproduction of ESHRE's recommendation grade, deep-disease protocol or fertility outcome estimates."
+    },
+    {
+      "section_id": "20e59b9f60f6fe99aa8cce44",
+      "content_sha256": "2db8f9f7f083bafbfd01c7e598f79a49a76a1dc89d012373e55e98d960a500df",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S205"
+      ],
+      "claim_ids": [
+        "medical-note.44-labs-bp-allergy-children-20e59b9f"
+      ],
+      "reason": "US adults without diagnosed hypertension. Screening confirmation does not determine the tests for secondary causes, paediatric hypertension or an emergency."
+    },
+    {
+      "section_id": "41c0b00fbed01384a9564bd4",
+      "content_sha256": "9bfd3351bbda0d09b6bd1b39a8134cb73e3f2db640c6ea62dc281152d16df3d3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S690"
+      ],
+      "claim_ids": [
+        "medical-note.44-labs-bp-allergy-children-41c0b00f"
+      ],
+      "reason": "MedlinePlus describes false-positive blood allergy results. Severity, food-specific thresholds and regulatory categorization need separate evidence."
+    },
+    {
+      "section_id": "c459c1e7b4e358fda66df21a",
+      "content_sha256": "f3bc38c4fb1b9fe9489100b3fe85452035b342ee2544733f18d2b2b069fcfeae",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S565"
+      ],
+      "claim_ids": [
+        "medical-note.44-labs-bp-allergy-children-c459c1e7"
+      ],
+      "reason": "England age-qualified fever referral. Severe breathing difficulty or inability to wake also needs immediate assessment without a measured fever; this temperature does not classify every age group."
+    },
+    {
+      "section_id": "df6436a6e685dc19447c2b45",
+      "content_sha256": "1eb8bb426dcd8b58f6db272fe5b2c37c9335d38bc3665d48884d34d3b15689fa",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S687"
+      ],
+      "claim_ids": [
+        "medical-note.44-labs-bp-allergy-children-df6436a6"
+      ],
+      "reason": "England breastfeeding guidance, from the fifth day. Nappy count is one observation and cannot establish adequate intake or exclude deterioration."
+    },
+    {
+      "section_id": "383a301020ebbfc6fd18e509",
+      "content_sha256": "653a167aa36fb773ab00963e827eea23503aae704c094a2bef982d7402c24e20",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S747"
+      ],
+      "claim_ids": [],
+      "reason": "The cited PALACE follow-up is a six-month self-report about low-risk adults. Both the JAMA landing page and publisher PDF failed to open; the original study's delabeling efficacy cannot confirm the subsequent telephone sample, denominators or absence of record audit."
+    },
+    {
+      "section_id": "3dcfbce765658406e723bdb8",
+      "content_sha256": "c1c73d5725dbe920fa165fcff1f1ac258a075e0154a6134b8b1ef88b422a6ca9",
+      "decision": "partial",
+      "source_ids": [
+        "psychology:S02"
+      ],
+      "claim_ids": [
+        "medical-note.mhgap-anxiety-brief-cbt"
+      ],
+      "reason": "WHO mhGAP 2023, non-specialist care: the strong ANX2 recommendation has moderate-certainty evidence for adults with GAD or panic disorder. Format preferences, ACT/MCT comparisons and CBT app effectiveness are separate questions."
+    },
+    {
+      "section_id": "eecdc2e145b36e0ee0a0d1d4",
+      "content_sha256": "f43cb990c27fdaf7930e5f49b694ee587e252e41b7ebb0cfae4dee8c120f9d52",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S695"
+      ],
+      "claim_ids": [
+        "medical-note.46-exercise-vision-and-scalp-eecdc2e1"
+      ],
+      "reason": "Johnston et al. 2021 Australian workplace trial. Complete pain data are not a disability outcome; missing follow-up and low adherence limit transfer beyond the observed times."
+    },
+    {
+      "section_id": "129eab3acc5f9c9cee3417b1",
+      "content_sha256": "2ac070e205ad082dd31ac02e3c3046b44d06cb6dd430efcecf3f900717a2bd0c",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S705"
+      ],
+      "claim_ids": [],
+      "reason": "The named US Nizoral 1% DailyMed label separates patients aged 12 or over from younger children. Rights for the manufacturer-supplied text were not established. This product record cannot support comparative shampoo efficacy or another formulation's age limit."
+    },
+    {
+      "section_id": "676bfe6f8b191063b62aa585",
+      "content_sha256": "bb7d30afcb30fcfa5a7d755badb1272156ab1b501a16b66a4f553d928198bb3e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S710"
+      ],
+      "claim_ids": [
+        "medical-note.47-ticks-and-snakebites-676bfe6f"
+      ],
+      "reason": "US travel advice considers destination, activities and expected tick exposure; this does not determine a Serbian resident's schedule, local availability or need for antibiotics after a bite."
+    },
+    {
+      "section_id": "b8c6ff0ac1ce6bb904f2674c",
+      "content_sha256": "cfeb8c00fd74aab3cf1feccf753eacaf2d24351afb59621062db340dec144e3e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S655"
+      ],
+      "claim_ids": [
+        "medical-note.47-ticks-and-snakebites-b8c6ff0a"
+      ],
+      "reason": "WHO lay first-aid priority pending emergency care. Follow local dispatch; no universal compression, antivenom or invasive procedure."
+    },
+    {
+      "section_id": "0f699bdc24ae2bd0478e8459",
+      "content_sha256": "bbece325a31c7ce943cfeb6a7133254a135c147c728c3e5d63bbd86f9a9b0b3c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S655"
+      ],
+      "claim_ids": [
+        "medical-note.47-ticks-and-snakebites-0f699bdc"
+      ],
+      "reason": "WHO describes individual species and geographic variability; a guessed species cannot select an antivenom or establish a current Serbian referral protocol."
+    },
+    {
+      "section_id": "44da8dee89ab8381e4014ec3",
+      "content_sha256": "1db0d2942e6ce8f59f7bf7bbfd436e036df76e07ebbdcf8132f0ee8aee59603d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S207"
+      ],
+      "claim_ids": [
+        "medical-note.57-longevity-and-prevention-44da8dee"
+      ],
+      "reason": "Prevention advice derived from the WHO statement that drinking carries risks even at low levels. It does not quantify lifespan benefit from abstinence or establish a withdrawal plan."
+    },
+    {
+      "section_id": "97210d18616a19e86ba5bde0",
+      "content_sha256": "1315ec1fed868f2d9b5378f4c9d4b63765836d2ec9afa88ceb8c5e0c1cdb669c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S649"
+      ],
+      "claim_ids": [
+        "medical-note.58-adult-sleep-and-regularity-97210d18"
+      ],
+      "reason": "Adult chronic insomnia; the source does not establish comparative effectiveness for each digital product, medication change or combination with sleep apnea treatment."
+    },
+    {
+      "section_id": "168300244b20401ab85bd677",
+      "content_sha256": "126e6f80d378e2dfbb1191bd6660331ae6899aa2443c58de57ce79fc35c2a26a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S648"
+      ],
+      "claim_ids": [
+        "evidence.shift-caffeine-early"
+      ],
+      "reason": "Early-shift caffeine guidance is supported. A pre-shift nap for diagnosed shift work disorder has separate conditional evidence."
+    },
+    {
+      "section_id": "053feb919c81d39007413f18",
+      "content_sha256": "dd47102860684c309f3c4cd2d88f0b34ede32ad456949820925942738862b27b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S241"
+      ],
+      "claim_ids": [
+        "evidence.lactose-breath-symptoms"
+      ],
+      "reason": "The test passage distinguishes gas production and clinical symptoms. Wheat-associated complaints require separate celiac evidence."
+    },
+    {
+      "section_id": "77a1b997ba4e5bb9f7c04903",
+      "content_sha256": "c7934c314ef16d0426d6e1a19e45163e416602e5971585d43dcfad9adee74c4b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S857"
+      ],
+      "claim_ids": [
+        "evidence.diarrhea-rehydration-conditions"
+      ],
+      "reason": "The hydration qualifier is verified. Bloody diarrhea and shock require separate escalation evidence."
+    },
+    {
+      "section_id": "715e61f6ed9ad6e372060957",
+      "content_sha256": "41db2753f3fa35e3bedf6623092e8c6364c027fb3eb54a78389922810934eb2a",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S512",
+        "medical:S513",
+        "medical:S849",
+        "medical:S651"
+      ],
+      "claim_ids": [],
+      "reason": "AAD terms restrict reuse of its shedding and traction passages. The federal MedlinePlus summary names itchy patches and bald spots but does not independently verify the specific scaly patch with broken hairs. The review does not infer a fungal diagnosis from appearance."
+    },
+    {
+      "section_id": "1eb7c25ade7c2361bf6d9ed5",
+      "content_sha256": "8001257b0188a63fbcfc8edd0bea2426ece3c75575807d00192f568120cc108f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S651"
+      ],
+      "claim_ids": [
+        "evidence.infant-cradle-cap"
+      ],
+      "reason": "NLM separates infant care from adult dandruff. Shampoo frequency and Serbian product instructions remain unbound."
+    },
+    {
+      "section_id": "1fc4ee12a6b986376308a17a",
+      "content_sha256": "af2533eb0b8293d5deb3fce095cd327388bf924a09b0bd2dede6cfdb15f5d82a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S768"
+      ],
+      "claim_ids": [
+        "evidence.who-smoking-cessation-options"
+      ],
+      "reason": "The four listed options match WHO. Individual selection and combination NRT need local product guidance."
+    },
+    {
+      "section_id": "7c20e0b5d9566ff8b209f154",
+      "content_sha256": "87424812f928e61ae8880482c6f89aec48b616af90f7f3feef249cfcaa1774e2",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S460"
+      ],
+      "claim_ids": [
+        "evidence.exercise-chest-danger"
+      ],
+      "reason": "The chest-pain escalation criterion is supported. Routine exercise clearance and delayed worsening need separate evidence."
+    },
+    {
+      "section_id": "6ccb00cdc06bf3cb2effbed4",
+      "content_sha256": "aa642aa8bd29c6176bacf9f7c5378cc1b5a24eba379f6353fa7b91c2c7bafa8a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S888"
+      ],
+      "claim_ids": [
+        "evidence.potassium-salt-exclusions"
+      ],
+      "reason": "The full WHO executive summary identifies the exclusions. The shared-pot example and local iodine labeling remain practical considerations."
+    },
+    {
+      "section_id": "d431b69cb8ee2501ad5a6237",
+      "content_sha256": "e773aa5d6b4a80b90b1166c3fe4036dc37752ed0e655517e8c0914abe2268a2b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S901"
+      ],
+      "claim_ids": [
+        "evidence.sleep-watch-no-diagnosis"
+      ],
+      "reason": "The indicated-use boundary is supported. Actual performance and suitability depend on feature version and population."
+    },
+    {
+      "section_id": "f23a24ac079d68e2890698c5",
+      "content_sha256": "bec4c56d70085d28683d1546e298f324a4e00808765805a70fa3d4d48bf6fbb8",
+      "decision": "not_claim",
+      "source_ids": [
+        "medical:S513",
+        "medical:S920"
+      ],
+      "claim_ids": [],
+      "reason": "This opening paragraph routes shedding, thinning and scaling to later diagnostic sections and describes chapter scope. It gives no reproducible diagnostic rule for when waiting causes permanent loss."
+    },
+    {
+      "section_id": "0752494bb50a7370b36d9d8a",
+      "content_sha256": "4d108ad32d983e564f2518f22b529a4b79e87e3c6fd60691e5196a220cb26387",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S928",
+        "medical:S929",
+        "medical:S930",
+        "medical:S933"
+      ],
+      "claim_ids": [],
+      "reason": "The Serbian label contains the 16-week hair counts, but ALIMS limits reuse and the current register endpoint could not be inspected directly. A US manufacturer label and trial-register margin cannot establish Serbian authorization or reconcile the Swedish noninferiority analysis."
+    },
+    {
+      "section_id": "e219009b3d67ff668cf5d74f",
+      "content_sha256": "01669d727a0a02da6f8cfb0dc2ddf2318e432210b11c6acd90051c468e71bb05",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S935"
+      ],
+      "claim_ids": [
+        "evidence.topical-compounded-finasteride"
+      ],
+      "reason": "FDA warning covers transdermal absorption and inadvertent exposure. Oral minoxidil and EU authorized sprays require independent evidence."
+    },
+    {
+      "section_id": "e407d33b20835968bda24f6f",
+      "content_sha256": "e414f73bf2516c8d52e6b187d22163e60bc20dd3ff0d3d821269bd7754768e4b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1068"
+      ],
+      "claim_ids": [
+        "evidence.appendix-perforation-recovery"
+      ],
+      "reason": "Recovery can take longer after perforation. Wound and emergency routes need their own locators."
+    },
+    {
+      "section_id": "361ad68526301867bb16482b",
+      "content_sha256": "e1e44e5fee3055dabda2655171c53210bd4c0f47e660ade69e120fb29e54bde9",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1069"
+      ],
+      "claim_ids": [
+        "evidence.gallbladder-small-meals"
+      ],
+      "reason": "Early meal tolerance is supported. Bile anatomy and return to heavy work need distinct evidence."
+    },
+    {
+      "section_id": "05f8439e2350470108d7f246",
+      "content_sha256": "fcdae585bf4b4bb0a6568d77732f25925ffa5bfdc35eac18ded2ad61b4514730",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1074"
+      ],
+      "claim_ids": [
+        "evidence.asplenia-lifelong-risk"
+      ],
+      "reason": "Lifelong risk is documented. Vaccination and prophylaxis depend on current local guidance."
+    },
+    {
+      "section_id": "247775144564f527543ef486",
+      "content_sha256": "69707b49186b5b35624403c2472cc0a6ba40b6dd126cfd7b6a86f56a363e1e56",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S504"
+      ],
+      "claim_ids": [
+        "evidence.icope-person-centred"
+      ],
+      "reason": "Integrated assessment is supported; a medication count cannot justify deprescribing."
+    },
+    {
+      "section_id": "46e9e428ea747367f8e63f82",
+      "content_sha256": "72dccbe24890f27c616bed060c2daceb5e371b65ddcf56f9ea06852445286f59",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S803"
+      ],
+      "claim_ids": [
+        "evidence.stroke-recovery-domains"
+      ],
+      "reason": "Recovery domains are described; sensory, dental and nutritional causes of cognitive complaints remain separate."
+    },
+    {
+      "section_id": "81682ce0038fcd345ee27220",
+      "content_sha256": "32cf55bfe3015273329b9df121f637ff96ec1b43cdc37671b365280527cd0e28",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S795"
+      ],
+      "claim_ids": [
+        "evidence.physiotherapy-postop-function"
+      ],
+      "reason": "Postoperative physiotherapy goals are described by NHS. Weight-bearing progression remains a decision for the treating team."
+    },
+    {
+      "section_id": "6b22f07fcd59cd0f1a3ffbe8",
+      "content_sha256": "ca2dd8b94e1b9f90769c2165ed430cb77060f5754370afe827b8d2ec958c3bd9",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S803"
+      ],
+      "claim_ids": [
+        "evidence.stroke-recovery-goals"
+      ],
+      "reason": "Goal setting aligns with NHS stroke recovery guidance. Chronic pain and acute recurrent symptoms need different sources."
+    },
+    {
+      "section_id": "4e4917b6d2a5f1b6155e8999",
+      "content_sha256": "559619d61e6b6d2f33e9f1bde29d1a51a9126693a7ddfa1b7fdff8d654e840a3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1118"
+      ],
+      "claim_ids": [
+        "evidence.dark-nail-band-review"
+      ],
+      "reason": "England guidance supports examination of an unexplained dark nail area. Specific nutritional deficiencies and supplement use remain unbound."
+    },
+    {
+      "section_id": "85e4f0cd95c8cc79fdb2ebfb",
+      "content_sha256": "f2d4a9ad63b8bc04de2d9a4a22356f5560f913477dd5ea5ccb0e0967a460659c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S508"
+      ],
+      "claim_ids": [
+        "evidence.massage-pain-evidence"
+      ],
+      "reason": "Pain outcomes and their limited duration are supported. Provider suitability and condition-specific precautions need separate review."
+    },
+    {
+      "section_id": "6148483655cbfe2582144b75",
+      "content_sha256": "6aaad3675a1e580c9b92b5abe4e60d812a48a4fe34712a17819964511b976e67",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S355"
+      ],
+      "claim_ids": [
+        "evidence.sex-variable-methods"
+      ],
+      "reason": "The framework addresses study design and reporting; individual anatomy, consent and subgroup effects remain distinct."
+    },
+    {
+      "section_id": "a33617eaf92c2497f0499c0c",
+      "content_sha256": "4a919038800667455b9d7ac69798d4cf18f9af170e15a8d0a3ab4861980505d5",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1224"
+      ],
+      "claim_ids": [
+        "evidence.activity-strength-groups"
+      ],
+      "reason": "Weekly strength coverage is supported. Cost and travel comparisons are personal planning judgments."
+    },
+    {
+      "section_id": "bb4be9124eeb73ff88a28b99",
+      "content_sha256": "299bc87135c0821022b4f39e0a7c60f996896578bd1bed9efd742c7b7950bcfa",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1232"
+      ],
+      "claim_ids": [
+        "evidence.strength-modality-hypertrophy"
+      ],
+      "reason": "The meta-analysis supports no clear between-modality hypertrophy difference. Injury risk and specific exercise selection remain outside the comparison."
+    },
+    {
+      "section_id": "5a4033e581d3ad33b672ce67",
+      "content_sha256": "41ee25ac494c5d61da3065ddfb3037ebf0129a0cf9062f88175192c34e4b2590",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1224"
+      ],
+      "claim_ids": [
+        "evidence.activity-resistance-tools"
+      ],
+      "reason": "CDC lists these resistance modalities. The chair and wall examples are only part of a possible routine."
+    },
+    {
+      "section_id": "bfe54e1251293dc0c66455e2",
+      "content_sha256": "740fee7c93f2d4526e14a5cce78ff4a899ec2ae89c8161dbefdec7a84cab13bf",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1236"
+      ],
+      "claim_ids": [
+        "evidence.arthritis-cycling-option"
+      ],
+      "reason": "Cycling is a joint-friendly option. The small laboratory comparison requires distinct biomechanical evidence."
+    },
+    {
+      "section_id": "71905ddf442d1f70feb6e4a4",
+      "content_sha256": "f245702e1383afab1f5121d4b630fc11e0bf746b1b9db0218f9eb5b7c41b8347",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1237"
+      ],
+      "claim_ids": [
+        "evidence.arthritis-water-exercise"
+      ],
+      "reason": "The water-exercise section supports possible functional and pain benefits. Access and safety still constrain choice."
+    },
+    {
+      "section_id": "d3f3da450e184d7dfdd77e5c",
+      "content_sha256": "ca4e21be8ca326e70e034d8b775d50096d310f8f23baed07262e737a9ccc69a8",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S879"
+      ],
+      "claim_ids": [
+        "evidence.tennis-intensity-examples"
+      ],
+      "reason": "Singles and doubles are classified separately. Booked court time cannot establish minutes at either intensity."
+    },
+    {
+      "section_id": "ea448bc17a875b36d48be253",
+      "content_sha256": "dd7a8e7cd40b571bf9edc4c925c5a72cd847da6b4f42e799b8ee9dedc3566142",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1241"
+      ],
+      "claim_ids": [
+        "evidence.football-weight-bearing-review"
+      ],
+      "reason": "Inability to bear weight supports urgent review. Return-to-play readiness needs individual assessment."
+    },
+    {
+      "section_id": "e848e5d2b756496110a6ec8a",
+      "content_sha256": "e4dc7f74ef0f0d765f5978956814430119b78312446cba407787d9fa0f4b293a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1053"
+      ],
+      "claim_ids": [
+        "evidence.home-bp-repeat"
+      ],
+      "reason": "Repeat home measurements are supported by independent CDC guidance. Cuff validation and ambulatory interpretation need separate evidence."
+    },
+    {
+      "section_id": "db348aefd52b59a20056a54f",
+      "content_sha256": "03a209e765a8333cdefd87588a73fb805862ef4e6b20c0fe6a8591e037c609a6",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1065"
+      ],
+      "claim_ids": [
+        "evidence.hypertension-salt-substitutes"
+      ],
+      "reason": "CKD-related potassium risks support caution with substitutes. Antihypertensive combinations and monitoring require product-level evidence."
+    },
+    {
+      "section_id": "0ab7c4daa5144b47794807c5",
+      "content_sha256": "d2ccf3b73f318b25c3ec17f91b7ff50ca87741278a7930321ec268bb6376ef54",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S99"
+      ],
+      "claim_ids": [
+        "evidence.a1c-lab-threshold"
+      ],
+      "reason": "A qualified supplementary source verifies the HbA1c threshold; glucose tests, pregnancy and rescue decisions remain separate."
+    },
+    {
+      "section_id": "0f20011fa4ab0acf58886a13",
+      "content_sha256": "fc4b6c229a002a4880e62feda9c9bd827d504cbee2ddc7567f3241fbed1977fe",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S740"
+      ],
+      "claim_ids": [
+        "evidence.diabetes-medicine-context"
+      ],
+      "reason": "Selection factors are documented. Insulin devices, injection sites and storage remain product-specific."
+    },
+    {
+      "section_id": "e29d673868d90c7bb660463b",
+      "content_sha256": "77277619950687518b56f3f04962c876621c08165f780f3df5bdb0bd7de434d7",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S739"
+      ],
+      "claim_ids": [
+        "evidence.pulmonary-rehabilitation-quality"
+      ],
+      "reason": "The respiratory and quality-of-life goals are supported. Device roles and prescribed oxygen require separate evidence."
+    },
+    {
+      "section_id": "cf08f0250fbaa1de2833be57",
+      "content_sha256": "e7f842f00c92282eb2352918e67ab65c3253a9bd9c0f7b32c739ca309a3887d9",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1035"
+      ],
+      "claim_ids": [
+        "evidence.toothache-biting"
+      ],
+      "reason": "Biting pain has an independent dental referral criterion. Abscess airway routing remains separate."
+    },
+    {
+      "section_id": "ed162a83e27ed871c67f27b4",
+      "content_sha256": "4d3af6ad7b594b41a44896e59bcfabf648b13abe4c83363629e9cc04ea379e72",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1117"
+      ],
+      "claim_ids": [
+        "evidence.cellulitis-hot-swelling"
+      ],
+      "reason": "The localized symptom triad has explicit urgent routing. Deeper infection needs its separate warning-sign source."
+    },
+    {
+      "section_id": "b42f10551977bfcb49c3ee73",
+      "content_sha256": "b7f0ef33f3778ecde59cea7d967126fc8330d69bdc6c9e594be2193b7d6ac0a3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1112"
+      ],
+      "claim_ids": [
+        "evidence.eczema-emollient-fire"
+      ],
+      "reason": "Fabric fire precautions are supported. Eczema herpeticum and general flare triage remain separate."
+    },
+    {
+      "section_id": "7fe39c0d6efb4e577c5d7789",
+      "content_sha256": "26c91ed8f33a9d24bae229c540348a7015f0dfa84c6ccbccfe6ad87ad002b9f1",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1058"
+      ],
+      "claim_ids": [
+        "evidence.contact-dermatitis-irritants"
+      ],
+      "reason": "The irritant mechanism is supported. Patch-test procedures need diagnostic guidance."
+    },
+    {
+      "section_id": "990e28f37af8f1695c447989",
+      "content_sha256": "5cbe415b59a82db9d09595cd1358a533b527a4351c2e8cc52f4edf8b8f5a9078",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1129"
+      ],
+      "claim_ids": [
+        "evidence.pompholyx-infection"
+      ],
+      "reason": "Warning signs apply in pompholyx. Similar hand or foot eruptions require separate assessment."
+    },
+    {
+      "section_id": "4cf7056483801375f7d6c887",
+      "content_sha256": "ba3b7e695198c60aa28fe5812afd41dcbac4a378841a727bad3a50a779c31da8",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1113"
+      ],
+      "claim_ids": [
+        "evidence.psoriasis-joint-review"
+      ],
+      "reason": "Joint assessment is supported. The generalized pustular emergency pathway is a separate issue."
+    },
+    {
+      "section_id": "672a3cbd03f8d80c693c8661",
+      "content_sha256": "0f4add4b034ef72d827509b05b9e5bf1519183a2801483958ee1bc02580ac9da",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1114"
+      ],
+      "claim_ids": [
+        "evidence.acne-gentle-cleansing"
+      ],
+      "reason": "Cleansing frequency is supported. Treatment for scars, nodules or distress requires separate evidence."
+    },
+    {
+      "section_id": "582ffcd20cc4350cd1a80e57",
+      "content_sha256": "c832f2b10fee6d596d12a6f3310ef622a961ee866b1c0313f1a0d6173a7e1b44",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1118"
+      ],
+      "claim_ids": [
+        "evidence.melanoma-nail-review"
+      ],
+      "reason": "Unexplained subungual change is a reason for review. Small lesions and biopsy methods have other sources."
+    },
+    {
+      "section_id": "9486777c9b2d2ef2aae5ee6d",
+      "content_sha256": "a103c3dafca653fb9966249e0988a9b05d113166eac349b146dc3fcafad3ec61",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1119"
+      ],
+      "claim_ids": [
+        "evidence.nonmelanoma-four-weeks"
+      ],
+      "reason": "Duration and symptom list were matched. Histological subtype remains unknown from symptoms alone."
+    },
+    {
+      "section_id": "0dfa2d3b810854bd628ccd9b",
+      "content_sha256": "3639325a796d987f728afbd5e4cab853bc5dc38f4329bea938480b3ac3cc0f19",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1122"
+      ],
+      "claim_ids": [
+        "evidence.melanoma-tanning-beds"
+      ],
+      "reason": "NCI states explicit tanning-booth avoidance. The UK causal overview explains risk but does not itself state that advice."
+    },
+    {
+      "section_id": "ae4e19b259fad4bdb34553fa",
+      "content_sha256": "5b537e8a142b00eec129be618801343211404c7d1c21d69f97e6cff2cfee166d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S102"
+      ],
+      "claim_ids": [
+        "evidence.cbc-mean-cell-volume"
+      ],
+      "reason": "The MCV definition is supported; the larger laboratory table needs specimen-specific and assay-specific evidence."
+    },
+    {
+      "section_id": "2268610c8477a825b84bc88b",
+      "content_sha256": "37130059e2edd8759eabdd13fc3f8470abc81161412235461f8a9400d2932e3f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S455"
+      ],
+      "claim_ids": [
+        "evidence.vus-inconclusive"
+      ],
+      "reason": "VUS interpretation is supported in inherited cancer testing. Urine, stool, pathology and semen results require separate sources."
+    },
+    {
+      "section_id": "8626d671527c6ced1ecff6dc",
+      "content_sha256": "1fc54f3f3166d7d133f75e83b9d8e6d93c6326cef5b72a33d1db1ef11e42763b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S267"
+      ],
+      "claim_ids": [
+        "evidence.unresponsive-speakerphone"
+      ],
+      "reason": "The call sequence is supported. Compression technique, traumatic injury and pediatric pathways are separate."
+    },
+    {
+      "section_id": "c64e2c61a00742950f90f8b2",
+      "content_sha256": "1ab46614742262f1d60933d8552ff12da62672577d2ac6ebf4ae828d61437ad6",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S273"
+      ],
+      "claim_ids": [
+        "evidence.choking-effective-cough"
+      ],
+      "reason": "The effective-cough branch is supported. Maneuvers by age need their own source-specific checks."
+    },
+    {
+      "section_id": "bc0de359edf11cd31d6e8caf",
+      "content_sha256": "e4ad65c96a547eb8a9254a4695047f3142cc690e8bff9b6db418fa8027a22c5e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S268"
+      ],
+      "claim_ids": [
+        "evidence.bleeding-direct-pressure"
+      ],
+      "reason": "RCUK supports firm direct pressure. Limb tourniquets, packing and special wound locations require distinct indications."
+    },
+    {
+      "section_id": "1b7c223f988b7f7748558495",
+      "content_sha256": "b15f3f631aafa2eafd69bd9a739a69e3691ca8b748cd4be055d24a73cd6be44d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S268"
+      ],
+      "claim_ids": [
+        "evidence.drowning-initial-breaths"
+      ],
+      "reason": "Initial ventilation is supported after safe removal. In-water rescue and rescuer training are separate prerequisites."
+    },
+    {
+      "section_id": "1ef13b468a29d6b561b54d38",
+      "content_sha256": "7761beb5e79811275f20cf518d896df953a2375dc6bcb45fc477640120697fdb",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1017"
+      ],
+      "claim_ids": [
+        "evidence.tirabrutinib-response"
+      ],
+      "reason": "The FDA reports this response and interval. Comparative survival and cure were not established."
+    },
+    {
+      "section_id": "3d0ffa0fd7da727e17e8242c",
+      "content_sha256": "e0a2dd86a059f76fe94b6c6196886425c7f8ca1d4da9b672f3d9df018bf5226e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1020"
+      ],
+      "claim_ids": [
+        "evidence.tarlatamab-survival"
+      ],
+      "reason": "The survival medians refer to the randomized comparison. Toxicity and prior approvals require separate locators."
+    },
+    {
+      "section_id": "ab5028cd7e36a230d1d89aed",
+      "content_sha256": "86d8e08897a84754801d4e8fdcaa4fe8d11dfea54a5005786f0c6966ca600fae",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1018"
+      ],
+      "claim_ids": [
+        "evidence.imvigor011-dfs"
+      ],
+      "reason": "DFS is verified separately from overall survival. Evidence cannot transfer automatically to other cancers or tests."
+    },
+    {
+      "section_id": "22c43f01cbf6bc940815699a",
+      "content_sha256": "0e20788b2af85016485412bfc497fd955160d76987265ec019a921cd1df8429a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1023"
+      ],
+      "claim_ids": [
+        "evidence.casgevy-regulatory-ages"
+      ],
+      "reason": "The two regulatory records have distinct age thresholds. Extrapolation and evaluable trial numbers need the approval review."
+    },
+    {
+      "section_id": "e155a62c1a4789148f40a669",
+      "content_sha256": "a6b3af6d76fbd4352488fdcc0198b88300181a348aa05c5a16aa1372fbac98dd",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S361"
+      ],
+      "claim_ids": [
+        "evidence.endometriosis-ectopic-tissue"
+      ],
+      "reason": "The anatomical definition is supported; lesion subtypes and proposed mechanisms require additional evidence."
+    },
+    {
+      "section_id": "38a601f3d0446b7f93e6d52f",
+      "content_sha256": "83753603c2b4bfc8a8094c44c0b14d861f0238aab2350dadf9953e45a1092f3b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S361"
+      ],
+      "claim_ids": [
+        "evidence.endometriosis-global-estimate"
+      ],
+      "reason": "WHO's prevalence denominator matches; local diagnostic delays and individual prediction need other evidence."
+    },
+    {
+      "section_id": "7f33a4d265ea036b7a7a5e2f",
+      "content_sha256": "07688b8e346c21a5a0e910d3149e812214d56fa1cb4ee642a615b41b9e5a74e4",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S368"
+      ],
+      "claim_ids": [
+        "evidence.pelvic-pain-emergency"
+      ],
+      "reason": "Emergency pelvic pain features are explicit. The full differential and pregnancy-related causes require independent confirmation."
+    },
+    {
+      "section_id": "e2abc15d1d3e62c8304aa56f",
+      "content_sha256": "5d13578e3d8844148737176f3f5d9dcdef348ebe2226c9563df669b3afb915cd",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S363"
+      ],
+      "claim_ids": [
+        "evidence.endometriosis-negative-imaging"
+      ],
+      "reason": "The negative-imaging caveat is documented. Indications for laparoscopy and biomarker interpretation need their own focus."
+    },
+    {
+      "section_id": "bd21a53c4616e17348408c9d",
+      "content_sha256": "bb91708e1006c311744331a2f00492226c4bc7b44ea81a078c7003f6e42bada3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S363"
+      ],
+      "claim_ids": [
+        "evidence.endometrioma-cystectomy"
+      ],
+      "reason": "ESHRE supports the bounded comparison. It does not authorize surgery or decide fertility priorities for an individual."
+    },
+    {
+      "section_id": "b077942864bc82217eb5428b",
+      "content_sha256": "eadf07258951d68e6095c61fd449a1a8f73c45b6bfcd6ca36e98fdc48d211623",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S361"
+      ],
+      "claim_ids": [
+        "evidence.endometriosis-inclusive-population"
+      ],
+      "reason": "Inclusive population scope is supported. Postmenopausal hormone therapy and adolescent prescribing need separate evidence."
+    },
+    {
+      "section_id": "0188db0ef769c6268e59670f",
+      "content_sha256": "74f985a736d1db7c35701d957020da2fabe46acbd2a593be7fac7fcee46d9a12",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S627"
+      ],
+      "claim_ids": [
+        "evidence.infant-head-shape-review"
+      ],
+      "reason": "NHS supports assessment for concern about head shape. AAP-specific descriptions and anatomical closure timing are not pinned."
+    },
+    {
+      "section_id": "309d697ba2b9300efffce1e5",
+      "content_sha256": "9c85f663637db8319600f2f7c07f28faa25b9b8f5ac6b4b87521b1e9e755274a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S636"
+      ],
+      "claim_ids": [
+        "evidence.fontanel-crying-flattening"
+      ],
+      "reason": "The source explicitly describes resolution after crying. Persistent tension and altered alertness need urgent assessment."
+    },
+    {
+      "section_id": "1d4b189b30e3d2a6ab57278d",
+      "content_sha256": "8dfc68af9dbf16280db5e3fa9fb6125db9a83c730be26d8c2df22342bf412359",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S623"
+      ],
+      "claim_ids": [
+        "evidence.rickets-skull-wrists"
+      ],
+      "reason": "Specific associated skeletal features are verified. A late-closing fontanel alone cannot establish rickets or justify supplementation."
+    },
+    {
+      "section_id": "0d47f8d0e7abc47814d13a71",
+      "content_sha256": "1e8f1ced292ac4cb0144f641fa44ba049eb417ced862e2dedac4e097c1003f36",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S624"
+      ],
+      "claim_ids": [
+        "evidence.vitamin-duplicate-drops"
+      ],
+      "reason": "The NHS warns against duplicate vitamins. It does not establish a dose based on soft-spot appearance."
+    },
+    {
+      "section_id": "5ff3f1ede402c81cf83ca9b4",
+      "content_sha256": "f1c17cb885b844926abc245b8fa147a0406fba52a9fa37108bf065aca9bbb9bd",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S969"
+      ],
+      "claim_ids": [
+        "evidence.frailty-reduced-reserve"
+      ],
+      "reason": "The report explicitly distinguishes reduced reserve from multimorbidity. Practical support decisions remain person-specific."
+    },
+    {
+      "section_id": "445f0bceec181aaa3fd4d34e",
+      "content_sha256": "9c843b45b91e642bed502513f0239f0ce87a46f49defeff496e35c1d3be33768",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S970"
+      ],
+      "claim_ids": [
+        "evidence.geriatric-exercise-net-benefit"
+      ],
+      "reason": "The net benefit judgment matches this population. Fracture and harm estimates require their own evidence focus."
+    },
+    {
+      "section_id": "4b4b799ee75eed12dd3d966d",
+      "content_sha256": "7641ee7e8166b92058561201396b61e0f6a6711a08eb9e927fc37de9cde5cf75",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S997"
+      ],
+      "claim_ids": [
+        "evidence.osteoporosis-screen-dxa"
+      ],
+      "reason": "Age-based DXA screening is supported. Screening younger postmenopausal women requires a separate risk assessment."
+    },
+    {
+      "section_id": "c10dfbeabbccdd70e17616ce",
+      "content_sha256": "70a4be4ad11d688a52c6c3cac84534e0c6fb8a6b0acf7819320b6d0486aa971b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1248"
+      ],
+      "claim_ids": [
+        "evidence.habit-risk-of-bias"
+      ],
+      "reason": "The review's quality assessment is verified; it does not set a universal habit-formation deadline."
+    },
+    {
+      "section_id": "89e91b42a8a3c6b3a0b23a0c",
+      "content_sha256": "d822216478f5f8a198d25250ba5d897249307dd287e14ffd0ea922bce8891a74",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1249"
+      ],
+      "claim_ids": [
+        "evidence.habit-stable-context"
+      ],
+      "reason": "The context finding is bounded to the student and app samples. Shift-work cues are illustrative adaptations."
+    },
+    {
+      "section_id": "9b7bb8c59ba033b21096e481",
+      "content_sha256": "a872f4a6f39606cc7a2b82d48aacc98861488b34f1dc8cb6df601bb477af5024",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1250"
+      ],
+      "claim_ids": [
+        "evidence.habit-planning-activity"
+      ],
+      "reason": "Average physical activity changed modestly. The chosen fallback and benefit for an individual were not tested by that estimate."
+    },
+    {
+      "section_id": "530c0c252caa068b072a4124",
+      "content_sha256": "aeca2a0bd5f1a619aac873eb4c0f7c87be5fee173339be23d919a3c997be87b6",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1252"
+      ],
+      "claim_ids": [
+        "evidence.habit-milestone-reward"
+      ],
+      "reason": "The guide supports a nonfood reward as a practical option. The lunch and hobby examples are illustrative."
+    },
+    {
+      "section_id": "3a9e1d1f61ce97610eaa15e5",
+      "content_sha256": "96e69945067c509b9f238586927122b8ff32d51a795a8c99fdeb4bfd2937f507",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1249"
+      ],
+      "claim_ids": [
+        "evidence.habit-automaticity-self-report"
+      ],
+      "reason": "Automaticity and repetition were measured separately; personal logging alone cannot diagnose automatic performance."
+    },
+    {
+      "section_id": "15424bedf403bcd1fa5d3aba",
+      "content_sha256": "57d010af2d6ec97a1d86c1151700c381e5f227e0c32556fe37028c19b4c2ce04",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1252"
+      ],
+      "claim_ids": [
+        "evidence.habit-restart-after-lapse"
+      ],
+      "reason": "NIDDK recommends resuming after setbacks. Specific timing and activities must fit the circumstance."
+    },
+    {
+      "section_id": "d384e1e493f1e98f20e93fe3",
+      "content_sha256": "52f6dfe9e92617b6d987d6d7718e64b2f4760c9f103407af7bbd298d12652a32",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1265"
+      ],
+      "claim_ids": [
+        "evidence.gaming-duration"
+      ],
+      "reason": "Duration and impairment appear together in WHO's definition. Hours spent gaming are not diagnostic."
+    },
+    {
+      "section_id": "51ae69bf272f8dc0575fb419",
+      "content_sha256": "2cc05d597132cc995bd79b0f5fd57fa61feae1cc670d31ddc3ce1fdf01d1882f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1267"
+      ],
+      "claim_ids": [
+        "evidence.gambling-essential-bills"
+      ],
+      "reason": "Bill protection is explicit; specific operator self-exclusion mechanisms require separate verification."
+    },
+    {
+      "section_id": "05b60ef1c2ead831b068f44e",
+      "content_sha256": "e5984f06583cca1793ef4e7d7a6bb8e5fe971cd2c2046f550a9d743b5ad89e48",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S970"
+      ],
+      "claim_ids": [
+        "evidence.healthy-ageing-fall-rate"
+      ],
+      "reason": "The pooled repeated-fall endpoint is verified. Serious injury in LIFE differs from the pooled fall rate."
+    },
+    {
+      "section_id": "6dc775b382ad3dda0c77db90",
+      "content_sha256": "69de08a1f93e356c65042509fe0db2a4a170d1ccfe334c74d5bcf1c4c47d1ec5",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S990"
+      ],
+      "claim_ids": [
+        "evidence.react-followup-available"
+      ],
+      "reason": "The 24-month primary analysis denominator is verified from the printable results chapter. Performance scores do not establish independent living duration."
+    },
+    {
+      "section_id": "d87fbedeccef61cf14d52127",
+      "content_sha256": "6cf375eefea27f56dcbe75fedcec343d4135d1f150347c293037af5beb604155",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S991"
+      ],
+      "claim_ids": [],
+      "reason": "PrAISED used informant-rated daily function as its primary outcome. Direct BMJ and institutional full-text requests did not return inspectable final results and rights together. Search excerpts and a prepublication proof do not establish the imputed estimate or secondary cognitive findings."
+    },
+    {
+      "section_id": "ea880a747e6f4f597f4e0fd9",
+      "content_sha256": "0bc035481fe03f9ab9564ca4f551de0e62a231e70abb14d3c717ef968205a409",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1046"
+      ],
+      "claim_ids": [
+        "evidence.ct-xray-generation"
+      ],
+      "reason": "The FDA describes the source and detection of radiation. Contrast selection and allergy need a separate source."
+    },
+    {
+      "section_id": "622c698c7354d3ae4990ee2d",
+      "content_sha256": "a6458be5245ae8053d5bbaef1799081589a58caaee321f023a5ed9d906162ff0",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S983"
+      ],
+      "claim_ids": [
+        "evidence.zinc-serum-variation"
+      ],
+      "reason": "Serum variation is supported. It does not demonstrate infection prevention or the safety of chronic high doses."
+    },
+    {
+      "section_id": "03ef070a33fdb5fada797b07",
+      "content_sha256": "e56695079be89d951ffc81cec41798bf7d6bf3a4c931c8386e32a53e7320aa03",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S297"
+      ],
+      "claim_ids": [
+        "evidence.asthma-symptoms-review"
+      ],
+      "reason": "Nocturnal symptoms and limited activity warrant review. Peak flow interpretation is individualized."
+    },
+    {
+      "section_id": "399d5322c7eb2634529aa9d0",
+      "content_sha256": "2e06e2929a82e76e3db3d974567fbea80425090373f4463460040d4e3177ee9e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1058"
+      ],
+      "claim_ids": [
+        "evidence.hand-dermatitis-wet-work"
+      ],
+      "reason": "Water and detergents are recognized irritants. Glove selection and break schedules need task-specific advice."
+    },
+    {
+      "section_id": "d0346cd8081b39639dce490e",
+      "content_sha256": "dce7c49c64a505fb0fef2dce77e4716fd40a9f5e6ecd3cb49be89d05240bee75",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S09"
+      ],
+      "claim_ids": [
+        "evidence.sputum-color-antibiotics"
+      ],
+      "reason": "Supplementary CDC guidance supports the sputum qualifier. The medicine-class table requires product-level evidence."
+    },
+    {
+      "section_id": "5c3b6431b2fd34fb4c3d60ad",
+      "content_sha256": "146b7c0f13b1499f9a38b9e098e2460136a84f980971dd3655c7fe9a3543b0ef",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1062"
+      ],
+      "claim_ids": [
+        "evidence.steroid-hyperglycemia"
+      ],
+      "reason": "The steroid association is supported. Illness and the diabetes plan alter appropriate monitoring."
+    },
+    {
+      "section_id": "8614c1e19d55a3cdbe97a923",
+      "content_sha256": "1643de2f0e841da0c95085300fa439c2367f4fc8c992ec2213ce63794ef5d315",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1065"
+      ],
+      "claim_ids": [
+        "evidence.ckd-salt-substitutes"
+      ],
+      "reason": "The CDC cautions about potassium-rich substitutes. Protein and phosphorus targets depend on kidney stage."
+    },
+    {
+      "section_id": "3c51708b791d8056bf30ee22",
+      "content_sha256": "80b4c0a3485eb34075e7b3a402278623c0417c07e9a5e55599aa230587fe6836",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S297"
+      ],
+      "claim_ids": [
+        "evidence.asthma-drug-triggers"
+      ],
+      "reason": "Specific drug triggers are supported; alternative analgesia and heart indications require individual review."
+    },
+    {
+      "section_id": "d4a8aa993724e7bf4f926eab",
+      "content_sha256": "5c3bd23a41c90d0c9bb761f3bfcf5e6d1051b5249f4042800a958c34c23de243",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S804"
+      ],
+      "claim_ids": [
+        "evidence.depression-function"
+      ],
+      "reason": "Impact domains match the NIMH description. Differential diagnosis and urgent medicine effects remain separate."
+    },
+    {
+      "section_id": "d1311ae23bd6e8b43554e9e2",
+      "content_sha256": "4a7fa43692c24e7a0be0e6fa617c812b7307ecebaa198a9638fe313d24361ec1",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S792"
+      ],
+      "claim_ids": [
+        "evidence.antidepressant-early-review"
+      ],
+      "reason": "Early follow-up is supported; comparative psychotherapy and class mechanisms require other sources."
+    },
+    {
+      "section_id": "a28d36daba2529b1174bbac6",
+      "content_sha256": "567b09bb19d007d90b821b81914cceb1dc711b1f5e6dd82be5fd37e7babf66f6",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S417",
+        "medical:S418",
+        "medical:S420",
+        "medical:S972"
+      ],
+      "claim_ids": [],
+      "reason": "The NIA pages on memory and mild cognitive impairment could not be retrieved with their relevant passages. Retained independence and eventual progression are distinct claims; no stand-alone diagnostic score or inferred prognosis was bound."
+    },
+    {
+      "section_id": "7001c3cb92a42cfd57d50518",
+      "content_sha256": "61525da4e03c528f3e69d342847547496b33283bc3fac2b0788ebe9bf73855de",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S424"
+      ],
+      "claim_ids": [
+        "evidence.donanemab-asymptomatic-aria"
+      ],
+      "reason": "FDA describes asymptomatic ARIA and serious exceptions. The original trial's 24.0% versus 2.1% differences are not inferred from this focus."
+    },
+    {
+      "section_id": "2d67a0a212b9dc7f9d0e0c18",
+      "content_sha256": "d00664699f61d1d6d63a3fcb2f2dc96d2eab70f71093e4084ce520a42c6a291b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S326"
+      ],
+      "claim_ids": [
+        "medical-review.dash-serving-energy"
+      ],
+      "reason": "NHLBI links daily servings to energy requirements. This does not establish a personal energy target or address the section's renal and potassium exceptions."
+    },
+    {
+      "section_id": "123768875c685034a58b6f80",
+      "content_sha256": "7898e07249dccad20b26612e808aa0d5ff678a8c6a30333113c9b42ab1f47354",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S984"
+      ],
+      "claim_ids": [
+        "medical-review.saturated-fat-replacements"
+      ],
+      "reason": "WHO identifies replacement nutrients. The separate US cohort estimates depend on isocaloric modeling and are not intervention effects."
+    },
+    {
+      "section_id": "6f5f9b5121c34922754697a0",
+      "content_sha256": "dd10cf043e6c18223d923dbeb51da07c1e3540616d3964992d38fbfc5fd25ea3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S986"
+      ],
+      "claim_ids": [
+        "medical-review.coconut-olive-ldl"
+      ],
+      "reason": "UK volunteer trial with an interval spanning differences in both directions. The study cannot establish equivalence or a difference in cardiovascular events."
+    },
+    {
+      "section_id": "0dc242a14ae323fc066e528a",
+      "content_sha256": "eb15eae70c235eb9fdbf05b5d923d17cd58e342ae71579821a5bb1400c376f7e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S888"
+      ],
+      "claim_ids": [
+        "medical-review.conditional-discretionary-potassium-salt"
+      ],
+      "reason": "The conditional advice excludes children, pregnant women and impaired potassium excretion. The home-cook trial separately reports discordant sodium estimates between abstract versions and the results table."
+    },
+    {
+      "section_id": "7e680ec6ad4bf9f2fcb16422",
+      "content_sha256": "be9075b7bc0ce594965809856557f923509f68dcbc047664bb4b7dcd81f557fb",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S988"
+      ],
+      "claim_ids": [
+        "medical-review.residential-care-fracture-hazard"
+      ],
+      "reason": "Cluster-randomized Australian facilities serving older residents with low baseline calcium and protein intake. Recruitment continued during follow-up. The finding neither isolates one nutrient nor demonstrates improved survival."
+    },
+    {
+      "section_id": "a459ff1000dc4fad4e46605b",
+      "content_sha256": "7c05a479ff19670d59ff86d40a6c628c9e2abe65201e10df740ef46f7ab3583e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S286"
+      ],
+      "claim_ids": [
+        "medical-review.chemo-sepsis-dispatch"
+      ],
+      "reason": "England sepsis warning signs support immediate emergency help in adults with suspected infection. Oncology fever thresholds and antipyretic masking need the NCI treatment source."
+    },
+    {
+      "section_id": "f45119d608403827a1ca9cc0",
+      "content_sha256": "fe11cbf0fc23e12f8a6e0c8eee113464511f51e125c9e09cde925af5ae661860",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1011"
+      ],
+      "claim_ids": [
+        "medical-review.normal-blood-tests-cancer"
+      ],
+      "reason": "NCI describes normal laboratory results in some people with cancer. Site-specific lump referral and diagnostic urgency require separate guidance."
+    },
+    {
+      "section_id": "4f6f3a1a9ce58aa618d3cc2d",
+      "content_sha256": "bb2664d7f400bacdac28e69a25cf23e5755b871dad9d5135b4124fe37ab15012",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1021"
+      ],
+      "claim_ids": [
+        "medical-review.tumor-marker-false-results"
+      ],
+      "reason": "NCI explains benign elevations and absent elevations despite cancer. Neither fact determines the mortality effect of a particular screening assay."
+    },
+    {
+      "section_id": "f8e76630a3b20c7073199a0c",
+      "content_sha256": "89c54acfc8368ed9b5631ba4f485fcdc60f633a89da8a6faa14b14ef90564ccc",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1013"
+      ],
+      "claim_ids": [
+        "medical-review.tumor-vus-treatment"
+      ],
+      "reason": "NCI explicitly excludes variants with unknown effects from treatment decisions. Germline confirmation and predictive response are distinct questions."
+    },
+    {
+      "section_id": "554a8efb91197e51fdf49749",
+      "content_sha256": "a49294d19ad8417f8ed5b2d92bc71c8d48f306ca6be407c6f1706fcea5928c34",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S797"
+      ],
+      "claim_ids": [
+        "medical-review.heart-failure-gasping"
+      ],
+      "reason": "For severe respiratory distress or colour change in an adult, NHS advises emergency assistance. No numerical weight threshold or diuretic instruction is established."
+    },
+    {
+      "section_id": "69cd5230d08da09da84e9f8d",
+      "content_sha256": "09e15677fd3653b98a5e02bcb6fe03baef9889cbbecaa7c57d5878a91eb52304",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1080"
+      ],
+      "claim_ids": [
+        "medical-review.angina-changing-pattern"
+      ],
+      "reason": "England triage applies to worsening patterns in diagnosed angina. Current persistent chest symptoms have a separate emergency route."
+    },
+    {
+      "section_id": "67fa3db0c73abbc1dc766592",
+      "content_sha256": "f5e37d88d86de62240f376269da8adbe2f6c4b3296dc959da259b7cfc4e2832d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1081"
+      ],
+      "claim_ids": [
+        "medical-review.copd-more-breathless"
+      ],
+      "reason": "For known COPD, NHS distinguishes urgent worsening from emergency severe distress. This does not authorize oxygen or antibiotics."
+    },
+    {
+      "section_id": "ede4da3da69c0d8532b0869a",
+      "content_sha256": "4a725343d36074c2509ec5078945f48c01735b2b3486898787e7be1c26a99ce6",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1081"
+      ],
+      "claim_ids": [
+        "medical-review.copd-acute-distress"
+      ],
+      "reason": "Emergency respiratory and circulatory warning signs apply regardless of whether cardiac or pulmonary disease ultimately explains the change."
+    },
+    {
+      "section_id": "961810de0739e183dabd5e8e",
+      "content_sha256": "47dc36b956c569248daf39c4140b3a6b04641c440afcf36a83e55102e14f035f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1082"
+      ],
+      "claim_ids": [
+        "medical-review.steatotic-liver-silent"
+      ],
+      "reason": "NHS describes frequent absence of symptoms. Imaging-based fibrosis staging and attribution of an incidental fatty liver need independent assessment."
+    },
+    {
+      "section_id": "67d8c1436421643c1bc79abb",
+      "content_sha256": "8a4478a4c33f6fd4443c004c188ee38654bac09d0e92ebf381c0b66b44585ae0",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1083"
+      ],
+      "claim_ids": [
+        "medical-review.cirrhosis-emergency-signs"
+      ],
+      "reason": "Bleeding or acute neurological changes in cirrhosis warrant emergency contact. Cause and long-term prevention are separate questions."
+    },
+    {
+      "section_id": "dc7648cb65051d3ba0f70c92",
+      "content_sha256": "d0034e9e0492f45626b765060e1cf338af319fd10d24f006e0a9e74c967440b0",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1084"
+      ],
+      "claim_ids": [
+        "medical-review.ulcer-nsaid-hpylori"
+      ],
+      "reason": "These two common causes cannot be identified from pain alone. Testing, treatment and emergency signs require independent clinical evaluation."
+    },
+    {
+      "section_id": "edf6e86dd31eca6584ba2192",
+      "content_sha256": "d4cb12e0dd370e8ee7278c0cadae9fd40a27f0fb180ccd8a19a5360fe09be720",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1085"
+      ],
+      "claim_ids": [
+        "medical-review.pancreatitis-emergency-pattern"
+      ],
+      "reason": "NHS emergency criteria cover this combination. They do not diagnose pancreatitis or determine recurrence prevention."
+    },
+    {
+      "section_id": "caa1aaac8382252c58b43fd1",
+      "content_sha256": "d2cd2dff868a3ec40c9a573a335e95490caa3139a14171c1955e893e150b4d8d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1086"
+      ],
+      "claim_ids": [
+        "medical-review.ibd-anatomical-distribution"
+      ],
+      "reason": "The anatomical comparison distinguishes these forms of IBD. No symptom location can diagnose either subtype."
+    },
+    {
+      "section_id": "5b08bd10cd75c8483f01898d",
+      "content_sha256": "c243d67a76a587b1f6221a431ba0d6d7a55d5130dba6a7ad666e3dc03a233244",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1087"
+      ],
+      "claim_ids": [
+        "medical-review.levothyroxine-repeat-tests"
+      ],
+      "reason": "Monitoring checks whether the replacement dose remains suitable. Follow-up timing and pregnancy-specific dose changes are outside this focus."
+    },
+    {
+      "section_id": "c4ba24cee6e3c96df1c93469",
+      "content_sha256": "036d623cc8f797313f06c371091a0ce1bf293839b2f9521dff0457ed05a553ae",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1092"
+      ],
+      "claim_ids": [
+        "medical-review.type-one-daily-foot-inspection"
+      ],
+      "reason": "Daily inspection is preventive advice specific to diabetes. It cannot grade infection severity or establish the etiology of neuropathy."
+    },
+    {
+      "section_id": "ce08252107c0bed02a9dbbc0",
+      "content_sha256": "157fcfbdd883fc6bcd5d4a8d2e0d4d470b3904de8da66d8e9c85e455ce779183",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1094"
+      ],
+      "claim_ids": [
+        "medical-review.glaucoma-normal-pressure"
+      ],
+      "reason": "Normal-pressure optic nerve damage is possible. This finding does not set follow-up intervals or classify an acute painful eye."
+    },
+    {
+      "section_id": "f1f504a4d6dc56b74e9e2b89",
+      "content_sha256": "a9b5a2719f07f1761405cddfa8b146b98766cd5aad5d2ac4009c19c738c9a6a0",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1096"
+      ],
+      "claim_ids": [
+        "medical-review.fragility-fracture-first-sign"
+      ],
+      "reason": "A fracture after minor trauma can first reveal osteoporosis. This does not diagnose the cause or prescribe an activity progression."
+    },
+    {
+      "section_id": "e8cadadfb22ab5e44972e2b5",
+      "content_sha256": "14d9ee53dc177360d3fa39dfa6d85f8512064d49483b738046b318317e79ed06",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1097"
+      ],
+      "claim_ids": [
+        "medical-review.sudden-painful-joint"
+      ],
+      "reason": "Urgent septic arthritis assessment takes priority for a new acutely painful swollen joint. Chronic rheumatoid arthritis testing requires different evidence."
+    },
+    {
+      "section_id": "8f5f18cbe3c1fc6f877899fb",
+      "content_sha256": "1cded44ba1f61ee1764f3c07ebd67a33fa88ac52351275b17f755a9b12858fb9",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1100"
+      ],
+      "claim_ids": [
+        "medical-review.heavy-periods-iron-loss"
+      ],
+      "reason": "Menstrual and gastrointestinal blood loss are recognized causes. Improvement of fatigue does not verify cause or recovery."
+    },
+    {
+      "section_id": "8e46c1da2dc147d4d6e752f7",
+      "content_sha256": "fb65e294e325a5dd78a808e44b3429d80b2586d064f133b9a74cd423e2679345",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1101"
+      ],
+      "claim_ids": [
+        "medical-review.lupus-diagnosis-combination"
+      ],
+      "reason": "NIAMS describes the components of diagnosis and cautions that no single test establishes lupus. Monitoring of renal involvement, blood counts and treatment effects remains a separate clinical question."
+    },
+    {
+      "section_id": "42d5918f6bbb33a7103182a0",
+      "content_sha256": "2a44f40fbb7b57420721f9d3936e6b92fa3bd84466274bbc963b880eb3f4e8eb",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S568"
+      ],
+      "claim_ids": [
+        "medical-review.reflux-flat-sleep"
+      ],
+      "reason": "NHS supports flat back sleeping even with reflux. Feeding changes, hydration, thickening and urgent vomiting signs have separate indications."
+    },
+    {
+      "section_id": "306314a40e1bac8ce56fe31e",
+      "content_sha256": "f7b7a9615b75cdd91c7d1591ebb582bfe57b39b64c28f5e46de8995e492ba21a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S548"
+      ],
+      "claim_ids": [
+        "medical-review.fever-medicine-distress"
+      ],
+      "reason": "NHS advises an age-appropriate product for an uncomfortable or distressed child. This verifies no dose, alternating schedule or Kawasaki disease diagnosis."
+    },
+    {
+      "section_id": "59f7f005dae1c11dcbc17d9a",
+      "content_sha256": "6fea20686b199b4cb06d9b7a121d45604c3e74776e254f4e6dfca3f541613f93",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S559"
+      ],
+      "claim_ids": [
+        "medical-review.unexplained-limp-review"
+      ],
+      "reason": "The NHS advises GP assessment for unexplained limping. Urinary symptoms and acute scrotal pain in the same section require distinct sources and urgent pathways."
+    },
+    {
+      "section_id": "cb57e3137f47f35bf58e9add",
+      "content_sha256": "f4bf5c1da4175b8f01eb19906abf8646a06743d2f1d788a48d1b3adf4931d866",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S603"
+      ],
+      "claim_ids": [
+        "medical-review.preterm-safe-sleep-due-date"
+      ],
+      "reason": "For babies born prematurely, the NHS uses the due date for this one-year safer-sleep period. It provides no individualized head-shape therapy."
+    },
+    {
+      "section_id": "86b081884811a63bfe645215",
+      "content_sha256": "1d56517b05096a97391a138bfc07d0abe58560f3460c7f929d90588c7ce3162b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S582"
+      ],
+      "claim_ids": [
+        "medical-review.preschool-active-play"
+      ],
+      "reason": "WHO daily movement goals vary by age and include play throughout the day. Sleep duration and sedentary screen limits are separate recommendations."
+    },
+    {
+      "section_id": "2e0e9bb88fe7a7ddbcf88382",
+      "content_sha256": "0de0aec294f4500d65d01cbd2574e5a00d7a7d9ce88b1678c13a47e134763dbb",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S591"
+      ],
+      "claim_ids": [
+        "medical-review.child-constipation-red-flags"
+      ],
+      "reason": "NIDDK lists associated symptoms requiring medical attention. Constipation treatment, training age and nighttime dryness are separate issues."
+    },
+    {
+      "section_id": "e35eff946ec18efa8c474070",
+      "content_sha256": "5c3e224c0e32736bbcd0c74dd706bfe03bff77d92d46c3a45cdbc27094fe08b5",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S622"
+      ],
+      "claim_ids": [
+        "medical-review.hydrocephalus-age-dependent-signs"
+      ],
+      "reason": "NHS distinguishes age- and type-dependent presentations and describes progression. A symptom cluster does not diagnose hydrocephalus or quantify intracranial pressure."
+    },
+    {
+      "section_id": "52056ca12008e518abe0be28",
+      "content_sha256": "e152f39eb89af37c87fce65c70a6bab58339a773ec5ff67daa15964c77592f64",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1130"
+      ],
+      "claim_ids": [
+        "medical-review.presurgery-illness-contact"
+      ],
+      "reason": "The surgical team decides whether to proceed. The same source does not set a universal fasting or insulin regimen."
+    },
+    {
+      "section_id": "b64c8a8f0c364a8f0d6668f1",
+      "content_sha256": "d420654a03da0269546ed4c902188d3151576af45aaa7d6ccbfa81bb3cb2aab3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1131"
+      ],
+      "claim_ids": [
+        "medical-review.anaesthesia-dependent-care"
+      ],
+      "reason": "England recovery advice after general anaesthesia. Surgery, medication and individual discharge instructions can require longer restrictions."
+    },
+    {
+      "section_id": "3d89e230ed656b203234f31b",
+      "content_sha256": "b8d79b3d2144f5e7ffa1f63f737cc1c026cc99ae82a6d40d873fed61f8f9b3ec",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1134"
+      ],
+      "claim_ids": [
+        "medical-review.incision-hands-visitors"
+      ],
+      "reason": "CDC postoperative infection prevention supports hand hygiene and limiting contact with the wound. This cannot replace assessment of drainage, fever or deep infection."
+    },
+    {
+      "section_id": "1958179f17c92e09fc3bed0d",
+      "content_sha256": "779ea0f87c6979bd8cae82078a77a52ab2c656a1fb0796c0a4585060a83db5b8",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S522"
+      ],
+      "claim_ids": [
+        "medical-review.postoperative-dvt-chest-symptoms"
+      ],
+      "reason": "England emergency advice when suspected DVT is accompanied by pulmonary symptoms. No home rule-out or anticoagulant regimen follows."
+    },
+    {
+      "section_id": "ed61033eeffb67e52621d44d",
+      "content_sha256": "3d18f67c776111dcac27984c217b6b9fde83af32193d7a84dcc7f00144f835bb",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1135"
+      ],
+      "claim_ids": [
+        "medical-review.delayed-transfusion-complications"
+      ],
+      "reason": "Delayed complications are possible after transfusion. This timing alone cannot identify a specific reaction or determine urgency."
+    },
+    {
+      "section_id": "ecbd9e0d995f81d5bae36928",
+      "content_sha256": "009d417069fcac77177aa5992f22ad9fe4e3f9274fbf4f62ab1f52cb7f6a1e5e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S793"
+      ],
+      "claim_ids": [
+        "medical-review.new-confusion-after-icu"
+      ],
+      "reason": "The general emergency advice for sudden confusion remains relevant after ICU. Persistent gradual fatigue and rehabilitation require separate assessment."
+    },
+    {
+      "section_id": "ba9d6e35d0646f0f05963ffb",
+      "content_sha256": "570c8b99c71162d0b1c1c4c00f3c5f6766e65ccf9c1180648e5f94906aea9221",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1137"
+      ],
+      "claim_ids": [
+        "medical-review.transplant-blunted-infection"
+      ],
+      "reason": "NIDDK explicitly notes that immunosuppression can dull infection symptoms. The transplant centre must determine follow-up and whether illness represents infection or rejection."
+    },
+    {
+      "section_id": "07d4f79ceadb31251c796481",
+      "content_sha256": "d8756ef7794a1f37ad132faa300d736e35ddd3982a46aea8fa626bace8ac4804",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S1139"
+      ],
+      "claim_ids": [],
+      "reason": "NHS Blood and Transplant explicitly describes late infection under immunosuppression, but the NHS website licence was not independently shown to cover this separate provider. Centre-specific biopsy surveillance also needs separate review."
+    },
+    {
+      "section_id": "50d1e10f5bfbddce39cbaca7",
+      "content_sha256": "16c22847a86d5533c99a69d5383a521d4000ef512d702dec5ea519a7850d57fe",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S657"
+      ],
+      "claim_ids": [
+        "medical-review.insomnia-hygiene-alone"
+      ],
+      "reason": "In chronic insomnia, the recommendation against sleep hygiene as sole therapy is weak. It does not compare apps or authorize an unsupervised sleep restriction schedule."
+    },
+    {
+      "section_id": "0f33898e94f95ddd5a5f9cb7",
+      "content_sha256": "fd0af2a4a8c6a464788036fc9f576e0a64c4ddfb93cc5209050d9cbd46819d60",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S975"
+      ],
+      "claim_ids": [
+        "medical-review.polysomnography-brain-movement"
+      ],
+      "reason": "MedlinePlus describes attended laboratory sensors. Test selection after an inconclusive home result is a separate VA/DoD recommendation."
+    },
+    {
+      "section_id": "786277243755e4c41373596a",
+      "content_sha256": "135c78e42043ea08e487b35bd3173dad681ba6d185d0aa70a2b1b13867c2426c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S978"
+      ],
+      "claim_ids": [
+        "medical-review.pap-during-naps"
+      ],
+      "reason": "Prescribed PAP use is advised for all sleep. Payment milestones and residual daytime sleepiness require separate assessment."
+    },
+    {
+      "section_id": "04c67fda280fb98bb3e7bfa2",
+      "content_sha256": "b14dc511d8acb37f4b72db8307aa746e028047d90d964b4c1bfa6ed68a09e352",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S459"
+      ],
+      "claim_ids": [
+        "medical-review.adult-fever-worsening"
+      ],
+      "reason": "Adult fever failing to improve or worsening at home warrants urgent advice. Children and people with specialist fever plans require matching guidance."
+    },
+    {
+      "section_id": "034921d24d9ee6c965491c69",
+      "content_sha256": "f6c3a7ed852a328c6a4f07b6e7b7f63d8f16ac412ce530ffddaef870ceff22de",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S460"
+      ],
+      "claim_ids": [
+        "medical-review.persistent-chest-pain-emergency"
+      ],
+      "reason": "NHS adult emergency features are supported. A benign explanation, age or perceived response to antacid does not establish safety."
+    },
+    {
+      "section_id": "b99a54c96be5b3f823287502",
+      "content_sha256": "cbebd8f7fd41999e494bc85fa81d6ecfdf578daf23d41f43acee1239c2eb15ee",
+      "decision": "needs_source",
+      "source_ids": [
+        "medical:S461"
+      ],
+      "claim_ids": [],
+      "reason": "The NHS emergency list supports inability to urinate or pass stool or wind and severe symptoms, but its current wording joins sudden onset AND severity. NHS inform (Scotland), Stomach ache and abdominal pain, instead uses very sudden onset OR severe pain. This separate NHS 24 source has restricted research and non-commercial terms and no catalog entry. Retain the precaution and seek clinical review of its jurisdiction and onset qualifier."
+    },
+    {
+      "section_id": "74ab8ce96c847cacd3350bb6",
+      "content_sha256": "42ba391a4c5d87549232acabc54ee5b6c988750c65ce5bd04d3d88255114df8b",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S462"
+      ],
+      "claim_ids": [
+        "medical-review.formula-usual-strength"
+      ],
+      "reason": "The NHS specifies keeping formula at its usual strength. Inability to retain fluids and dehydration in infants require separate age-specific assessment."
+    },
+    {
+      "section_id": "03aa61ac58a93a901ef2cd3f",
+      "content_sha256": "66cf9be7b3d76ba28f4f593fd0fc95ba5a0951e9ca94f49bd335f47f10c6956f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S463"
+      ],
+      "claim_ids": [
+        "medical-review.overflow-diarrhoea-impaction"
+      ],
+      "reason": "Loose stool can pass around impacted stool. Leakage alone cannot establish the diagnosis or determine a disimpaction regimen."
+    },
+    {
+      "section_id": "ed9d05fa739e1ffe7e5f7a77",
+      "content_sha256": "f9f2170b0ddae9c3289031fbb8f72ce5509194e57013f1eb542fd9f40bd2b12e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S464"
+      ],
+      "claim_ids": [
+        "medical-review.rectal-bleeding-urgent"
+      ],
+      "reason": "England urgent advice for these stool findings. Major ongoing bleeding, large clots or collapse may warrant emergency escalation."
+    },
+    {
+      "section_id": "72c23203aa5b12660dd6b67a",
+      "content_sha256": "f495da24383fd5f84a8bf16e9e68b7015aa03107cc463f6266538e464d4580be",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S465"
+      ],
+      "claim_ids": [
+        "medical-review.dizziness-hazardous-activities"
+      ],
+      "reason": "Avoiding hazardous activities while dizzy does not supply post-blackout driving clearance or exclude stroke."
+    },
+    {
+      "section_id": "5ef88f5246acad6adb482ab7",
+      "content_sha256": "0be776bdc85a7575e5c9317a6af1b1977476a24b73c7edb2571cf3b4a6a55ebb",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S468"
+      ],
+      "claim_ids": [
+        "medical-review.fatigue-gp-review"
+      ],
+      "reason": "Persistent unexplained fatigue or loss of everyday function warrants review. The source does not justify an indiscriminate test panel."
+    },
+    {
+      "section_id": "06e1d331e9c2ca93a8ca8b06",
+      "content_sha256": "bf4f5d0af4bb9d636ed904e340997680c3a8a3c17091209a08ec2ba025127ed3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S469"
+      ],
+      "claim_ids": [
+        "medical-review.breathlessness-emergency-features"
+      ],
+      "reason": "England adult severe breathing and associated danger signs. Pediatric respiratory effort, baseline disease and prescribed rescue plans have independent scope."
+    },
+    {
+      "section_id": "b3cc916eee53bcdfb78ebe26",
+      "content_sha256": "090e779b2f178f404189c665070c070445d559924cd1ab3e9693cc6150743065",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S470"
+      ],
+      "claim_ids": [
+        "medical-review.cough-antibiotics-not-routine"
+      ],
+      "reason": "NHS notes exceptions for suspected bacterial infection or complication risk. This source does not diagnose bacterial infection from sputum colour."
+    },
+    {
+      "section_id": "11f1b4faf3c01befe46303cf",
+      "content_sha256": "0768a1da88c085a499a835ba6da58ecf837c592b4e21978cf79745826931f2fc",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S473"
+      ],
+      "claim_ids": [
+        "medical-review.earache-avoid-cotton-buds"
+      ],
+      "reason": "NHS cautions against placing objects in the ear. The focused advice does not verify the cause, drum integrity or antibiotic eligibility."
+    },
+    {
+      "section_id": "98a7799d839275d5666abe81",
+      "content_sha256": "d61cfc145a1b92089d76573a9ce2df125fbeee3ee31e9f739dd4c76a5a28c356",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S480"
+      ],
+      "claim_ids": [
+        "medical-review.floaters-urgent-evaluation"
+      ],
+      "reason": "England urgent eye-care route applies to new or changing visual symptoms. A chat or photograph cannot exclude a retinal tear."
+    },
+    {
+      "section_id": "7035b342f77f24139cb8dea0",
+      "content_sha256": "18c3c55d3846f4876319cae0e99d2cb09340d649078ff3773d922dc7c0a08438",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S482"
+      ],
+      "claim_ids": [
+        "medical-review.minor-cut-rinse-and-cover"
+      ],
+      "reason": "Limited to a small wound after bleeding stops. Deep wounds, retained objects and surgical incisions require other assessment."
+    },
+    {
+      "section_id": "e777d5cca4d199f473c7063c",
+      "content_sha256": "269515025fa6b8c776b03ca32c2f756b3ab5396c569679f10415e457b6b4a18d",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S483"
+      ],
+      "claim_ids": [
+        "medical-review.lump-assessment-features"
+      ],
+      "reason": "NHS referral features apply to unexplained lumps. They do not assign malignancy risk or classify an image."
+    },
+    {
+      "section_id": "71afe6a777c4f1e157bca055",
+      "content_sha256": "415dd2f7a31b70f2c5630d1511bc789c3a2b37b603f2b71824f0e9b6a3b7b5c3",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S484"
+      ],
+      "claim_ids": [
+        "medical-review.hot-joint-urgent-review"
+      ],
+      "reason": "NHS distinguishes potentially infected inflamed joints from minor injury. Remote findings cannot confirm infection or clear a fracture."
+    },
+    {
+      "section_id": "d74fb90cfac0b12cdee95f17",
+      "content_sha256": "77ee25dd0613d34561544cad58a83d6f09a00244ba61fd6d9e61ea772d3f8cf1",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S964"
+      ],
+      "claim_ids": [
+        "medical-review.postvoid-residual-measurement"
+      ],
+      "reason": "NIDDK describes measuring retained urine after voiding. Neither the result alone nor frequent small voids identify the cause."
+    },
+    {
+      "section_id": "0b5cd9fbb44418a878ba9d5c",
+      "content_sha256": "bf81d63c2318dbf607321d04f4fb54ac19372043e464ee0b12af7f17930c5c6f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S998"
+      ],
+      "claim_ids": [
+        "medical-review.lumipulse-intended-age"
+      ],
+      "reason": "Formal US clearance for the particular Lumipulse plasma ratio test. This is a symptomatic specialist population, not screening or stand-alone diagnosis."
+    },
+    {
+      "section_id": "6525500df1cbbd0be3cc1db2",
+      "content_sha256": "6e6d6de6f01cd093bba948e679947d06e91ca3e69fb752cc5ece0b2ac81abd9c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1224"
+      ],
+      "claim_ids": [
+        "medical-review.moderate-equivalent-minutes"
+      ],
+      "reason": "CDC gives the approximate minute equivalence. The household arithmetic is illustrative and estimates neither energy cost nor clinical benefit."
+    },
+    {
+      "section_id": "9e4cb95daf34b99e2c9103b4",
+      "content_sha256": "2ca802e7276efb6b1974d3f4542f331d5e06e0b09fc64c0f08a652c44d6119fe",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1227"
+      ],
+      "claim_ids": [
+        "medical-review.stable-chair-strength"
+      ],
+      "reason": "NHS specifies chair stability and absence of wheels. Repetitions, resistance and muscle group coverage require separate assessment."
+    },
+    {
+      "section_id": "554985fff1595cace78d6fc2",
+      "content_sha256": "3734887757b3ad933e4e899482222ccff3bf2f77ff914a9846438ba83936d243",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S770"
+      ],
+      "claim_ids": [
+        "medical-review.older-adult-balance-strength"
+      ],
+      "reason": "WHO specifies intensity, frequency and components for older adults. The combined Monday-to-Saturday routine is a worked example without individual falls clearance."
+    },
+    {
+      "section_id": "c16cfde19aef54ad813f998c",
+      "content_sha256": "8b908ca1352258b62e482883128be40b140330e9227b57e8f25386a558a2ac02",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S886"
+      ],
+      "claim_ids": [
+        "medical-review.chronic-disease-activity-limits"
+      ],
+      "reason": "NHLBI advises checking safe activities and gradual increases with the treating clinician in chronic disease. The suggested wheeling route and band exercises depend on access and function."
+    },
+    {
+      "section_id": "5124969e3b1c1bcb483f0b3c",
+      "content_sha256": "36a2b1ffd9c6d1d73d187e69981395e1074cd4d95f61a30048c96602e33762a7",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1228"
+      ],
+      "claim_ids": [
+        "medical-review.child-age-bands-us"
+      ],
+      "reason": "US age categories and daily goals are explicit. WHO uses different groups and its older-child recommendation averages activity across the week."
+    },
+    {
+      "section_id": "ba8971926a575eaaa2151825",
+      "content_sha256": "e98d50e29cb6b6ece20a521d3264fac8d8b87099fbc73ec41bf5d761fb68fa3a",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S165"
+      ],
+      "claim_ids": [
+        "medical-review.urgent-maternity-exercise-warning"
+      ],
+      "reason": "CDC distinguishes prenatal fluid leakage from postpartum heavy bleeding. This urgent-care statement provides no calendar date for resuming exercise."
+    },
+    {
+      "section_id": "53fe5b5b2aa3ad6cdcaef9be",
+      "content_sha256": "a9e33bfa0bd60f7c427df0a84ce119bf298073948759e657aa2001494964f35c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S882"
+      ],
+      "claim_ids": [
+        "medical-review.post-exertional-delayed-worsening"
+      ],
+      "reason": "CDC describes delayed worsening in ME/CFS. Acute exertional syncope or chest pain needs its own emergency pathway and has a different time course."
+    },
+    {
+      "section_id": "bee0d3da1bae360d237234f4",
+      "content_sha256": "511bfad430eeac513eb665c98afb4c28b876fefcc50f74a507b4c547f0515073",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S879"
+      ],
+      "claim_ids": [
+        "medical-review.weekly-planner-talk-test"
+      ],
+      "reason": "The talk test can distinguish moderate aerobic effort during activity. CDC has not tested this sample timetable or shown that it improves adherence."
+    },
+    {
+      "section_id": "2d90d55ed6bd34ce919fa6cc",
+      "content_sha256": "0547c59accf13f2daf1d27a21771dc9d4a3a94dec85aa5681f664d8679e76588",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1243"
+      ],
+      "claim_ids": [
+        "medical-review.yoga-stress-balance"
+      ],
+      "reason": "NCCIH summarizes possible wellness effects and variation in practice. It does not establish that a named style is the best choice for a particular goal."
+    },
+    {
+      "section_id": "f405f29e04dfd409b754bfd4",
+      "content_sha256": "eaf9ad14636ea6f3cfbed87eab9bd5ee7311b777f83d5509b1d46e4c55d02df1",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1243"
+      ],
+      "claim_ids": [
+        "medical-review.ask-yoga-teacher-training"
+      ],
+      "reason": "NCCIH recommends asking about teaching experience and discussing individual needs. The beginner- and limitation-specific questions apply those general prompts. The suggested kneeling demonstration and class-size preference are practical considerations without comparative evidence."
+    },
+    {
+      "section_id": "fbaf9c7b2985e6126bce34e6",
+      "content_sha256": "9abed99c27dc3e19393f91dd2155d7f58535ed70ad263d0a0a143756884f4f9e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1243"
+      ],
+      "claim_ids": [
+        "medical-review.yoga-supervision-risk"
+      ],
+      "reason": "NCCIH describes an association between learning alone and injuries. Live online correction, props and outcomes for back pain belong to a separate trial."
+    },
+    {
+      "section_id": "fd1946d4728b120f09e09226",
+      "content_sha256": "b32f84fcdecfea503265e3e042535911df8dfe438a3b10d1f5b22dc0a5a8208e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1247"
+      ],
+      "claim_ids": [
+        "medical-review.virtual-yoga-back-flares"
+      ],
+      "reason": "The trial reported three transient exacerbations potentially attributable to yoga in the immediate intervention arm. This count alone cannot estimate harms relative to physiotherapy or determine personal risk."
+    },
+    {
+      "section_id": "3c41ddcb0476aa6dfb41c3b2",
+      "content_sha256": "b158c65f855ba48bbb768e03ea25bdc12cf179b102b2291b59176257338e315c",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S486"
+      ],
+      "claim_ids": [
+        "medical-review.acute-back-pain-urgent-assessment"
+      ],
+      "reason": "NHS distinguishes urgent symptoms from its emergency neurological criteria. Local referral numbers and all contraindications to particular movements remain separate."
+    },
+    {
+      "section_id": "0617ff09550ac6a50f3a89c0",
+      "content_sha256": "efb4118fa47134cf2f4e4c512ec82d713044dde6275c15f7ed9184de2c1da169",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S1243"
+      ],
+      "claim_ids": [
+        "medical-review.hot-yoga-heat-dehydration"
+      ],
+      "reason": "The heat-related risks are explicit. Pregnancy precautions and individual movement modifications depend on their respective indications."
+    },
+    {
+      "section_id": "789bef9751df8090ce1a5e07",
+      "content_sha256": "9e13d08cfb7387c341afe295f3a8ce4d2652d9b71889f590f60fe253e9ff03ee",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S768"
+      ],
+      "claim_ids": [
+        "medical-review.tobacco-medication-options-who"
+      ],
+      "reason": "WHO lists four therapies and endorses combination with behavioural support for adults. Local licences, contraindications and pregnancy prescribing require separate sources."
+    },
+    {
+      "section_id": "06b8591e7c811a34a10ea254",
+      "content_sha256": "c7c0ee72ce6b8d889192e92e013ed232cbb6bd81e1f88abf0676a594b3eb3ca6",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S770"
+      ],
+      "claim_ids": [
+        "medical-review.adult-aerobic-strength-guideline"
+      ],
+      "reason": "These adult guideline targets are distinct from an activity effect estimate. Older-adult balance work and adaptations to disability and pregnancy need population-specific interpretation."
+    },
+    {
+      "section_id": "4356e10696f935c4b553eed1",
+      "content_sha256": "84fa2bf373f76e60a7f9a2055789417f96baf67f52e7640b4f4b35385bee3b6f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S773"
+      ],
+      "claim_ids": [
+        "medical-review.statin-initiation-older-evidence"
+      ],
+      "reason": "The US task force finds insufficient evidence for starting primary prevention at this age. Continuation, established CVD and familial hypercholesterolaemia are separate decisions."
+    },
+    {
+      "section_id": "a4ca9b67d670cb7d29b528cf",
+      "content_sha256": "051a821bc34618c73528ac410ab5adc9a5629f384f4d7d43354fd8f1156be5dd",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S188"
+      ],
+      "claim_ids": [
+        "medical-review.dietary-fibre-produce-age-band"
+      ],
+      "reason": "WHO sets these two dietary targets for people older than ten. They do not specify an individual calorie allowance or a nutrition plan for frailty."
+    },
+    {
+      "section_id": "0f4640ac37fc89c9ceba96b1",
+      "content_sha256": "848898190c0b53bea842437e7ef5c861102ede679801c181ce197635cf4079a7",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S207"
+      ],
+      "claim_ids": [
+        "medical-review.alcohol-low-intake-risk"
+      ],
+      "reason": "WHO distinguishes low-intake health risk from where most harms arise. This population statement supplies no personal safe dose or withdrawal plan."
+    },
+    {
+      "section_id": "7bcbb0b451b43b0d7fb97854",
+      "content_sha256": "c6764dbe996d3f9f0ff10f04528b084a43e57b519c69fac5a77e1ddbb5b33e4e",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S776"
+      ],
+      "claim_ids": [
+        "medical-review.adult-sleep-opportunity"
+      ],
+      "reason": "NHLBI gives a typical adult duration and recognizes exceptions during recovery and illness. Sleeping outside the range does not by itself diagnose a disorder."
+    },
+    {
+      "section_id": "ee97a32c13192f0c7ad21fe0",
+      "content_sha256": "10188ff5e8511a43206461294983bc006d8269f7e7e2c4488582f1482e0f8a56",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S786",
+        "medical:S787"
+      ],
+      "claim_ids": [],
+      "reason": "The October sponsor disclosure covers three glaucoma participants through day 56. The company's restrictive terms and lack of accessible posted registry outcomes leave the toxicity and visual-field observations without an independently verified reusable clinical result. Escalation is not approval."
+    },
+    {
+      "section_id": "5a2e5698d3222378a439be41",
+      "content_sha256": "b45b7ecb76e215ca8598095382e64616907b90d7ee1738b0b3bcbe93e8ac5e31",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S788"
+      ],
+      "claim_ids": [
+        "medical-review.xenograft-early-rejection"
+      ],
+      "reason": "The case report supports the first-week rejection and its clinical course in one recipient. It supplies no comparative estimate for graft survival, ageing or chronic safety."
+    },
+    {
+      "section_id": "c75bd9e2547b121f2c0f3e43",
+      "content_sha256": "5a6d5ea79027b26e04eeba0f7a0a66987e84aa119058bc581f2feae4c4ea6d10",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S829"
+      ],
+      "claim_ids": [
+        "medical-review.sprintt-baseline-mobility"
+      ],
+      "reason": "The frailty trial required independent baseline walking and low muscle mass plus impaired physical performance. Eligibility cannot establish the effects of any one component or resolve possible differences in fall ascertainment."
+    },
+    {
+      "section_id": "81e0e5fd04df0d0440d789be",
+      "content_sha256": "549b6bf799919c8798ac306d4b5b9b5bf35df9a69cd38db67349806a6bacafbf",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S830"
+      ],
+      "claim_ids": [],
+      "reason": "The indexed primary report distinguishes prognosis from the randomized aspirin comparison. Full publisher access was inconsistent during this check, preventing verification of the sensory-domain omission and sex interaction against the original analysis and its licence."
+    },
+    {
+      "section_id": "609aa9f0a1753717c1291770",
+      "content_sha256": "914c30846253afc0bfe01cf465af5655cf1a791c0da33da04fc1d7851184b543",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S834"
+      ],
+      "claim_ids": [
+        "medical-review.cohort-diet-ageing-definition"
+      ],
+      "reason": "The US cohorts' composite definition applies to this paper. The UK diabetes outcome and mediation analysis answer a different question, and neither comparison assigns diets at random."
+    },
+    {
+      "section_id": "b1cf4b475e1a47f9f28ecebe",
+      "content_sha256": "5c4b91278e32fa0af9843aadad7a4abb58149778d7cee88730cd1aa7e94f115a",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S832"
+      ],
+      "claim_ids": [],
+      "reason": "The publisher abstract identifies the secondary COSMOS questionnaire outcomes. Exclusive publication rights and subscription-only access leave missing data, clinical importance of small scale differences and full harms reporting unresolved."
+    },
+    {
+      "section_id": "230aaea7faafadb1fcd648a7",
+      "content_sha256": "66a028ea7fc6b22191e16dc10feba6c4e4c32288e999a03814c2fa66929e7457",
+      "decision": "limited_access",
+      "source_ids": [
+        "medical:S908",
+        "medical:S907"
+      ],
+      "claim_ids": [],
+      "reason": "The investigators' conference abstract names three-year composite cognitive change as primary. The registry results page did not render for an independent field-level check and reuse of conference material was not established. The ARIC relative subgroup contrast cannot be converted to cases of dementia prevented."
+    },
+    {
+      "section_id": "25d853e6854555b2af202aea",
+      "content_sha256": "0d42f218482791ddfa4b01b725f57fd8421ddf68ddaa5e893aaa9aeaa9836daa",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S910"
+      ],
+      "claim_ids": [
+        "medical-review.choice-dementia-progression-endpoint"
+      ],
+      "reason": "The prospectively defined endpoint is distinguishable from a return to normal on a rating scale. The protocol cannot establish the reported event counts or reversal of underlying disease."
+    },
+    {
+      "section_id": "f1626e44a3d3cde50e73d3db",
+      "content_sha256": "f5a2bb0fc1415f7da79dc485af3a04739a009ded6b1c56ee4a553edb3f6e9d0f",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S913"
+      ],
+      "claim_ids": [
+        "medical-review.sense-cog-device-discomfort"
+      ],
+      "reason": "In SENSE-Cog, identified intervention-related events included discomfort, ear pain and eye symptoms. The noise survey and recalled falls in ACHIEVE concerned different populations and outcomes."
+    },
+    {
+      "section_id": "ee92685bed1683f5cd1cbb2e",
+      "content_sha256": "22f86ad3d5da0e0ad3423997f631ac6c233612bf1e7081d34d216eacab22a0d9",
+      "decision": "partial",
+      "source_ids": [
+        "medical:S914"
+      ],
+      "claim_ids": [
+        "medical-review.cataract-cohort-severity-unavailable"
+      ],
+      "reason": "The US cohort lacked these measures when comparing people who did and did not undergo surgery. This hampers causal interpretation and does not settle the Korean claims comparison or the separate trial's recurrent falls outcome."
+    }
+  ]
+}

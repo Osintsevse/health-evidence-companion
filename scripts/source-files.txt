@@ -32,6 +32,7 @@ docs/agent-setup.md
 docs/archive-followup-review.md
 docs/blood-pressure-review.md
 docs/broad-curriculum-depth-audit.md
+docs/clinical-271-review.json
 docs/clinical-audit-baseline-1.md
 docs/clinical-audit-baseline-2.md
 docs/clinical-audit-expanded-sections.md
