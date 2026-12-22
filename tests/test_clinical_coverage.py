@@ -13,6 +13,33 @@ import knowledge_search
 
 
 class ClinicalCoverageTests(unittest.TestCase):
+    def test_section_review_matches_current_canonical_sections(self):
+        review = json.loads((ROOT / 'docs/medical-section-review.json').read_text(encoding='utf-8'))
+        self.assertEqual(review['schema'], 'medical-section-review-v1')
+        data = clinical_coverage.inventory(ROOT)
+        sections = {
+            section['section_id']: (module['canonical_module'], section['content_sha256'])
+            for module in data['topics'] + data['other_canonical_medical_notes']
+            for section in module['sections']
+        }
+        records = review['sections']
+        self.assertEqual(len(records), len(sections))
+        self.assertEqual({
+            row['section_id']: (row['canonical_module'], row['content_sha256'])
+            for row in records
+        }, sections)
+        for row in records:
+            with self.subTest(section=row['section_id']):
+                self.assertEqual(set(row), {
+                    'section_id', 'canonical_module', 'content_sha256',
+                    'kind', 'assessment', 'remaining',
+                })
+                self.assertIn(row['kind'], {'clinical', 'method', 'workflow', 'navigation', 'bibliography'})
+                self.assertTrue(row['assessment'].strip())
+                self.assertTrue(row['remaining'].strip())
+                if row['canonical_module'] == 'knowledge/clinical/CLINICAL_INDEX.md':
+                    self.assertEqual(row['kind'], 'navigation')
+
     def test_emergency_source_focus_keeps_age_and_diagnostic_limits(self):
         links = knowledge_search.clinical_claim_links(ROOT, claim_id='emergency.sepsis-recognition')['links']
         self.assertEqual(len(links), 1)
@@ -40,6 +67,17 @@ class ClinicalCoverageTests(unittest.TestCase):
         self.assertFalse(any(path.startswith(('knowledge/templates/', 'knowledge/psychology/'))
                              for path in other))
         statuses = data['claim_link_statuses']
+        numbered = knowledge_search.numbered_claim_links(ROOT)['links']
+        for link in numbered:
+            with self.subTest(claim=link['claim_id']):
+                if link['status'] != 'locator_recorded':
+                    continue
+                matching = [section for section in other[link['canonical_path']]
+                            if link['claim_id'] in section['recorded_claim_ids']]
+                self.assertEqual(len(matching), 1)
+                self.assertEqual(matching[0]['heading_path'][-1], link['note_section'])
+                self.assertFalse(any(link['claim_id'] in section['recorded_claim_ids']
+                                     for topic in data['topics'] for section in topic['sections']))
         for topic in data['topics']:
             for section in topic['sections']:
                 self.assertTrue(all(statuses[cid] == 'locator_recorded'

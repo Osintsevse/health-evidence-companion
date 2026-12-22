@@ -653,11 +653,33 @@ def clinical_digest(value):
 
 
 def clinical_claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
+    return _reviewed_claim_links(root, qualified_id, catalog, topic, claim_id, numbered=False)
+
+
+def numbered_claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
+    """Read reviewed claims for numbered notes in a source checkout."""
+    return _reviewed_claim_links(root, qualified_id, catalog, topic, claim_id, numbered=True)
+
+
+def _reviewed_claim_links(root, qualified_id, catalog, topic, claim_id, *, numbered):
     from datetime import date
     root = Path(root)
+    if numbered and not (root / 'knowledge/clinical/navigation.json').is_file():
+        return None
     folder = root / 'knowledge' if (root / 'knowledge').is_dir() else root
     clinical = folder / 'clinical' if (folder / 'clinical').is_dir() else folder
-    manifest = _json(clinical / 'claim-review.json', None)
+    if numbered:
+        scope = 'numbered-claim-review.json'
+        notes = folder
+        prefix = ''
+        filename = r'[0-9]{2}_[A-Z0-9_]+\.md'
+        manifest = _json(folder / scope, None)
+    else:
+        scope = 'clinical/claim-review.json'
+        notes = clinical
+        prefix = 'clinical/'
+        filename = r'[A-Z0-9_]+\.md'
+        manifest = _json(clinical / 'claim-review.json', None)
     if manifest is None:
         return None
     if manifest.get('schema') != 'clinical-claim-review-v1':
@@ -674,7 +696,7 @@ def clinical_claim_links(root, qualified_id=None, catalog=None, *, topic=None, c
     for key, claim in claims.items():
         topics = claim['topic_ids']
         module = claim['module']
-        if not topics or not set(topics) <= known_topics or not re.fullmatch(r'[A-Z0-9_]+\.md', module):
+        if not topics or not set(topics) <= known_topics or not re.fullmatch(filename, module):
             raise ValueError('Invalid clinical claim route: ' + key)
         if not all(claim.get(field) for field in ('heading', 'applicability', 'passage_sha256', 'sources')):
             raise ValueError('Incomplete clinical claim: ' + key)
@@ -684,8 +706,9 @@ def clinical_claim_links(root, qualified_id=None, catalog=None, *, topic=None, c
         if ((qualified_id is not None and qualified_id not in source_ids) or
                 (topic is not None and topic not in topics) or (claim_id is not None and claim_id != key)):
             continue
-        note = clinical / module
-        sections = [section for section in _sections('knowledge/clinical/' + module, note.read_text(encoding='utf-8'))
+        note = notes / module
+        canonical_path = 'knowledge/' + prefix + module
+        sections = [section for section in _sections(canonical_path, note.read_text(encoding='utf-8'))
                     if section['kind'] == 'section' and section['heading'] == claim['heading']] if note.is_file() else []
         passages = [paragraph.strip() for section in sections
                     for paragraph in re.split(r'\n\s*\n', section['text'].split('\n', 1)[-1])
@@ -743,8 +766,8 @@ def clinical_claim_links(root, qualified_id=None, catalog=None, *, topic=None, c
             conflict |= source['relation'] == 'conflicts'
         held |= any(pointer['rights_status'] == 'restricted' for pointer in pointers)
         status = 'policy_hold' if held or reviewed_holds else 'review_stale' if stale else 'conflict_hold' if conflict else 'locator_recorded'
-        links.append({'claim_id': key, 'topic_ids': topics, 'module': 'clinical/' + module,
-                      'canonical_path': 'knowledge/clinical/' + module,
+        links.append({'claim_id': key, 'topic_ids': topics, 'module': prefix + module,
+                      'canonical_path': canonical_path,
                       'section_id': sections[0]['section_id'] if status == 'locator_recorded' else None,
                       'section_sha256': sections[0]['content_sha256'] if status == 'locator_recorded' else None,
                       'source_id': source_ids[0] if len(source_ids) == 1 else None,
@@ -759,21 +782,32 @@ def clinical_claim_links(root, qualified_id=None, catalog=None, *, topic=None, c
                       'sources': [{**source, 'focused_text': passages[0][source['focus_start']:source['focus_end']]
                                    if status == 'locator_recorded' else None} for source in claim['sources']]
                                  if status in ('locator_recorded', 'conflict_hold') else []})
-    return {'scope': 'clinical/claim-review.json', 'links': links,
+    return {'scope': scope, 'links': links,
             'claims_fingerprint': _digest([manifest, catalog, policy, links]), 'permission_inferred': False}
 
 
-def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
+def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None, include_numbered=False):
     root = Path(root)
     statistical = _longevity_claim_links(root, qualified_id, catalog, topic=topic, claim_id=claim_id)
     clinical = clinical_claim_links(root, qualified_id, catalog, topic=topic, claim_id=claim_id)
-    if clinical is None:
-        return statistical
-    if statistical['scope'] == 'packet_unavailable':
-        return clinical
-    return {**statistical, 'scope': 'longevity/statistics.json and clinical/claim-review.json',
-            'links': statistical['links'] + clinical['links'],
-            'claims_fingerprint': _digest([statistical['claims_fingerprint'], clinical['claims_fingerprint']])}
+    result = statistical
+    if clinical is not None:
+        if statistical['scope'] == 'packet_unavailable':
+            result = clinical
+        else:
+            result = {**statistical, 'scope': 'longevity/statistics.json and clinical/claim-review.json',
+                      'links': statistical['links'] + clinical['links'],
+                      'claims_fingerprint': _digest([statistical['claims_fingerprint'], clinical['claims_fingerprint']])}
+    if include_numbered:
+        numbered = numbered_claim_links(root, qualified_id, catalog, topic=topic, claim_id=claim_id)
+        if numbered is None:
+            return {**result, 'numbered_packet_available': False}
+        if result['scope'] == 'packet_unavailable':
+            return {**numbered, 'numbered_packet_available': True}
+        return {**result, 'scope': result['scope'] + ' and ' + numbered['scope'],
+                'numbered_packet_available': True, 'links': result['links'] + numbered['links'],
+                'claims_fingerprint': _digest([result['claims_fingerprint'], numbered['claims_fingerprint']])}
+    return result
 
 
 # Catalog vocabulary is intentionally separate from symptom aliases. Every
@@ -1085,6 +1119,9 @@ def main(argv=None):
     source = sub.add_parser('source')
     source.add_argument('qualified_id')
     source.add_argument('--claims', action='store_true', help='Include available clinical and statistical claim links')
+    for command in (trace, source):
+        command.add_argument('--include-numbered', action='store_true',
+                             help='Also query numbered medical notes in a source checkout')
     args = parser.parse_args(argv)
     root = args.root or discover_root()
     try:
@@ -1095,13 +1132,13 @@ def main(argv=None):
         elif args.command == 'sources':
             result = search_sources(root, args.query, args.limit, args.domain)
         elif args.command == 'claims':
-            result = claim_links(root, topic=args.topic, claim_id=args.claim_id)
+            result = claim_links(root, topic=args.topic, claim_id=args.claim_id, include_numbered=args.include_numbered)
         elif args.command == 'rights':
             result = check_use(root, args.qualified_id, args.operation)
         elif args.command == 'source':
             result = lookup_source(root, args.qualified_id)
-            if args.claims:
-                result['claims'] = claim_links(root, args.qualified_id)
+            if args.claims or args.include_numbered:
+                result['claims'] = claim_links(root, args.qualified_id, include_numbered=args.include_numbered)
         else:
             result = (build_index if args.command == 'build' else status)(root, args.index)
         print(json.dumps(result, ensure_ascii=False, indent=2))

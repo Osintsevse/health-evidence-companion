@@ -6354,6 +6354,706 @@
       "focus_start": 223,
       "focus_end": 308,
       "review_sha256": "200cdbc025eb3dffc65170406f11d4dd7e12581934aa1888dad3dd6be3aa84b5"
+    },
+    {
+      "claim_id": "emergency.hypothermia-warming",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Heat illness and hypothermia",
+      "passage_sha256": "fddd1a17e2fe42f9367d8b42e2da235ce0a2ab7074cafd9a3cbb456f44369ed4",
+      "applicability": "Lay first aid while awaiting medical help. Examples of direct intense heat are hot water bottles and heat lamps. Last listed review due June 2026. Hospital rewarming falls outside scope.",
+      "sources": [
+        {
+          "source_id": "medical:S296",
+          "relation": "supports",
+          "version": "Reviewed 9 June 2023",
+          "location": "What to do while waiting for help for hypothermia, Do not",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Lay first aid while awaiting medical help. Examples of direct intense heat are hot water bottles and heat lamps. Last listed review due June 2026. Hospital rewarming falls outside scope.",
+          "url": "https://www.nhs.uk/conditions/hypothermia/",
+          "catalog_sha256": "a5c7f5d9d5b7830d4bbdd0b78aee5a58ac3a8d2ffcb5545410bed7bd8ac80e78",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/hypothermia/",
+          "verified_location": "What to do while waiting for help for hypothermia, Do not",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 511,
+          "focus_end": 578
+        }
+      ],
+      "section_sha256": "f66890dbff323fc248600bfa84d7b29c36a5339e1e7ff000c967ca7e33c6c459",
+      "focus_start": 511,
+      "focus_end": 578,
+      "review_sha256": "f59a67e603f293b2162faf045da8a30c7d6263150a413cf0088d5783e78b6b2c"
+    },
+    {
+      "claim_id": "symptoms.uti-confusion",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Burning, frequency or urgency when urinating",
+      "passage_sha256": "b153b2e9af40ad34b88878bfc467fefd55b22ae703d99cf6ff2439646b74162f",
+      "applicability": "Suspected UTI in England. Neurological changes require emergency care without presuming infection caused them.",
+      "sources": [
+        {
+          "source_id": "medical:S471",
+          "relation": "supports",
+          "version": "NHS England page accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected UTI in England. Neurological changes require emergency care without presuming infection caused them.",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "catalog_sha256": "e55bef694ee5b755a79d1a7e673c4aa3cc0209fb8bc5859a48e78e21d989a684",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 212,
+          "focus_end": 275
+        }
+      ],
+      "section_sha256": "5e537f8902b6151b7e6de1728e303ddf320e5631c486bac5589dd545c6f7c956",
+      "focus_start": 212,
+      "focus_end": 275,
+      "review_sha256": "d5f3d05ef9a49d2e92171a88b9cbf66f2216a7b82def9cd6ae47f54b4d332948"
+    },
+    {
+      "claim_id": "symptoms.visible-blood",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Visible urinary blood and retention",
+      "passage_sha256": "e68cce364c42d86feca6ef1dafcab036a98d0d3bb7372759ddd0b0984581fa5c",
+      "applicability": "England, possible visible blood. The small amount or uncertainty does not clear it. No threshold for laboratory-only findings.",
+      "sources": [
+        {
+          "source_id": "medical:S472",
+          "relation": "supports",
+          "version": "NHS England page accessed 2026-12-22",
+          "location": "When and where to get medical help",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England, possible visible blood. The small amount or uncertainty does not clear it. No threshold for laboratory-only findings.",
+          "url": "https://www.nhs.uk/symptoms/blood-in-urine/",
+          "catalog_sha256": "5ec4a75d3a15bc7843d86c68a6ab474543740f8a5d265816fd23bc17b09e400b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/blood-in-urine/",
+          "verified_location": "When and where to get medical help",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 92
+        }
+      ],
+      "section_sha256": "0f18be96e33cb77e4019859d71cee0b36106f51ab2c8f7da1e8874481a0b2315",
+      "focus_start": 30,
+      "focus_end": 92,
+      "review_sha256": "cbb624a302f9f54b621d84491356508e6979dc4e723345db3ce9be6ee094839a"
+    },
+    {
+      "claim_id": "symptoms.testicular-red-flags",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Testicular pain, swelling or lump",
+      "passage_sha256": "73eecb7680f79ed4bdde27712e181a1ef97f6d59790275092e10350ff0bc0788",
+      "applicability": "England emergency assessment. The hour criterion does not delay action for sudden severe pain. No diagnosis of torsion.",
+      "sources": [
+        {
+          "source_id": "medical:S168",
+          "relation": "supports",
+          "version": "NHS England page accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency assessment. The hour criterion does not delay action for sudden severe pain. No diagnosis of torsion.",
+          "url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "catalog_sha256": "18f2526f0ee3cb63ff7f855ef80e78273c6a6a97cb56b369932cade48100df4b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/testicle-pain/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 172
+        }
+      ],
+      "section_sha256": "cc92e2dd7f270a98ecfcaa89fded251e9a0b0a221f14e1b9835a93fb817f5a37",
+      "focus_start": 30,
+      "focus_end": 172,
+      "review_sha256": "6bf2a4836e524a49a21ab54ccdbe367f076ede53cf2765d86cce700ef90ecda6"
+    },
+    {
+      "claim_id": "symptoms.sudden-hearing-loss",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Sudden or progressive hearing loss",
+      "passage_sha256": "3f120c251b907d1ec920c9c61a4b9cda38f743cdc288a6a7e095f2323ac17acd",
+      "applicability": "England sudden hearing change in either or both ears, worsening over days or weeks, or hearing loss with earache or discharge. No automatic ENT procedure.",
+      "sources": [
+        {
+          "source_id": "medical:S474",
+          "relation": "supports",
+          "version": "NHS England page accessed 2026-12-22",
+          "location": "Urgent advice",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England sudden hearing change in either or both ears, worsening over days or weeks, or hearing loss with earache or discharge. No automatic ENT procedure.",
+          "url": "https://www.nhs.uk/conditions/hearing-loss/",
+          "catalog_sha256": "9e1cb1d4414f592ec5d465ec77fc8a07ddbe8cf2fc44b4460f7938fd5e721e05",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/hearing-loss/",
+          "verified_location": "Urgent advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 136
+        }
+      ],
+      "section_sha256": "2cbf19066f7cb64ecef2814ca052ee07c36db735e3bfb0a935f79e795028d0e9",
+      "focus_start": 30,
+      "focus_end": 136,
+      "review_sha256": "9cb302b8fac3a54887011ad6591b3b141c5ae2d7996d44cf1e83e38f37fce894"
+    },
+    {
+      "claim_id": "symptoms.sore-throat-airway",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Sore throat and swallowing difficulty",
+      "passage_sha256": "31eba5976853b9b0b3be678424c1117e5d6f926a1bdad829e2a1425e377cf9a4",
+      "applicability": "England, adult or child with sore throat and at least one listed warning. No cause inferred.",
+      "sources": [
+        {
+          "source_id": "medical:S475",
+          "relation": "supports",
+          "version": "NHS England page accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England, adult or child with sore throat and at least one listed warning. No cause inferred.",
+          "url": "https://www.nhs.uk/symptoms/sore-throat/",
+          "catalog_sha256": "ae3e4f3868be1678e6c15b5699484fc5390ab3dfd1158ae19e371d86a54c6411",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/sore-throat/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 148
+        }
+      ],
+      "section_sha256": "ad65a1620c9ebaf747ec5dc139ee0792790a4685835010d6d0ef1918a34087f1",
+      "focus_start": 30,
+      "focus_end": 148,
+      "review_sha256": "162e5a70aa2c8f8dff10365af3c9506c1a5cfed6692f5e02ca7388650361d7a6"
+    },
+    {
+      "claim_id": "symptoms.nosebleed-ongoing",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Nosebleed and sinus/facial symptoms",
+      "passage_sha256": "ce05e3f6a21119f9023026acbb507fc3b94e2b7f3868333f154822ded65f21f3",
+      "applicability": "England with a current nosebleed. Vomiting refers to swallowing a large amount of blood; injury refers to bleeding following a blow to the head.",
+      "sources": [
+        {
+          "source_id": "medical:S476",
+          "relation": "supports",
+          "version": "NHS England page accessed 2026-12-22",
+          "location": "Immediate action required",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England with a current nosebleed. Vomiting refers to swallowing a large amount of blood; injury refers to bleeding following a blow to the head.",
+          "url": "https://www.nhs.uk/conditions/nosebleed/",
+          "catalog_sha256": "d031e0dc14e379c0704003155a866397117076ba61c590b69dbfd1e4fd6bd5bf",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/nosebleed/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 219
+        }
+      ],
+      "section_sha256": "36983b552ab39e136fcbb4e9168447f87b395f3863d59b534c31c5b2f09c8fe7",
+      "focus_start": 30,
+      "focus_end": 219,
+      "review_sha256": "1f6b78521fb9fb1afc0f34fd00797ac8f8cbb75a4c3dc38fa8f28a5b816c6886"
+    },
+    {
+      "claim_id": "symptoms.red-eye-lenses",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Red eye, eye pain and contact lenses",
+      "passage_sha256": "b5e36ef38f659e45aad632c1774c54579f3982f2a54252e467230af7d2af469e",
+      "applicability": "England urgent GP, optician or NHS 111 route. Narrow span identifies the contact-lens subgroup; routine pharmacy advice does not cover it.",
+      "sources": [
+        {
+          "source_id": "medical:S478",
+          "relation": "supports",
+          "version": "NHS England page accessed 2026-12-22",
+          "location": "Urgent advice",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England urgent GP, optician or NHS 111 route. Narrow span identifies the contact-lens subgroup; routine pharmacy advice does not cover it.",
+          "url": "https://www.nhs.uk/symptoms/red-eye/",
+          "catalog_sha256": "a88b798f6308d7c7289f147223bee319fb2693e3abdabf2f7a28f97025eba0aa",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/red-eye/",
+          "verified_location": "Urgent advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 78,
+          "focus_end": 110
+        }
+      ],
+      "section_sha256": "8620534179de878d1d06083ac1913a8854b630b7e87f826c18007d86c8be1d10",
+      "focus_start": 78,
+      "focus_end": 110,
+      "review_sha256": "1b0564bee371fcf51540a7c7a9bebaf542299e597ec68d441a6560ea0ff4279e"
+    },
+    {
+      "claim_id": "geriatrics.fall-bystander-lifting",
+      "topic_ids": [
+        "adult-geriatrics"
+      ],
+      "module": "GERIATRICS.md",
+      "heading": "GER-2 — When does a fall require an emergency call even if the person can talk?",
+      "passage_sha256": "34708c57394c2a25c8c4b6a0240ae30e0bc9b4206786c993e3b032201d6bc839",
+      "applicability": "England bystander assistance after a fall. Does not establish safe transfer technique or clear injury.",
+      "sources": [
+        {
+          "source_id": "medical:S796",
+          "relation": "supports",
+          "version": "NHS Falls, reviewed 6 March 2025",
+          "location": "Immediate action required, bystander advice following ambulance criteria",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England bystander assistance after a fall. Does not establish safe transfer technique or clear injury.",
+          "url": "https://www.nhs.uk/conditions/falls/",
+          "catalog_sha256": "30acb00ffb4c9dbbf4845890771764c59e304df8eba149d2203cb1fb4a18faec",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/falls/",
+          "verified_location": "Immediate action required, bystander advice following ambulance criteria",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 134,
+          "focus_end": 199
+        }
+      ],
+      "section_sha256": "3fa09ef0d2e6d5ac3686e9b5c09c845371acdf799067fe7d319599b3e3428e9f",
+      "focus_start": 134,
+      "focus_end": 199,
+      "review_sha256": "26da8b6dabb8aec22fc90d690c2a40c0b0f099e770c9b146a7e63e3f43b64158"
+    },
+    {
+      "claim_id": "organs.hearing-urgent",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-17 — How does a sudden drop in hearing differ from gradual difficulty hearing conversation?",
+      "passage_sha256": "6490273dbde0914030fb245cff2cefdcfab71ad8adc107b9642a7c5ca29466b5",
+      "applicability": "England urgent GP or NHS 111 when hearing drops suddenly. No diagnosis or automatic intervention.",
+      "sources": [
+        {
+          "source_id": "medical:S474",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Urgent advice, sudden hearing loss in one or both ears",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England urgent GP or NHS 111 when hearing drops suddenly. No diagnosis or automatic intervention.",
+          "url": "https://www.nhs.uk/conditions/hearing-loss/",
+          "catalog_sha256": "9e1cb1d4414f592ec5d465ec77fc8a07ddbe8cf2fc44b4460f7938fd5e721e05",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/hearing-loss/",
+          "verified_location": "Urgent advice, sudden hearing loss in one or both ears",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 157,
+          "focus_end": 227
+        }
+      ],
+      "section_sha256": "e6ae5a9f4e9cba25391bab4f5bc63257ccd80bf36c57bd4d417bb4d67db2be12",
+      "focus_start": 157,
+      "focus_end": 227,
+      "review_sha256": "832e0abc266f9923086c9595ac95e8c98bad982dc79fe7138a39bc337813b6b8"
+    },
+    {
+      "claim_id": "organs.tinnitus-pulse",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-18 — Does a sound that follows the heartbeat need assessment?",
+      "passage_sha256": "90d0cd4cab1b84d3974a7ffa48fd9ac8c15a9c69affd8a35e30b65a0a0a669c8",
+      "applicability": "England pulsatile tinnitus without concomitant emergency signs.",
+      "sources": [
+        {
+          "source_id": "medical:S1095",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Urgent advice, tinnitus beating in time with the pulse",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England pulsatile tinnitus without concomitant emergency signs.",
+          "url": "https://www.nhs.uk/conditions/tinnitus/",
+          "catalog_sha256": "ca30de87b8e101148e76221aff5ce96f67b71944e811a57ce1ba488b83743c6f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/tinnitus/",
+          "verified_location": "Urgent advice, tinnitus beating in time with the pulse",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 108,
+          "focus_end": 196
+        }
+      ],
+      "section_sha256": "d9c47e7299a817d8258e17ef78d8544abaa25e34aef54c9fd7c20b648f3cf00f",
+      "focus_start": 108,
+      "focus_end": 196,
+      "review_sha256": "ec50e0519ede1912307db7389a665716b27aba7f0754bd16b8a4713824c8332d"
+    },
+    {
+      "claim_id": "organs.tinnitus-injury",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-18 — Does a sound that follows the heartbeat need assessment?",
+      "passage_sha256": "90d0cd4cab1b84d3974a7ffa48fd9ac8c15a9c69affd8a35e30b65a0a0a669c8",
+      "applicability": "England A&E routing in the presence of any listed feature. No diagnosis of cause.",
+      "sources": [
+        {
+          "source_id": "medical:S1095",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Immediate action required, tinnitus with injury or neurological symptoms",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England A&E routing in the presence of any listed feature. No diagnosis of cause.",
+          "url": "https://www.nhs.uk/conditions/tinnitus/",
+          "catalog_sha256": "ca30de87b8e101148e76221aff5ce96f67b71944e811a57ce1ba488b83743c6f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/tinnitus/",
+          "verified_location": "Immediate action required, tinnitus with injury or neurological symptoms",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 107
+        }
+      ],
+      "section_sha256": "d9c47e7299a817d8258e17ef78d8544abaa25e34aef54c9fd7c20b648f3cf00f",
+      "focus_start": 0,
+      "focus_end": 107,
+      "review_sha256": "e2a94b8a830a7a5ecb1dc339d26e4b056560220717c63dd30463c3036d96d528"
+    },
+    {
+      "claim_id": "organs.dvt-ultrasound",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-23 — What if a single calf swells after long travel?",
+      "passage_sha256": "dda40024bbeff13b8260ea226b1a3f932432c34d41157ccd10f0a4308729cc32",
+      "applicability": "Pain and swelling are in the same leg. Suspected DVT on medical assessment leads to imaging referral in England. Acute chest symptoms require separate emergency routing.",
+      "sources": [
+        {
+          "source_id": "medical:S522",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Urgent advice and Diagnosing DVT",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Pain and swelling are in the same leg. Suspected DVT on medical assessment leads to imaging referral in England. Acute chest symptoms require separate emergency routing.",
+          "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+          "catalog_sha256": "040a87fdd18078eb5f3ef9ac38069f7cac52eb4153d48cac4c940cc67b80d011",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+          "verified_location": "Urgent advice and Diagnosing DVT",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 212,
+          "focus_end": 322
+        }
+      ],
+      "section_sha256": "d799b2e065c2708aba1c50bcf70aa0761bb91926e072ecb2ecef8e902200d32f",
+      "focus_start": 212,
+      "focus_end": 322,
+      "review_sha256": "74334b5c80e3a0fce3e5144c672a5004e7ae930e29832ec50e842304f553c1bd"
+    },
+    {
+      "claim_id": "living.asthma-followup",
+      "topic_ids": [
+        "expanded-living"
+      ],
+      "module": "LIVING_WITH_CONDITIONS.md",
+      "heading": "LIFE-2 — Does an asthma attack still need follow-up after the symptoms settle?",
+      "passage_sha256": "c16d08560e173d686c2b8ad9f08268dd73e044aa891ec6f0b806947f61d619c3",
+      "applicability": "GP review after recovery from an asthma attack. No rescue regimen or treatment change.",
+      "sources": [
+        {
+          "source_id": "medical:S297",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Asthma attacks, advice following the attack",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "GP review after recovery from an asthma attack. No rescue regimen or treatment change.",
+          "url": "https://www.nhs.uk/conditions/asthma/",
+          "catalog_sha256": "3d680de8b7f782edba59bb4eb33e5732cf9ff501d0f1e1ddeef6a91a040cc55a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/asthma/",
+          "verified_location": "Asthma attacks, advice following the attack",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 208,
+          "focus_end": 291
+        }
+      ],
+      "section_sha256": "bd9fda587a68e3750c855a4a28e38ac6cb26bd09dfbf6965ac7ac014e1effd04",
+      "focus_start": 208,
+      "focus_end": 291,
+      "review_sha256": "4a8c0f5c1ad8dbc293c0c4714e9219a8be4925e97b7f9963c93e1a38dfee6696"
+    },
+    {
+      "claim_id": "urgent.ankle-deformity",
+      "topic_ids": [
+        "expanded-urgent"
+      ],
+      "module": "URGENT_SIGNS.md",
+      "heading": "SOS-3 — Can walking after an ankle injury rule out a fracture?",
+      "passage_sha256": "dd2a0f5c94c0a6381b100ad245a7135bb6e970871bc63484382c88ad36d4d7d9",
+      "applicability": "England public triage after an ankle injury. Does not confirm fracture or justify testing weight bearing.",
+      "sources": [
+        {
+          "source_id": "medical:S1050",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Immediate action required, Go to A&E if",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England public triage after an ankle injury. Does not confirm fracture or justify testing weight bearing.",
+          "url": "https://www.nhs.uk/conditions/broken-ankle/",
+          "catalog_sha256": "3319b8f83f04acca3351258d9f7f7cd36d6ff7d67521e4204298c9138ca927d7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/broken-ankle/",
+          "verified_location": "Immediate action required, Go to A&E if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 124
+        }
+      ],
+      "section_sha256": "27ca8df062fd337d2334f5d0697fa164706677bc0037aaa8985fb0f732ff84b0",
+      "focus_start": 0,
+      "focus_end": 124,
+      "review_sha256": "db245c214335cda45f05b853c2efa92915c51419faf72174b0d18801a0471a1f"
+    },
+    {
+      "claim_id": "dentistry.chipped-fragment",
+      "topic_ids": [
+        "expanded-dentistry"
+      ],
+      "module": "DENTISTRY.md",
+      "heading": "DENT-3 — What changes if a knocked-out tooth is permanent, a baby tooth or just a broken piece?",
+      "passage_sha256": "a627e48e7905bd557a8d2d45eca92ae397f5d68fc05f9f5126b95337c3aa9eef",
+      "applicability": "Isolated fragment, distinct from an avulsed whole tooth or facial trauma. Milk is one listed transport medium; reattachment is not guaranteed.",
+      "sources": [
+        {
+          "source_id": "medical:S1039",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Non-urgent advice, broken piece of tooth",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Isolated fragment, distinct from an avulsed whole tooth or facial trauma. Milk is one listed transport medium; reattachment is not guaranteed.",
+          "url": "https://www.nhs.uk/conditions/chipped-broken-or-cracked-tooth/",
+          "catalog_sha256": "eb6031a38de00dd1e23fd799fe56379e8cd2f1dceb6e9ff25e155be8e3d02fc4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/chipped-broken-or-cracked-tooth/",
+          "verified_location": "Non-urgent advice, broken piece of tooth",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 549,
+          "focus_end": 633
+        }
+      ],
+      "section_sha256": "f1e375745f1ec068136c1528f771a855f3ede824b6ceb23d89703462640a05ab",
+      "focus_start": 549,
+      "focus_end": 633,
+      "review_sha256": "7a4d73b6ab985dfc59000d4218aae35523409ea9e363ff5fed4f9cbc03d8e55b"
+    },
+    {
+      "claim_id": "skin.rosacea-eye",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "DERMATOLOGY.md",
+      "heading": "SKIN-10 — When can facial flushing and bumps involve the eyes?",
+      "passage_sha256": "1c3eee02cded7afde8d05cc543abbf034a02db50b743930903e582250b3fdbc5",
+      "applicability": "England urgent GP or NHS 111 for listed symptoms in rosacea. Other red-eye emergency signs override this pathway. Page last reviewed March 2023, stated March 2026 review due has passed.",
+      "sources": [
+        {
+          "source_id": "medical:S1115",
+          "relation": "supports",
+          "version": "NHS page accessed 2026-12-22",
+          "location": "Urgent advice, eye symptoms with rosacea",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England urgent GP or NHS 111 for listed symptoms in rosacea. Other red-eye emergency signs override this pathway. Page last reviewed March 2023, stated March 2026 review due has passed.",
+          "url": "https://www.nhs.uk/conditions/rosacea/",
+          "catalog_sha256": "2c73681c5c187577f1f30755e9a8a5fe27bde3a0037e59d3c89b40d6ab53ef26",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/rosacea/",
+          "verified_location": "Urgent advice, eye symptoms with rosacea",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 135,
+          "focus_end": 237
+        }
+      ],
+      "section_sha256": "f62e8fe4f2bb685becafc5c61c3fb2bb3c5797dbf8ddc0b4ba567f1daa7f6485",
+      "focus_start": 135,
+      "focus_end": 237,
+      "review_sha256": "7e61cb44fedd659dd3a9f3e450bd9edc62cc76061c4fc63c3c940e01f1fdcb27"
+    },
+    {
+      "claim_id": "urgent.scaphoid-initial-film",
+      "topic_ids": [
+        "expanded-urgent"
+      ],
+      "module": "URGENT_SIGNS.md",
+      "heading": "SOS-4 — Does a normal first wrist X-ray rule out a scaphoid fracture?",
+      "passage_sha256": "db3acec713cb9a414d9966396fa49f07105f49c38eb9bfe99e1b3410408b6e07",
+      "applicability": "South Tees suspected scaphoid injury after an examination. Keep the treating team's follow-up. Local clinic timing is not a universal imaging schedule.",
+      "sources": [
+        {
+          "source_id": "medical:S1052",
+          "relation": "supports",
+          "version": "Primary page accessed 2026-12-22",
+          "location": "Scaphoid injury, review following an initially normal x-ray",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "South Tees suspected scaphoid injury after an examination. Keep the treating team's follow-up. Local clinic timing is not a universal imaging schedule.",
+          "url": "https://www.southtees.nhs.uk/resources/scaphoid-injury/",
+          "catalog_sha256": "463580b9b005b57717c500d945ff95ba384b85890d347bce337e0fd1ab427f61",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.southtees.nhs.uk/resources/scaphoid-injury/",
+          "verified_location": "Scaphoid injury, review following an initially normal x-ray",
+          "terms_url": "https://www.southtees.nhs.uk/help/terms-and-conditions/",
+          "focus_start": 149,
+          "focus_end": 224
+        }
+      ],
+      "section_sha256": "9a83abc481e6031fd55dfd4b59a736eb700b03b1a9fbb852b9eb26e202039e1f",
+      "focus_start": 149,
+      "focus_end": 224,
+      "review_sha256": "096f634dcec23cadb1408fd47455588745184fd1142fc3c32fbe8227fb28529b"
+    },
+    {
+      "claim_id": "living.glucagon-emergency",
+      "topic_ids": [
+        "expanded-living"
+      ],
+      "module": "LIVING_WITH_CONDITIONS.md",
+      "heading": "LIFE-6 — What can a companion do for low blood sugar when swallowing may be unsafe?",
+      "passage_sha256": "4470e4f920e5189e1d798b71e30869ad5fbd111b864f85bf0fd206007d28baa0",
+      "applicability": "CDC guidance after injectable rescue glucagon for severe hypoglycemia. No product-specific dose or personal plan.",
+      "sources": [
+        {
+          "source_id": "medical:S1067",
+          "relation": "supports",
+          "version": "Primary page accessed 2026-12-22",
+          "location": "Treating severely low blood sugar, emergency care immediately following glucagon injection",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "CDC guidance after injectable rescue glucagon for severe hypoglycemia. No product-specific dose or personal plan.",
+          "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+          "catalog_sha256": "8148b69e7b5249e2e394f593385baa04ff8608cb0064950f015ad66da60c319f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+          "verified_location": "Treating severely low blood sugar, emergency care immediately following glucagon injection",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 177,
+          "focus_end": 217
+        }
+      ],
+      "section_sha256": "269dc06891955b33be88fec714d145f98786d8970fc7b4e73275fb7222973d48",
+      "focus_start": 177,
+      "focus_end": 217,
+      "review_sha256": "cda32480bce27252aeaf899a8ff10ee3e3c311efd25fe8edf70b6207b967219a"
+    },
+    {
+      "claim_id": "organs.septic-joint-urgent",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-20 — Is a suddenly swollen, very painful knee just an osteoarthritis flare?",
+      "passage_sha256": "a41952061a89de4e7b6d428ba8c7cf2efe06cf8a4f56c2ad6274ae2f2054816b",
+      "applicability": "England urgent GP or 111. Sudden severe pain usually affects one joint; fever is not required for this routing. Pin excludes isolated movement limitation.",
+      "sources": [
+        {
+          "source_id": "medical:S1097",
+          "relation": "supports",
+          "version": "Primary page accessed 2026-12-22",
+          "location": "Urgent advice, sudden severe joint pain or joint swelling",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England urgent GP or 111. Sudden severe pain usually affects one joint; fever is not required for this routing. Pin excludes isolated movement limitation.",
+          "url": "https://www.nhs.uk/conditions/septic-arthritis/",
+          "catalog_sha256": "bf3c37bfe39c57c4e39273efedfc46455328377a7826eb54736978c354a4770d",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/septic-arthritis/",
+          "verified_location": "Urgent advice, sudden severe joint pain or joint swelling",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 58
+        }
+      ],
+      "section_sha256": "86b095a16800db5c316d0e1be9f15643289d4f2dab0f8088c7dab00d2a686b3f",
+      "focus_start": 0,
+      "focus_end": 58,
+      "review_sha256": "6307ea796c5d7a8977731aebf384bfb50f1867b5279a453dcd288c3b8c4fade1"
     }
   ]
 }
