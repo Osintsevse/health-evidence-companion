@@ -254,12 +254,21 @@ def check_module_index(index, paths, mapping):
 
 
 def validate_claims(root):
-    from knowledge_search import OTHER_REVIEWS, REVIEW_RELATIONS, claim_links
+    from knowledge_search import OTHER_REVIEWS, REVIEW_RELATIONS, _longevity_claim_links, clinical_claim_links
     folder = root / 'knowledge/longevity'
     pins = json.loads((folder / 'claim-review.json').read_text(encoding='utf-8'))['reviews']
     topics = json.loads((root / 'knowledge/clinical/navigation.json').read_text(encoding='utf-8'))
     known = {t['id'] for t in topics['topics']}
-    links = claim_links(root)['links']
+    links = _longevity_claim_links(root)['links']
+    clinical = clinical_claim_links(root)
+    if (root / 'knowledge/clinical/claim-review.json').exists():
+        require(clinical and clinical['links'], 'Clinical claim manifest unavailable')
+        require(all(r['status'] in ('locator_recorded', 'conflict_hold') or
+                    (r['status'] == 'policy_hold' and r['reviewed_policy_holds'] and
+                     not r['review_stale'] and not r['rights_rules']) for r in clinical['links']),
+                'Clinical claim review stale or restricted')
+        require(not ({r['claim_id'] for r in links} & {r['claim_id'] for r in clinical['links']}),
+                'Duplicate claim IDs across packets')
     affected = [r['claim_id'] for r in links if r['status'] in ('policy_hold', 'review_stale')]
     require(not affected, 'Review changed claim links: ' + ', '.join(affected))
     required = {r['source_id'] for r in links if r['claim_id'].startswith('prevention.')}
@@ -293,6 +302,7 @@ def validate_claims(root):
 def validate(root=ROOT):
     files = source_files(root)
     paths = {p.as_posix() for p in files}
+    require('knowledge/clinical/claim-review.json' in paths, 'Missing clinical claim manifest')
     check_module_index((root / 'knowledge/00_INDEX.md').read_text(encoding='utf-8'), paths, MAP)
     manifest = json.loads((root / 'plugin.json').read_text(encoding='utf-8'))
     check_manifest(manifest, paths)

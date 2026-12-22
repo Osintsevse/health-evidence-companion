@@ -562,7 +562,7 @@ REVIEW_HEADINGS = {'medical:S785': 'R1.'}
 REVIEW_RELATIONS = {'medical:S780': 'describes_plan', 'medical:S785': 'reports_inputs_for_derivation'}
 
 
-def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
+def _longevity_claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
     """Locate authored statistical links. A pin verifies continuity, not clinical validity."""
     root = Path(root)
     folder = root / 'knowledge' if (root / 'knowledge').is_dir() else root
@@ -646,6 +646,134 @@ def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=N
     return {'scope': 'longevity/statistics.json only', 'links': links,
             'claims_fingerprint': _digest([stats, review, readings, digests, policy, catalog]),
             'display_rules': stats['display_rules'], 'permission_inferred': False}
+
+
+def clinical_digest(value):
+    return _hash(json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(',', ':')))
+
+
+def clinical_claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
+    from datetime import date
+    root = Path(root)
+    folder = root / 'knowledge' if (root / 'knowledge').is_dir() else root
+    clinical = folder / 'clinical' if (folder / 'clinical').is_dir() else folder
+    manifest = _json(clinical / 'claim-review.json', None)
+    if manifest is None:
+        return None
+    if manifest.get('schema') != 'clinical-claim-review-v1':
+        raise ValueError('Invalid clinical claim manifest')
+    claims = _keyed(manifest['claims'], 'claim_id')
+    if len(claims) != len(manifest['claims']) or not claims:
+        raise ValueError('Empty or duplicate clinical claims')
+    catalog = catalog if catalog is not None else _json(folder / 'source-catalog.json', {})
+    records = _keyed(catalog['records'], 'qualified_id')
+    policy = _json(clinical / 'source-use-policy.json', {})
+    rules = policy.get('rules') or []
+    known_topics = {row['id'] for row in _json(clinical / 'navigation.json', {})['topics']}
+    links = []
+    for key, claim in claims.items():
+        topics = claim['topic_ids']
+        module = claim['module']
+        if not topics or not set(topics) <= known_topics or not re.fullmatch(r'[A-Z0-9_]+\.md', module):
+            raise ValueError('Invalid clinical claim route: ' + key)
+        if not all(claim.get(field) for field in ('heading', 'applicability', 'passage_sha256', 'sources')):
+            raise ValueError('Incomplete clinical claim: ' + key)
+        source_ids = [source['source_id'] for source in claim['sources']]
+        if len(set(source_ids)) != len(source_ids):
+            raise ValueError('Duplicate clinical claim source: ' + key)
+        if ((qualified_id is not None and qualified_id not in source_ids) or
+                (topic is not None and topic not in topics) or (claim_id is not None and claim_id != key)):
+            continue
+        note = clinical / module
+        sections = [section for section in _sections('knowledge/clinical/' + module, note.read_text(encoding='utf-8'))
+                    if section['kind'] == 'section' and section['heading'] == claim['heading']] if note.is_file() else []
+        passages = [paragraph.strip() for section in sections
+                    for paragraph in re.split(r'\n\s*\n', section['text'].split('\n', 1)[-1])
+                    if _hash(paragraph.strip()) == claim['passage_sha256']]
+        stale = (len(sections) != 1 or len(passages) != 1 or
+                 sections[0]['content_sha256'] != claim.get('section_sha256') or
+                 clinical_digest({k: v for k, v in claim.items() if k != 'review_sha256'}) != claim.get('review_sha256'))
+        start, end = claim.get('focus_start'), claim.get('focus_end')
+        if not (type(start) is int and type(end) is int and 0 <= start < end):
+            raise ValueError('Invalid clinical focus span: ' + key)
+        stale |= bool(passages and end > len(passages[0]))
+        held = not rules or policy.get('schema') != 'external-clinical-source-use-v1'
+        conflict = False
+        pointers = []
+        reviewed_holds = []
+        for source in claim['sources']:
+            sid = source['source_id']
+            if not all(source.get(field) for field in ('version', 'location', 'checked_on', 'limits',
+                       'url', 'catalog_sha256', 'rights_sha256')) or source.get('relation') not in (
+                       'supports', 'qualifies', 'conflicts', 'describes_plan', 'reports_inputs_for_derivation') or source.get('reading_depth') not in (
+                       'primary_sections', 'abstract', 'indexed_primary_excerpt'):
+                raise ValueError('Invalid clinical source review: ' + key)
+            if not re.fullmatch(r'(medical|psychology):S\d{2,}', sid) or not source['url'].startswith('https://'):
+                raise ValueError('Invalid qualified source or locator URL: ' + key)
+            date.fromisoformat(source['checked_on'])
+            verification = source.get('verification_status')
+            if verification not in ('primary_locator_verified', 'historical_review_only'):
+                raise ValueError('Invalid locator verification status: ' + key)
+            if verification == 'primary_locator_verified':
+                if (not source.get('verified_url', '').startswith('https://') or
+                        not source.get('terms_url', '').startswith('https://') or not source.get('verified_location')):
+                    raise ValueError('Missing verified locator URL: ' + key)
+                if date.fromisoformat(source['verified_on']) < date.fromisoformat(source['checked_on']):
+                    raise ValueError('Locator verification predates review: ' + key)
+            source_start, source_end = source.get('focus_start'), source.get('focus_end')
+            if not (type(source_start) is int and type(source_end) is int and
+                    start <= source_start < source_end <= end):
+                raise ValueError('Invalid source focus span: ' + key)
+            if source.get('review_hold'):
+                if (source['review_hold'] != 'policy_hold' or
+                        not source.get('terms_url', '').startswith('https://') or not source.get('hold_reason')):
+                    raise ValueError('Incomplete reviewed policy hold: ' + key)
+                date.fromisoformat(source['terms_checked_on'])
+                reviewed_holds.append({field: source[field] for field in
+                                       ('source_id', 'review_hold', 'terms_url', 'terms_checked_on', 'hold_reason')})
+            record = records.get(sid)
+            if not record:
+                stale = True
+                continue
+            pointers.extend([_catalog_pointer(record, rules), _catalog_pointer({**record, 'url': source['url']}, rules)])
+            if source.get('verified_url'):
+                pointers.append(_catalog_pointer({**record, 'url': source['verified_url']}, rules))
+            stale |= clinical_digest(record) != source['catalog_sha256']
+            stale |= clinical_digest(policy) != source['rights_sha256']
+            conflict |= source['relation'] == 'conflicts'
+        held |= any(pointer['rights_status'] == 'restricted' for pointer in pointers)
+        status = 'policy_hold' if held or reviewed_holds else 'review_stale' if stale else 'conflict_hold' if conflict else 'locator_recorded'
+        links.append({'claim_id': key, 'topic_ids': topics, 'module': 'clinical/' + module,
+                      'canonical_path': 'knowledge/clinical/' + module,
+                      'section_id': sections[0]['section_id'] if status == 'locator_recorded' else None,
+                      'section_sha256': sections[0]['content_sha256'] if status == 'locator_recorded' else None,
+                      'source_id': source_ids[0] if len(source_ids) == 1 else None,
+                      'note_section': claim['heading'], 'status': status,
+                      'has_disagreement': conflict, 'permission_inferred': False,
+                      'source_ids': source_ids, 'rights_rules': [rule for p in pointers for rule in p['rights_rules']],
+                      'reviewed_policy_holds': reviewed_holds if not stale else [],
+                      'review_stale': stale,
+                      'record': claim if status == 'locator_recorded' else None,
+                      'passage': passages[0] if status == 'locator_recorded' else None,
+                      'focused_text': passages[0][start:end] if status == 'locator_recorded' else None,
+                      'sources': [{**source, 'focused_text': passages[0][source['focus_start']:source['focus_end']]
+                                   if status == 'locator_recorded' else None} for source in claim['sources']]
+                                 if status in ('locator_recorded', 'conflict_hold') else []})
+    return {'scope': 'clinical/claim-review.json', 'links': links,
+            'claims_fingerprint': _digest([manifest, catalog, policy, links]), 'permission_inferred': False}
+
+
+def claim_links(root, qualified_id=None, catalog=None, *, topic=None, claim_id=None):
+    root = Path(root)
+    statistical = _longevity_claim_links(root, qualified_id, catalog, topic=topic, claim_id=claim_id)
+    clinical = clinical_claim_links(root, qualified_id, catalog, topic=topic, claim_id=claim_id)
+    if clinical is None:
+        return statistical
+    if statistical['scope'] == 'packet_unavailable':
+        return clinical
+    return {**statistical, 'scope': 'longevity/statistics.json and clinical/claim-review.json',
+            'links': statistical['links'] + clinical['links'],
+            'claims_fingerprint': _digest([statistical['claims_fingerprint'], clinical['claims_fingerprint']])}
 
 
 # Catalog vocabulary is intentionally separate from symptom aliases. Every
@@ -947,7 +1075,7 @@ def main(argv=None):
     sources.add_argument('query')
     sources.add_argument('--limit', type=int, default=5)
     sources.add_argument('--domain', choices=('medical', 'psychology', 'all'), default='all')
-    trace = sub.add_parser('claims', help='Inspect authored statistical links by topic or exact claim ID')
+    trace = sub.add_parser('claims', help='Inspect authored clinical and statistical links by topic or exact claim ID')
     selector = trace.add_mutually_exclusive_group(required=True)
     selector.add_argument('--topic')
     selector.add_argument('--id', dest='claim_id')
@@ -956,7 +1084,7 @@ def main(argv=None):
     rights.add_argument('operation', choices=USE_OPERATIONS)
     source = sub.add_parser('source')
     source.add_argument('qualified_id')
-    source.add_argument('--claims', action='store_true', help='Include statistical claim links in the longevity packet')
+    source.add_argument('--claims', action='store_true', help='Include available clinical and statistical claim links')
     args = parser.parse_args(argv)
     root = args.root or discover_root()
     try:

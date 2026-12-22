@@ -11292,6 +11292,78 @@
       "use": "Interrupt history intake for immediate emergency help.",
       "limitations": "US VA guidance for Veterans. The questionnaire uses local emergency services instead of US numbers. No VA access rules or exhaustive triage criteria inferred.",
       "rights": "Checked https://department.va.gov/copyright-policy/ on 2026-12-21. VA policy covers government-produced materials. Original factual summary and link only. No third-party permissions assumed."
+    },
+    {
+      "topic": "pediatrics-acute",
+      "local_key": "acute-battery-cpsc",
+      "source_id": "S1279",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+      "publication_version": "Live CPSC consumer safety page; date not displayed in retrieved text",
+      "checked_on": "2026-12-22",
+      "retrieval_status": "Selected Avoid swallowing button cell or coin batteries section read; age, elapsed time, quantity, interval, maximum doses and immediate referral.",
+      "use": "Immediate medical attention and conditional US honey adjunct without a delay in care.",
+      "limitations": "This page does not specify the lithium-cell or safe-swallowing exclusion in detail. Retain conservative eligibility limits and direct professional advice. No hospital procedure or patient-specific treatment.",
+      "rights": "Checked CPSC Privacy and Security Notice https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy on 2026-12-22. Agency page text is public information; credit CPSC and do not imply endorsement. No photos, other third-party material or source wording copied."
+    },
+    {
+      "topic": "pediatrics-acute",
+      "local_key": "acute-battery-ncpc-terms",
+      "source_id": "S562",
+      "url": "https://www.poison.org/battery/guideline",
+      "publication_version": "Historical source retained; website terms dated 2026-01-14",
+      "checked_on": "2026-12-22",
+      "retrieval_status": "Provider terms only reviewed; no fresh guideline content read or processed.",
+      "use": "Bibliographic history only. Active public safety pointer S1279.",
+      "limitations": "Original clinical reading date remains 2026-10-09. NCPC terms restrict unlicensed website use to personal noncommercial purposes and prohibit networked reuse. AI processing permission not established.",
+      "rights": "Policy hold; https://www.poison.org/terms-of-use-web-site. Do not quote, index, supply guideline text to AI or redistribute under this unresolved scope."
+    },
+    {
+      "topic": "emergency",
+      "local_key": "poison-help-hrsa",
+      "source_id": "S1280",
+      "url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+      "publication_version": "Live HRSA consumer page, no date displayed in retrieved text",
+      "checked_on": "2026-12-22",
+      "retrieval_status": "First steps, Calling Poison Help, Be ready to tell the expert read.",
+      "use": "US hotline, immediate advice before symptoms, running-water skin/eye irrigation and package details.",
+      "limitations": "US contact number and general public pathway only. Follow local professional substance-specific instructions. No oral dilution or home dose calculation.",
+      "rights": "HHS public federal-agency page text; HHS website disclaimers https://www.hhs.gov/digital/policies/disclaimers/index.html checked 2026-12-22. General facts and original summary only, no third-party imagery, endorsements or source text stored."
+    },
+    {
+      "topic": "emergency",
+      "local_key": "s278-provider-terms",
+      "source_id": "S278",
+      "url": "https://www.poison.org/first-aid-for-poisonings",
+      "publication_version": "Historical source; provider terms reviewed 2026-12-22",
+      "checked_on": "2026-12-22",
+      "retrieval_status": "Terms only reviewed; no new clinical content accessed or processed.",
+      "use": "Bibliographic history only. Independent active evidence: S277 and S1280",
+      "limitations": "Preserve earlier records and reading dates. This source cannot be treated as an active new clinical evidence link. Current verified terms restrict unlicensed networked knowledge reuse. No new clinical verification.",
+      "rights": "Policy hold; https://www.poison.org/terms-of-use-web-site. Authorization for knowledge-base processing and distribution is not established."
+    },
+    {
+      "topic": "emergency",
+      "local_key": "s280-provider-terms",
+      "source_id": "S280",
+      "url": "https://www.poison.org/articles/what-is-naloxone",
+      "publication_version": "Historical source; provider terms reviewed 2026-12-22",
+      "checked_on": "2026-12-22",
+      "retrieval_status": "Terms only reviewed; no new clinical content accessed or processed.",
+      "use": "Bibliographic history only. Independent active evidence: S1028",
+      "limitations": "Preserve earlier records and reading dates. This source cannot be treated as an active new clinical evidence link. Current verified terms restrict unlicensed networked knowledge reuse. No new clinical verification.",
+      "rights": "Policy hold; https://www.poison.org/terms-of-use-web-site. Authorization for knowledge-base processing and distribution is not established."
+    },
+    {
+      "topic": "emergency",
+      "local_key": "s288-provider-terms",
+      "source_id": "S288",
+      "url": "https://www.medicines.org.uk/emc/medicine/26974",
+      "publication_version": "Historical source; provider terms reviewed 2026-12-22",
+      "checked_on": "2026-12-22",
+      "retrieval_status": "Terms only reviewed; no new clinical content accessed or processed.",
+      "use": "Bibliographic history only. Independent active evidence: S177 and S287; prescribed device current label",
+      "limitations": "Preserve earlier records and reading dates. This source cannot be treated as an active new clinical evidence link. Current verified terms restrict unlicensed networked knowledge reuse. No new clinical verification.",
+      "rights": "Policy hold; https://www.medicines.org.uk/emc/privacy-notice-and-legal. Authorization for knowledge-base processing and distribution is not established."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

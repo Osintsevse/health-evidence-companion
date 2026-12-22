@@ -32,6 +32,12 @@ docs/agent-setup.md
 docs/archive-followup-review.md
 docs/blood-pressure-review.md
 docs/broad-curriculum-depth-audit.md
+docs/clinical-audit-baseline-1.md
+docs/clinical-audit-baseline-2.md
+docs/clinical-audit-family.md
+docs/clinical-audit-medicines.md
+docs/clinical-audit-urgent.md
+docs/clinical-coverage.md
 docs/community-feedback-forward-checks.md
 docs/contribution-workflow.md
 docs/everyday-health-review-2026-11.md
@@ -250,6 +256,7 @@ knowledge/clinical/UROLOGY.md
 knowledge/clinical/VERIFY_EVIDENCE.md
 knowledge/clinical/WEEKLY_ACTIVITY.md
 knowledge/clinical/YOGA.md
+knowledge/clinical/claim-review.json
 knowledge/clinical/intake-question-bank.json
 knowledge/clinical/navigation.json
 knowledge/clinical/routes.json
@@ -329,6 +336,7 @@ plugin.json
 scripts/build.py
 scripts/build_platforms.py
 scripts/check_search_quality.py
+scripts/clinical_coverage.py
 scripts/clinical_navigation.py
 scripts/configure_github.py
 scripts/evaluate_knowledge_search.py
@@ -449,6 +457,7 @@ skills/health-care-navigation/references/UROLOGY.md
 skills/health-care-navigation/references/VERIFY_EVIDENCE.md
 skills/health-care-navigation/references/WEEKLY_ACTIVITY.md
 skills/health-care-navigation/references/YOGA.md
+skills/health-care-navigation/references/claim-review.json
 skills/health-care-navigation/references/evidence-methods.md
 skills/health-care-navigation/references/intake-question-bank.json
 skills/health-care-navigation/references/knowledge-search-map.json
@@ -565,6 +574,7 @@ skills/health-contribute/references/VERIFY_EVIDENCE.md
 skills/health-contribute/references/WEEKLY_ACTIVITY.md
 skills/health-contribute/references/YOGA.md
 skills/health-contribute/references/agent-maintenance.md
+skills/health-contribute/references/claim-review.json
 skills/health-contribute/references/contributing.md
 skills/health-contribute/references/contribution-workflow.md
 skills/health-contribute/references/evidence-methods.md
@@ -721,6 +731,7 @@ skills/health-explain/references/WEEKLY_ACTIVITY.md
 skills/health-explain/references/YOGA.md
 skills/health-explain/references/agent-setup.md
 skills/health-explain/references/archive_tables.json
+skills/health-explain/references/claim-review.json
 skills/health-explain/references/evidence-methods.md
 skills/health-explain/references/genetic-analysis-workflow.md
 skills/health-explain/references/intake-question-bank.json
@@ -836,6 +847,7 @@ skills/health-family-care/references/UROLOGY.md
 skills/health-family-care/references/VERIFY_EVIDENCE.md
 skills/health-family-care/references/WEEKLY_ACTIVITY.md
 skills/health-family-care/references/YOGA.md
+skills/health-family-care/references/claim-review.json
 skills/health-family-care/references/evidence-methods.md
 skills/health-family-care/references/intake-question-bank.json
 skills/health-family-care/references/knowledge-search-map.json
@@ -919,6 +931,7 @@ skills/health-first-aid/references/UROLOGY.md
 skills/health-first-aid/references/VERIFY_EVIDENCE.md
 skills/health-first-aid/references/WEEKLY_ACTIVITY.md
 skills/health-first-aid/references/YOGA.md
+skills/health-first-aid/references/claim-review.json
 skills/health-first-aid/references/intake-question-bank.json
 skills/health-first-aid/references/knowledge-search-map.json
 skills/health-first-aid/references/knowledge-search.md
@@ -990,6 +1003,7 @@ skills/health-history-intake/references/UROLOGY.md
 skills/health-history-intake/references/VERIFY_EVIDENCE.md
 skills/health-history-intake/references/WEEKLY_ACTIVITY.md
 skills/health-history-intake/references/YOGA.md
+skills/health-history-intake/references/claim-review.json
 skills/health-history-intake/references/history-interview.md
 skills/health-history-intake/references/history-questionnaire.md
 skills/health-history-intake/references/intake-question-bank.json
@@ -1099,6 +1113,7 @@ skills/health-medicine-info/references/UROLOGY.md
 skills/health-medicine-info/references/VERIFY_EVIDENCE.md
 skills/health-medicine-info/references/WEEKLY_ACTIVITY.md
 skills/health-medicine-info/references/YOGA.md
+skills/health-medicine-info/references/claim-review.json
 skills/health-medicine-info/references/evidence-methods.md
 skills/health-medicine-info/references/free-medical-tools.md
 skills/health-medicine-info/references/genetic-analysis-workflow.md
@@ -1208,6 +1223,7 @@ skills/health-mental-health/references/UROLOGY.md
 skills/health-mental-health/references/VERIFY_EVIDENCE.md
 skills/health-mental-health/references/WEEKLY_ACTIVITY.md
 skills/health-mental-health/references/YOGA.md
+skills/health-mental-health/references/claim-review.json
 skills/health-mental-health/references/evidence-methods.md
 skills/health-mental-health/references/intake-question-bank.json
 skills/health-mental-health/references/knowledge-search-map.json
@@ -1308,6 +1324,7 @@ skills/health-nutrition/references/UROLOGY.md
 skills/health-nutrition/references/VERIFY_EVIDENCE.md
 skills/health-nutrition/references/WEEKLY_ACTIVITY.md
 skills/health-nutrition/references/YOGA.md
+skills/health-nutrition/references/claim-review.json
 skills/health-nutrition/references/evidence-methods.md
 skills/health-nutrition/references/intake-question-bank.json
 skills/health-nutrition/references/knowledge-search-map.json
@@ -1429,6 +1446,7 @@ skills/health-prevention/references/UROLOGY.md
 skills/health-prevention/references/VERIFY_EVIDENCE.md
 skills/health-prevention/references/WEEKLY_ACTIVITY.md
 skills/health-prevention/references/YOGA.md
+skills/health-prevention/references/claim-review.json
 skills/health-prevention/references/evidence-methods.md
 skills/health-prevention/references/intake-question-bank.json
 skills/health-prevention/references/knowledge-search-map.json
@@ -1529,6 +1547,7 @@ skills/health-record-design/references/VERIFY_EVIDENCE.md
 skills/health-record-design/references/WEEKLY_ACTIVITY.md
 skills/health-record-design/references/YOGA.md
 skills/health-record-design/references/archive_tables.json
+skills/health-record-design/references/claim-review.json
 skills/health-record-design/references/genetic-analysis-workflow.md
 skills/health-record-design/references/intake-question-bank.json
 skills/health-record-design/references/knowledge-search-map.json
@@ -1636,6 +1655,7 @@ skills/health-record-import/references/VERIFY_EVIDENCE.md
 skills/health-record-import/references/WEEKLY_ACTIVITY.md
 skills/health-record-import/references/YOGA.md
 skills/health-record-import/references/archive_tables.json
+skills/health-record-import/references/claim-review.json
 skills/health-record-import/references/genetic-analysis-workflow.md
 skills/health-record-import/references/intake-question-bank.json
 skills/health-record-import/references/knowledge-search-map.json
@@ -1787,6 +1807,7 @@ skills/health-research/references/UROLOGY.md
 skills/health-research/references/VERIFY_EVIDENCE.md
 skills/health-research/references/WEEKLY_ACTIVITY.md
 skills/health-research/references/YOGA.md
+skills/health-research/references/claim-review.json
 skills/health-research/references/evidence-methods.md
 skills/health-research/references/free-medical-tools.md
 skills/health-research/references/genetic-analysis-workflow.md
@@ -2228,7 +2249,9 @@ tests/test_adult_evidence.py
 tests/test_archive_sync_plan.py
 tests/test_blood_pressure.py
 tests/test_blood_pressure_browser.py
+tests/test_clinical_coverage.py
 tests/test_clinical_navigation.py
+tests/test_clinical_safety.py
 tests/test_configure_github.py
 tests/test_document_previews.py
 tests/test_expanded_evidence.py
