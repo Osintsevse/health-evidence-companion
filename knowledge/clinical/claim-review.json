@@ -680,6 +680,1574 @@
       "focus_start": 251,
       "focus_end": 490,
       "review_sha256": "2af2afc365db693a499a8c17c64f1c416514c5f75101559d90c7a4d5ea7566c5"
+    },
+    {
+      "claim_id": "newborn.cchd-screen-timing",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Newborn care and screening: a concrete local plan",
+      "applicability": "US newborn screening timing only.",
+      "passage_sha256": "c73d6b201cf0f114f682b0363001da7c77d854951cd8ed80ca3a47f1a3ab50fc",
+      "section_sha256": "7a129d79bf7619a4b1f48e1c494f76b31ff9186edfdc885ca4a08860b0675990",
+      "focus_start": 0,
+      "focus_end": 154,
+      "sources": [
+        {
+          "source_id": "medical:S597",
+          "relation": "supports",
+          "version": "December 15,2025",
+          "location": "Screening timing",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US newborn screening timing only.",
+          "url": "https://www.cdc.gov/heart-defects/screening/index.html",
+          "catalog_sha256": "03e0b412bb5a9a1316855b6e8d353f174ad9534747c0104a91c1678b165a8b47",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/heart-defects/screening/index.html",
+          "verified_location": "Screening timing",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 154
+        }
+      ],
+      "review_sha256": "6096a046b85621c75093b4b2f5edc5caf8e0082908db8bd7b1136e8b17636ac0"
+    },
+    {
+      "claim_id": "pediatrics.bronchiolitis-testing",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Procedures, vital observations and laboratory reference literacy",
+      "applicability": "Testing and imaging in typical versus atypical bronchiolitis.",
+      "passage_sha256": "79552479b8110c4287b1581ffb9e60e48d9edd1534d2fdc53549c5208e6c4492",
+      "section_sha256": "27c61e82c929417f278cb24c5a6c03ef67746d6d5e2a21e8a7ce7bc2041ca49b",
+      "focus_start": 94,
+      "focus_end": 264,
+      "sources": [
+        {
+          "source_id": "medical:S557",
+          "relation": "supports",
+          "version": "Current retrieved page; edition date not established",
+          "location": "Pediatric outpatient clinical care, bronchiolitis row",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Testing and imaging in typical versus atypical bronchiolitis.",
+          "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html",
+          "catalog_sha256": "55b67323913251ff6408285d46a971f7abe2b566dd85ed05d5f1c5f4302924fe",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html",
+          "verified_location": "Pediatric outpatient clinical care, bronchiolitis row",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 94,
+          "focus_end": 264
+        }
+      ],
+      "review_sha256": "0302e02e0f23bd8143ba65475532c3751c3b713cbf4741439aea0edff7d69db8"
+    },
+    {
+      "claim_id": "diabetes.retinal-screen-timing",
+      "topic_ids": [
+        "expanded-multiple"
+      ],
+      "module": "MULTIMORBIDITY.md",
+      "heading": "MULTI-5 — Why arrange an eye examination when diabetes has not affected vision?",
+      "applicability": "First retinal screening in US guidance, by diabetes type.",
+      "passage_sha256": "9df69015bf1da0e5794a95a8f4a18d6a5b3a1770c174a487eb555b40949de74c",
+      "section_sha256": "2080e86066f651b3e797f111603a7b4c7c607bdb46f0f52fe7104248e1f36d38",
+      "focus_start": 108,
+      "focus_end": 237,
+      "sources": [
+        {
+          "source_id": "medical:S1066",
+          "relation": "supports",
+          "version": "Live page, revision date not visible in reviewed text, checked 2026-12-15",
+          "location": "Diabetic retinopathy, early diagnosis and eye examinations",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "First retinal screening in US guidance, by diabetes type.",
+          "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-vision-loss.html",
+          "catalog_sha256": "ba0dacd727309478ea9fd5be74b69dc0f6242224a76dfd2d0ca0f47a81fa28b8",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-vision-loss.html",
+          "verified_location": "Diabetic retinopathy, early diagnosis and eye examinations",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 108,
+          "focus_end": 237
+        }
+      ],
+      "review_sha256": "2996e9d717b84602577c54fdffca601933d6070f764c0a92a0b4c2bc2f9a20a6"
+    },
+    {
+      "claim_id": "malaria.before-primaquine-tafenoquine",
+      "topic_ids": [
+        "anatomy"
+      ],
+      "module": "ANATOMY.md",
+      "heading": "Ancestry, race, ethnicity and individual evidence",
+      "applicability": "Quantitative G6PD testing, assay ranges and pregnancy considerations only.",
+      "passage_sha256": "dee6bd5702e6e83240da2da9ecfb565d1ae4281a3d8ca22ebfd2436e55006b4f",
+      "section_sha256": "3c0a0aeb420e954ed47744224495294e21899260e582afcdb5b8fdd9219b43c2",
+      "focus_start": 169,
+      "focus_end": 295,
+      "sources": [
+        {
+          "source_id": "medical:S357",
+          "relation": "supports",
+          "version": "Updated August 17 2026",
+          "location": "Anti-relapse treatment of P. vivax and P. ovale",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Quantitative G6PD testing, assay ranges and pregnancy considerations only.",
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/treatment-of-uncomplicated-malaria.html",
+          "catalog_sha256": "54554112b81ab87b2dd73ad46955acd8767844e1b2e985bb2353405a6e947ec1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/treatment-of-uncomplicated-malaria.html",
+          "verified_location": "Anti-relapse treatment of P. vivax and P. ovale",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 169,
+          "focus_end": 295
+        }
+      ],
+      "review_sha256": "771eebc0ed424700002f03f8b812c5dc0e94f0bdb31537c359a09cc8e0a299c9"
+    },
+    {
+      "claim_id": "skin.ringworm-sampling",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "DERMATOLOGY.md",
+      "heading": "SKIN-11 — Should a ring-shaped itchy rash be treated with leftover steroid cream?",
+      "applicability": "Sampling to assess suspected ringworm.",
+      "passage_sha256": "bb3b7e2b87cb0c92874182639c4a6a24b36a1cd716f8ede5a10a3c81cf89d66b",
+      "section_sha256": "8c091905c83ec1e1173da1559578e490ace68f00cb4d391e2e835c5290c05d2f",
+      "focus_start": 124,
+      "focus_end": 177,
+      "sources": [
+        {
+          "source_id": "medical:S1123",
+          "relation": "supports",
+          "version": "Page dated 2026-10-13, checked 2026-12-15",
+          "location": "Testing and diagnosis",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Sampling to assess suspected ringworm.",
+          "url": "https://www.cdc.gov/ringworm/about/index.html",
+          "catalog_sha256": "be0298719d563cfa99eb8a53b7c478d9b7ba010da89aacf96a71651fa955940a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/ringworm/about/index.html",
+          "verified_location": "Testing and diagnosis",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 124,
+          "focus_end": 177
+        }
+      ],
+      "review_sha256": "69c433a4b181acd39af26087f2c620d5bfef7c6af3ae8ecbdad03d42602fe096"
+    },
+    {
+      "claim_id": "diabetes.travel-insulin-storage",
+      "topic_ids": [
+        "expanded-living"
+      ],
+      "module": "LIVING_WITH_CONDITIONS.md",
+      "heading": "LIFE-5 — What should change when travelling across time zones with diabetes?",
+      "applicability": "Travel conditions only. Confirm the exact insulin storage limits.",
+      "passage_sha256": "1e26d600c036d17bd1f3f86ed9f1e987c5488bb835a7ad348f6adee002825929",
+      "section_sha256": "08debf23a9006fb99a45a1ebf349559d8b01c5d6075fab378f8f671395661c63",
+      "focus_start": 187,
+      "focus_end": 270,
+      "sources": [
+        {
+          "source_id": "medical:S1059",
+          "relation": "supports",
+          "version": "Page header 2024-05-15, checked 2026-12-15",
+          "location": "Protect medicines and supplies from heat and cold",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Travel conditions only. Confirm the exact insulin storage limits.",
+          "url": "https://www.cdc.gov/diabetes/about/tips-for-traveling-with-diabetes.html",
+          "catalog_sha256": "7c8ec53532d9284d9a747ea1406c39294ad0053c797b4871f3b22a22c42ec266",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/diabetes/about/tips-for-traveling-with-diabetes.html",
+          "verified_location": "Protect medicines and supplies from heat and cold",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 187,
+          "focus_end": 270
+        }
+      ],
+      "review_sha256": "6a33f83731e17092e5e86b7f74c7a800ccd5c56b0baa4c4ff54ba81223ed2688"
+    },
+    {
+      "claim_id": "smoking.patch-lapse",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "HARMFUL_HABITS.md",
+      "heading": "QUIT-4 — Does one cigarette mean a nicotine patch quit attempt has failed?",
+      "applicability": "An isolated smoking lapse during patch use.",
+      "passage_sha256": "4f886171cd8071e635d3d3dd8aa18af18e48b0b6cea253e0229da361f31419d9",
+      "section_sha256": "226d907518460f7145d8e2b9f30afc3f891c6f17454e5b83bbd9a2dc67d6768e",
+      "focus_start": 0,
+      "focus_end": 143,
+      "sources": [
+        {
+          "source_id": "medical:S1263",
+          "relation": "supports",
+          "version": "Reviewed 2024-10-04, checked 2026-12-15",
+          "location": "What if I slip up and smoke while using the patch?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "An isolated smoking lapse during patch use.",
+          "url": "https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/quit-smoking-medications/how-to-use-quit-smoking-medicines/how-to-use-a-nicotine-patch.html",
+          "catalog_sha256": "ec1379d8f8cec0f4d0bd98e3781be285807c3b361c23e4496bb7d0567543a339",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/quit-smoking-medications/how-to-use-quit-smoking-medicines/how-to-use-a-nicotine-patch.html",
+          "verified_location": "What if I slip up and smoke while using the patch?",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 143
+        }
+      ],
+      "review_sha256": "b1034e2cfb94bc165c96b8c0410a5028f409ca494f79686df2d98796a8c3e713"
+    },
+    {
+      "claim_id": "nutrition.serving-size",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "NUTRITION.md",
+      "heading": "Labels, carbohydrates and multilingual preservation",
+      "applicability": "Serving size interpretation for US Nutrition Facts labels.",
+      "passage_sha256": "d1e1d1e6ab721dbfd308767fe4edfbc2f10512f5987b76c2c6ceaaef16df0ddb",
+      "section_sha256": "f1bd95e5382d888ff8e3955d516ca7f2ab8f911bd12b90d8f67687238a74975e",
+      "focus_start": 146,
+      "focus_end": 235,
+      "sources": [
+        {
+          "source_id": "medical:S325",
+          "relation": "supports",
+          "version": "Live FDA page checked 2026-10-09",
+          "location": "Serving information",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Serving size interpretation for US Nutrition Facts labels.",
+          "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+          "catalog_sha256": "6586f7392d4767048ba476d3147ed48ab3187f460d5d2c4afdbe72a355ab1b37",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+          "verified_location": "Serving information",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 146,
+          "focus_end": 235
+        }
+      ],
+      "review_sha256": "835c681f9574fc11209c0d045394eccdb4103ec9fb6a150f76de76e95bc0e465"
+    },
+    {
+      "claim_id": "medicines.otc-amount-per-unit",
+      "topic_ids": [
+        "adult-geriatrics"
+      ],
+      "module": "GERIATRICS.md",
+      "heading": "MED-1 — How can medication reconciliation after discharge resolve conflicting stop dates?",
+      "applicability": "US OTC Drug Facts active ingredient and amount per dosage unit.",
+      "passage_sha256": "1792d271b48e2ac0536e74405e63dee74f105f234e775b913c2ca5d5c82c7754",
+      "section_sha256": "b6364a95154423e68c71ae2e890e744fece59dbdcef83183be160f9ce37edf48",
+      "focus_start": 556,
+      "focus_end": 662,
+      "sources": [
+        {
+          "source_id": "medical:S994",
+          "relation": "supports",
+          "version": "US consumer web page. No revision date visible in the retrieved text",
+          "location": "Active Ingredient(s)",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US OTC Drug Facts active ingredient and amount per dosage unit.",
+          "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label",
+          "catalog_sha256": "2b5e0e11b861d9bb11c4ea7ef203f00e92920d1dacf0b5c7268d0f94a419fc40",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/over-counter-drug-facts-label",
+          "verified_location": "Active Ingredient(s)",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 556,
+          "focus_end": 662
+        }
+      ],
+      "review_sha256": "9c96a547c1ccea541bb2c062b7949c5e6495f963749a7abbefcadec3b92c9d73"
+    },
+    {
+      "claim_id": "perioperative.medication-list-contents",
+      "topic_ids": [
+        "expanded-perioperative"
+      ],
+      "module": "PERIOPERATIVE.md",
+      "heading": "PERI-2 — How should medicines be reconciled before surgery and at discharge?",
+      "applicability": "Current list contents only. Perioperative stop or restart decisions need separate instructions.",
+      "passage_sha256": "6641cad7760be2d8c1d2723ac4cca9f9ae85b8eac29f6fd1ac20da5adcb604d7",
+      "section_sha256": "76190b1e2347185c029f96fed618a53259f60dbaf6d0c22af4072d3077128c08",
+      "focus_start": 0,
+      "focus_end": 97,
+      "sources": [
+        {
+          "source_id": "medical:S1132",
+          "relation": "supports",
+          "version": "Live page, revision date not visible in reviewed text, checked 2026-12-15",
+          "location": "Opening description of medication list",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Current list contents only. Perioperative stop or restart decisions need separate instructions.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/create-and-keep-medication-list-your-health",
+          "catalog_sha256": "232e5ae8fd6e80ac9b6b5bdd5901bba5efe71971dce1c9d980c6b355b3a01997",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/create-and-keep-medication-list-your-health",
+          "verified_location": "Opening description of medication list",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 97
+        }
+      ],
+      "review_sha256": "619e6eae5640badc617526afdbc3d2aee54b3d245206a49463359c51bb0b08fd"
+    },
+    {
+      "claim_id": "quitting.benzodiazepine-taper",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "HARMFUL_HABITS.md",
+      "heading": "QUIT-2 — Does withdrawal from a prescribed benzodiazepine establish addiction?",
+      "passage_sha256": "a0baf3bb56e08e107c14b0a38e93db10f3f8ff7061ba4a577a9dfa5b67f9b425",
+      "applicability": "Benzodiazepine class dependence, withdrawal and seizure risk; clinician-led individualized taper only. Withdrawal does not independently diagnose addiction. No taper schedule or quantitative risk.",
+      "sources": [
+        {
+          "source_id": "medical:S1258",
+          "relation": "supports",
+          "version": "2020-09-23 FDA Drug Safety Communication",
+          "location": "What safety concern is FDA announcing; What should healthcare professionals and patients do",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Benzodiazepine class dependence, withdrawal and seizure risk; clinician-led individualized taper only. Withdrawal does not independently diagnose addiction. No taper schedule or quantitative risk.",
+          "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class",
+          "catalog_sha256": "7b3224c7ac715adfaf09617e411d54dad864c513c0dab56b0fe803259d49cd20",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class",
+          "verified_location": "What safety concern is FDA announcing; What should healthcare professionals and patients do",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 327,
+          "focus_end": 394
+        }
+      ],
+      "section_sha256": "11f3d90294af75302620e059929e691386f3bae236638aec029fc04853adaa9d",
+      "focus_start": 327,
+      "focus_end": 394,
+      "review_sha256": "d6d88169680f77c2b8ffb4fbf25ede3d83b5425cc91111eb16c4672dfd972ffa"
+    },
+    {
+      "claim_id": "imaging.ct-projection",
+      "topic_ids": [
+        "expanded-imaging"
+      ],
+      "module": "IMAGING.md",
+      "heading": "IMG-1 — Can one chest X-ray answer the same question as a CT scan?",
+      "passage_sha256": "38799f3c81b797f0995f52f26346cf7c41dfecba74e56b99e802b9c05e929f4b",
+      "applicability": "Basic CT acquisition and image reconstruction. No diagnostic accuracy, dose or settings. Agency text only; no copyrighted photos used.",
+      "sources": [
+        {
+          "source_id": "medical:S1041",
+          "relation": "supports",
+          "version": "Live FDA technical page",
+          "location": "Conventional X-ray imaging; Computed Tomography; How a CT system works",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Basic CT acquisition and image reconstruction. No diagnostic accuracy, dose or settings. Agency text only; no copyrighted photos used.",
+          "url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-computed-tomography",
+          "catalog_sha256": "09ed91611389555051d9f21ce4b684f52a4834c083d399647cebea67ecfab82c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-computed-tomography",
+          "verified_location": "Conventional X-ray imaging; Computed Tomography; How a CT system works",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 81,
+          "focus_end": 147
+        }
+      ],
+      "section_sha256": "4c2450931b3eec612a937f6aa9c713108a9078f25f7af10285b041d6efcfc75b",
+      "focus_start": 81,
+      "focus_end": 147,
+      "review_sha256": "29c8b59caeb9f98cbf443a071bc6c05b1bb0ae2d9360488d425924f590a19822"
+    },
+    {
+      "claim_id": "imaging.ct-ionizing-risk",
+      "topic_ids": [
+        "expanded-imaging"
+      ],
+      "module": "IMAGING.md",
+      "heading": "IMG-4 — Is another CT automatically unsafe after previous scans?",
+      "passage_sha256": "94a08dfbf571fde4a330f52ac8dcc4d77df02950f17de65addcc637f18961ee6",
+      "applicability": "General CT radiation and benefit-risk, alternative examinations, review of existing imaging and pediatric size-appropriate exposure. No scan-specific dose, screening schedule or individual cancer risk.",
+      "sources": [
+        {
+          "source_id": "medical:S1046",
+          "relation": "supports",
+          "version": "Live FDA technical page",
+          "location": "Benefits/Risks; Information for Patients and Parents; Exam justification and Optimization",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "General CT radiation and benefit-risk, alternative examinations, review of existing imaging and pediatric size-appropriate exposure. No scan-specific dose, screening schedule or individual cancer risk.",
+          "url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct",
+          "catalog_sha256": "5f6a92baa08c45deac827730d5185cb1a034af8c564b9a0a4595e6c5b60066c4",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct",
+          "verified_location": "Benefits/Risks; Information for Patients and Parents; Exam justification and Optimization",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 159
+        }
+      ],
+      "section_sha256": "5f3e8ce1e01cbd6dad9abe7bd36ea916a07ab34a4e81247f6fe237d3e32f3521",
+      "focus_start": 0,
+      "focus_end": 159,
+      "review_sha256": "bf8e387a01b3fcc43ab085bc06826c967cf2ea1af117ff629b655b74a77aaa8d"
+    },
+    {
+      "claim_id": "skin.ringworm-steroid-scalp",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "DERMATOLOGY.md",
+      "heading": "SKIN-11 — Should a ring-shaped itchy rash be treated with leftover steroid cream?",
+      "passage_sha256": "bb3b7e2b87cb0c92874182639c4a6a24b36a1cd716f8ede5a10a3c81cf89d66b",
+      "applicability": "Suspected ringworm and scalp involvement. Avoid self-started steroid creams and seek scalp assessment. Oral drug and course require clinician selection; no specific treatment or dose.",
+      "sources": [
+        {
+          "source_id": "medical:S925",
+          "relation": "supports",
+          "version": "CDC page dated 2026-10-21",
+          "location": "Overview; Ringworm on the scalp; When to contact provider; steroid cream warning",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected ringworm and scalp involvement. Avoid self-started steroid creams and seek scalp assessment. Oral drug and course require clinician selection; no specific treatment or dose.",
+          "url": "https://www.cdc.gov/ringworm/treatment/index.html",
+          "catalog_sha256": "71170773fef10edb6980a4b6894ac5fd7512c741510545688b8923f383643065",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/ringworm/treatment/index.html",
+          "verified_location": "Overview; Ringworm on the scalp; When to contact provider; steroid cream warning",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 255,
+          "focus_end": 449
+        }
+      ],
+      "section_sha256": "8c091905c83ec1e1173da1559578e490ace68f00cb4d391e2e835c5290c05d2f",
+      "focus_start": 255,
+      "focus_end": 449,
+      "review_sha256": "414ab65cd5d86ef80abaac2f7a9cf6656dee6286859017d1c6d7adbbcb3c24b3"
+    },
+    {
+      "claim_id": "skin.scabies-contact-treatment",
+      "topic_ids": [
+        "expanded-skin"
+      ],
+      "module": "DERMATOLOGY.md",
+      "heading": "SKIN-12 — What if several household members itch intensely at night?",
+      "passage_sha256": "41e4e3354ddaeafe97d389a80250ad987213d8ea7390733ed14c4f193e1da484",
+      "applicability": "Confirmed scabies and contact management. Coordinate treatment and textiles according to clinician and local instructions. No agent, age-specific regimen, or pregnancy guidance.",
+      "sources": [
+        {
+          "source_id": "medical:S1121",
+          "relation": "supports",
+          "version": "CDC page dated 2024-09-09",
+          "location": "Prevention; Treatment and recovery",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Confirmed scabies and contact management. Coordinate treatment and textiles according to clinician and local instructions. No agent, age-specific regimen, or pregnancy guidance.",
+          "url": "https://www.cdc.gov/scabies/about/index.html",
+          "catalog_sha256": "477817897de280c5aea1b468af6b233e3acb8ad15318ee5647fb7ef18f3b61d3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/scabies/about/index.html",
+          "verified_location": "Prevention; Treatment and recovery",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 183,
+          "focus_end": 353
+        }
+      ],
+      "section_sha256": "3b1620cba72a0e098c266ca8fd3bfab2efeb30d1d6e89373b5cecb5692dba932",
+      "focus_start": 183,
+      "focus_end": 353,
+      "review_sha256": "eb80488a097761e0ce428af2773a19f418744cda261f6899f7949f3fb9533c24"
+    },
+    {
+      "claim_id": "organs.kidney-two-tests",
+      "topic_ids": [
+        "expanded-organs"
+      ],
+      "module": "ORGAN_SYSTEMS.md",
+      "heading": "SYS-11 — What do eGFR and urine albumin add in diabetes or hypertension?",
+      "passage_sha256": "1d9fada553e07b504535a573c5f4f08c69943ac4ee05f1d87dc048dab6b13796",
+      "applicability": "Kidney screening and discussion of UACR and creatinine-based filtration estimates with diabetes or hypertension. Repeat testing may be needed. No isolated diagnostic cutoffs or staging.",
+      "sources": [
+        {
+          "source_id": "medical:S1064",
+          "relation": "supports",
+          "version": "CDC page dated 2024-05-15",
+          "location": "Urine albumin-to-creatinine ratio; Serum creatinine; Glomerular filtration rate",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Kidney screening and discussion of UACR and creatinine-based filtration estimates with diabetes or hypertension. Repeat testing may be needed. No isolated diagnostic cutoffs or staging.",
+          "url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "catalog_sha256": "6bd0a3567f5505ae9b00a2184eefc5d18e33e084c2fc05c7c604248b511d85ef",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/kidney-disease/testing/index.html",
+          "verified_location": "Urine albumin-to-creatinine ratio; Serum creatinine; Glomerular filtration rate",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 234
+        }
+      ],
+      "section_sha256": "108af65735749585541c1c2165ed944cb8e829f09ecd2aba2f9595329edfebd9",
+      "focus_start": 0,
+      "focus_end": 234,
+      "review_sha256": "df2689753f35c518b2b3bf6d2a9e331ab0f24221adc300e53d03778d9eb9dc44"
+    },
+    {
+      "claim_id": "living.diabetes-foot-checks",
+      "topic_ids": [
+        "expanded-living"
+      ],
+      "module": "LIVING_WITH_CONDITIONS.md",
+      "heading": "LIFE-7 — Why check the feet every day if they do not hurt?",
+      "passage_sha256": "8f33cad2fa169d38a1ba2f22a2cfa0f0159c0764250616cb8354fabfb2fc1307",
+      "applicability": "Diabetes foot surveillance, daily inspection and footwear, prompt evaluation even with diminished sensation, routine professional checks. Cannot assess perfusion or infection severity at home.",
+      "sources": [
+        {
+          "source_id": "medical:S1060",
+          "relation": "supports",
+          "version": "CDC page header 2024-05-15",
+          "location": "Nerve damage; Tips for healthy feet; When to see your doctor",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Diabetes foot surveillance, daily inspection and footwear, prompt evaluation even with diminished sensation, routine professional checks. Cannot assess perfusion or infection severity at home.",
+          "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
+          "catalog_sha256": "ab7543ae99ce1d81e2cd25a8ff7186b4f78f38b67f15dc7a0db24479adee89ab",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
+          "verified_location": "Nerve damage; Tips for healthy feet; When to see your doctor",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 71,
+          "focus_end": 191
+        }
+      ],
+      "section_sha256": "8f1e431278f92d116a70effd49fae6da146c95b053c3415019d14a6b14a22734",
+      "focus_start": 71,
+      "focus_end": 191,
+      "review_sha256": "d5f6e75a7f956b07b03beafad428157ab16d1fc193161f9a2e910227be39bf65"
+    },
+    {
+      "claim_id": "dentistry.cbct-justification",
+      "topic_ids": [
+        "expanded-dentistry"
+      ],
+      "module": "DENTISTRY.md",
+      "heading": "DENT-5 — Does a three-dimensional dental scan add enough information to justify it?",
+      "passage_sha256": "1f016a3c14e0419052acee70a1e1806c89b5e42714f73b156001781dd653ef12",
+      "applicability": "Dental CBCT justification, relative radiation exposure, selected uses and size-appropriate pediatric protocol. No personal dose estimate, universal screening interval or procedure indication.",
+      "sources": [
+        {
+          "source_id": "medical:S1040",
+          "relation": "supports",
+          "version": "Live FDA device information page",
+          "location": "Description; Uses; Benefits/Risks; Information for Patients and Parents; Information for Dental Professionals",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Dental CBCT justification, relative radiation exposure, selected uses and size-appropriate pediatric protocol. No personal dose estimate, universal screening interval or procedure indication.",
+          "url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/dental-cone-beam-computed-tomography",
+          "catalog_sha256": "2438d89cf975f7f062a157f0b8bcfe13e126f194e70f5242647539bc83557f12",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/dental-cone-beam-computed-tomography",
+          "verified_location": "Description; Uses; Benefits/Risks; Information for Patients and Parents; Information for Dental Professionals",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 267,
+          "focus_end": 339
+        }
+      ],
+      "section_sha256": "552614c3d5a8592f5eb1ceb8b3256577b02265cf3b03a1fabab2e561909f7f7a",
+      "focus_start": 267,
+      "focus_end": 339,
+      "review_sha256": "2effedd076337e2ead7a7cac3c119ddfe806eb6412bd22fb43ffdf9f318329a2"
+    },
+    {
+      "claim_id": "sleep.driver-fatigue",
+      "topic_ids": [
+        "adult-sleep"
+      ],
+      "module": "SLEEP_HEALTH.md",
+      "heading": "SLP-4 — How should a driver respond to lane drift or gaps in memory after a night shift?",
+      "passage_sha256": "61d2ff7c9a2c21d71b4b2c5f132710655c3ef1cd215c6c0c2c4e172c286e9d78",
+      "applicability": "Occupational driving fatigue warning signs and short-lived effects of caffeine/nap. No fitness-to-drive test, waiting interval or jurisdiction-specific permission.",
+      "sources": [
+        {
+          "source_id": "medical:S976",
+          "relation": "supports",
+          "version": "CDC page updated 2026-10-28, reviewed 2024-04-03",
+          "location": "Driver fatigue signs; What employers can do; What workers can do",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Occupational driving fatigue warning signs and short-lived effects of caffeine/nap. No fitness-to-drive test, waiting interval or jurisdiction-specific permission.",
+          "url": "https://www.cdc.gov/niosh/motor-vehicle/driver-fatigue/index.html",
+          "catalog_sha256": "ed8d9e802a77ba90d883ad416e63b72970e51a95b3dc31aaec9284c47dd4cd27",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/niosh/motor-vehicle/driver-fatigue/index.html",
+          "verified_location": "Driver fatigue signs; What employers can do; What workers can do",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 266,
+          "focus_end": 329
+        }
+      ],
+      "section_sha256": "a4ec133560cab0c6171bf05117f04d61acefaec481229f57d2cf4f306c15aee6",
+      "focus_start": 266,
+      "focus_end": 329,
+      "review_sha256": "02ea81a3a8bd280079b1ba03f454aedd5e61f81b2107620b30dfa9b7ef9347a1"
+    },
+    {
+      "claim_id": "architecture.course-expiration",
+      "topic_ids": [
+        "architecture"
+      ],
+      "module": "ARCHITECTURE.md",
+      "heading": "Section summaries",
+      "applicability": "Historical metadata for CDC activity SS4444R only; no credit or clinical competence claim.",
+      "passage_sha256": "5caf658db5551ef9ea8d3d0a1c62703c0ef7b1ef10a1aa0454151c326f3ced8f",
+      "section_sha256": "0291ec4fb011f645d10c610c440f06469f3e8cd07cded2bc3d5f3a299738bdf7",
+      "focus_start": 259,
+      "focus_end": 295,
+      "sources": [
+        {
+          "source_id": "medical:S546",
+          "relation": "supports",
+          "version": "CDC activity page dated 2024-04-04; expiration 2025-03-19",
+          "location": "CE activity expiration date",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Historical metadata for CDC activity SS4444R only; no credit or clinical competence claim.",
+          "url": "https://www.cdc.gov/tb/hcp/education/core-curriculum-on-tuberculosis-continuing-education.html",
+          "catalog_sha256": "ac2f3ec6743afff8c54aa5c05abec6061205f270f6b2255e6b1ed7eccd213d31",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 259,
+          "focus_end": 295,
+          "claim_basis": "service_or_source_description"
+        }
+      ],
+      "review_sha256": "462484577a956d977ac10a588dfc59972f3ae86a78b7cc70166bdafba8622ef3"
+    },
+    {
+      "claim_id": "falls.service-assessment",
+      "topic_ids": [
+        "ageing-rehab"
+      ],
+      "module": "AGEING_REHAB.md",
+      "heading": "Falls and fracture prevention",
+      "applicability": "England example of falls risk assessment.",
+      "passage_sha256": "a707f1185299342b857ad0d7d2177b28a64dd01fb21b0e2cab9dc3fab9d86be4",
+      "section_sha256": "c103ce2edb0735fdde087aacf04b604bff3a262edb8b96c842f081f689bb3f72",
+      "focus_start": 120,
+      "focus_end": 199,
+      "sources": [
+        {
+          "source_id": "medical:S796",
+          "relation": "supports",
+          "version": "Reviewed 2025-03-06",
+          "location": "Help from a GP or falls service",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "England example of falls risk assessment.",
+          "url": "https://www.nhs.uk/conditions/falls/",
+          "catalog_sha256": "30acb00ffb4c9dbbf4845890771764c59e304df8eba149d2203cb1fb4a18faec",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.nhs.uk/conditions/falls/",
+          "verified_location": "Help from a GP or falls service",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 120,
+          "focus_end": 199
+        }
+      ],
+      "review_sha256": "e6cbcf8331af38e54f35ad94372f8b5d27bb04505e67e10bd575c1a85ab3f04f"
+    },
+    {
+      "claim_id": "dementia.recall-classification",
+      "topic_ids": [
+        "adult-dementia"
+      ],
+      "module": "DEMENTIA.md",
+      "heading": "DEM-2 — What does a Lumipulse Alzheimer’s blood test result actually establish?",
+      "applicability": "Only affected calibrator lots.",
+      "passage_sha256": "c8cd4f64c5f9c20d85987ea49805c4ffe6b880aa4b5891e831b7df3b06e42ffd",
+      "section_sha256": "e5c4bc6aa7e0d0648a5d628456ae0453c6e37670873b33fd64592882f68b8375",
+      "focus_start": 133,
+      "focus_end": 267,
+      "sources": [
+        {
+          "source_id": "medical:S429",
+          "relation": "supports",
+          "version": "Correction December 11 2025; page updated October 7 2026",
+          "location": "Reason for recall",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Manufacturer-reported reason published in the FDA recall record; only affected calibrator lots.",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=217945",
+          "catalog_sha256": "ef0fd95404061e45a342ef7c32309f3b2849c05c6138db468c7c894787a27556",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=217945",
+          "verified_location": "Reason for recall",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 133,
+          "focus_end": 267
+        }
+      ],
+      "review_sha256": "47536ebe4408b7df51a6160c45eea1751f0d2a8102ac1e207897820349c1291c"
+    },
+    {
+      "claim_id": "contraception.current-breast-cancer",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Choosing treatment without turning information into a prescription",
+      "applicability": "US MEC contraceptive methods only.",
+      "passage_sha256": "4d97702bf5281215684476dff94b6d747a1bcd838106a4f3542a2d869e72dc98",
+      "section_sha256": "49fa9bf2ff36d1b866209d0c5ac606c1bf82b4afa96ca3f029a3b8926e8d74e2",
+      "focus_start": 397,
+      "focus_end": 481,
+      "sources": [
+        {
+          "source_id": "medical:S369",
+          "relation": "supports",
+          "version": "U.S. MEC 2024; page dated 19 November 2024",
+          "location": "Summary table, breast disease, current breast cancer",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US MEC contraceptive methods only.",
+          "url": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html",
+          "catalog_sha256": "783e1a65e2b3394363d20ee36117ce85ffbc675ab0dfb8e33d3cf66915522377",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html",
+          "verified_location": "Summary table, breast disease, current breast cancer",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 397,
+          "focus_end": 481
+        }
+      ],
+      "review_sha256": "83349c86b8dd7d19557b56582a5281e8c5c4df022ea44d3b5c71f671bab5f70e"
+    },
+    {
+      "claim_id": "gynaecology.postmenopausal-spotting",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "GYNAECOLOGY.md",
+      "heading": "GYN-3 — Does postmenopausal bleeding need assessment even after a single spot?",
+      "applicability": "Postmenopausal vaginal bleeding, including a single episode.",
+      "passage_sha256": "5541e4650db6c907e67f3f12a4e316f0c18327126e1a59982f8d0b350692916d",
+      "section_sha256": "04abd6c4ec3d09a8c3a4c359af92804550f637af8d6438c40cf39042b14baf17",
+      "focus_start": 0,
+      "focus_end": 104,
+      "sources": [
+        {
+          "source_id": "medical:S167",
+          "relation": "supports",
+          "version": "Page reviewed 2026-09-24",
+          "location": "Nonurgent advice, when to see a GP",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Postmenopausal vaginal bleeding, including a single episode.",
+          "url": "https://www.nhs.uk/symptoms/post-menopausal-bleeding/",
+          "catalog_sha256": "8d10d4b40828084d81c4fdd7d25a32ded067005ce1b71f576bb3f50485d7ca89",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.nhs.uk/symptoms/post-menopausal-bleeding/",
+          "verified_location": "Nonurgent advice, when to see a GP",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 104
+        }
+      ],
+      "review_sha256": "7bc24be359c4333ff36ffe02517b7f2077f185758aa5eb7433600615734cb6aa"
+    },
+    {
+      "claim_id": "habits.written-medication-schedule",
+      "topic_ids": [
+        "expanded-habits"
+      ],
+      "module": "HABITS.md",
+      "heading": "HAB-8 — How can reminders support medication adherence without introducing a dose error?",
+      "applicability": "Discuss product-specific medicine timing and instructions.",
+      "passage_sha256": "b4a88422b63993b09ae9099fb39fd82e448fb553937f5b3ecd5643a36a243e50",
+      "section_sha256": "a098231db940b12521d196f41a2561c39c778926d0af4f8f1a201d4f4ba08cc9",
+      "focus_start": 0,
+      "focus_end": 103,
+      "sources": [
+        {
+          "source_id": "medical:S1255",
+          "relation": "supports",
+          "version": "Web guidance, publication date not established, checked 2026-12-15",
+          "location": "Put it in writing and questions for your healthcare professional",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Discuss product-specific medicine timing and instructions.",
+          "url": "https://www.fda.gov/drugs/information-consumers-and-patients-drugs/you-age-you-and-your-medicines",
+          "catalog_sha256": "31d0ef4efd139eb8d786cf8a4a965d228219244730bf520783d62fab9dfea8ab",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/information-consumers-and-patients-drugs/you-age-you-and-your-medicines",
+          "verified_location": "Put it in writing and questions for your healthcare professional",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 103
+        }
+      ],
+      "review_sha256": "a52347756c34699ccaae513cd8c3d50d01ce8a241441f3fbbeafa877291d28ae"
+    },
+    {
+      "claim_id": "immune.adult-recognition",
+      "topic_ids": [
+        "adult-immunity"
+      ],
+      "module": "IMMUNE_HEALTH.md",
+      "heading": "IMM-1 — When do recurrent infections suggest an evaluation for immunodeficiency?",
+      "applicability": "Age at recognition of some primary immune disorders.",
+      "passage_sha256": "d002896c6157ce8ba6c51c6efecb5f2042ac21b75a74b3e495ed5da708aa1e2d",
+      "section_sha256": "8e66bbafe967c7b4de8bb76a64b0412cfa389c42fb5103741133c9dab283ab96",
+      "focus_start": 235,
+      "focus_end": 302,
+      "sources": [
+        {
+          "source_id": "medical:S979",
+          "relation": "supports",
+          "version": "US CDC, dated 2026-04-20",
+          "location": "What it is, age of detection",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Age at recognition of some primary immune disorders.",
+          "url": "https://www.cdc.gov/primary-immunodeficiency/about/",
+          "catalog_sha256": "7f6603c4ed0b71745d3db750503ff9f65cbaef3adcdf6e5e82b8699c9fcb0352",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/primary-immunodeficiency/about/",
+          "verified_location": "What it is, age of detection",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 235,
+          "focus_end": 302
+        }
+      ],
+      "review_sha256": "af6dd855de4ecd238246c1ea05cef7890222e4b6bebe72c29da199b78e2062e7"
+    },
+    {
+      "claim_id": "appraisal.swet-trial-population",
+      "topic_ids": [
+        "expanded-papers"
+      ],
+      "module": "JOURNAL_APPRAISAL.md",
+      "heading": "PAPER-1 — Does treating hard water improve childhood eczema?",
+      "applicability": "Thomas et al., SWET trial population only.",
+      "passage_sha256": "3e4533dd436d456bf6a1f5833198c3d5f22208a214913f08571dfae450dd0347",
+      "section_sha256": "38ff57eaab46385990ce79a44f59d57d87ed4833dd028a517151605f05283fb9",
+      "focus_start": 0,
+      "focus_end": 117,
+      "sources": [
+        {
+          "source_id": "medical:S1215",
+          "relation": "supports",
+          "version": "PLOS Medicine 2011, 8, e1000395",
+          "location": "Abstract, methods and findings, participant eligibility",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Thomas et al., SWET trial population only.",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000395",
+          "catalog_sha256": "ba87c9f58f8965bcccfaf4e66c16fa27b2a049279a5577147fafa285c909aeac",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000395",
+          "verified_location": "Abstract, methods and findings, participant eligibility",
+          "terms_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000395",
+          "focus_start": 0,
+          "focus_end": 117
+        }
+      ],
+      "review_sha256": "97aa47ca76b4de84c35d9855e5b28a69c8d8e1b10b6c28bf694820fa19209177"
+    },
+    {
+      "claim_id": "navigation.english-urgent-services",
+      "topic_ids": [
+        "navigation"
+      ],
+      "module": "NAVIGATION.md",
+      "heading": "Choosing a type of care",
+      "applicability": "England emergency service description only.",
+      "passage_sha256": "60a26a6ee74be1cf63515838fd25cdbdf9fb6f18002fc02871f7adeeb3509f8c",
+      "section_sha256": "5c192e973db8db55abd5dce7eec96764269bb992a73b36b03ea62737d05dea27",
+      "focus_start": 59,
+      "focus_end": 146,
+      "sources": [
+        {
+          "source_id": "medical:S492",
+          "relation": "supports",
+          "version": "NHS England page; indexed 2026-10-09",
+          "location": "Historical indexed excerpt about emergency services",
+          "checked_on": "2026-10-09",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "England emergency service description only.",
+          "url": "https://www.england.nhs.uk/urgent-emergency-care/about-uec/",
+          "catalog_sha256": "9a85cc1d45017fa521ce800e94a80157c248678789d525b69f5b290e3c5c3f52",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 59,
+          "focus_end": 146,
+          "claim_basis": "service_or_source_description"
+        }
+      ],
+      "review_sha256": "7a756c16b820149dc25dd6638dcedf88bcd13b22f538bc14d1b6e619bcdb359d"
+    },
+    {
+      "claim_id": "neuro.sudden-confusion",
+      "topic_ids": [
+        "neuro"
+      ],
+      "module": "NEURO.md",
+      "heading": "Time course and danger",
+      "applicability": "Acute sudden confusion referral only.",
+      "passage_sha256": "06c8faccc766411d2f58dfb1ec0d1591daacd4527c22ef6986fe506f5aac842d",
+      "section_sha256": "139fe3ec7e254f982f361678d00cdbdc5d1e2d1fed1ddd4b85feb76a7c62e1f7",
+      "focus_start": 0,
+      "focus_end": 52,
+      "sources": [
+        {
+          "source_id": "medical:S793",
+          "relation": "supports",
+          "version": "Reviewed 2024-05-28",
+          "location": "Immediate action required",
+          "checked_on": "2026-10-18",
+          "reading_depth": "primary_sections",
+          "limits": "Acute sudden confusion referral only.",
+          "url": "https://www.nhs.uk/symptoms/confusion/",
+          "catalog_sha256": "4f1b79c39a93d8c875bb607adf8ac6f4f60e3a84a129b6e0a6091ef112dd0489",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.nhs.uk/symptoms/confusion/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 52
+        }
+      ],
+      "review_sha256": "2dcefd70039b3d98c9bc4e7120c10a30e693d1e254c260c6d339ce73920e21b8"
+    },
+    {
+      "claim_id": "bibliography.eid-authors",
+      "topic_ids": [
+        "expanded-library"
+      ],
+      "module": "OPEN_SOURCES.md",
+      "heading": "LIB-2 — Where can I find open research from Serbia, Croatia and international public health journals?",
+      "applicability": "Journal editorial provenance. This record conveys no clinical recommendation.",
+      "passage_sha256": "2eb65b9238bc9ca40c4e38e94e62a771af0da7e2aa862a67e189510fa60a7541",
+      "section_sha256": "ca1ef999c1a9dc1a40dd95286e1e55ef8519b0569f9e2c8030dd9573b42dbd58",
+      "focus_start": 690,
+      "focus_end": 746,
+      "sources": [
+        {
+          "source_id": "medical:S1144",
+          "relation": "supports",
+          "version": "Public journal description, checked 2026-12-15",
+          "location": "About the journal, independent editorial process",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Journal editorial provenance. This record conveys no clinical recommendation.",
+          "url": "https://wwwnc.cdc.gov/eid/about",
+          "catalog_sha256": "8073d4e9c3d89f88fefaf9f5050070fa2485ca0258dbb5af61ec92535b91dd95",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://wwwnc.cdc.gov/eid/about",
+          "verified_location": "About the journal, independent editorial process",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 690,
+          "focus_end": 746,
+          "claim_basis": "service_or_source_description"
+        }
+      ],
+      "review_sha256": "77dc6e79dab8ad9df8d2e7bf25c0ba89870ffc26f999ecc41fbb17f5d77a6935"
+    },
+    {
+      "claim_id": "operations.laparoscopy-access",
+      "topic_ids": [
+        "expanded-operations"
+      ],
+      "module": "OPERATIONS.md",
+      "heading": "OP-1 — How do I identify an operation and find a reliable description?",
+      "applicability": "Procedure terminology only.",
+      "passage_sha256": "7241d7eeb9177a98e969efefe91f8a0356b0e597f5aeb2d89ace05b66ba664c5",
+      "section_sha256": "27699731444a55341e05c8372ea290c087e6c1caaa9e80361a5777d7b47d11fa",
+      "focus_start": 449,
+      "focus_end": 478,
+      "sources": [
+        {
+          "source_id": "medical:S1182",
+          "relation": "supports",
+          "version": "Online page checked 2026-12-15",
+          "location": "What is laparoscopy",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Procedure terminology only.",
+          "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/",
+          "catalog_sha256": "c6fe84d8ace43501412bf29467ef5b9427f8cfc49aa1e8a2d38cfcfd961a5f9a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/",
+          "verified_location": "What is laparoscopy",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 449,
+          "focus_end": 478,
+          "claim_basis": "service_or_source_description"
+        }
+      ],
+      "review_sha256": "80f661a360a875e29883648781137f3df7995a464a7454a4e50b49e10d94c484"
+    },
+    {
+      "claim_id": "chronic.hypothyroid-follow-up",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "CHRONIC.md",
+      "heading": "Other chronic routes",
+      "passage_sha256": "81f201088ac4adeeb0a90af2b213e39120688cbd76cb681cd9ee94f8247c7c64",
+      "applicability": "Established hypothyroidism and levothyroxine replacement, follow-up testing and clinician-led adjustment. No personalized dose, interval, or pregnancy instructions.",
+      "sources": [
+        {
+          "source_id": "medical:S741",
+          "relation": "supports",
+          "version": "NIDDK public education web page",
+          "location": "How do doctors treat hypothyroidism?",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Established hypothyroidism and levothyroxine replacement, follow-up testing and clinician-led adjustment. No personalized dose, interval, or pregnancy instructions.",
+          "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+          "catalog_sha256": "803f50981f653df8c4181dd3fa86c5502c75f27a582e1e527a24efcb6ad9f324",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+          "verified_location": "How do doctors treat hypothyroidism?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 127,
+          "focus_end": 257
+        }
+      ],
+      "section_sha256": "7c960342d133fdfbcae8bd60532971f00aa921727b0aece6c46dfe085f53b459",
+      "focus_start": 127,
+      "focus_end": 257,
+      "review_sha256": "db5d721516608db9c7347dca9fad6a109de701da135560b360e0ee1d4469c4b2"
+    },
+    {
+      "claim_id": "diagnostics.a1c-time-and-interference",
+      "topic_ids": [
+        "diagnostics"
+      ],
+      "module": "DIAGNOSTICS.md",
+      "heading": "Metabolic, endocrine, inflammation and infection",
+      "passage_sha256": "e672b0df1e255fe158d90f5a1a2bd2585c3d9148acef035771cb9f55197ccc73",
+      "applicability": "HbA1c historical glycemia and interference from red-cell lifespan, transfusion or variants. Discordant findings require assessment, not mathematical averaging. No diagnostic cutoffs or pregnancy pathway.",
+      "sources": [
+        {
+          "source_id": "medical:S99",
+          "relation": "supports",
+          "version": "NIDDK educational reference",
+          "location": "What is the A1C test?; A1C tests can be affected by changes in red blood cells or hemoglobin; Can the A1C test result in a different diagnosis than the blood glucose tests?",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "HbA1c historical glycemia and interference from red-cell lifespan, transfusion or variants. Discordant findings require assessment, not mathematical averaging. No diagnostic cutoffs or pregnancy pathway.",
+          "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+          "catalog_sha256": "d9aa92014272678afcac135694d3aeaa4c290928222d9808c22319345ad915db",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+          "verified_location": "What is the A1C test?; A1C tests can be affected by changes in red blood cells or hemoglobin; Can the A1C test result in a different diagnosis than the blood glucose tests?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 0,
+          "focus_end": 73
+        }
+      ],
+      "section_sha256": "f63984e9017f2e5c065d51d2e6f8696526279e7f001b3a9c0fee0e27d8911fa2",
+      "focus_start": 0,
+      "focus_end": 73,
+      "review_sha256": "c04b9213bca1cf7d5a6aeefc29a50a4ce47b6cb3fe8048b2800d26f650c7f398"
+    },
+    {
+      "claim_id": "urology.acute-retention",
+      "topic_ids": [
+        "adult-urology"
+      ],
+      "module": "UROLOGY.md",
+      "heading": "URO-1 — Can sudden inability to pass urine wait if there is little pain?",
+      "passage_sha256": "89f36b82745eb3494802de823017fb7d824df6f63c697bbf2997d7949fafb59e",
+      "applicability": "Acute inability to urinate warrants immediate assessment, including painless symptoms after surgery. No wait-period or management protocol.",
+      "sources": [
+        {
+          "source_id": "medical:S169",
+          "relation": "supports",
+          "version": "NIDDK reviewed December 2019",
+          "location": "Acute urinary retention; When should I see a health care professional?; Surgery",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Acute inability to urinate warrants immediate assessment, including painless symptoms after surgery. No wait-period or management protocol.",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes",
+          "catalog_sha256": "f7043b3ce0c7b90a40fd3e8a6a3b059e1a314425db5f6cc83d906b635f81ebc1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes",
+          "verified_location": "Acute urinary retention; When should I see a health care professional?; Surgery",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 0,
+          "focus_end": 94
+        }
+      ],
+      "section_sha256": "a2c1e197f374d298322d0f083b042b26da255107427e5adde8188d2328da5c45",
+      "focus_start": 0,
+      "focus_end": 94,
+      "review_sha256": "61ee64a6f468b4ea4edf9b74a1bbc5d05aca3a434524c47921362205106c9490"
+    },
+    {
+      "claim_id": "nutrition-evidence.celiac-iga",
+      "topic_ids": [
+        "adult-nutrition"
+      ],
+      "module": "NUTRITION_EVIDENCE.md",
+      "heading": "CEL-1 — Does a negative celiac tTG-IgA test rule out disease when total IgA is low and gluten intake has fallen?",
+      "passage_sha256": "ce164260ea36546cb1ae86efe97e0e623710db17438cbb70c09b9afda495684e",
+      "applicability": "Celiac testing in suspected IgA deficiency, gluten exposure, IgG testing and specialist consideration of biopsy when suspicion persists. No individual gluten challenge or biopsy-free diagnosis criterion.",
+      "sources": [
+        {
+          "source_id": "medical:S996",
+          "relation": "supports",
+          "version": "NIDDK professional reference reviewed February 2021",
+          "location": "Serologic tests; IgA deficiency; Intestinal biopsies",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Celiac testing in suspected IgA deficiency, gluten exposure, IgG testing and specialist consideration of biopsy when suspicion persists. No individual gluten challenge or biopsy-free diagnosis criterion.",
+          "url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals",
+          "catalog_sha256": "8f9c944a38a38b4299b7432a629fcad712caf5093eedf55de5ca72fa019da9ce",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals",
+          "verified_location": "Serologic tests; IgA deficiency; Intestinal biopsies",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 0,
+          "focus_end": 109
+        }
+      ],
+      "section_sha256": "ee099af8b56c22cd81f3e646985072d50d9368d128f8d6483c64bf61524d76b2",
+      "focus_start": 0,
+      "focus_end": 109,
+      "review_sha256": "4896b12ea72fd6a394feb1db6e3fd6558a8f4334a77a873bdf5cf3dfb3313b5d"
+    },
+    {
+      "claim_id": "oncology.stage-extent",
+      "topic_ids": [
+        "expanded-oncology"
+      ],
+      "module": "ONCOLOGY.md",
+      "heading": "ONC-3 — Does grade 3 mean stage III, and what does a positive margin mean?",
+      "passage_sha256": "91e8e266db37b5f3fa6f5945ac3739d67b942f0260aa1a3ccf978b82c98d866f",
+      "applicability": "Distinction between stage and extent, TNM framework for many cancers, alternative systems and original stage at diagnosis. Use disease-specific staging edition; no clinical staging from this passage alone.",
+      "sources": [
+        {
+          "source_id": "medical:S1012",
+          "relation": "supports",
+          "version": "NCI reviewed 2022-10-14",
+          "location": "Introduction; Systems That Describe Stage; The TNM Staging System",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Distinction between stage and extent, TNM framework for many cancers, alternative systems and original stage at diagnosis. Use disease-specific staging edition; no clinical staging from this passage alone.",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "catalog_sha256": "343cf94c21c6e1d95f2a57ebc649b9751a7b4c72e3d9db620a7c45ced3612d90",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "verified_location": "Introduction; Systems That Describe Stage; The TNM Staging System",
+          "terms_url": "https://www.cancer.gov/policies/copyright-reuse",
+          "focus_start": 407,
+          "focus_end": 628
+        }
+      ],
+      "section_sha256": "6dbd9ec3dbbddebed47485e99679624c6b2558646246d4cd9f668825a6ddc73f",
+      "focus_start": 407,
+      "focus_end": 628,
+      "review_sha256": "14a9fa7c5757f5c1fcafb74254babab83597ab260f629dec00cbd1b5e0cdb342"
+    },
+    {
+      "claim_id": "oncology.palliative-concurrent-care",
+      "topic_ids": [
+        "expanded-oncology"
+      ],
+      "module": "ONCOLOGY.md",
+      "heading": "ONC-6 — Does a palliative care referral mean cancer treatment has ended?",
+      "passage_sha256": "0bd718cd3bd959063b7b4670a0223cc763c5e685cdd9ae3d01aa7f6380cd1039",
+      "applicability": "Palliative support during active cancer therapies and US NCI description of hospice goals. No survival estimates or coverage rules.",
+      "sources": [
+        {
+          "source_id": "medical:S1015",
+          "relation": "supports",
+          "version": "NCI reviewed 2021-11-01",
+          "location": "What is palliative care?; What issues are addressed in palliative care?; Difference between palliative care and hospice",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Palliative support during active cancer therapies and US NCI description of hospice goals. No survival estimates or coverage rules.",
+          "url": "https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/palliative-care-fact-sheet",
+          "catalog_sha256": "0883aed35d77d748ebd96e2f896d42f64ef9d66f74f5595ba89d5b892e363fed",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/palliative-care-fact-sheet",
+          "verified_location": "What is palliative care?; What issues are addressed in palliative care?; Difference between palliative care and hospice",
+          "terms_url": "https://www.cancer.gov/policies/copyright-reuse",
+          "focus_start": 0,
+          "focus_end": 161
+        }
+      ],
+      "section_sha256": "6a704b00e1236515498550f450929dc04ef561b51c68bc7255d40fc5e99f11b5",
+      "focus_start": 0,
+      "focus_end": 161,
+      "review_sha256": "9d07098151477054eba198ad5affdcfdaba1a928abcf060badc526f5a78a3a14"
+    },
+    {
+      "claim_id": "frontier.accelerated-approval-status",
+      "topic_ids": [
+        "expanded-frontier"
+      ],
+      "module": "EMERGING_THERAPIES.md",
+      "heading": "FRT-1 — How much does a promising early trial establish?",
+      "passage_sha256": "f802cfcc2986c5e448e1a32e8551d57ec9382f31e8f7a49e0948a69adc84b223",
+      "applicability": "US oncology accelerated-approval status tracking for exact indication. Database categories alone do not establish efficacy, survival advantage, or local availability.",
+      "sources": [
+        {
+          "source_id": "medical:S1019",
+          "relation": "supports",
+          "version": "Live FDA Project Confirm page",
+          "location": "Oncology Accelerated Approvals Database",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US oncology accelerated-approval status tracking for exact indication. Database categories alone do not establish efficacy, survival advantage, or local availability.",
+          "url": "https://www.fda.gov/about-fda/oncology-center-excellence/project-confirm",
+          "catalog_sha256": "ce45be2ab5626d0d808eb832422c82f2903dab0e6957a2e6c1529941bf861da5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/about-fda/oncology-center-excellence/project-confirm",
+          "verified_location": "Oncology Accelerated Approvals Database",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 500,
+          "focus_end": 633
+        }
+      ],
+      "section_sha256": "420d8e1824d714cdf61f6cea2bd8b3f9658abfea2aeb981743a325dc1d753d3f",
+      "focus_start": 500,
+      "focus_end": 633,
+      "review_sha256": "1ef77e0fe3dc2d2ab1cda78447356676463a8bb7f1583691353a244e62fb11c7"
+    },
+    {
+      "claim_id": "medicine-review.generic-equivalence",
+      "topic_ids": [
+        "expanded-legacy"
+      ],
+      "module": "MEDICINE_REVIEW.md",
+      "heading": "RX-6 — Is a generic the same as a modern therapeutic alternative?",
+      "passage_sha256": "7b1564e2bcd9cf531ce50e8788fe3c4c028bd16ddbb466f2505dba4dee6f5198",
+      "applicability": "US generic approval and possible inactive ingredient differences. No automatic interchangeability in another jurisdiction or individual switch advice.",
+      "sources": [
+        {
+          "source_id": "medical:S78",
+          "relation": "supports",
+          "version": "Live FDA generic Q&A",
+          "location": "What is a generic drug?; Generic differences; What is FDA approval pathway; Bioequivalence",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US generic approval and possible inactive ingredient differences. No automatic interchangeability in another jurisdiction or individual switch advice.",
+          "url": "https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers",
+          "catalog_sha256": "d65051c42f127ea6bce9294dc592e3446c549ec0897044ae3ec4d75469d626b7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers",
+          "verified_location": "What is a generic drug?; Generic differences; What is FDA approval pathway; Bioequivalence",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 199
+        }
+      ],
+      "section_sha256": "01e564f17da0a67ed51e68b6a11bf0aa8a32b751a2bb7d0e017512e286640fd6",
+      "focus_start": 0,
+      "focus_end": 199,
+      "review_sha256": "2568dd3a245db8d1e87bbc75ac89186b6920d5eb38ab0a95b2617929b7093fca"
+    },
+    {
+      "claim_id": "after-surgery.solitary-kidney-diet",
+      "topic_ids": [
+        "expanded-surgery"
+      ],
+      "module": "AFTER_SURGERY.md",
+      "heading": "POST-7 — What should someone with a solitary kidney monitor?",
+      "passage_sha256": "80d4b05c6ed3783366a20aaa7c88ceb7bfb3f44d02fa42085a1334a9e1267fc5",
+      "applicability": "Ongoing care with one healthy functioning kidney. Special diet not automatically necessary; salt, hydration and reduced filtration require individualized review. No quantitative diet prescription.",
+      "sources": [
+        {
+          "source_id": "medical:S1075",
+          "relation": "supports",
+          "version": "NIDDK reviewed October 2020",
+          "location": "How does eating, diet, and nutrition affect a solitary kidney?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Ongoing care with one healthy functioning kidney. Special diet not automatically necessary; salt, hydration and reduced filtration require individualized review. No quantitative diet prescription.",
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/solitary-kidney",
+          "catalog_sha256": "5b43e7c0bfb033ad64fe56ea6521d658fd446b1d76154e401f2ee12aa9b66bc9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.niddk.nih.gov/health-information/kidney-disease/solitary-kidney",
+          "verified_location": "How does eating, diet, and nutrition affect a solitary kidney?",
+          "terms_url": "https://www.niddk.nih.gov/copyright",
+          "focus_start": 116,
+          "focus_end": 279
+        }
+      ],
+      "section_sha256": "3ddb351aae6fff7128c76ce55c8412c259ce32f760b2f6df2dc24ce96e3011ff",
+      "focus_start": 116,
+      "focus_end": 279,
+      "review_sha256": "d63622942fd411e3a83cccd8a7c92aebc7b6a5274e1bc1a2897d5ecb46cdf1e7"
+    },
+    {
+      "claim_id": "sexual-health.hiv-test-windows",
+      "topic_ids": [
+        "expanded-sexual-health"
+      ],
+      "module": "SEXUAL_HEALTH.md",
+      "heading": "SH-2 — Does a negative HIV self-test a few days after sex settle the question?",
+      "passage_sha256": "36cb319d461698a76f9d13a1813b7eb1442d04d729179c6c370abf5c7121a7ab",
+      "applicability": "General CDC testing windows by assay and venous blood versus antibody self-test; early negative needs retesting and reactive self-test requires clinical confirmation. Recent PEP/PrEP can affect detection and needs separate clinic plan.",
+      "sources": [
+        {
+          "source_id": "medical:S1105",
+          "relation": "supports",
+          "version": "Live CDC testing guidance",
+          "location": "Window period; After you get your results",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "General CDC testing windows by assay and venous blood versus antibody self-test; early negative needs retesting and reactive self-test requires clinical confirmation. Recent PEP/PrEP can affect detection and needs separate clinic plan.",
+          "url": "https://www.cdc.gov/hiv/testing/",
+          "catalog_sha256": "ec9b385a666b5054696065b11d6b255f3bcb97ee317d5363400078114fa8be4f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/hiv/testing/",
+          "verified_location": "Window period; After you get your results",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 179,
+          "focus_end": 510
+        }
+      ],
+      "section_sha256": "6c58c4a8b516bc69cad91a8f0a1856d72f849351e0272ddcd448f9bb75e8380a",
+      "focus_start": 179,
+      "focus_end": 510,
+      "review_sha256": "94646d084921d5571d8081709a09f0dc5941b07843c1f969a8594312b4c90c42"
+    },
+    {
+      "claim_id": "fontanels.safe-sleep-surface",
+      "topic_ids": [
+        "fontanels"
+      ],
+      "module": "FONTANELS.md",
+      "heading": "Positional shape, torticollis and fused sutures",
+      "passage_sha256": "aedbe140254ff9f02a229febc2952310cc14a4c9047c1add23d4dfcf73a66cd4",
+      "applicability": "Safe infant positioning and sleep surface despite head-shape concerns. No head-shape diagnosis or positioning device endorsement.",
+      "sources": [
+        {
+          "source_id": "medical:S619",
+          "relation": "supports",
+          "version": "CDC page dated 2024-09-17",
+          "location": "Parents and caregivers: Creating a safe sleep area for babies",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Safe infant positioning and sleep surface despite head-shape concerns. No head-shape diagnosis or positioning device endorsement.",
+          "url": "https://www.cdc.gov/sudden-infant-death/sleep-safely/",
+          "catalog_sha256": "9f904af97d939f9df6d99d693f727a5c9d0f2bd7ca69d1b08857c5abba7857e7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.cdc.gov/sudden-infant-death/sleep-safely/",
+          "verified_location": "Parents and caregivers: Creating a safe sleep area for babies",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 43,
+          "focus_end": 140
+        }
+      ],
+      "section_sha256": "e619b2243d05f2721f226818588b3d4b9028a879663c7706eef9e1a1a9712234",
+      "focus_start": 43,
+      "focus_end": 140,
+      "review_sha256": "242a935b8bc9a4855d0cc932b3dd886cf41897af84a4001d246ada1ebc7dfbb4"
+    },
+    {
+      "claim_id": "neurosonography.off-label-evidence",
+      "topic_ids": [
+        "pediatric-neurosonography"
+      ],
+      "module": "PEDIATRIC_NEUROSONOGRAPHY.md",
+      "heading": "Check what a treatment proposal is meant to achieve",
+      "passage_sha256": "80dd44e7ed4920f5b2e7d4d17a29f5da49a97bd77ebb9e49b908b469f78ceb2b",
+      "applicability": "General US off-label rationale when medically appropriate, need to discuss evidence for specific proposed use. No endorsement of any pediatric product, dose, indication or monitoring schedule.",
+      "sources": [
+        {
+          "source_id": "medical:S955",
+          "relation": "supports",
+          "version": "Live FDA patient guidance",
+          "location": "Why might an approved drug be used for an unapproved use?; Questions you may want to consider",
+          "checked_on": "2026-11-25",
+          "reading_depth": "primary_sections",
+          "limits": "General US off-label rationale when medically appropriate, need to discuss evidence for specific proposed use. No endorsement of any pediatric product, dose, indication or monitoring schedule.",
+          "url": "https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label",
+          "catalog_sha256": "a7daf165edefb45c89914b7c1d622f146e97ea243c24d3df3048836481c6b921",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label",
+          "verified_location": "Why might an approved drug be used for an unapproved use?; Questions you may want to consider",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 347,
+          "focus_end": 408
+        }
+      ],
+      "section_sha256": "371b4cdad26a16e4d8cb1bf1706288db15dcbf6429b8db68c4991e750a03fa84",
+      "focus_start": 347,
+      "focus_end": 408,
+      "review_sha256": "94063bb6ad90f5342c7df645d70a8b44b11b35c053ffd686562ebe1f82a2f318"
+    },
+    {
+      "claim_id": "symptoms.resolved-focal-deficit",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "How to use these cards",
+      "passage_sha256": "4452f0c38dad4af28961d0a881684d08904a17bf8c1091f7594f431c7ef36585",
+      "applicability": "Recent focal weakness or speech disturbance remains time-sensitive after resolution; no individual diagnosis or universal local service route.",
+      "sources": [
+        {
+          "source_id": "medical:S487",
+          "relation": "supports",
+          "version": "NHS page reviewed 28 June 2023; next review due 28 June 2026",
+          "location": "When to get medical advice",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Factual source check only, no NHS wording or media reproduced. England-specific service pathways; urgent assessment despite resolved symptoms. Page review overdue. Do not imply NHS clinical approval of local guidance.",
+          "url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/",
+          "catalog_sha256": "9c256df3b0b9721074873fda7430aaad2290cc022e5522c27a263c5ee1242aa2",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-21",
+          "verified_url": "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/",
+          "verified_location": "When to get medical advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 186,
+          "focus_end": 265
+        }
+      ],
+      "section_sha256": "2d7799e7a52533192a891cb7232cac5b5bad55f287ebe00482011d897fae23d9",
+      "focus_start": 186,
+      "focus_end": 265,
+      "review_sha256": "ebb0ceca96286bbdba78c8fb0428c03e6ce36afb6927c83f317c1c8b0b68742f"
+    },
+    {
+      "claim_id": "healthy-ageing.do-health-biomarker-signal",
+      "topic_ids": [
+        "adult-healthy-ageing"
+      ],
+      "module": "HEALTHY_AGEING.md",
+      "heading": "AGE-4 — Does a change in biological age on an epigenetic clock mean extra months of life?",
+      "passage_sha256": "8e9c4eeb8e1ec948add43f0ecfb072bc25959046d3d6bfb9dd68c62e35b26093",
+      "applicability": "Post hoc DO-HEALTH Swiss subgroup methylation-clock changes. Reported age-scale estimates describe biomarkers and do not establish extra survival time or patient benefit.",
+      "sources": [
+        {
+          "source_id": "medical:S1009",
+          "relation": "supports",
+          "version": "Nature Aging, 3 February 2025, doi 10.1038/s43587-024-00793-y",
+          "location": "Selected publisher PDF sections: post hoc Swiss subsample, four clocks and reported biomarker results",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Historical source-review entry for full-text PDF sections, article-specific CC BY 4.0 was recorded then. New verification not performed. Exploratory biomarker analysis; no survival, clinical functional benefit or supplementation inference. No text, figures or third party material copied.",
+          "url": "https://www.nature.com/articles/s43587-024-00793-y.pdf",
+          "catalog_sha256": "8a0a09f3214ac73ac8a4be7caff51d8132dbfb89296f7c7e06f001a57f60e508",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 0,
+          "focus_end": 256
+        }
+      ],
+      "section_sha256": "2081c0088319c41e30a1add710845586cc282fbe1c0795630d725c50784d21ac",
+      "focus_start": 0,
+      "focus_end": 256,
+      "review_sha256": "06dfba3fafed00abf752f42b731f7af7137e5a7d689bfb656195cca5d089497c"
     }
   ]
 }
