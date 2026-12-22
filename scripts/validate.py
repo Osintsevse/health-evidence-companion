@@ -344,7 +344,6 @@ def validate(root=ROOT):
     validate_active_citations(root)
     from knowledge_search import _use_reviews
     _use_reviews(root)
-    validate_claims(root)
     require(json.loads((root/'knowledge/source-catalog.json').read_text(encoding='utf-8'))==catalog(root),'Stale unified source catalog')
     require((root/'skills/health-contribute/scripts/source_review.py').read_bytes()==(root/'scripts/source_review.py').read_bytes(),'Stale bundled source review helper')
     for skill in SEARCH_SKILLS:
@@ -354,6 +353,7 @@ def validate(root=ROOT):
         require(list(csv.DictReader(f)) == sources, 'CSV differs from canonical JSON')
     for rel, wanted in expected(root).items():
         require((root / rel).is_file() and (root / rel).read_bytes() == wanted, f'Stale/missing generated reference: {rel}')
+    validate_claims(root)
     actual_refs = {p for p in files if p.parts[0] == 'skills' and len(p.parts) > 2 and p.parts[2] == 'references'}
     require(actual_refs == set(expected(root)), 'Unexpected reference file')
     for name in MAP:
