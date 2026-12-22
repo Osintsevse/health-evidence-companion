@@ -34,6 +34,17 @@ class ClinicalCoverageTests(unittest.TestCase):
         ids = '\n'.join(sorted(r['section_id'] for r in decisions)) + '\n'
         self.assertEqual(hashlib.sha256(ids.encode()).hexdigest(),
                          '726dc7ea5dbee5cda283c0ab3cf3750e4b198f05336661d72861bd63b8f79cd5')
+        revisited = [r for r in decisions if r.get('previous_reviews')]
+        reviewed_ids = '\n'.join(sorted(r['section_id'] for r in revisited)) + '\n'
+        self.assertEqual(hashlib.sha256(reviewed_ids.encode()).hexdigest(),
+                         '94f9696e371e5c3dcde180835fe822f2b8aed7e631d31ec05e9a15a45327516c')
+        for row in revisited:
+            previous = row['previous_reviews'][0]
+            self.assertEqual(previous['at_commit'], '998582f077cbb901de15b34e62fd85918256a57a')
+            self.assertIn(previous['decision'], {'limited_access', 'needs_source', 'not_claim'})
+            self.assertTrue(previous['reason'].strip())
+            self.assertFalse(previous['claim_ids'])
+            self.assertTrue(set(previous['source_ids']) <= catalog)
         for row in decisions:
             with self.subTest(section=row['section_id']):
                 editorial = registry[row['section_id']]

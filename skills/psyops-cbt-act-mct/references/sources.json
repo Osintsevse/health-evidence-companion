@@ -11518,5 +11518,50 @@
     "retrieval_status": "Read first steps, calling Poison Help and information to report.",
     "use": "Local US poison hotline immediately before symptoms, running-water skin/eye irrigation for 15–20 minutes, product and exposure details. No substance-specific oral dilution recommendation.",
     "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1281",
+    "title": "US FDA — Benefits and Risks of MRI",
+    "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+    "region": "US",
+    "retrieval_status": "FDA guidance, MRI benefits and implant/device hazards. Site policies and third-party exceptions checked.",
+    "use": "MRI hazards including possible RF heating of implanted devices. Does not clear a particular implant.",
+    "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1282",
+    "title": "WHO — Cervical cancer country profile: Serbia, 2021",
+    "url": "https://cdn.who.int/media/docs/default-source/country-profiles/cervical-cancer/cervical-cancer-srb-2021-country-profile-en.pdf",
+    "region": "Serbia",
+    "retrieval_status": "WHO country profile, secondary prevention, target age on p. 1. WHO publishing terms checked.",
+    "use": "Historical country profile for target age only. Not a current interval or Russian programme.",
+    "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1283",
+    "title": "NHLBI — Heart Treatments and Procedures",
+    "url": "https://www.nhlbi.nih.gov/health/heart-treatments-procedures",
+    "region": "US",
+    "retrieval_status": "Heart transplant, postoperative monitoring and risks; federal text under NHLBI website use terms with third-party exceptions.",
+    "use": "Lifelong immunosuppression increases infection risk after a heart transplant. Does not establish a biopsy schedule.",
+    "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1284",
+    "title": "ClinicalTrials.gov — COcoa Supplement and Multivitamin Outcomes Study (COSMOS), NCT02422745",
+    "url": "https://clinicaltrials.gov/study/NCT02422745",
+    "region": "US",
+    "retrieval_status": "Official registry API v2 design, enrollment and eligibility. ClinicalTrials.gov terms and third-party exceptions checked.",
+    "use": "Parent factorial trial design and study population only. Does not establish secondary questionnaire results.",
+    "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1285",
+    "title": "Dalal et al. — Clinico-mycological profile and trichoscopic findings among pediatric tinea capitis patients, Asian Journal of Medical Sciences 2022",
+    "url": "https://ajmsjournal.info/index.php/AJMS/article/view/3898",
+    "region": "India, Haryana",
+    "retrieval_status": "Primary author abstract: 100 pediatric cases, trichoscopy, broken hairs and perifollicular scaling. Article notice CC BY-NC-ND 4.0. No photographs, tables or protocol reproduced.",
+    "use": "Selected childhood scalp findings can prompt assessment for infection. Case series findings alone cannot establish specificity, performance for an unselected population or adult applicability.",
+    "checked_on": "2026-12-22"
   }
 ]

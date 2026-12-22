@@ -2,7 +2,7 @@
   "schema": "clinical-271-review-v1",
   "baseline_commit": "2697554",
   "cohort": "Clinical-role sections without an active exact claim locator at baseline. Join section_id and content_sha256 to docs/medical-section-review.json for the canonical module and editorial scope.",
-  "interpretation": "Historical editorial review decisions. Source IDs identify sources considered. Each listed claim refers only to its specified focus and applicability. Use the live coverage inventory to check current locator status. No clinical signoff.",
+  "interpretation": "Editorial review decisions for the baseline cohort. For the 25 sections revisited after the first pass, previous_reviews retains the archived decision, source identifiers and reason at its commit. Each current claim applies only to its exact focus. Check active status in the live coverage inventory. No clinical signoff.",
   "decisions": [
     {
       "section_id": "38125f44bf39f1351888fea6",
@@ -103,12 +103,25 @@
     {
       "section_id": "035675c33310293070fb0028",
       "content_sha256": "4fe2365a7dac3e00bd279388ab2d36611bdc68cd70be490f28585efbadfe8f92",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S23"
+        "medical:S297"
       ],
-      "claim_ids": [],
-      "reason": "GINA's FAQ explicitly links variable symptoms with objective airflow variation. Its permission page requests approval for reproducing material; no applicable permission was established. The UK patient overview is not a substitute for GINA's complete diagnostic criteria."
+      "claim_ids": [
+        "followup.asthma-assessment"
+      ],
+      "reason": "England patient guidance describes symptom variation alongside assessment using breathing tests and sometimes serial peak flow. It does not establish spirometric thresholds, quality criteria or a GINA treatment pathway.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S23"
+          ],
+          "claim_ids": [],
+          "reason": "GINA's FAQ explicitly links variable symptoms with objective airflow variation. Its permission page requests approval for reproducing material; no applicable permission was established. The UK patient overview is not a substitute for GINA's complete diagnostic criteria."
+        }
+      ]
     },
     {
       "section_id": "eca9d95902a11c6154eaf62f",
@@ -149,12 +162,25 @@
     {
       "section_id": "bb97494923399c12f91168cc",
       "content_sha256": "fa0d04a560e3bbc4859a88deb508225190e37a57a011780b809de03a966efc23",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S27"
+        "medical:S72"
       ],
-      "claim_ids": [],
-      "reason": "The US DailyMed label sections on serotonergic coadministration and bleeding are manufacturer-supplied; hosting does not grant the label's reuse rights. NHS public patient advice confirms interaction categories, not the exact label or driving clearance."
+      "claim_ids": [
+        "followup.sertraline-serious-reaction"
+      ],
+      "reason": "England advice directs suspected anaphylaxis to emergency help and other suspected serious effects to urgent help. Product-specific NSAID and serotonergic coadministration warnings still require an applicable current label.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S27"
+          ],
+          "claim_ids": [],
+          "reason": "The US DailyMed label sections on serotonergic coadministration and bleeding are manufacturer-supplied; hosting does not grant the label's reuse rights. NHS public patient advice confirms interaction categories, not the exact label or driving clearance."
+        }
+      ]
     },
     {
       "section_id": "724cde9992b513e8a2ba4157",
@@ -315,12 +341,25 @@
     {
       "section_id": "c87872b77d8c82d82f23f963",
       "content_sha256": "9361c7658fdf54e57a7ea337d0e8da3b0384bc4847433129fc1bc21968c4bd88",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S643"
+        "medical:S690"
       ],
-      "claim_ids": [],
-      "reason": "The 2020 peanut parameter's question on forecasting severity includes a conditional recommendation and low certainty. The AAAAI-hosted publisher PDF is copyrighted; the general blood-test page cannot establish that peanut-specific recommendation or its certainty. Hold the parameter-specific link pending rights review."
+      "claim_ids": [
+        "followup.peanut-specific-ige"
+      ],
+      "reason": "Peanut is an example of an allergen on this NLM test page. A high specific-IgE result can reflect sensitization without clinical allergy. The blood-test focus excludes skin testing and does not assign peanut-specific thresholds or the 2020 parameter’s evidence grades.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S643"
+          ],
+          "claim_ids": [],
+          "reason": "The 2020 peanut parameter's question on forecasting severity includes a conditional recommendation and low certainty. The AAAAI-hosted publisher PDF is copyrighted; the general blood-test page cannot establish that peanut-specific recommendation or its certainty. Hold the parameter-specific link pending rights review."
+        }
+      ]
     },
     {
       "section_id": "93089b5437c978263681a448",
@@ -397,12 +436,25 @@
     {
       "section_id": "f8365faa802ec88b635916b1",
       "content_sha256": "3ce1a74d507a9150e48e40162b66640a31e81579e3d433a9ec6fb1c6bc8277f0",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S107"
+        "medical:S109"
       ],
-      "claim_ids": [],
-      "reason": "Serbia's 2026 Batut PDF confirms a hepatitis B birth dose in its section 1.5. Its current reuse conditions were not established; a joint Serbian/Russian age table would also need a separately verified Russian edition and amendments."
+      "claim_ids": [
+        "followup.who-national-schedule"
+      ],
+      "reason": "WHO directs clinicians to the national programme and describes its tables as aids for policymakers. The Russian age landmarks and Serbian birth-dose timing need current jurisdiction-specific guidance, including exceptions for birth outside a maternity facility.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S107"
+          ],
+          "claim_ids": [],
+          "reason": "Serbia's 2026 Batut PDF confirms a hepatitis B birth dose in its section 1.5. Its current reuse conditions were not established; a joint Serbian/Russian age table would also need a separately verified Russian edition and amendments."
+        }
+      ]
     },
     {
       "section_id": "59c910cb62fd2dd1c11ffe33",
@@ -515,12 +567,25 @@
     {
       "section_id": "b1ccb23fec3b1237927c18e4",
       "content_sha256": "ad701600eb32c12d6f644dccacf8ca5f6ca5177c4db60adc09d95f0b806ce1ce",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S175"
+        "medical:S1281"
       ],
-      "claim_ids": [],
-      "reason": "The ACR/RSNA page confirms MRI does not use ionizing radiation, but its terms prohibit commercial reproduction and multiple distribution. Hold the source-specific pin pending suitable permitted agency evidence; individual implant safety requires device-specific assessment."
+      "claim_ids": [
+        "followup.mri-radiation-screening"
+      ],
+      "reason": "The FDA identifies magnetic fields and radiofrequency energy, including heating and device risks, and the need to screen before scanning. This cannot clear any particular implant or establish an individual CT dose.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S175"
+          ],
+          "claim_ids": [],
+          "reason": "The ACR/RSNA page confirms MRI does not use ionizing radiation, but its terms prohibit commercial reproduction and multiple distribution. Hold the source-specific pin pending suitable permitted agency evidence; individual implant safety requires device-specific assessment."
+        }
+      ]
     },
     {
       "section_id": "4be62cebcc239029faf2145c",
@@ -561,12 +626,25 @@
     {
       "section_id": "a386f8acd6b4f3e9185a2c99",
       "content_sha256": "c977bed4eb858499fbeb135828a88c38a2b2c17fb798e0c2ca0542a849b8ad17",
-      "decision": "not_claim",
+      "decision": "partial",
       "source_ids": [
-        "medical:S107"
+        "medical:S110"
       ],
-      "claim_ids": [],
-      "reason": "Batut's 2026 PDF title confirms the identity of a national instruction. The paragraph documents schedule retrieval, programme version and the need to check amendments; no intervention effect, interval or eligibility is asserted for a particular vaccine."
+      "claim_ids": [
+        "followup.vaccination-pregnancy-immunocompromise"
+      ],
+      "reason": "US guidance identifies pregnancy and severe immunodeficiency as relevant contraindications to specific live vaccines. It supplies no Serbian or Russian schedule, funding or indication for a particular individual.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "not_claim",
+          "source_ids": [
+            "medical:S107"
+          ],
+          "claim_ids": [],
+          "reason": "Batut's 2026 PDF title confirms the identity of a national instruction. The paragraph documents schedule retrieval, programme version and the need to check amendments; no intervention effect, interval or eligibility is asserted for a particular vaccine."
+        }
+      ]
     },
     {
       "section_id": "0b0ce1ba14a8e65e49908d21",
@@ -607,12 +685,25 @@
     {
       "section_id": "acb550e3f4251c6c066371a2",
       "content_sha256": "2d4cc82524dff20f09d370a6e44108788817815046da43e250302c42de395889",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
         "medical:S192"
       ],
-      "claim_ids": [],
-      "reason": "The cited 2017 prospective-cohort meta-analysis concerns reported sleep duration and mortality. Its identified PubMed locator presented an access check, and general adult sleep guidance cannot substantiate the study-specific curve, design or search date."
+      "claim_ids": [
+        "followup.sleep-cohort-associations"
+      ],
+      "reason": "The prospective-cohort meta-analysis reports associations in generally healthy populations. Its search cutoff was 1 December 2016. The article carries CC BY-NC; record only original factual scope and locator. It does not establish benefit from altering sleep duration or validate wearable scores.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S192"
+          ],
+          "claim_ids": [],
+          "reason": "The cited 2017 prospective-cohort meta-analysis concerns reported sleep duration and mortality. Its identified PubMed locator presented an access check, and general adult sleep guidance cannot substantiate the study-specific curve, design or search date."
+        }
+      ]
     },
     {
       "section_id": "9224113114a905b8a29775b4",
@@ -629,12 +720,25 @@
     {
       "section_id": "cdd797d42333e441ac875609",
       "content_sha256": "b72d80fc3599c75e121503cd11a7578776fc959065e3cffca45e44798864de4a",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S213"
+        "medical:S1282"
       ],
-      "claim_ids": [],
-      "reason": "Batut's Serbia page directly describes ages 25–64 and the interval after two normal Pap tests, but shows an undated programme description and an all-rights-reserved footer. Matching provider reuse terms and current programme implementation remain unverified."
+      "claim_ids": [
+        "followup.serbia-screening-age-profile"
+      ],
+      "reason": "The 2021 WHO country profile independently identifies 25 to 64 as the historical programme target. The profile does not establish the two-test sequence, intervals, subsequent policy, current local provision or individual eligibility.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S213"
+          ],
+          "claim_ids": [],
+          "reason": "Batut's Serbia page directly describes ages 25–64 and the interval after two normal Pap tests, but shows an undated programme description and an all-rights-reserved footer. Matching provider reuse terms and current programme implementation remain unverified."
+        }
+      ]
     },
     {
       "section_id": "e7ed909049dfabcb6762012a",
@@ -651,12 +755,25 @@
     {
       "section_id": "004744393691157816ab75b7",
       "content_sha256": "621d7a1adc92e07268475a3e45a59bc7dda1e95f56b7e53c0aeb417887289f95",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S226"
+        "medical:S198"
       ],
-      "claim_ids": [],
-      "reason": "The legacy NIA genetics URL was unavailable; the current NIA fact sheet and the Medical Genetics Summaries entry did not expose a verifiable passage here. Genotype-specific onset forecasts, ancestry effects and clinical testing scope cannot be inferred from a general dementia overview."
+      "claim_ids": [
+        "followup.apoe-susceptibility"
+      ],
+      "reason": "FDA describes epsilon4 on this specified US consumer test as risk information that cannot determine overall risk. This focus does not validate onset forecasts, rare haplotypes or treatment eligibility.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S226"
+          ],
+          "claim_ids": [],
+          "reason": "The legacy NIA genetics URL was unavailable; the current NIA fact sheet and the Medical Genetics Summaries entry did not expose a verifiable passage here. Genotype-specific onset forecasts, ancestry effects and clinical testing scope cannot be inferred from a general dementia overview."
+        }
+      ]
     },
     {
       "section_id": "7656f51f73dddc919ce34030",
@@ -685,22 +802,48 @@
     {
       "section_id": "ce4f37df4bb84b929c83ca34",
       "content_sha256": "092fb1ef0592e617c874d2afbfc2787c24f1f2bdc6ae659d10d90e51be1e7df7",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S230"
+        "medical:S1105"
       ],
-      "claim_ids": [],
-      "reason": "The cited 1998 case report's PubMed locator presented an access check. A single selected case could support non-immunity but not its frequency; individual prevention advice and interpretation of an array proxy require different evidence."
+      "claim_ids": [
+        "followup.hiv-testing-genetic-result"
+      ],
+      "reason": "CDC states that HIV testing establishes status and describes prevention after a negative result. This public prevention statement does not interpret any host genotype or establish an individual indication for post-exposure medication.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S230"
+          ],
+          "claim_ids": [],
+          "reason": "The cited 1998 case report's PubMed locator presented an access check. A single selected case could support non-immunity but not its frequency; individual prevention advice and interpretation of an array proxy require different evidence."
+        }
+      ]
     },
     {
       "section_id": "0ce2fae92299f46f32fc4e39",
       "content_sha256": "4f62f9c0f70ea0588ec1001338c0457231550d2531b98e7e58ee135ee4495a2e",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S231"
+        "medical:S198"
       ],
-      "claim_ids": [],
-      "reason": "The 2019 atomoxetine supplement identifies CYP2D6 hybrid genes and a concrete missed-allele example. Its publisher/author reuse conditions were not established for that supplement. A single-SNP result remains inadequate for a definitive phenotype."
+      "claim_ids": [
+        "followup.consumer-pgx-treatment-changes"
+      ],
+      "reason": "FDA explicitly says the authorized pharmacogenetic report must not determine treatment changes. Unreviewed raw calls provide no stronger basis for prescribing. Structural-variant interpretation still needs a validated laboratory assay.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S231"
+          ],
+          "claim_ids": [],
+          "reason": "The 2019 atomoxetine supplement identifies CYP2D6 hybrid genes and a concrete missed-allele example. Its publisher/author reuse conditions were not established for that supplement. A single-SNP result remains inadequate for a definitive phenotype."
+        }
+      ]
     },
     {
       "section_id": "a5451b213f8931c191b32b6e",
@@ -873,12 +1016,25 @@
     {
       "section_id": "7bd9d0b86563ce3adae2b473",
       "content_sha256": "6fcda6bf76725524e28355d604fdde3b4ad0a697f558587f7fdaaf4473deb4cb",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
         "medical:S247"
       ],
-      "claim_ids": [],
-      "reason": "WHO's July 2026 second-edition landing page confirms the publication, while the official guideline download was unavailable for verifying recommendation grades and the normal cognition versus mild cognitive impairment split. Retain the historic reading without upgrading it."
+      "claim_ids": [
+        "followup.dementia-activity-cognition-grades"
+      ],
+      "reason": "WHO gives different strengths and certainty for normal cognition and mild cognitive impairment. The outcome is cognitive decline, without an individual dementia-prevention guarantee. WHO's CC BY-NC-SA 3.0 IGO applies to its work; this entry records bibliographic facts and an original scope note.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S247"
+          ],
+          "claim_ids": [],
+          "reason": "WHO's July 2026 second-edition landing page confirms the publication, while the official guideline download was unavailable for verifying recommendation grades and the normal cognition versus mild cognitive impairment split. Retain the historic reading without upgrading it."
+        }
+      ]
     },
     {
       "section_id": "ff4896e28099910bc15e7025",
@@ -967,12 +1123,25 @@
     {
       "section_id": "383a301020ebbfc6fd18e509",
       "content_sha256": "653a167aa36fb773ab00963e827eea23503aae704c094a2bef982d7402c24e20",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
         "medical:S747"
       ],
-      "claim_ids": [],
-      "reason": "The cited PALACE follow-up is a six-month self-report about low-risk adults. Both the JAMA landing page and publisher PDF failed to open; the original study's delabeling efficacy cannot confirm the subsequent telephone sample, denominators or absence of record audit."
+      "claim_ids": [
+        "followup.palace-six-month-self-report"
+      ],
+      "reason": "At six months, 351 low-risk adults completed follow-up after delabeling. Continued belief about allergy and avoidance are separate self-reported outcomes. No record audit, permanent protection or causal explanation was established. The article declares CC BY.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S747"
+          ],
+          "claim_ids": [],
+          "reason": "The cited PALACE follow-up is a six-month self-report about low-risk adults. Both the JAMA landing page and publisher PDF failed to open; the original study's delabeling efficacy cannot confirm the subsequent telephone sample, denominators or absence of record audit."
+        }
+      ]
     },
     {
       "section_id": "3dcfbce765658406e723bdb8",
@@ -1001,12 +1170,25 @@
     {
       "section_id": "129eab3acc5f9c9cee3417b1",
       "content_sha256": "2ac070e205ad082dd31ac02e3c3046b44d06cb6dd430efcecf3f900717a2bd0c",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S705"
+        "medical:S704"
       ],
-      "claim_ids": [],
-      "reason": "The named US Nizoral 1% DailyMed label separates patients aged 12 or over from younger children. Rights for the manufacturer-supplied text were not established. This product record cannot support comparative shampoo efficacy or another formulation's age limit."
+      "claim_ids": [
+        "followup.dandruff-shampoo-trial-population"
+      ],
+      "reason": "The published abstract identifies ketoconazole 2% and zinc pyrithione 1% and the severe dandruff or seborrhoeic dermatitis population. Only trial metadata and scope are pinned. Obtain an independently usable product label for age restrictions and the full trial for comparative effects.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S705"
+          ],
+          "claim_ids": [],
+          "reason": "The named US Nizoral 1% DailyMed label separates patients aged 12 or over from younger children. Rights for the manufacturer-supplied text were not established. This product record cannot support comparative shampoo efficacy or another formulation's age limit."
+        }
+      ]
     },
     {
       "section_id": "676bfe6f8b191063b62aa585",
@@ -1107,15 +1289,28 @@
     {
       "section_id": "715e61f6ed9ad6e372060957",
       "content_sha256": "41db2753f3fa35e3bedf6623092e8c6364c027fb3eb54a78389922810934eb2a",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S512",
-        "medical:S513",
-        "medical:S849",
-        "medical:S651"
+        "medical:S1285"
       ],
-      "claim_ids": [],
-      "reason": "AAD terms restrict reuse of its shedding and traction passages. The federal MedlinePlus summary names itchy patches and bald spots but does not independently verify the specific scaly patch with broken hairs. The review does not infer a fungal diagnosis from appearance."
+      "claim_ids": [
+        "followup.scalp-scaling-broken-hairs"
+      ],
+      "reason": "Short broken hairs and perifollicular scaling were observed on trichoscopy in children with diagnosed tinea capitis. These findings support considering infection. They do not validate remote diagnosis, prove specificity, or establish adult diagnostic accuracy. The article marks CC BY-NC-ND; only original factual scope and a locator are recorded.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S512",
+            "medical:S513",
+            "medical:S849",
+            "medical:S651"
+          ],
+          "claim_ids": [],
+          "reason": "AAD terms restrict reuse of its shedding and traction passages. The federal MedlinePlus summary names itchy patches and bald spots but does not independently verify the specific scaly patch with broken hairs. The review does not infer a fungal diagnosis from appearance."
+        }
+      ]
     },
     {
       "section_id": "1eb7c25ade7c2361bf6d9ed5",
@@ -1182,24 +1377,49 @@
       "content_sha256": "bec4c56d70085d28683d1546e298f324a4e00808765805a70fa3d4d48bf6fbb8",
       "decision": "not_claim",
       "source_ids": [
-        "medical:S513",
-        "medical:S920"
+        "medical:S651",
+        "medical:S1285"
       ],
       "claim_ids": [],
-      "reason": "This opening paragraph routes shedding, thinning and scaling to later diagnostic sections and describes chapter scope. It gives no reproducible diagnostic rule for when waiting causes permanent loss."
+      "reason": "The opening routes a widening part, shed hairs and a scaly bald patch to different diagnostic sections. The sources for individual findings do not verify that all three occur together or that waiting will cause permanent loss. If the conjunction is used as a clinical claim, obtain evidence documenting the co-occurrence and its diagnostic context.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "not_claim",
+          "source_ids": [
+            "medical:S513",
+            "medical:S920"
+          ],
+          "claim_ids": [],
+          "reason": "This opening paragraph routes shedding, thinning and scaling to later diagnostic sections and describes chapter scope. It gives no reproducible diagnostic rule for when waiting causes permanent loss."
+        }
+      ]
     },
     {
       "section_id": "0752494bb50a7370b36d9d8a",
       "content_sha256": "4d108ad32d983e564f2518f22b529a4b79e87e3c6fd60691e5196a220cb26387",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S928",
-        "medical:S929",
-        "medical:S930",
         "medical:S933"
       ],
-      "claim_ids": [],
-      "reason": "The Serbian label contains the 16-week hair counts, but ALIMS limits reuse and the current register endpoint could not be inspected directly. A US manufacturer label and trial-register margin cannot establish Serbian authorization or reconcile the Swedish noninferiority analysis."
+      "claim_ids": [
+        "followup.minoxidil-sponsor-margin"
+      ],
+      "reason": "In this female pattern hair loss trial the sponsor specified that the lower 95% confidence limit needed to exceed minus 6.565. This is a registry analysis criterion, not an independently established clinical margin or Serbian product authorization. US registry terms do not transfer any third-party rights.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S928",
+            "medical:S929",
+            "medical:S930",
+            "medical:S933"
+          ],
+          "claim_ids": [],
+          "reason": "The Serbian label contains the 16-week hair counts, but ALIMS limits reuse and the current register endpoint could not be inspected directly. A US manufacturer label and trial-register margin cannot establish Serbian authorization or reconcile the Swedish noninferiority analysis."
+        }
+      ]
     },
     {
       "section_id": "e219009b3d67ff668cf5d74f",
@@ -1996,12 +2216,25 @@
     {
       "section_id": "d87fbedeccef61cf14d52127",
       "content_sha256": "6cf375eefea27f56dcbe75fedcec343d4135d1f150347c293037af5beb604155",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
         "medical:S991"
       ],
-      "claim_ids": [],
-      "reason": "PrAISED used informant-rated daily function as its primary outcome. Direct BMJ and institutional full-text requests did not return inspectable final results and rights together. Search excerpts and a prepublication proof do not establish the imputed estimate or secondary cognitive findings."
+      "claim_ids": [
+        "evidence.praised-daily-function-sample"
+      ],
+      "reason": "Of 365 randomized, 149 intervention and 141 control participants contributed the informant-rated daily function outcome. Missingness and secondary cognitive results need separate interpretation.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S991"
+          ],
+          "claim_ids": [],
+          "reason": "PrAISED used informant-rated daily function as its primary outcome. Direct BMJ and institutional full-text requests did not return inspectable final results and rights together. Search excerpts and a prepublication proof do not establish the imputed estimate or secondary cognitive findings."
+        }
+      ]
     },
     {
       "section_id": "ea880a747e6f4f597f4e0fd9",
@@ -2126,15 +2359,28 @@
     {
       "section_id": "a28d36daba2529b1174bbac6",
       "content_sha256": "567b09bb19d007d90b821b81914cceb1dc711b1f5e6dd82be5fd37e7babf66f6",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S417",
-        "medical:S418",
-        "medical:S420",
         "medical:S972"
       ],
-      "claim_ids": [],
-      "reason": "The NIA pages on memory and mild cognitive impairment could not be retrieved with their relevant passages. Retained independence and eventual progression are distinct claims; no stand-alone diagnostic score or inferred prognosis was bound."
+      "claim_ids": [
+        "evidence.mci-function-progression"
+      ],
+      "reason": "NIA describes typical preserved daily function and variable progression. Individual trajectory, reversible contributors and subtype require assessment.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S417",
+            "medical:S418",
+            "medical:S420",
+            "medical:S972"
+          ],
+          "claim_ids": [],
+          "reason": "The NIA pages on memory and mild cognitive impairment could not be retrieved with their relevant passages. Retained independence and eventual progression are distinct claims; no stand-alone diagnostic score or inferred prognosis was bound."
+        }
+      ]
     },
     {
       "section_id": "7001c3cb92a42cfd57d50518",
@@ -2619,12 +2865,25 @@
     {
       "section_id": "07d4f79ceadb31251c796481",
       "content_sha256": "d8756ef7794a1f37ad132faa300d736e35ddd3982a46aea8fa626bace8ac4804",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S1139"
+        "medical:S1283"
       ],
-      "claim_ids": [],
-      "reason": "NHS Blood and Transplant explicitly describes late infection under immunosuppression, but the NHS website licence was not independently shown to cover this separate provider. Centre-specific biopsy surveillance also needs separate review."
+      "claim_ids": [
+        "evidence.heart-transplant-infection-long-term"
+      ],
+      "reason": "NHLBI states lifelong immunosuppression raises infection risk. Centre-specific surveillance intervals, biopsies and UK warning-sign routes require independent review.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S1139"
+          ],
+          "claim_ids": [],
+          "reason": "NHS Blood and Transplant explicitly describes late infection under immunosuppression, but the NHS website licence was not independently shown to cover this separate provider. Centre-specific biopsy surveillance also needs separate review."
+        }
+      ]
     },
     {
       "section_id": "50d1e10f5bfbddce39cbaca7",
@@ -2689,12 +2948,25 @@
     {
       "section_id": "b99a54c96be5b3f823287502",
       "content_sha256": "cbebd8f7fd41999e494bc85fa81d6ecfdf578daf23d41f43acee1239c2eb15ee",
-      "decision": "needs_source",
+      "decision": "partial",
       "source_ids": [
         "medical:S461"
       ],
-      "claim_ids": [],
-      "reason": "The NHS emergency list supports inability to urinate or pass stool or wind and severe symptoms, but its current wording joins sudden onset AND severity. NHS inform (Scotland), Stomach ache and abdominal pain, instead uses very sudden onset OR severe pain. This separate NHS 24 source has restricted research and non-commercial terms and no catalog entry. Retain the precaution and seek clinical review of its jurisdiction and onset qualifier."
+      "claim_ids": [
+        "evidence.abdominal-pain-bleeding-emergency"
+      ],
+      "reason": "England directs emergency evaluation for these bleeding signs. Its onset-and-severity wording differs from the broader original precaution. NHS inform in Scotland uses very sudden onset OR severe pain. Retain clinical review of the onset qualifier and local emergency pathway.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "needs_source",
+          "source_ids": [
+            "medical:S461"
+          ],
+          "claim_ids": [],
+          "reason": "The NHS emergency list supports inability to urinate or pass stool or wind and severe symptoms, but its current wording joins sudden onset AND severity. NHS inform (Scotland), Stomach ache and abdominal pain, instead uses very sudden onset OR severe pain. This separate NHS 24 source has restricted research and non-commercial terms and no catalog entry. Retain the precaution and seek clinical review of its jurisdiction and onset qualifier."
+        }
+      ]
     },
     {
       "section_id": "74ab8ce96c847cacd3350bb6",
@@ -3107,13 +3379,26 @@
     {
       "section_id": "ee97a32c13192f0c7ad21fe0",
       "content_sha256": "10188ff5e8511a43206461294983bc006d8269f7e7e2c4488582f1482e0f8a56",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S786",
         "medical:S787"
       ],
-      "claim_ids": [],
-      "reason": "The October sponsor disclosure covers three glaucoma participants through day 56. The company's restrictive terms and lack of accessible posted registry outcomes leave the toxicity and visual-field observations without an independently verified reusable clinical result. Escalation is not approval."
+      "claim_ids": [
+        "evidence.er100-phase-one-safety"
+      ],
+      "reason": "The sponsor-submitted phase 1 protocol evaluates clinical safety and tolerability. This design does not verify interim adverse events, efficacy claims or durability.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S786",
+            "medical:S787"
+          ],
+          "claim_ids": [],
+          "reason": "The October sponsor disclosure covers three glaucoma participants through day 56. The company's restrictive terms and lack of accessible posted registry outcomes leave the toxicity and visual-field observations without an independently verified reusable clinical result. Escalation is not approval."
+        }
+      ]
     },
     {
       "section_id": "5a2e5698d3222378a439be41",
@@ -3142,12 +3427,25 @@
     {
       "section_id": "81e0e5fd04df0d0440d789be",
       "content_sha256": "549b6bf799919c8798ac306d4b5b9b5bf35df9a69cd38db67349806a6bacafbf",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
         "medical:S830"
       ],
-      "claim_ids": [],
-      "reason": "The indexed primary report distinguishes prognosis from the randomized aspirin comparison. Full publisher access was inconsistent during this check, preventing verification of the sensory-domain omission and sex interaction against the original analysis and its licence."
+      "claim_ids": [
+        "evidence.aspree-sensory-domain-missing"
+      ],
+      "reason": "The main score used four domains. The sensory domain was captured only at baseline and year three in a subset. This measurement limitation does not establish sex-specific aspirin effects or justify prescribing.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S830"
+          ],
+          "claim_ids": [],
+          "reason": "The indexed primary report distinguishes prognosis from the randomized aspirin comparison. Full publisher access was inconsistent during this check, preventing verification of the sensory-domain omission and sex interaction against the original analysis and its licence."
+        }
+      ]
     },
     {
       "section_id": "609aa9f0a1753717c1291770",
@@ -3164,23 +3462,49 @@
     {
       "section_id": "b1cf4b475e1a47f9f28ecebe",
       "content_sha256": "5c4b91278e32fa0af9843aadad7a4abb58149778d7cee88730cd1aa7e94f115a",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S832"
+        "medical:S1284"
       ],
-      "claim_ids": [],
-      "reason": "The publisher abstract identifies the secondary COSMOS questionnaire outcomes. Exclusive publication rights and subscription-only access leave missing data, clinical importance of small scale differences and full harms reporting unresolved."
+      "claim_ids": [
+        "evidence.cosmos-factorial-enrollment"
+      ],
+      "reason": "The US COSMOS parent study registered this factorial design, enrollment and minimum ages. Its record does not verify the 2026 secondary questionnaire estimates, missing data, harms or clinical importance.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S832"
+          ],
+          "claim_ids": [],
+          "reason": "The publisher abstract identifies the secondary COSMOS questionnaire outcomes. Exclusive publication rights and subscription-only access leave missing data, clinical importance of small scale differences and full harms reporting unresolved."
+        }
+      ]
     },
     {
       "section_id": "230aaea7faafadb1fcd648a7",
       "content_sha256": "66a028ea7fc6b22191e16dc10feba6c4e4c32288e999a03814c2fa66929e7457",
-      "decision": "limited_access",
+      "decision": "partial",
       "source_ids": [
-        "medical:S908",
         "medical:S907"
       ],
-      "claim_ids": [],
-      "reason": "The investigators' conference abstract names three-year composite cognitive change as primary. The registry results page did not render for an independent field-level check and reuse of conference material was not established. The ARIC relative subgroup contrast cannot be converted to cases of dementia prevented."
+      "claim_ids": [
+        "evidence.achieve-cognitive-primary-outcome"
+      ],
+      "reason": "The sponsor-submitted primary outcome is the three-year change in a global cognitive factor score. Subgroup contrasts, composite impairment events and dementia incidence require separately defined outcomes.",
+      "previous_reviews": [
+        {
+          "at_commit": "998582f077cbb901de15b34e62fd85918256a57a",
+          "decision": "limited_access",
+          "source_ids": [
+            "medical:S908",
+            "medical:S907"
+          ],
+          "claim_ids": [],
+          "reason": "The investigators' conference abstract names three-year composite cognitive change as primary. The registry results page did not render for an independent field-level check and reuse of conference material was not established. The ARIC relative subgroup contrast cannot be converted to cases of dementia prevented."
+        }
+      ]
     },
     {
       "section_id": "25d853e6854555b2af202aea",

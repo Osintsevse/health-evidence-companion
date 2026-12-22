@@ -10261,3 +10261,43 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Local US poison hotline immediately before symptoms, running-water skin/eye irrigation for 15–20 minutes, product and exposure details. No substance-specific oral dilution recommendation.
 - Checked: 2026-12-22
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1281 - US FDA — Benefits and Risks of MRI
+- URL: https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks
+- Region: US
+- Reading status: FDA guidance, MRI benefits and implant/device hazards. Site policies and third-party exceptions checked.
+- Purpose: MRI hazards including possible RF heating of implanted devices. Does not clear a particular implant.
+- Checked: 2026-12-22
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1282 - WHO — Cervical cancer country profile: Serbia, 2021
+- URL: https://cdn.who.int/media/docs/default-source/country-profiles/cervical-cancer/cervical-cancer-srb-2021-country-profile-en.pdf
+- Region: Serbia
+- Reading status: WHO country profile, secondary prevention, target age on p. 1. WHO publishing terms checked.
+- Purpose: Historical country profile for target age only. Not a current interval or Russian programme.
+- Checked: 2026-12-22
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1283 - NHLBI — Heart Treatments and Procedures
+- URL: https://www.nhlbi.nih.gov/health/heart-treatments-procedures
+- Region: US
+- Reading status: Heart transplant, postoperative monitoring and risks; federal text under NHLBI website use terms with third-party exceptions.
+- Purpose: Lifelong immunosuppression increases infection risk after a heart transplant. Does not establish a biopsy schedule.
+- Checked: 2026-12-22
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1284 - ClinicalTrials.gov — COcoa Supplement and Multivitamin Outcomes Study (COSMOS), NCT02422745
+- URL: https://clinicaltrials.gov/study/NCT02422745
+- Region: US
+- Reading status: Official registry API v2 design, enrollment and eligibility. ClinicalTrials.gov terms and third-party exceptions checked.
+- Purpose: Parent factorial trial design and study population only. Does not establish secondary questionnaire results.
+- Checked: 2026-12-22
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1285 - Dalal et al. — Clinico-mycological profile and trichoscopic findings among pediatric tinea capitis patients, Asian Journal of Medical Sciences 2022
+- URL: https://ajmsjournal.info/index.php/AJMS/article/view/3898
+- Region: India, Haryana
+- Reading status: Primary author abstract: 100 pediatric cases, trichoscopy, broken hairs and perifollicular scaling. Article notice CC BY-NC-ND 4.0. No photographs, tables or protocol reproduced.
+- Purpose: Selected childhood scalp findings can prompt assessment for infection. Case series findings alone cannot establish specificity, performance for an unselected population or adult applicability.
+- Checked: 2026-12-22
+- Active-use disposition: not_determined (not a permission grant)
