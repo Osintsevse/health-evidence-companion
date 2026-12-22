@@ -37,9 +37,9 @@
         "S275",
         "S276",
         "S277",
-        "S278",
+        "S1280",
         "S279",
-        "S280",
+        "S1028",
         "S281",
         "S282",
         "S283",
@@ -47,7 +47,6 @@
         "S285",
         "S286",
         "S287",
-        "S288",
         "S289",
         "S290",
         "S291",
@@ -106,6 +105,11 @@
       "coverage_limits": [
         "Selected verified lay actions; no professional resuscitation, neonatal birth algorithm or invasive care.",
         "Regional paediatric sequences and rescue devices differ; live dispatch/current local training takes precedence."
+      ],
+      "bibliographic_source_ids": [
+        "S278",
+        "S280",
+        "S288"
       ]
     },
     {
@@ -138,10 +142,9 @@
         "S205",
         "S268",
         "S277",
-        "S278",
+        "S1280",
         "S279",
         "S287",
-        "S288",
         "S298",
         "S299",
         "S300",
@@ -221,7 +224,9 @@
         "S304",
         "S305",
         "S308",
-        "S313"
+        "S313",
+        "S278",
+        "S288"
       ]
     },
     {
@@ -1108,7 +1113,7 @@
         "S272",
         "S273",
         "S274",
-        "S278",
+        "S1280",
         "S283",
         "S285",
         "S297",
@@ -1125,7 +1130,7 @@
         "S559",
         "S560",
         "S561",
-        "S562",
+        "S1279",
         "S563",
         "S564",
         "S565",
@@ -1182,7 +1187,12 @@
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed.",
       "coverage_limits": [
         "Selected illness and lay-action pathways, not a neonatal hospital protocol or pediatric prescribing engine.",
-        "Young-infant urgency, medicine labels, test intervals and follow-up need matching age and current local guidance."
+        "Young-infant urgency, medicine labels, test intervals and follow-up need matching age and current local guidance.",
+        "Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only."
+      ],
+      "bibliographic_source_ids": [
+        "S562",
+        "S278"
       ]
     },
     {

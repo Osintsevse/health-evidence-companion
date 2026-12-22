@@ -54,7 +54,7 @@
       ],
       "module": "MEDICINES.md",
       "heading": "Endocrine, diabetes, renal, reproductive and bone",
-      "passage_sha256": "4457887d25a83ebd1717f460c6900c462da6198b30ce75a0464dae68304a7d49",
+      "passage_sha256": "dd1966545590bdb77915dad640b90197c55d58513ae584e48d368372a3445e1c",
       "applicability": "Type 2 diabetes with CKD; SGLT2 kidney protection, GLP1 escalation and ketosis-risk planning. No general initial-diabetes regimen or individual hold/restart schedule.",
       "sources": [
         {
@@ -85,13 +85,13 @@
           "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
           "verification_status": "historical_review_only",
           "focus_start": 527,
-          "focus_end": 623
+          "focus_end": 636
         }
       ],
-      "section_sha256": "e9af4f31f68a883cdc73c34e6215764546c53ff7fee723c5ac8da8dff6210fc3",
-      "review_sha256": "3d61296307acc3832709619b23553e78b47ab5dc7e66105d045f81eb372869b7",
+      "section_sha256": "d04c2a8da041eb51233a87def7feb8ca5a4459a72af4d31af94204f815d8a871",
+      "review_sha256": "d53ad0238335eb9ff427a451ec7185fcfb9e6402a1cd1e42a5a58382110a75dd",
       "focus_start": 0,
-      "focus_end": 623
+      "focus_end": 636
     },
     {
       "claim_id": "medicines.penicillin-assessment",
@@ -793,33 +793,33 @@
       ],
       "module": "ANATOMY.md",
       "heading": "Ancestry, race, ethnicity and individual evidence",
-      "applicability": "Quantitative G6PD testing, assay ranges and pregnancy considerations only.",
-      "passage_sha256": "dee6bd5702e6e83240da2da9ecfb565d1ae4281a3d8ca22ebfd2436e55006b4f",
-      "section_sha256": "3c0a0aeb420e954ed47744224495294e21899260e582afcdb5b8fdd9219b43c2",
-      "focus_start": 169,
-      "focus_end": 295,
+      "passage_sha256": "d3eecafff2426dbb72b12ec5605387a888b7e14c2618a45cea294917a5f064f0",
+      "applicability": "US CDC P. vivax/P. ovale anti-relapse treatment. Quantitative G6PD and lab-specific ranges; neither drug in pregnancy; tafenoquine requires normal G6PD and age >=16; intermediate deficiency may permit specialist monitored primaquine regimen. No prescription, regimen or dose.",
       "sources": [
         {
           "source_id": "medical:S357",
           "relation": "supports",
-          "version": "Updated August 17 2026",
-          "location": "Anti-relapse treatment of P. vivax and P. ovale",
+          "version": "CDC updated 2026-08-17",
+          "location": "Anti-relapse treatment",
           "checked_on": "2026-10-09",
           "reading_depth": "primary_sections",
-          "limits": "Quantitative G6PD testing, assay ranges and pregnancy considerations only.",
+          "limits": "US CDC P. vivax/P. ovale anti-relapse treatment. Quantitative G6PD and lab-specific ranges; neither drug in pregnancy; tafenoquine requires normal G6PD and age >=16; intermediate deficiency may permit specialist monitored primaquine regimen. No prescription, regimen or dose.",
           "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/treatment-of-uncomplicated-malaria.html",
           "catalog_sha256": "54554112b81ab87b2dd73ad46955acd8767844e1b2e985bb2353405a6e947ec1",
           "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
           "verification_status": "primary_locator_verified",
-          "verified_on": "2026-12-21",
+          "verified_on": "2026-12-22",
           "verified_url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/treatment-of-uncomplicated-malaria.html",
-          "verified_location": "Anti-relapse treatment of P. vivax and P. ovale",
+          "verified_location": "Anti-relapse treatment",
           "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
           "focus_start": 169,
-          "focus_end": 295
+          "focus_end": 600
         }
       ],
-      "review_sha256": "771eebc0ed424700002f03f8b812c5dc0e94f0bdb31537c359a09cc8e0a299c9"
+      "section_sha256": "4541a226bab75c21591f2443089ffc59fe435a06d6573acd2f25331b243d8771",
+      "focus_start": 169,
+      "focus_end": 600,
+      "review_sha256": "6fb0376c33a731a6145eb8602418d7ba097468b993317383215d4637077afc76"
     },
     {
       "claim_id": "skin.ringworm-sampling",
@@ -2248,6 +2248,2222 @@
       "focus_start": 0,
       "focus_end": 256,
       "review_sha256": "06dfba3fafed00abf752f42b731f7af7137e5a7d689bfb656195cca5d089497c"
+    },
+    {
+      "claim_id": "review.fluoroquinolone-corticosteroid",
+      "topic_ids": [
+        "expanded-legacy"
+      ],
+      "module": "MEDICINE_REVIEW.md",
+      "heading": "RX-9 — Does restricted use mean an older antibiotic must always be replaced?",
+      "applicability": "EMA advice on systemic fluoroquinolones and concomitant corticosteroids, especially renal impairment, older age or transplant.",
+      "passage_sha256": "adc30ea0a8231df9f089b564c992d0cf9120f500769d13fe34f512aedbe22b72",
+      "section_sha256": "6de50ffadc2265401b12c6dc21ee14f78a9fd65105f4ca014b6f77610fefb051",
+      "focus_start": 0,
+      "focus_end": 267,
+      "sources": [
+        {
+          "source_id": "medical:S1033",
+          "relation": "supports",
+          "version": "EMA reminder amended 2023-05-22, checked 2026-12-15",
+          "location": "Information for healthcare professionals, tendon injury risk",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "EMA advice on systemic fluoroquinolones and concomitant corticosteroids, especially renal impairment, older age or transplant.",
+          "url": "https://www.ema.europa.eu/en/news/fluoroquinolone-antibiotics-reminder-measures-reduce-risk-long-lasting-disabling-potentially-irreversible-side-effects",
+          "catalog_sha256": "4f793e2e9ba6cb33beae5ef46b2cc633300c021040b138d04a920d3e4d635b2f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.ema.europa.eu/en/news/fluoroquinolone-antibiotics-reminder-measures-reduce-risk-long-lasting-disabling-potentially-irreversible-side-effects",
+          "verified_location": "Information for healthcare professionals, tendon injury risk",
+          "terms_url": "https://www.ema.europa.eu/en/about-us/about-website/legal-notice",
+          "focus_start": 180,
+          "focus_end": 267
+        }
+      ],
+      "review_sha256": "8d90b27b0dee7c23ddcd159fe9763a6e64a23c23bac3a87919bb40d249f56cdc"
+    },
+    {
+      "claim_id": "interactions.clarithromycin-simvastatin",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-3 — Can timing make clarithromycin and simvastatin compatible?",
+      "applicability": "UK simvastatin and clarithromycin contraindication.",
+      "passage_sha256": "072ed4f81f7c779046ef2f436ba6b13929645540097746ed6bcc39254791e147",
+      "section_sha256": "c5b59af861d7b80e360b40c3c3a18e25f1262520edd785e738b4079c005a440d",
+      "focus_start": 80,
+      "focus_end": 225,
+      "sources": [
+        {
+          "source_id": "medical:S1026",
+          "relation": "supports",
+          "version": "Drug Safety Update August 2012, published online 2014-12-11, checked 2026-12-15",
+          "location": "Advice for healthcare professionals, contraindicated combinations table",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "UK simvastatin and clarithromycin contraindication.",
+          "url": "https://www.gov.uk/drug-safety-update/simvastatin-updated-advice-on-drug-interactions",
+          "catalog_sha256": "ec01f6ce449be1978f04e4dc527ba3af3b24b19942a492edd0461a53db520e6f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.gov.uk/drug-safety-update/simvastatin-updated-advice-on-drug-interactions",
+          "verified_location": "Advice for healthcare professionals, contraindicated combinations table",
+          "terms_url": "https://www.gov.uk/help/terms-conditions",
+          "focus_start": 80,
+          "focus_end": 225
+        }
+      ],
+      "review_sha256": "785126862fd317ae60caa6c2b2d3d1b3958521b73980fce3eaeb45eb21447207"
+    },
+    {
+      "claim_id": "interactions.simvastatin-grapefruit",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-4 — Why can grapefruit juice increase one medicine's effect and reduce another's?",
+      "applicability": "Simvastatin only. Do not transfer to all statins.",
+      "passage_sha256": "b5095cc65e32eab1a21a916d692238947d7a87de8897122885c404b9d5f02c86",
+      "section_sha256": "f5aecf0eb356fd274e0f2adb44120f7093959c8e4aa73a0803e753de97945ba6",
+      "focus_start": 110,
+      "focus_end": 166,
+      "sources": [
+        {
+          "source_id": "medical:S1026",
+          "relation": "supports",
+          "version": "Drug Safety Update August 2012, published online 2014-12-11, checked 2026-12-15",
+          "location": "Grapefruit juice restriction",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Simvastatin only. Do not transfer to all statins.",
+          "url": "https://www.gov.uk/drug-safety-update/simvastatin-updated-advice-on-drug-interactions",
+          "catalog_sha256": "ec01f6ce449be1978f04e4dc527ba3af3b24b19942a492edd0461a53db520e6f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.gov.uk/drug-safety-update/simvastatin-updated-advice-on-drug-interactions",
+          "verified_location": "Grapefruit juice restriction",
+          "terms_url": "https://www.gov.uk/help/terms-conditions",
+          "focus_start": 110,
+          "focus_end": 166
+        }
+      ],
+      "review_sha256": "afaa09d03bf832d05c479f87d6e214b2ffeeb7b47c74b336ce0a32c85f375ef7"
+    },
+    {
+      "claim_id": "interactions.fexofenadine-juice",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-4 — Why can grapefruit juice increase one medicine's effect and reduce another's?",
+      "applicability": "Fexofenadine absorption, grapefruit, orange and apple juice.",
+      "passage_sha256": "b5095cc65e32eab1a21a916d692238947d7a87de8897122885c404b9d5f02c86",
+      "section_sha256": "f5aecf0eb356fd274e0f2adb44120f7093959c8e4aa73a0803e753de97945ba6",
+      "focus_start": 357,
+      "focus_end": 509,
+      "sources": [
+        {
+          "source_id": "medical:S70",
+          "relation": "supports",
+          "version": "Consumer update, no revision date visible in retrieved text, checked 2026-12-15",
+          "location": "Grapefruit and drug transporters, fexofenadine example",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Fexofenadine absorption, grapefruit, orange and apple juice.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "catalog_sha256": "e7547b30d5a2fa95f71618b4463fb7c668215ec28f90279a18a1fe2301bbc5a5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "verified_location": "Grapefruit and drug transporters, fexofenadine example",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 357,
+          "focus_end": 509
+        }
+      ],
+      "review_sha256": "de5f8456f67217e6fb05fea5fb88fa00d4aa157b4c25ad2912129b8200fc007e"
+    },
+    {
+      "claim_id": "interactions.opioid-naloxone",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-5 — What if someone is hard to wake after an opioid and a benzodiazepine?",
+      "applicability": "Suspected opioid overdose, availability of naloxone and need for immediate emergency care even after reversal.",
+      "passage_sha256": "dcef057ee762745845b46702ad759126db57f29a0f2b619cbb0c8036da1698ed",
+      "section_sha256": "00c7b934ba70df72cd1c72c4253d0a188a3a0eee53f9f651506eff829cf51956",
+      "focus_start": 0,
+      "focus_end": 318,
+      "sources": [
+        {
+          "source_id": "medical:S1028",
+          "relation": "supports",
+          "version": "FDA Drug Safety Communication 2020-07-23, checked 2026-12-15",
+          "location": "What should patients and caregivers do?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected opioid overdose, availability of naloxone and need for immediate emergency care even after reversal.",
+          "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+          "catalog_sha256": "e4cd514b7b2381d984965b6c227bec7eadda548e77ef7e61fb7d3999f2d621be",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+          "verified_location": "What should patients and caregivers do?",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 318
+        }
+      ],
+      "review_sha256": "a31f4fbbf53dbc310ee932702bc0b175422c0fb544b93fe9ebc91234e830c516"
+    },
+    {
+      "claim_id": "interactions.sedatives-breathing",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-5 — What if someone is hard to wake after an opioid and a benzodiazepine?",
+      "applicability": "Prescription opioids, benzodiazepines and alcohol.",
+      "passage_sha256": "dcef057ee762745845b46702ad759126db57f29a0f2b619cbb0c8036da1698ed",
+      "section_sha256": "00c7b934ba70df72cd1c72c4253d0a188a3a0eee53f9f651506eff829cf51956",
+      "focus_start": 481,
+      "focus_end": 590,
+      "sources": [
+        {
+          "source_id": "medical:S1027",
+          "relation": "supports",
+          "version": "Safety announcement 2016-08-31, checked 2026-12-15",
+          "location": "Serious risks and risks from concomitant use",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Prescription opioids, benzodiazepines and alcohol.",
+          "url": "https://www.fda.gov/drugs/food-and-drug-administration-overdose-prevention-framework/new-safety-measures-announced-opioid-analgesics-prescription-opioid-cough-products-and",
+          "catalog_sha256": "343dfd185000da0a17a1520dca94d1578dab1d7d1185f01a69350b33d6d15f06",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/food-and-drug-administration-overdose-prevention-framework/new-safety-measures-announced-opioid-analgesics-prescription-opioid-cough-products-and",
+          "verified_location": "Serious risks and risks from concomitant use",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 481,
+          "focus_end": 590
+        }
+      ],
+      "review_sha256": "798ef7d73117f9f9a70a79821ec9dddcc06b458ee6328c80d4a1396b52215a5b"
+    },
+    {
+      "claim_id": "interactions.clarithromycin-herbal",
+      "topic_ids": [
+        "expanded-interactions"
+      ],
+      "module": "DRUG_INTERACTIONS.md",
+      "heading": "RX-1 — Does an empty drug interaction check mean the combination is safe?",
+      "applicability": "Limited evidence warrants checking. No quantitative interaction estimate.",
+      "passage_sha256": "e37394e1635fd2a262de3967932677f0ead7052db149b4c3af3a717c36cfcd6e",
+      "section_sha256": "31f15a9d46da426769b7bffcf8d17f2395d6e47cb8db29a79fb96296340bda09",
+      "focus_start": 303,
+      "focus_end": 488,
+      "sources": [
+        {
+          "source_id": "medical:S1034",
+          "relation": "supports",
+          "version": "Page reviewed 2026-03-25, checked 2026-12-15",
+          "location": "Mixing clarithromycin with herbal remedies and supplements",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Limited evidence warrants checking. No quantitative interaction estimate.",
+          "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+          "catalog_sha256": "ad457330800b3ee04daaea681984676d5dd790916f8de642dc914debcfa883a7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+          "verified_location": "Mixing clarithromycin with herbal remedies and supplements",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 410,
+          "focus_end": 488
+        }
+      ],
+      "review_sha256": "f6a5e8a4980211c61ff58199716f39e8e4affa79b5dbb2efa67433687ef0ea64"
+    },
+    {
+      "claim_id": "review.loratadine-duplicate",
+      "topic_ids": [
+        "expanded-legacy"
+      ],
+      "module": "MEDICINE_REVIEW.md",
+      "heading": "RX-8 — What could replace a sedating antihistamine for daytime allergy symptoms?",
+      "applicability": "Specific patient advice about combining antihistamines.",
+      "passage_sha256": "3512c0e77bec18e8059e1506cd5ffdc549497e418fa5a4016d6ef639db3faec8",
+      "section_sha256": "78b0166c8a24192eeb37e783530015309d646214f27b8ff9728769b45a2a62ef",
+      "focus_start": 189,
+      "focus_end": 259,
+      "sources": [
+        {
+          "source_id": "medical:S1032",
+          "relation": "supports",
+          "version": "Page reviewed 2025-04-22, checked 2026-12-15",
+          "location": "Can I take 2 different antihistamines together?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Specific patient advice about combining antihistamines.",
+          "url": "https://www.nhs.uk/medicines/loratadine/common-questions-about-loratadine/",
+          "catalog_sha256": "fcdff2c7f7169d7d9d742dc4ecd61f5d913d9f5e894dffebe9970f3d303bdfef",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/medicines/loratadine/common-questions-about-loratadine/",
+          "verified_location": "Can I take 2 different antihistamines together?",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 189,
+          "focus_end": 259
+        }
+      ],
+      "review_sha256": "f71b3ed3b527281e6abc86fcc70e4c11fe69bc51cfd51917b7a61f2706c46957"
+    },
+    {
+      "claim_id": "review.ranitidine-us-reformulation",
+      "topic_ids": [
+        "expanded-legacy"
+      ],
+      "module": "MEDICINE_REVIEW.md",
+      "heading": "RX-7 — Is ranitidine obsolete, withdrawn or available again?",
+      "applicability": "US reformulated tablets only, not old stock or international authorization.",
+      "passage_sha256": "8df08203498b9b93bc27bddcd8cbb10166931dd83456dcb7a2f47efffb5f29bd",
+      "section_sha256": "25f01e4da7aeb437a7d84a92f9b1ccd508a73c3f48aaad18b6c2f1d3dbcc88be",
+      "focus_start": 270,
+      "focus_end": 378,
+      "sources": [
+        {
+          "source_id": "medical:S1031",
+          "relation": "supports",
+          "version": "Approval announcement 2025-11-24, checked 2026-12-15",
+          "location": "FDA announcement, 24 November 2025 and handling instructions",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US reformulated tablets only, not old stock or international authorization.",
+          "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approves-reformulated-ranitidine-following-comprehensive-safety-review",
+          "catalog_sha256": "6cf7558770ed322acaa8e574b600e91f344e363f07e36e2604aaebd3c734b29f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approves-reformulated-ranitidine-following-comprehensive-safety-review",
+          "verified_location": "FDA announcement, 24 November 2025 and handling instructions",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 270,
+          "focus_end": 378
+        }
+      ],
+      "review_sha256": "116f874606ebbc722a2c98f2bf4c2ee48dfbb716e4534c0236b84dc36064a187"
+    },
+    {
+      "claim_id": "withdrawal.benzodiazepine-emergency",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "HARMFUL_HABITS.md",
+      "heading": "QUIT-2 — Does withdrawal from a prescribed benzodiazepine establish addiction?",
+      "applicability": "Emergency respiratory or seizure symptoms during benzodiazepine exposure or withdrawal.",
+      "passage_sha256": "a0baf3bb56e08e107c14b0a38e93db10f3f8ff7061ba4a577a9dfa5b67f9b425",
+      "section_sha256": "11f3d90294af75302620e059929e691386f3bae236638aec029fc04853adaa9d",
+      "focus_start": 0,
+      "focus_end": 59,
+      "sources": [
+        {
+          "source_id": "medical:S1259",
+          "relation": "supports",
+          "version": "Safety communication 2020-09-23, checked 2026-12-15",
+          "location": "Advice for patients and caregivers",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Emergency respiratory or seizure symptoms during benzodiazepine exposure or withdrawal.",
+          "url": "https://www.fda.gov/safety/medical-product-safety-information/benzodiazepine-drug-class-drug-safety-communication-boxed-warning-updated-improve-safe-use",
+          "catalog_sha256": "2bbec37043f83435523ddc6f77e94e13fe3d3d02f510666bbe0f5b05ab16f185",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/safety/medical-product-safety-information/benzodiazepine-drug-class-drug-safety-communication-boxed-warning-updated-improve-safe-use",
+          "verified_location": "Advice for patients and caregivers",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 59
+        }
+      ],
+      "review_sha256": "fdb9c1796349fde0309951ec50be45d8d1739a8fbb1dbd9b3ae0c4b4e9768d0c"
+    },
+    {
+      "claim_id": "withdrawal.alcohol-emergency",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "HARMFUL_HABITS.md",
+      "heading": "QUIT-1 — Can someone quit alcohol and regular sleeping tablets together at home?",
+      "applicability": "UK emergency warning signs following cessation, not a home detoxification protocol.",
+      "passage_sha256": "8ef770597b333f2d9374e712df3945de30a6c8684062d982f75c593a85f61909",
+      "section_sha256": "4beba734dcabe6fc36b73144ca47de8d562b381121aad2ef15c7c03c9c03aca9",
+      "focus_start": 0,
+      "focus_end": 111,
+      "sources": [
+        {
+          "source_id": "medical:S870",
+          "relation": "supports",
+          "version": "Reviewed 2026-04-24, checked 2026-12-15",
+          "location": "Immediate action required, alcohol withdrawal",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "UK emergency warning signs following cessation, not a home detoxification protocol.",
+          "url": "https://www.nhs.uk/conditions/alcohol-use-disorder/",
+          "catalog_sha256": "6b16ffb3cf917ba2920fb423c11f5a35139393c15751b220188bb669fd0c7fbc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/alcohol-use-disorder/",
+          "verified_location": "Immediate action required, alcohol withdrawal",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 111
+        }
+      ],
+      "review_sha256": "a7d09393d407c4a70fa0e9d023c7416084fab4d2dc6c0232cc6312ecb82128c2"
+    },
+    {
+      "claim_id": "interactions.clozapine-smoking",
+      "topic_ids": [
+        "expanded-quitting"
+      ],
+      "module": "HARMFUL_HABITS.md",
+      "heading": "QUIT-3 — Why should the clozapine team know about switching from cigarettes to nicotine replacement?",
+      "applicability": "Smoke status can change concentration. No independent dose change.",
+      "passage_sha256": "7657b0c796276b1e964ee6fc7589ddb8b542704f14e0c321511a4b3fc3b99b07",
+      "section_sha256": "433b449f1c0f711bedecb2452d44bb285935351994c3159600b84aecd60eeba8",
+      "focus_start": 292,
+      "focus_end": 360,
+      "sources": [
+        {
+          "source_id": "medical:S1261",
+          "relation": "supports",
+          "version": "Published 2020-08-26, checked 2026-12-15",
+          "location": "Clozapine monitoring, smoking cessation and resumption",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Smoke status can change concentration. No independent dose change.",
+          "url": "https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity",
+          "catalog_sha256": "c7d1d7092a476dd388fd4ed54f9c57f2615abce76fd0636a14fbc425392d3f8a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity",
+          "verified_location": "Clozapine monitoring, smoking cessation and resumption",
+          "terms_url": "https://www.gov.uk/help/terms-conditions",
+          "focus_start": 292,
+          "focus_end": 360
+        }
+      ],
+      "review_sha256": "40bd1724a1e765aa9265e0576b6270c5e84bc9b3ee20fc89f4a3dced4e6ede11"
+    },
+    {
+      "claim_id": "endometriosis.leuprolide-duration",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Approved GnRH options: product and jurisdiction matter",
+      "applicability": "US 11.25 mg depot formulation only. Maximum cumulative duration with add-back; not initial treatment duration.",
+      "passage_sha256": "5deb25f5b6a5e113d8a7e70b4611db756e140a43815780b6eb518769ba7c2632",
+      "section_sha256": "7fec9c134fca71475fa8de7418c72280379e6002983a2dde521b9178eaaa5753",
+      "focus_start": 90,
+      "focus_end": 346,
+      "sources": [
+        {
+          "source_id": "medical:S371",
+          "relation": "supports",
+          "version": "Label revised September 2025",
+          "location": "Historical Lupron Depot 11.25 mg label, endometriosis treatment duration",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US 11.25 mg depot formulation only. Maximum cumulative duration with add-back; not initial treatment duration.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020708s040s041lbl.pdf",
+          "catalog_sha256": "70ac25cc72e658080f9cc07bdb14a582b77bd242dd0ed91463b392f582563d21",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 278,
+          "focus_end": 346
+        }
+      ],
+      "review_sha256": "3be745aa0422d26d2737f1b244b415a1666159eb99424ec277bbda74db8f70a9"
+    },
+    {
+      "claim_id": "endometriosis.elagolix-duration",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Approved GnRH options: product and jurisdiction matter",
+      "applicability": "US monotherapy for moderate to severe endometriosis-associated pain. Regimen and hepatic function govern duration.",
+      "passage_sha256": "5deb25f5b6a5e113d8a7e70b4611db756e140a43815780b6eb518769ba7c2632",
+      "section_sha256": "7fec9c134fca71475fa8de7418c72280379e6002983a2dde521b9178eaaa5753",
+      "focus_start": 517,
+      "focus_end": 688,
+      "sources": [
+        {
+          "source_id": "medical:S372",
+          "relation": "supports",
+          "version": "Current inspected label revised December 2025",
+          "location": "Historical sections 1 and 2, regimen-specific duration",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US monotherapy for moderate to severe endometriosis-associated pain. Regimen and hepatic function govern duration.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a86757b3-09c5-fd3b-1223-244e94f50a66",
+          "catalog_sha256": "9e22f8932f28f3d95a86a9203b6710658f9a3e05e31077234ce9803eb2d15738",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 592,
+          "focus_end": 688
+        }
+      ],
+      "review_sha256": "21ac83022a7caff375852de6e296b3fc0a2cdd70b9d1e4952fe8588c2b3bb498"
+    },
+    {
+      "claim_id": "endometriosis.myfembree-bone",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Approved GnRH options: product and jurisdiction matter",
+      "applicability": "US fixed-dose combination for premenopausal women with endometriosis pain.",
+      "passage_sha256": "5deb25f5b6a5e113d8a7e70b4611db756e140a43815780b6eb518769ba7c2632",
+      "section_sha256": "7fec9c134fca71475fa8de7418c72280379e6002983a2dde521b9178eaaa5753",
+      "focus_start": 880,
+      "focus_end": 1151,
+      "sources": [
+        {
+          "source_id": "medical:S373",
+          "relation": "supports",
+          "version": "Label revised August 2025",
+          "location": "Historical indication limitations and bone-loss warnings",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US fixed-dose combination for premenopausal women with endometriosis pain.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214846s012lbl.pdf",
+          "catalog_sha256": "3f07b34d0c0c7f1d635ac6c11dc1a3ec36393acf39ae50974dadf14417370807",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 1012,
+          "focus_end": 1151
+        }
+      ],
+      "review_sha256": "2827f316809e9babf110ca240e43ba8f2e6f878345decd68dfa562b9138de29b"
+    },
+    {
+      "claim_id": "endometriosis.myfembree-contraception",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Approved GnRH options: product and jurisdiction matter",
+      "applicability": "US fixed-dose combination; jurisdiction-specific contraception interval.",
+      "passage_sha256": "fb6f3dd23a31048df113f110ad79b823846bc1d0f9d0d6058cc604e0eaf49279",
+      "section_sha256": "7fec9c134fca71475fa8de7418c72280379e6002983a2dde521b9178eaaa5753",
+      "focus_start": 75,
+      "focus_end": 182,
+      "sources": [
+        {
+          "source_id": "medical:S373",
+          "relation": "supports",
+          "version": "Label revised August 2025",
+          "location": "Historical label pregnancy and nonhormonal contraception advice",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US fixed-dose combination; jurisdiction-specific contraception interval.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214846s012lbl.pdf",
+          "catalog_sha256": "3f07b34d0c0c7f1d635ac6c11dc1a3ec36393acf39ae50974dadf14417370807",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 75,
+          "focus_end": 182
+        }
+      ],
+      "review_sha256": "9e8c57976ff27113ca4c208559c03bb6d9237e5cde1751ad60dbac1228e76c32"
+    },
+    {
+      "claim_id": "medicines.metformin-renal-risk",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Endocrine, diabetes, renal, reproductive and bone",
+      "applicability": "Selected US extended-release product. B12 and GI flags are separate concerns; no personal eGFR threshold or dose.",
+      "passage_sha256": "297fcc64e7460259980e1926ed46aff6d46614d9fb8a1d542ad1fa0a19b4bfc9",
+      "section_sha256": "d04c2a8da041eb51233a87def7feb8ca5a4459a72af4d31af94204f815d8a871",
+      "focus_start": 290,
+      "focus_end": 393,
+      "sources": [
+        {
+          "source_id": "medical:S318",
+          "relation": "supports",
+          "version": "Search current within 2026; exact revision not verified",
+          "location": "Historical label, lactic acidosis risk factors",
+          "checked_on": "2026-10-09",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "Selected US extended-release product. B12 and GI flags are separate concerns; no personal eGFR threshold or dose.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e41818c-60e9-4bcf-9586-7bb8d33d5e89",
+          "catalog_sha256": "818acbc16a9fad397515d0b90154779f3bbca268b0dbdefc56e89af9747c4f14",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 355,
+          "focus_end": 393
+        }
+      ],
+      "review_sha256": "9b79cf898f11aa97416b274b6e8bfe3bf24efdea9f061150426981d656f266ce"
+    },
+    {
+      "claim_id": "medicines.sglt2-ketoacidosis",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Endocrine, diabetes, renal, reproductive and bone",
+      "applicability": "Selected US empagliflozin label. Metabolic acidosis symptoms warrant evaluation irrespective of glucose.",
+      "passage_sha256": "297fcc64e7460259980e1926ed46aff6d46614d9fb8a1d542ad1fa0a19b4bfc9",
+      "section_sha256": "d04c2a8da041eb51233a87def7feb8ca5a4459a72af4d31af94204f815d8a871",
+      "focus_start": 945,
+      "focus_end": 1074,
+      "sources": [
+        {
+          "source_id": "medical:S319",
+          "relation": "supports",
+          "version": "Search 2026-09; exact revision not verified",
+          "location": "Historical ketoacidosis warning, assessment independent of blood glucose",
+          "checked_on": "2026-10-09",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "Selected US empagliflozin label. Metabolic acidosis symptoms warrant evaluation irrespective of glucose.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59ed43d9-b4e0-72a2-e063-6394a90a327d",
+          "catalog_sha256": "189f6b4ea317f7821a5dc9b7a11e979f87fb45ac0c06952b519cbc9ae45e7160",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "historical_review_only",
+          "focus_start": 1039,
+          "focus_end": 1074
+        }
+      ],
+      "review_sha256": "cae110860f954843b3d3f7f25a8585633a8835d95f0f63f0a0c84fe9f6e6ab16"
+    },
+    {
+      "claim_id": "emergency.stroke-resolved-24h",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Suspected stroke or transient ischaemic attack",
+      "passage_sha256": "2af7f6d100554c6233c0ed5db8827021b01e33222425b5b6d4ede9dcd089398e",
+      "applicability": "England public stroke recognition; resolved signs during the preceding 24 hours remain an emergency. No clearance for older episodes and no reperfusion eligibility.",
+      "sources": [
+        {
+          "source_id": "medical:S275",
+          "relation": "supports",
+          "version": "Page reviewed 2024-09-12",
+          "location": "Check for signs of a stroke; Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England public stroke recognition; resolved signs during the preceding 24 hours remain an emergency. No clearance for older episodes and no reperfusion eligibility.",
+          "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "catalog_sha256": "88579c9a5bce807700f956cb7472b53986a43acfc4909f6407708ceb01936553",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "verified_location": "Check for signs of a stroke; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 376,
+          "focus_end": 471
+        }
+      ],
+      "section_sha256": "d8156901775d48777fa949642eaf464beeb7d0a8910486fa488487dd46148764",
+      "focus_start": 376,
+      "focus_end": 471,
+      "review_sha256": "7d2ef01643a79b9ecaba1cd989cd7bd7e08459839de00b290d1cfdc5bfbfc001"
+    },
+    {
+      "claim_id": "emergency.anaphylaxis-repeat-five-minutes",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Suspected anaphylaxis and the prescribed auto-injector",
+      "passage_sha256": "d5703068d26ad3c29fdf7961aecba38028149931e454aec1560d01d4bc337020",
+      "applicability": "England public emergency advice supports second prescribed auto-injector after five minutes without improvement. Emergency call is immediate; this is not a waiting threshold before the call. No device strength or hold time.",
+      "sources": [
+        {
+          "source_id": "medical:S177",
+          "relation": "supports",
+          "version": "Live public anaphylaxis page",
+          "location": "What to do if you have anaphylaxis, step 5",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England public emergency advice supports second prescribed auto-injector after five minutes without improvement. Emergency call is immediate; this is not a waiting threshold before the call. No device strength or hold time.",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "catalog_sha256": "abdf9d5ef71b78d5bbf798162634d6c4a50e3a49a7e3c6f49ba6523987d0357c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "verified_location": "What to do if you have anaphylaxis, step 5",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 327,
+          "focus_end": 542
+        }
+      ],
+      "section_sha256": "7a5634d674faa8535bc44b46fcfac07fa2089a44aa3bbb78cbe08f6f5dbeabaa",
+      "focus_start": 327,
+      "focus_end": 542,
+      "review_sha256": "5fe339ca6a5b5f394afb2dacf1e4900235fe39969b4212692c3647d22f4cce9b"
+    },
+    {
+      "claim_id": "emergency.anaphylaxis-no-rash-needed",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Suspected anaphylaxis and the prescribed auto-injector",
+      "passage_sha256": "12cb5db55241d53dc67800bd6ee294d1871be3eacd4888e2180abf7da0ec75ea",
+      "applicability": "Severe airway, breathing or circulation features after potential allergen exposure require emergency action regardless of skin rash. No-rash requirement is a safety inference from the source treating rash as optional, not a new diagnostic rule. No diagnostic scoring or medicine dose.",
+      "sources": [
+        {
+          "source_id": "medical:S177",
+          "relation": "supports",
+          "version": "Live public anaphylaxis page",
+          "location": "Symptoms of anaphylaxis; Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Severe airway, breathing or circulation features after potential allergen exposure require emergency action regardless of skin rash. No-rash requirement is a safety inference from the source treating rash as optional, not a new diagnostic rule. No diagnostic scoring or medicine dose.",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "catalog_sha256": "abdf9d5ef71b78d5bbf798162634d6c4a50e3a49a7e3c6f49ba6523987d0357c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+          "verified_location": "Symptoms of anaphylaxis; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 181
+        }
+      ],
+      "section_sha256": "7a5634d674faa8535bc44b46fcfac07fa2089a44aa3bbb78cbe08f6f5dbeabaa",
+      "focus_start": 0,
+      "focus_end": 181,
+      "review_sha256": "64d2de1d62ff18f8a02ec011a2bbfdea91e670de979c8135c606653c3b171743"
+    },
+    {
+      "claim_id": "emergency.seizure-five-minutes",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Seizure",
+      "passage_sha256": "676f6df9e5c927fa80cce6862260e21bc69a95f4b8390b47f3a936cd4c884907",
+      "applicability": "England public guidance: call for seizure beyond usual duration, or more than five minutes if usual duration unknown. Follow an established rescue plan when trained; do not delay according to the timer for other danger signs.",
+      "sources": [
+        {
+          "source_id": "medical:S282",
+          "relation": "supports",
+          "version": "Live NHS seizure first-aid page",
+          "location": "When to call an ambulance",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England public guidance: call for seizure beyond usual duration, or more than five minutes if usual duration unknown. Follow an established rescue plan when trained; do not delay according to the timer for other danger signs.",
+          "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+          "catalog_sha256": "62f7f0562e3321ae19117668a28fea41bc5705f00057150aacd36ccfe758ce18",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+          "verified_location": "When to call an ambulance",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 148
+        }
+      ],
+      "section_sha256": "6687c40237dd2477811029ac887807e25fbf2c16d8e01d1e8981167e2cd3d988",
+      "focus_start": 0,
+      "focus_end": 148,
+      "review_sha256": "5b00b634163e81ceb02213ca5a94e723273f0ca3f45a9c517f2080bd62139531"
+    },
+    {
+      "claim_id": "emergency.seizure-call-first-or-no-recovery",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Seizure",
+      "passage_sha256": "68c1dc6bbcc5696d245fc77f512749ddc839979b1be27c146815928992eb0ae0",
+      "applicability": "First seizure, prolonged or repeated seizures without recovery, serious injury and breathing difficulty require an ambulance. Local dispatch controls action.",
+      "sources": [
+        {
+          "source_id": "medical:S282",
+          "relation": "supports",
+          "version": "Live NHS seizure first-aid page",
+          "location": "When to call an ambulance",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "First seizure, prolonged or repeated seizures without recovery, serious injury and breathing difficulty require an ambulance. Local dispatch controls action.",
+          "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+          "catalog_sha256": "62f7f0562e3321ae19117668a28fea41bc5705f00057150aacd36ccfe758ce18",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+          "verified_location": "When to call an ambulance",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 278,
+          "focus_end": 398
+        }
+      ],
+      "section_sha256": "6687c40237dd2477811029ac887807e25fbf2c16d8e01d1e8981167e2cd3d988",
+      "focus_start": 278,
+      "focus_end": 398,
+      "review_sha256": "0ef58124ea88c2cc2b75b62ec4c91249a96bbf175752ae45fd1f15ff7bfb0e59"
+    },
+    {
+      "claim_id": "emergency.poisoning-no-symptom-delay",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Poisoning and overdose, even without symptoms",
+      "passage_sha256": "aeec2a31d72075f9049980c3f8043177a82b6ce5281d8638f3918ce073c991bf",
+      "applicability": "England-specific immediate emergency route for suspected harmful exposure, including delayed symptoms; different route when harmfulness uncertain. No home toxicity threshold, antidote or transfer of dispatch number.",
+      "sources": [
+        {
+          "source_id": "medical:S277",
+          "relation": "supports",
+          "version": "NHS page reviewed 2025-06-12",
+          "location": "Immediate action required; Urgent advice; Symptoms of poisoning",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England-specific immediate emergency route for suspected harmful exposure, including delayed symptoms; different route when harmfulness uncertain. No home toxicity threshold, antidote or transfer of dispatch number.",
+          "url": "https://www.nhs.uk/conditions/poisoning/",
+          "catalog_sha256": "7708659c5f8cdd3de8de8e31b34cc2258ff283787a5eb22063c54e1bcd18d283",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/poisoning/",
+          "verified_location": "Immediate action required; Urgent advice; Symptoms of poisoning",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 147,
+          "focus_end": 290
+        }
+      ],
+      "section_sha256": "f9ede3d1cbc68bfb1148708c4af639ed59561a7585b0bf6122901b7dcf068df4",
+      "focus_start": 147,
+      "focus_end": 290,
+      "review_sha256": "c75170db40fc58e4818a6df01c44f558fa9e58d0a0287c8202a1649506b5fc94"
+    },
+    {
+      "claim_id": "emergency.poison-help-us-telephone",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Location, phone numbers and dispatcher authority",
+      "passage_sha256": "db74e39a4835a2d63f4afb90898c2e9e0beae419c23157ed9e0e08cef4374e58",
+      "applicability": "US national poison hotline and emergency route in the US only. Do not universalize numbers or delay emergency assistance.",
+      "sources": [
+        {
+          "source_id": "medical:S1280",
+          "relation": "supports",
+          "version": "Live HRSA Poison Help page; no version date displayed",
+          "location": "What You Can Do; Calling Poison Help; First steps",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "US national poison hotline and emergency route in the US only. Do not universalize numbers or delay emergency assistance.",
+          "url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "catalog_sha256": "4866ad40c9059280f956b85981f9667017ae61d05ffb1e88453885a42a0840cf",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "verified_location": "What You Can Do; Calling Poison Help; First steps",
+          "terms_url": "https://www.hhs.gov/digital/policies/disclaimers/index.html",
+          "focus_start": 358,
+          "focus_end": 425
+        }
+      ],
+      "section_sha256": "119539b447e4d6d54a73d79b979273c7ba59dcebd199876a442992d98e4107e9",
+      "focus_start": 358,
+      "focus_end": 425,
+      "review_sha256": "c92fb37bc6661d12b8c16ae96990c6f9de41ce64f23b934a43495491aac0b428"
+    },
+    {
+      "claim_id": "emergency.poison-irrigation-15-20",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Poisoning and overdose, even without symptoms",
+      "passage_sha256": "3df8b3b237be44e6575decde1d53c46c04a1f4b880858c4037fff8af876c6fa4",
+      "applicability": "General US public advice on running-water irrigation for 15–20 minutes for eyes or skin after chemical exposure. Do not derive a universal maximum duration, substance-specific exceptions, or oral dilution instructions.",
+      "sources": [
+        {
+          "source_id": "medical:S1280",
+          "relation": "supports",
+          "version": "Live HRSA Poison Help page; no version date displayed",
+          "location": "First steps",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "General US public advice on running-water irrigation for 15–20 minutes for eyes or skin after chemical exposure. Do not derive a universal maximum duration, substance-specific exceptions, or oral dilution instructions.",
+          "url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "catalog_sha256": "4866ad40c9059280f956b85981f9667017ae61d05ffb1e88453885a42a0840cf",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "verified_location": "First steps",
+          "terms_url": "https://www.hhs.gov/digital/policies/disclaimers/index.html",
+          "focus_start": 195,
+          "focus_end": 283
+        }
+      ],
+      "section_sha256": "f9ede3d1cbc68bfb1148708c4af639ed59561a7585b0bf6122901b7dcf068df4",
+      "focus_start": 195,
+      "focus_end": 283,
+      "review_sha256": "bfdf429c946eb3accca8e9f9f1eea6a50e804f4f87825d540802132a7c641e8a"
+    },
+    {
+      "claim_id": "emergency.naloxone-temporary",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Poisoning and overdose, even without symptoms",
+      "passage_sha256": "46c8712023c8b9d7b3b6d060f4b54f6042d03330dbc9e0845b8f4e5cc14036d1",
+      "applicability": "Suspected opioid overdose, temporary reversal does not discharge the person or cancel emergency help. Respiratory depression may recur. Local product instructions and emergency route apply. No medicine dose, interval or assumption that every overdose is opioid.",
+      "sources": [
+        {
+          "source_id": "medical:S1028",
+          "relation": "supports",
+          "version": "FDA Drug Safety Communication 2020-07-23",
+          "location": "What is naloxone and how can it help me?; What should patients and caregivers do?",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Suspected opioid overdose, temporary reversal does not discharge the person or cancel emergency help. Respiratory depression may recur. Local product instructions and emergency route apply. No medicine dose, interval or assumption that every overdose is opioid.",
+          "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+          "catalog_sha256": "e4cd514b7b2381d984965b6c227bec7eadda548e77ef7e61fb7d3999f2d621be",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+          "verified_location": "What is naloxone and how can it help me?; What should patients and caregivers do?",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 197,
+          "focus_end": 301
+        }
+      ],
+      "section_sha256": "f9ede3d1cbc68bfb1148708c4af639ed59561a7585b0bf6122901b7dcf068df4",
+      "focus_start": 197,
+      "focus_end": 301,
+      "review_sha256": "4c3647fbbb65c551105e404e0af35bd96aa59304da3bdf1dad9c0ddf5ddb1dea"
+    },
+    {
+      "claim_id": "emergency.co-evacuate-alarm",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Suspected carbon monoxide poisoning or a CO alarm",
+      "passage_sha256": "bc681be9a19251bcc578abaae9a301231294f604a06870983762e965ba36ab02",
+      "applicability": "US consumer safety text supports immediate evacuation and outside emergency call, even without symptoms. Never reenter before responders permit. No CO concentration threshold or clinical testing interpretation.",
+      "sources": [
+        {
+          "source_id": "medical:S1271",
+          "relation": "supports",
+          "version": "Live CPSC consumer Q&A",
+          "location": "What should you do when the CO alarm sounds?",
+          "checked_on": "2026-12-20",
+          "reading_depth": "primary_sections",
+          "limits": "US consumer safety text supports immediate evacuation and outside emergency call, even without symptoms. Never reenter before responders permit. No CO concentration threshold or clinical testing interpretation.",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+          "catalog_sha256": "14d42fdd08c7c135698842d2a8fcba0c5765f0be1f33d4100ce70ab22328fcc3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+          "verified_location": "What should you do when the CO alarm sounds?",
+          "terms_url": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
+          "focus_start": 2,
+          "focus_end": 85
+        }
+      ],
+      "section_sha256": "ab923586af78ccc0703f19fb7f4e8102f1d53849e191167fbc14c31f80662cee",
+      "focus_start": 2,
+      "focus_end": 85,
+      "review_sha256": "6f8289d9b7cb0e30898d810799824d255b394b557a71969fe77e186ed100eab6"
+    },
+    {
+      "claim_id": "emergency.co-alarm-source-and-reentry",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Suspected carbon monoxide poisoning or a CO alarm",
+      "passage_sha256": "bc681be9a19251bcc578abaae9a301231294f604a06870983762e965ba36ab02",
+      "applicability": "CO alarm requires action independent of symptoms; no search for source before evacuation, account for occupants and wait for responder permission to reenter. No diagnostics or occupational exposure threshold.",
+      "sources": [
+        {
+          "source_id": "medical:S1271",
+          "relation": "supports",
+          "version": "Live CPSC consumer Q&A",
+          "location": "What should you do when the CO alarm sounds?",
+          "checked_on": "2026-12-20",
+          "reading_depth": "primary_sections",
+          "limits": "CO alarm requires action independent of symptoms; no search for source before evacuation, account for occupants and wait for responder permission to reenter. No diagnostics or occupational exposure threshold.",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+          "catalog_sha256": "14d42fdd08c7c135698842d2a8fcba0c5765f0be1f33d4100ce70ab22328fcc3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+          "verified_location": "What should you do when the CO alarm sounds?",
+          "terms_url": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
+          "focus_start": 115,
+          "focus_end": 315
+        }
+      ],
+      "section_sha256": "ab923586af78ccc0703f19fb7f4e8102f1d53849e191167fbc14c31f80662cee",
+      "focus_start": 115,
+      "focus_end": 315,
+      "review_sha256": "1de86038615e4cd198ad15b3b8b287a223d228d8ac1bc10adfb2dbc8de2b04d8"
+    },
+    {
+      "claim_id": "emergency.hypoglycemia-recheck-10-15",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Hypoglycaemia: swallowing is decisive",
+      "passage_sha256": "b450a89eb847d2dc645a4b63da6d978d3cdfaac51b44dad092d6cdf206c4cd48",
+      "applicability": "For someone with diabetes awake and able to swallow, recheck after 10–15 minutes, repeat if still low and eat longer-lasting carbohydrate after recovery. No adult gram dose or child regimen included in this pin.",
+      "sources": [
+        {
+          "source_id": "medical:S281",
+          "relation": "supports",
+          "version": "Live NHS hypoglycaemia page",
+          "location": "How to treat low blood sugar yourself, steps 1–4",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "For someone with diabetes awake and able to swallow, recheck after 10–15 minutes, repeat if still low and eat longer-lasting carbohydrate after recovery. No adult gram dose or child regimen included in this pin.",
+          "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+          "catalog_sha256": "a4a3dcdc0e0f25485005875c242a88d315177d428d4017094f74def76f5ca182",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+          "verified_location": "How to treat low blood sugar yourself, steps 1–4",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 231,
+          "focus_end": 345
+        }
+      ],
+      "section_sha256": "aa911d5dd95e0b5bd33301bf8f26a3b9b8b279f6ddb7b2609cc6f3abc072d19e",
+      "focus_start": 231,
+      "focus_end": 345,
+      "review_sha256": "6888e7a7fb38174c2797969b6c9f70d6d69d17ee354f176133a44880afc7c967"
+    },
+    {
+      "claim_id": "emergency.hypoglycemia-unsafe-swallow",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Hypoglycaemia: swallowing is decisive",
+      "passage_sha256": "e4f16dfbc3b43e28df6e2fee8c15d2e2132f608fc78f8b12b4d46733b739108a",
+      "applicability": "Unconscious severe hypoglycaemia: no oral food or drink; prescribed glucagon if available and trained. The article has additional conditional emergency-call instructions; it does not establish a reason to delay the broader packet’s immediate emergency route.",
+      "sources": [
+        {
+          "source_id": "medical:S281",
+          "relation": "supports",
+          "version": "Live NHS hypoglycaemia page",
+          "location": "How to treat severe low blood sugar, steps 1 and 3",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Unconscious severe hypoglycaemia: no oral food or drink; prescribed glucagon if available and trained. The article has additional conditional emergency-call instructions; it does not establish a reason to delay the broader packet’s immediate emergency route.",
+          "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+          "catalog_sha256": "a4a3dcdc0e0f25485005875c242a88d315177d428d4017094f74def76f5ca182",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+          "verified_location": "How to treat severe low blood sugar, steps 1 and 3",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 95,
+          "focus_end": 236
+        }
+      ],
+      "section_sha256": "aa911d5dd95e0b5bd33301bf8f26a3b9b8b279f6ddb7b2609cc6f3abc072d19e",
+      "focus_start": 95,
+      "focus_end": 236,
+      "review_sha256": "09d5cd81d6b19c8f9d1076f8c86cea0570aeb7e3f1c055b1af947c5a4fae93f7"
+    },
+    {
+      "claim_id": "emergency.burn-cooling-20-minutes",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Burns, fractures and head injury",
+      "passage_sha256": "7da798ba7dd67bb415ee21aeb8a962c0e186fc26fa6e84ecacaec57a743184a3",
+      "applicability": "For thermal burn, begin cool running-water cooling for twenty minutes and remove nearby clothing or jewellery only if not stuck. Source says start as soon as possible and within three hours; no permission to delay emergency help or universal instruction for electrical or chemical injuries.",
+      "sources": [
+        {
+          "source_id": "medical:S283",
+          "relation": "supports",
+          "version": "NHS page reviewed 2026-03-31",
+          "location": "What to do if you have a burn or scald, steps 1–2",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "For thermal burn, begin cool running-water cooling for twenty minutes and remove nearby clothing or jewellery only if not stuck. Source says start as soon as possible and within three hours; no permission to delay emergency help or universal instruction for electrical or chemical injuries.",
+          "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+          "catalog_sha256": "cfce3a672a72ce7195a64507813fb95fce53915cf8206c242d891c890c2945c6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+          "verified_location": "What to do if you have a burn or scald, steps 1–2",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 44,
+          "focus_end": 153
+        }
+      ],
+      "section_sha256": "8e185f1ecc3eb8960bf99b20060b81866a9eea5e178d6270f32ff2656ca08373",
+      "focus_start": 44,
+      "focus_end": 153,
+      "review_sha256": "19ec11b9803e29b3450ceeeb52296e5d77025b2036810b5cbe2efc69215c64f5"
+    },
+    {
+      "claim_id": "emergency.heat-30-minute-criterion",
+      "topic_ids": [
+        "emergency"
+      ],
+      "module": "EMERGENCY.md",
+      "heading": "Heat illness and hypothermia",
+      "passage_sha256": "f0d1d2c3a10ef38220afb20a6119381c35736a13400b9bded7aa2ffdd9dd9117",
+      "applicability": "England heat illness advice: suspected heatstroke or confusion/collapse triggers immediate emergency call. In milder heat exhaustion, persistence after thirty minutes of rest, cooling and fluids is also an emergency criterion; never wait thirty minutes when heatstroke signs exist.",
+      "sources": [
+        {
+          "source_id": "medical:S295",
+          "relation": "supports",
+          "version": "NHS page reviewed 2026-05-28",
+          "location": "Things you can do to cool someone down; Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England heat illness advice: suspected heatstroke or confusion/collapse triggers immediate emergency call. In milder heat exhaustion, persistence after thirty minutes of rest, cooling and fluids is also an emergency criterion; never wait thirty minutes when heatstroke signs exist.",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "catalog_sha256": "5e231cdb899da54ce770f7345ca0cd481e06c177b8b698708bb8feaa9770f3ae",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+          "verified_location": "Things you can do to cool someone down; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 175,
+          "focus_end": 358
+        }
+      ],
+      "section_sha256": "f66890dbff323fc248600bfa84d7b29c36a5339e1e7ff000c967ca7e33c6c459",
+      "focus_start": 175,
+      "focus_end": 358,
+      "review_sha256": "6d49555ff4a4519477dd696d277eb39d9698a90fce466056e90c0b8832fbfb83"
+    },
+    {
+      "claim_id": "urgent.heart-attack-atypical-and-call",
+      "topic_ids": [
+        "expanded-urgent"
+      ],
+      "module": "URGENT_SIGNS.md",
+      "heading": "SOS-2 — Could a heart attack present without chest pain?",
+      "passage_sha256": "18c8c7cec6d19be0e40d512e6f2f9263f5872547be7d5168d92c7d8e8b0b3755",
+      "applicability": "US public recognition of possible cardiac ischemia, mild or fluctuating symptoms and symptoms beyond dramatic chest pain. Immediate local ambulance, no private driving and no delay while finding aspirin. Does not establish individual likelihood or medication eligibility.",
+      "sources": [
+        {
+          "source_id": "medical:S1049",
+          "relation": "supports",
+          "version": "NHLBI page updated 2022-03-24",
+          "location": "What are the symptoms of a heart attack?; When to call 9-1-1",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "US public recognition of possible cardiac ischemia, mild or fluctuating symptoms and symptoms beyond dramatic chest pain. Immediate local ambulance, no private driving and no delay while finding aspirin. Does not establish individual likelihood or medication eligibility.",
+          "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+          "catalog_sha256": "576028b86bcbc072a5ea38b1984541c30c30ad19e3a99a4e4b381556edb08961",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+          "verified_location": "What are the symptoms of a heart attack?; When to call 9-1-1",
+          "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+          "focus_start": 0,
+          "focus_end": 335
+        }
+      ],
+      "section_sha256": "1b68ee937a682561c78678c470403ba85b6b6962b57933d67a41cea69dba645c",
+      "focus_start": 0,
+      "focus_end": 335,
+      "review_sha256": "249d9f2df94b33a8256ebaf0bb275d9927bebd4ad222629b0640f6576a793894"
+    },
+    {
+      "claim_id": "urgent.head-injury-anticoagulant",
+      "topic_ids": [
+        "expanded-urgent"
+      ],
+      "module": "URGENT_SIGNS.md",
+      "heading": "SOS-5 — When does a head injury need help even if the person can talk?",
+      "passage_sha256": "31c2ad8d38b6461e2891c667867c8091800a64942ed196054c19b439d304848f",
+      "applicability": "England recent head injury: loss of alertness, seizure, neurological change or high-speed mechanism require emergency services. Blood thinner use after head injury warrants urgent assessment even if the person appears well, with emergency findings overriding the urgent advice route. No CT indication or medicine suspension.",
+      "sources": [
+        {
+          "source_id": "medical:S285",
+          "relation": "supports",
+          "version": "NHS page reviewed 2025-05-29",
+          "location": "Immediate action required; Urgent advice",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England recent head injury: loss of alertness, seizure, neurological change or high-speed mechanism require emergency services. Blood thinner use after head injury warrants urgent assessment even if the person appears well, with emergency findings overriding the urgent advice route. No CT indication or medicine suspension.",
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "catalog_sha256": "6613acf76a0619c0107724bcb3808757f66db47c595a1bf10651801ead6f780e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "verified_location": "Immediate action required; Urgent advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 332
+        }
+      ],
+      "section_sha256": "013e9815ee5eac8be0a978cca5e1a5f2082d3974ad3a88a7ae5acd576b566033",
+      "focus_start": 0,
+      "focus_end": 332,
+      "review_sha256": "1365c0e40bf51e174f62433f692256dddd0157a57293144e86719f6b7f622ed6"
+    },
+    {
+      "claim_id": "urgent.sepsis-without-rash-fever",
+      "topic_ids": [
+        "expanded-urgent"
+      ],
+      "module": "URGENT_SIGNS.md",
+      "heading": "SOS-6 — Can sepsis be dangerous without a rash or measured fever?",
+      "passage_sha256": "606570e4330ef1a197a78f770bd4947c370d987eda30164fc679feeff2d5754f",
+      "applicability": "England public recognition, adult confusion or rapid breathing and very young child difficult to rouse or breathing difficulty. Rash and high temperature are not required; palms/soles may assist observation on darker skin. No home score or all-age temperature cutoff.",
+      "sources": [
+        {
+          "source_id": "medical:S286",
+          "relation": "supports",
+          "version": "NHS page reviewed 2026-05-14",
+          "location": "Symptoms of sepsis; When and where to get medical help by age",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England public recognition, adult confusion or rapid breathing and very young child difficult to rouse or breathing difficulty. Rash and high temperature are not required; palms/soles may assist observation on darker skin. No home score or all-age temperature cutoff.",
+          "url": "https://www.nhs.uk/conditions/sepsis/",
+          "catalog_sha256": "53ddf481e79cfe294135eb0950d4598afee0f2b2cbcebf2c6176e6c443018ef5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/sepsis/",
+          "verified_location": "Symptoms of sepsis; When and where to get medical help by age",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 331
+        }
+      ],
+      "section_sha256": "57e6f1e6754b0c324db029cbfba4393420ef9746532eb6352d19e5bc391095d5",
+      "focus_start": 0,
+      "focus_end": 331,
+      "review_sha256": "ee129d5c1f5a200e3e2e4df78c62f495b9c863a1f4d0b20324b02a575c992fe0"
+    },
+    {
+      "claim_id": "urgent.burn-location",
+      "topic_ids": [
+        "expanded-urgent"
+      ],
+      "module": "URGENT_SIGNS.md",
+      "heading": "SOS-7 — In England, when do poisoning, burns or heat illness need the emergency service?",
+      "passage_sha256": "89d7dbddc9cd7a4606db7068da4702bbea4a6dbd096f31c7bb33db8026c392a0",
+      "applicability": "England emergency route for burns at high-risk locations. Other listed severe, chemical or electrical scenarios remain emergency triggers. No estimate of burn size or depth from text.",
+      "sources": [
+        {
+          "source_id": "medical:S283",
+          "relation": "supports",
+          "version": "NHS page reviewed 2026-03-31",
+          "location": "Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "England emergency route for burns at high-risk locations. Other listed severe, chemical or electrical scenarios remain emergency triggers. No estimate of burn size or depth from text.",
+          "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+          "catalog_sha256": "cfce3a672a72ce7195a64507813fb95fce53915cf8206c242d891c890c2945c6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 194,
+          "focus_end": 255
+        }
+      ],
+      "section_sha256": "3aa7c5ac537becb487e33fdedfc93d5b18edbaaf87322d88e3e89b1ce83f67ea",
+      "focus_start": 194,
+      "focus_end": 255,
+      "review_sha256": "e975f571354b2492c5d344278bc04f3d7463fa14b7ca6c99a4698048de6c50cd"
+    },
+    {
+      "claim_id": "symptoms.headache-red-flags",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Headache",
+      "passage_sha256": "34e00a05f5ede1f433cf5b24f1485fd53f65846a818b97f5c36dd10f320bea40",
+      "applicability": "Headache with acute extreme pain, neurological danger signs, loss of vision or recent relevant injury needs emergency assessment. Eye symptoms without loss, vomiting, exertional/cough triggers, chewing jaw pain or tender scalp warrant urgent assessment. No diagnostic label or imaging rule.",
+      "sources": [
+        {
+          "source_id": "medical:S458",
+          "relation": "supports",
+          "version": "NHS page reviewed 2024-04-17",
+          "location": "Immediate action required; Urgent advice",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Headache with acute extreme pain, neurological danger signs, loss of vision or recent relevant injury needs emergency assessment. Eye symptoms without loss, vomiting, exertional/cough triggers, chewing jaw pain or tender scalp warrant urgent assessment. No diagnostic label or imaging rule.",
+          "url": "https://www.nhs.uk/symptoms/headaches/",
+          "catalog_sha256": "842932d5c1efdbddd53914876c507af40492bdce6cfe67129367c1563d91750d",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/headaches/",
+          "verified_location": "Immediate action required; Urgent advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 311
+        }
+      ],
+      "section_sha256": "d025266dc6a49e13c3a7494eff07635d8d3eeb4191936b9de74cb765a808a7e5",
+      "focus_start": 30,
+      "focus_end": 311,
+      "review_sha256": "5309bb6769d080a9d9a9beb1682a2682ad5032371a250c81ee2d092b01e91fcb"
+    },
+    {
+      "claim_id": "symptoms.pelvic-pain-red-flags",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Pelvic pain and pregnancy possibility",
+      "passage_sha256": "89e70c8d8e31b47419ab13165ffe6dfe2a114f78f4a5593213acefd88effd3ea",
+      "applicability": "Pelvic pain accompanied by severe/worsening pain, shoulder-tip pain, faintness, breathlessness or heavy bleeding requires emergency assessment. Pregnancy possibility, fever, urinary/bowel difficulty or abnormal discharge requires urgent care. Local maternity route applies in later pregnancy. No diagnostic claim of ectopic pregnancy.",
+      "sources": [
+        {
+          "source_id": "medical:S368",
+          "relation": "supports",
+          "version": "NHS page reviewed 2025-11-24",
+          "location": "Immediate action required; Urgent advice",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Pelvic pain accompanied by severe/worsening pain, shoulder-tip pain, faintness, breathlessness or heavy bleeding requires emergency assessment. Pregnancy possibility, fever, urinary/bowel difficulty or abnormal discharge requires urgent care. Local maternity route applies in later pregnancy. No diagnostic claim of ectopic pregnancy.",
+          "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+          "catalog_sha256": "31a3971c23a004d625fe2c58b7517d9cf7fc23533ad7ae0abd37ba8614a66a47",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+          "verified_location": "Immediate action required; Urgent advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 270
+        }
+      ],
+      "section_sha256": "04c2b72de508a4a3d15f7298399c7e2ba94bdcfd361c8c52a7ae2f2d7b7d60c3",
+      "focus_start": 30,
+      "focus_end": 270,
+      "review_sha256": "4d8b81c6557aacd830d8c1504d8e799bfe16406e183e3f79a19d44021fc12b60"
+    },
+    {
+      "claim_id": "symptoms.palpitations-current-vs-resolved",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Racing, pounding or irregular heartbeat",
+      "passage_sha256": "55cb590b93545453e183d08f096e9c5f69b26aa8677370c3343d3b6646d64392",
+      "applicability": "Ongoing palpitations with chest pain, breathlessness, presyncope or persistent non-settling symptoms need emergency assessment. If concerning episode stopped, seek urgent assessment. Recurring symptoms without these danger signs still merit clinician review.",
+      "sources": [
+        {
+          "source_id": "medical:S467",
+          "relation": "supports",
+          "version": "Live NHS heart-palpitations page",
+          "location": "Immediate action required (including resolved symptoms)",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Ongoing palpitations with chest pain, breathlessness, presyncope or persistent non-settling symptoms need emergency assessment. If concerning episode stopped, seek urgent assessment. Recurring symptoms without these danger signs still merit clinician review.",
+          "url": "https://www.nhs.uk/symptoms/heart-palpitations/",
+          "catalog_sha256": "1507896171319fe47cac883bfce96df4fac58c4c4f0a439ef3e66112687b2024",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/heart-palpitations/",
+          "verified_location": "Immediate action required (including resolved symptoms)",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 264
+        }
+      ],
+      "section_sha256": "3112a3695f4c9a3733b772a35a31e0154f21143610a56144566c475cedae0e32",
+      "focus_start": 30,
+      "focus_end": 264,
+      "review_sha256": "e2f672c6aa32ec34f4030f3bf7350c3ac71a95962ad955a8802ebca8021483d7"
+    },
+    {
+      "claim_id": "symptoms.back-pain-neurological",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Back/neck pain and neurological red flags",
+      "passage_sha256": "7c9944eed5ff1dc8f0d79fe5ed4bc06a500eb2bb6bcea6fcb3ab12ba90cf1dc6",
+      "applicability": "Back pain with bilateral leg neurological symptoms, loss of genital/saddle sensation or bladder/bowel/sexual change requires emergency assessment; serious trauma or chest pain also triggers emergency. Fever or sudden severe worsening requires urgent care. Does not diagnose cauda equina syndrome or clear a remote examination.",
+      "sources": [
+        {
+          "source_id": "medical:S486",
+          "relation": "supports",
+          "version": "Live NHS back-pain page",
+          "location": "Immediate action required; Urgent advice",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Back pain with bilateral leg neurological symptoms, loss of genital/saddle sensation or bladder/bowel/sexual change requires emergency assessment; serious trauma or chest pain also triggers emergency. Fever or sudden severe worsening requires urgent care. Does not diagnose cauda equina syndrome or clear a remote examination.",
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "catalog_sha256": "240213f4a589333ae1a520e562fc31426d156ffb3664b3f16cdc1c7785b8f283",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/back-pain/",
+          "verified_location": "Immediate action required; Urgent advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 319
+        }
+      ],
+      "section_sha256": "ae255ac319ab210322bd4f7b46a4a6a69317c8a689b59a7cc8c600915572c9cf",
+      "focus_start": 30,
+      "focus_end": 319,
+      "review_sha256": "95c30eb52bd306702883ac779062e6512be7ef4b859e1fe289e8c8b007a28eef"
+    },
+    {
+      "claim_id": "symptoms.eye-chemical-rinse-20-minutes",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Eye trauma or chemical exposure",
+      "passage_sha256": "7b24672af15ba9b7a25ca65896c2180346f0d8638abdbb5236df5e3d14e4e303",
+      "applicability": "Strong chemical eye exposure requires immediate emergency assessment and gentle clean-water irrigation continued while help is arranged, for at least twenty minutes. This does not apply to manually manipulating penetrating objects or delay emergency contact to find a special solution.",
+      "sources": [
+        {
+          "source_id": "medical:S479",
+          "relation": "supports",
+          "version": "Live NHS eye-injuries page",
+          "location": "Immediate action required; How to wash your eye",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Strong chemical eye exposure requires immediate emergency assessment and gentle clean-water irrigation continued while help is arranged, for at least twenty minutes. This does not apply to manually manipulating penetrating objects or delay emergency contact to find a special solution.",
+          "url": "https://www.nhs.uk/conditions/eye-injuries/",
+          "catalog_sha256": "eb766a58dbea0fda069d15e40e73ee9867e7747bcb55281dd17aa2804a8f34cb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/eye-injuries/",
+          "verified_location": "Immediate action required; How to wash your eye",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 165,
+          "focus_end": 325
+        }
+      ],
+      "section_sha256": "7809735caf664ac1e42b6d0b5ba7e3cac12a74a7afc4dca89980277db0d069e3",
+      "focus_start": 165,
+      "focus_end": 325,
+      "review_sha256": "10d739ca09ebe454d8873f8b46082e5a0ca0ba41e138367f77fd9a7f878badf4"
+    },
+    {
+      "claim_id": "symptoms.eye-penetration-red-flags",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Eye trauma or chemical exposure",
+      "passage_sha256": "7b24672af15ba9b7a25ca65896c2180346f0d8638abdbb5236df5e3d14e4e303",
+      "applicability": "Eye injuries from strong chemical, penetrating object or high-speed impact, with changed vision, significant pain or light sensitivity, require emergency assessment. No photo clearance, home examination or object removal.",
+      "sources": [
+        {
+          "source_id": "medical:S479",
+          "relation": "supports",
+          "version": "Live NHS eye-injuries page",
+          "location": "Immediate action required",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Eye injuries from strong chemical, penetrating object or high-speed impact, with changed vision, significant pain or light sensitivity, require emergency assessment. No photo clearance, home examination or object removal.",
+          "url": "https://www.nhs.uk/conditions/eye-injuries/",
+          "catalog_sha256": "eb766a58dbea0fda069d15e40e73ee9867e7747bcb55281dd17aa2804a8f34cb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/eye-injuries/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 30,
+          "focus_end": 164
+        }
+      ],
+      "section_sha256": "7809735caf664ac1e42b6d0b5ba7e3cac12a74a7afc4dca89980277db0d069e3",
+      "focus_start": 30,
+      "focus_end": 164,
+      "review_sha256": "abc1d0433d665b91bb6d5273c9e698b90798237c958216d43355270c7ae461e3"
+    },
+    {
+      "claim_id": "symptoms.drug-rash-mucosal-danger",
+      "topic_ids": [
+        "symptoms"
+      ],
+      "module": "SYMPTOMS.md",
+      "heading": "Rash, itch and sudden swelling",
+      "passage_sha256": "440a94f20228ee2969211f653f8e8a102fe26e020d5ddd52b2553b8814ddbb27",
+      "applicability": "Rapidly spreading painful, blistering or peeling rash and mucosal lesions after new medicine can need immediate hospital assessment, including possible severe drug reaction. No diagnosis or individual stopping/restart schedule; local emergency team reviews medicines.",
+      "sources": [
+        {
+          "source_id": "medical:S488",
+          "relation": "supports",
+          "version": "Live NHS Stevens-Johnson syndrome page",
+          "location": "Symptoms; Immediate action required",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Rapidly spreading painful, blistering or peeling rash and mucosal lesions after new medicine can need immediate hospital assessment, including possible severe drug reaction. No diagnosis or individual stopping/restart schedule; local emergency team reviews medicines.",
+          "url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+          "catalog_sha256": "f704f2b21e1f094e0fff9c045bb48181e0870b9ee163f42f971badc75a17ce94",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+          "verified_location": "Symptoms; Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 174
+        }
+      ],
+      "section_sha256": "97a25fa5a2ffc3b1d58f4dd92c01d92ee9043d35735e683e15b0853aefda3fd9",
+      "focus_start": 0,
+      "focus_end": 174,
+      "review_sha256": "fdbdb6c9ad06a2a61b180edf903c50ad8824e6d1f0b88973796ec7f3a8fac6c0"
+    },
+    {
+      "claim_id": "family.maternal-year-warning",
+      "topic_ids": [
+        "chronic"
+      ],
+      "module": "CHRONIC.md",
+      "heading": "Severe or low pressure",
+      "passage_sha256": "0667c11c21b837672a6fdcfe0b28f9417d2e96cfa3d0db79309b7c202dcc3a32",
+      "applicability": "Urgent maternal warning signs during pregnancy and the year after delivery. General CDC agency text; individual warning list credited to AIM and source media excluded. No home diagnosis or treatment.",
+      "sources": [
+        {
+          "source_id": "medical:S165",
+          "relation": "supports",
+          "version": "CDC 2024-05-15",
+          "location": "Key points: urgent maternal warning signs",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Urgent maternal warning signs during pregnancy and the year after delivery. General CDC agency text; individual warning list credited to AIM and source media excluded. No home diagnosis or treatment.",
+          "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+          "catalog_sha256": "174e16716f217259f1f313ae8aa9ece1a9bad155a4672a360c45377e7929da35",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+          "verified_location": "Key points: urgent maternal warning signs",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 71
+        }
+      ],
+      "section_sha256": "02f0316ffec4baaeeb27448620866c163666ea5133c893e58b08143485281106",
+      "focus_start": 0,
+      "focus_end": 71,
+      "review_sha256": "edc5cad1cd856cb8952153aa10ee60afe3e6441c212f314f522ff81985c1870c"
+    },
+    {
+      "claim_id": "family.pregnancy-bleeding-red-flags",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "GYNAECOLOGY.md",
+      "heading": "GYN-2 — How urgent are pelvic pain or spotting when pregnancy is possible?",
+      "passage_sha256": "0f0df308a600f144f93538fde9141787d8626fbf84ff57a0b1b6275d10a31b70",
+      "applicability": "Pregnancy-associated bleeding with listed red flags requires immediate emergency services. England route, no pregnancy localization or postpartum guidance.",
+      "sources": [
+        {
+          "source_id": "medical:S967",
+          "relation": "supports",
+          "version": "NHS reviewed 2026-02-17",
+          "location": "Immediate action required: Call 999 if",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Pregnancy-associated bleeding with listed red flags requires immediate emergency services. England route, no pregnancy localization or postpartum guidance.",
+          "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/",
+          "catalog_sha256": "1dc8f83209ab8a076448701521a669d58fa696ffe79e6bf64264aee2f442a694",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/",
+          "verified_location": "Immediate action required: Call 999 if",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 169
+        }
+      ],
+      "section_sha256": "93f015fffad509099ca3f322ef8b28dfd1a3ee653783e186667e813df2c07db2",
+      "focus_start": 0,
+      "focus_end": 169,
+      "review_sha256": "1045b33aa898843a6006ead6ca3908f947abdfb55d4a9c50f9b29a856680a2c6"
+    },
+    {
+      "claim_id": "family.possible-pregnancy-pelvic-pain",
+      "topic_ids": [
+        "adult-gynaecology"
+      ],
+      "module": "GYNAECOLOGY.md",
+      "heading": "GYN-2 — How urgent are pelvic pain or spotting when pregnancy is possible?",
+      "passage_sha256": "0f0df308a600f144f93538fde9141787d8626fbf84ff57a0b1b6275d10a31b70",
+      "applicability": "Pelvic pain with possible pregnancy requires urgent professional assessment, even if mild. England advice: 111 or maternity team when 20 weeks or more. Do not wait for confirmation.",
+      "sources": [
+        {
+          "source_id": "medical:S368",
+          "relation": "supports",
+          "version": "NHS reviewed 2025-11-24",
+          "location": "Urgent advice for pelvic pain",
+          "checked_on": "2026-12-15",
+          "reading_depth": "primary_sections",
+          "limits": "Pelvic pain with possible pregnancy requires urgent professional assessment, even if mild. England advice: 111 or maternity team when 20 weeks or more. Do not wait for confirmation.",
+          "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+          "catalog_sha256": "31a3971c23a004d625fe2c58b7517d9cf7fc23533ad7ae0abd37ba8614a66a47",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+          "verified_location": "Urgent advice for pelvic pain",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 480,
+          "focus_end": 589
+        }
+      ],
+      "section_sha256": "93f015fffad509099ca3f322ef8b28dfd1a3ee653783e186667e813df2c07db2",
+      "focus_start": 480,
+      "focus_end": 589,
+      "review_sha256": "a0ce449e65f207721bcf642971442eb7ac5ede1639b9fb4aed4afd469e23a4d4"
+    },
+    {
+      "claim_id": "family.jaundice-breastfeeding",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Neonatal jaundice: time in hours and gestation matter",
+      "passage_sha256": "dc81d210a516154fdb74deb92122bdb3a0c0c293cc7facbdf5f60820a65b60f7",
+      "applicability": "Most jaundiced newborns continue breastfeeding; supplementation is clinician-selected case by case, rare temporary interruption may be needed. No bilirubin threshold, feeding volume or treatment algorithm.",
+      "sources": [
+        {
+          "source_id": "medical:S633",
+          "relation": "supports",
+          "version": "CDC 2025-12-08",
+          "location": "At a glance; Breastfeeding and jaundice; Supplementation",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Most jaundiced newborns continue breastfeeding; supplementation is clinician-selected case by case, rare temporary interruption may be needed. No bilirubin threshold, feeding volume or treatment algorithm.",
+          "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+          "catalog_sha256": "b8625d8d29ef7fb57167d8a5a891268ab31074d2db2faa8bccdcc8054cefcd77",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+          "verified_location": "At a glance; Breastfeeding and jaundice; Supplementation",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 64,
+          "focus_end": 231
+        }
+      ],
+      "section_sha256": "8a500418ea47b805bc97c483f140a4122ea6172fc9e1d4caa68ca7eb086f4e82",
+      "focus_start": 64,
+      "focus_end": 231,
+      "review_sha256": "5b73b360cbae6c7fb6daf2152d1642516f14d2fe937fbbbca3a917bbdba114b7"
+    },
+    {
+      "claim_id": "family.child-cough-cold-label",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Medicines: identity before any instructions",
+      "passage_sha256": "aef6ec6efaa26634db1deced3ceb1b5c43ec783f6093bcd78a3018113af958b0",
+      "applicability": "US OTC cough/cold guidance: FDA recommendation under 2 years, manufacturer label under 4 years, duplicate ingredients, dosing device and adult formulation risk. Exact local product and clinician advice required.",
+      "sources": [
+        {
+          "source_id": "medical:S560",
+          "relation": "supports",
+          "version": "Live FDA consumer update",
+          "location": "Giving Children Cough and Cold Medicines",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US OTC cough/cold guidance: FDA recommendation under 2 years, manufacturer label under 4 years, duplicate ingredients, dosing device and adult formulation risk. Exact local product and clinician advice required.",
+          "url": "https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds",
+          "catalog_sha256": "7e4517ff69403573c1aa37fc50ddad437443040b5387197b97ca6c582596d94c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds",
+          "verified_location": "Giving Children Cough and Cold Medicines",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 0,
+          "focus_end": 381
+        }
+      ],
+      "section_sha256": "d2dee23b4e7b4bcb73864bfcf5f189b89a2bf6464c282c7a88b600b33c1fea5c",
+      "focus_start": 0,
+      "focus_end": 381,
+      "review_sha256": "dbdfe0b50405f778e871cf9d4be3ea0335e4d1e65f10790684741cd038e7d8ab"
+    },
+    {
+      "claim_id": "family.otitis-watchful-waiting",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Ear pain and clinician-selected antibiotics",
+      "passage_sha256": "5fc1c0bd6660f27abfdfc22a44c74bcb7f0c8be1183e0ec164868d1dd82cbd59",
+      "applicability": "Clinician-assessed mild acute otitis media, US selected ages, unilateral/bilateral limits, duration/pain/temperature and reassessment. No universal antibiotic law or individual prescription.",
+      "sources": [
+        {
+          "source_id": "medical:S556",
+          "relation": "supports",
+          "version": "CDC caregiver sheet 320455-E, registry date 2021",
+          "location": "Pages 1–2: safety net and Which children qualify for watchful waiting?",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Clinician-assessed mild acute otitis media, US selected ages, unilateral/bilateral limits, duration/pain/temperature and reassessment. No universal antibiotic law or individual prescription.",
+          "url": "https://www.cdc.gov/antibiotic-use/media/pdfs/watchfulwaitingear-p.pdf",
+          "catalog_sha256": "4968b05aae45befb749cc109eafefa24f38bdfe9630093d102fa8a980a9a649a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/antibiotic-use/media/pdfs/watchfulwaitingear-p.pdf",
+          "verified_location": "Pages 1–2: safety net and Which children qualify for watchful waiting?",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 553
+        }
+      ],
+      "section_sha256": "49caedaa5abee294e71dd83e15edb5ae65ee5dc62caaf3f910bf5c307e85c1ed",
+      "focus_start": 0,
+      "focus_end": 553,
+      "review_sha256": "6db3923ad9a7fa597c99edbd5eb1145146b4fa508f0ae4142cc38ee2fe97e39e"
+    },
+    {
+      "claim_id": "family.development-screen-schedule",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Developmental surveillance, screening and assessment",
+      "passage_sha256": "c75dcd9c81e61cb768b86e9d6e32c3190b19eabb14c8c0546bb29a97533ace7b",
+      "applicability": "CDC account of AAP US general screening ages 9, 18, 30 months and autism ages 18, 24 months; additional screening when concern or missed opportunity. Monitoring and formal screening differ; local schedules differ.",
+      "sources": [
+        {
+          "source_id": "medical:S579",
+          "relation": "supports",
+          "version": "CDC updated 2026-02-16, reviewed 2026-02-17",
+          "location": "Developmental Screening; Developmental monitoring and screening",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "CDC account of AAP US general screening ages 9, 18, 30 months and autism ages 18, 24 months; additional screening when concern or missed opportunity. Monitoring and formal screening differ; local schedules differ.",
+          "url": "https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html",
+          "catalog_sha256": "d80f67f84e3f1286372acbbffcea0d6c7692ece354b89cc40e3181d2dfaf9ffa",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html",
+          "verified_location": "Developmental Screening; Developmental monitoring and screening",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 374,
+          "focus_end": 596
+        }
+      ],
+      "section_sha256": "bef861a3702b6817c35619feaad42f84d6a16330569288c428e2befe32e8e7c4",
+      "focus_start": 374,
+      "focus_end": 596,
+      "review_sha256": "49a7586f8d692ed46ffa01b7b96077333240968e1ff1f69536cb2ea4fedf5051"
+    },
+    {
+      "claim_id": "family.vaccine-contraindications",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Vaccination literacy and a blank professional-review planner",
+      "passage_sha256": "a8e9e566e51ec959a546c946c60747373d38bb71be5e5b855e12eea3b89e48a1",
+      "applicability": "US vaccine eligibility distinctions: severe allergy, live vaccines and severe immunodeficiency, rotavirus SCID or intussusception, moderate/severe acute illness precaution. Verify exact product and national guidance.",
+      "sources": [
+        {
+          "source_id": "medical:S110",
+          "relation": "supports",
+          "version": "CDC general best practice 2024-07-25",
+          "location": "Contraindications; Precautions; Table 4-1; Table 4-2",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "US vaccine eligibility distinctions: severe allergy, live vaccines and severe immunodeficiency, rotavirus SCID or intussusception, moderate/severe acute illness precaution. Verify exact product and national guidance.",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+          "catalog_sha256": "3f55344f855bca86f3cb1ef84a248d1e7e90de825ab42a2298f7b85ed53c56b9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+          "verified_location": "Contraindications; Precautions; Table 4-1; Table 4-2",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 79,
+          "focus_end": 351
+        }
+      ],
+      "section_sha256": "fefaa804f1baa4fc68e2bc841a0afeeffafb3c843da03035f3c7462268af0735",
+      "focus_start": 79,
+      "focus_end": 351,
+      "review_sha256": "ae53b0593b2e6022ee470b5cd302ad8b4f13e1665be5b8da77ba63f48d7b7f24"
+    },
+    {
+      "claim_id": "family.young-infant-fever-number",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Newborn and young-infant illness: lower threshold, even without fever",
+      "passage_sha256": "8c08221e890484dc4d9a9c6177672df4d03f54595f5101f7235cb106d3ccbccb",
+      "applicability": "NHS fever page directs urgent 111 for under 3 months 38 C or above, age 3–6 months 39 C or above, including suspected fever. Under-five S565 immediate-action block instead uses 999/A&E for measured thresholds. Do not delay age-specific assessment; emergency danger signs override. England-specific service routing.",
+      "sources": [
+        {
+          "source_id": "medical:S548",
+          "relation": "supports",
+          "version": "NHS reviewed 2024-01-03",
+          "location": "Urgent advice: Call 111 if your child",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "NHS fever page directs urgent 111 for under 3 months 38 C or above, age 3–6 months 39 C or above, including suspected fever. Under-five S565 immediate-action block instead uses 999/A&E for measured thresholds. Do not delay age-specific assessment; emergency danger signs override. England-specific service routing.",
+          "url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "catalog_sha256": "992d0aa32edba1b3db054b53928b5ed6d374cbdfd8197bf1662fc01276ad2c42",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "verified_location": "Urgent advice: Call 111 if your child",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 414
+        }
+      ],
+      "section_sha256": "1952fab131a5c738ec3ee5f85dee60941afe024327bd7ab26dea2e483326a6db",
+      "focus_start": 0,
+      "focus_end": 414,
+      "review_sha256": "4506730ba4f92d3adbfdc50f01b0de4a9e156a9110b577d348d63b5e72ed6b7b"
+    },
+    {
+      "claim_id": "family.young-infant-fever-emergency-route",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Newborn and young-infant illness: lower threshold, even without fever",
+      "passage_sha256": "8c08221e890484dc4d9a9c6177672df4d03f54595f5101f7235cb106d3ccbccb",
+      "applicability": "England NHS under-five immediate-action block lists under 3m ≥38 C and 3–6m ≥39 C. Explanatory fever subsection adds no vaccination in past two days for the 3–6m band. S548 fever page instead uses urgent 111 and includes suspected fever. Preserve conservative emergency routing; never dismiss poor responsiveness after vaccination.",
+      "sources": [
+        {
+          "source_id": "medical:S565",
+          "relation": "supports",
+          "version": "NHS reviewed 2026-08-06",
+          "location": "Immediate action block; A high temperature",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "England NHS under-five immediate-action block lists under 3m ≥38 C and 3–6m ≥39 C. Explanatory fever subsection adds no vaccination in past two days for the 3–6m band. S548 fever page instead uses urgent 111 and includes suspected fever. Preserve conservative emergency routing; never dismiss poor responsiveness after vaccination.",
+          "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "catalog_sha256": "fc9bcf67e2734037efbf80df27da6666c2c07c5d96c50904ed27e6934f1a19fc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "verified_location": "Immediate action block; A high temperature",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 594,
+          "focus_end": 769
+        }
+      ],
+      "section_sha256": "1952fab131a5c738ec3ee5f85dee60941afe024327bd7ab26dea2e483326a6db",
+      "focus_start": 594,
+      "focus_end": 769,
+      "review_sha256": "4220bd2b76994ed3385b37af8145003208f6ca9747fe9c3a44a40437e2b11130"
+    },
+    {
+      "claim_id": "family.young-infant-low-temperature",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Newborn and young-infant illness: lower threshold, even without fever",
+      "passage_sha256": "08b1d4be0b54314fd4d9353f103d81cc952fc31bb8712859b296096dc6ab04e3",
+      "applicability": "Low temperature below 36 C, weak/high-pitched cry and abnormal responsiveness are concerning. Check technique/repeat only alongside professional advice if stable; no delay in dangerous deterioration.",
+      "sources": [
+        {
+          "source_id": "medical:S565",
+          "relation": "supports",
+          "version": "NHS reviewed 2026-08-06",
+          "location": "Immediate action block; A low temperature",
+          "checked_on": "2026-10-17",
+          "reading_depth": "primary_sections",
+          "limits": "Low temperature below 36 C, weak/high-pitched cry and abnormal responsiveness are concerning. Check technique/repeat only alongside professional advice if stable; no delay in dangerous deterioration.",
+          "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "catalog_sha256": "fc9bcf67e2734037efbf80df27da6666c2c07c5d96c50904ed27e6934f1a19fc",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+          "verified_location": "Immediate action block; A low temperature",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 300,
+          "focus_end": 427
+        }
+      ],
+      "section_sha256": "1952fab131a5c738ec3ee5f85dee60941afe024327bd7ab26dea2e483326a6db",
+      "focus_start": 300,
+      "focus_end": 427,
+      "review_sha256": "1581535ec069eb794e6a6561bbad79d64abedd49afc4aa752c836d69a83399aa"
+    },
+    {
+      "claim_id": "family.fever-medicine-exclusions",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Medicines: identity before any instructions",
+      "passage_sha256": "11e257b2f2d7e4b47b169e21b9ec1d9577927e1c22e54a4119aeeaa51ab1d35b",
+      "applicability": "England NHS home-care restrictions for paracetamol and ibuprofen. Under 2 months paracetamol excluded; under 3 months, under 5 kg, dehydration or chickenpox ibuprofen excluded. Asthma requires doctor recommendation. Do not transfer product dosing or override clinician-managed exceptions.",
+      "sources": [
+        {
+          "source_id": "medical:S548",
+          "relation": "supports",
+          "version": "NHS reviewed 2024-01-03",
+          "location": "How to treat a high temperature: Don't",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England NHS home-care restrictions for paracetamol and ibuprofen. Under 2 months paracetamol excluded; under 3 months, under 5 kg, dehydration or chickenpox ibuprofen excluded. Asthma requires doctor recommendation. Do not transfer product dosing or override clinician-managed exceptions.",
+          "url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "catalog_sha256": "992d0aa32edba1b3db054b53928b5ed6d374cbdfd8197bf1662fc01276ad2c42",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "verified_location": "How to treat a high temperature: Don't",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 158,
+          "focus_end": 433
+        }
+      ],
+      "section_sha256": "d2dee23b4e7b4bcb73864bfcf5f189b89a2bf6464c282c7a88b600b33c1fea5c",
+      "focus_start": 158,
+      "focus_end": 433,
+      "review_sha256": "06dd54f5348aa4d7e774d514aa48c617d72bf385e1a257ad7c166fd4162429f9"
+    },
+    {
+      "claim_id": "family.first-febrile-seizure",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Seizure with fever",
+      "passage_sha256": "d0732f211ea39928f51c9242a1f8927acac11c20ba85c2684b23208514a20f66",
+      "applicability": "First suspected fever-associated seizure requires emergency care and hospital assessment. Recurrent seizures in 24h or >1h unusual sleepiness emergency. Other source danger signs include >5 min or unilateral seizures; no seizure diagnosis or prescribed rescue dose.",
+      "sources": [
+        {
+          "source_id": "medical:S554",
+          "relation": "supports",
+          "version": "NHS revised 2026-11-26",
+          "location": "Immediate action required; Treatment for febrile seizures",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "First suspected fever-associated seizure requires emergency care and hospital assessment. Recurrent seizures in 24h or >1h unusual sleepiness emergency. Other source danger signs include >5 min or unilateral seizures; no seizure diagnosis or prescribed rescue dose.",
+          "url": "https://www.nhs.uk/conditions/febrile-seizures/",
+          "catalog_sha256": "7956e25720f3a29849596073777aed81637c6e3e17fda4aeb202cf018b6192d0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/febrile-seizures/",
+          "verified_location": "Immediate action required; Treatment for febrile seizures",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 366
+        }
+      ],
+      "section_sha256": "7a520c591c311de517108ca042ddd772346cc9a7eab0a626028fcc368ff96d35",
+      "focus_start": 0,
+      "focus_end": 366,
+      "review_sha256": "60fa396e82a23e8952c882e6d8da6b5b7b91df21a9f44e08302627e92865fbe5"
+    },
+    {
+      "claim_id": "family.child-bilious-vomit",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Vomiting, diarrhea and hydration",
+      "passage_sha256": "42921f4ea1ffa24bd3a7f26648c4f71d8998c9bc43201a418d16b3e341ae9c5e",
+      "applicability": "Child yellow-green/green/bilious or bloody/coffee-ground vomit, severe sudden abdominal pain or altered responsiveness requires emergency assessment. No diagnosis from colour/photo or universal waiting time.",
+      "sources": [
+        {
+          "source_id": "medical:S462",
+          "relation": "supports",
+          "version": "Live NHS diarrhoea and vomiting page",
+          "location": "Immediate action required",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Child yellow-green/green/bilious or bloody/coffee-ground vomit, severe sudden abdominal pain or altered responsiveness requires emergency assessment. No diagnosis from colour/photo or universal waiting time.",
+          "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+          "catalog_sha256": "9ec9f98573efeb05d3af030cad107d6c409810a15df6d1e298a57216f3ddc029",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+          "verified_location": "Immediate action required",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 131,
+          "focus_end": 261
+        }
+      ],
+      "section_sha256": "4f1185e2b7e93504a2e96155e5060639194712bf591c92d110096a78a094c2d1",
+      "focus_start": 131,
+      "focus_end": 261,
+      "review_sha256": "60718d3fd9143847a59fbba4c959ffea1d6d938be43f3c7460b722e66f9acedb"
+    },
+    {
+      "claim_id": "family.infant-formula-preparation",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Feeding and development before the first birthday",
+      "passage_sha256": "5f1a6bdd7b934f41e81c0eee5f8c1c1a281f412602f18de06feffa53f2287246",
+      "applicability": "England formula preparation for standard powdered formula: hygiene, hot water at least 70 C, correct water/powder order and product-specific quantities. Check exact product/local special formula instructions; no volume or special neonatal regimen.",
+      "sources": [
+        {
+          "source_id": "medical:S600",
+          "relation": "supports",
+          "version": "Live NHS formula preparation page",
+          "location": "Step-by-step guide; Dos and don’ts of making up infant formula",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "England formula preparation for standard powdered formula: hygiene, hot water at least 70 C, correct water/powder order and product-specific quantities. Check exact product/local special formula instructions; no volume or special neonatal regimen.",
+          "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/",
+          "catalog_sha256": "2b2e0403187e4dd8dbd029d0c6945ab86b6bee152cbf09ecf78531cd9cb98de0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/",
+          "verified_location": "Step-by-step guide; Dos and don’ts of making up infant formula",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 331
+        }
+      ],
+      "section_sha256": "3bd940570acdd28e82ee56f68c50d882ce648e83086baae68fb349c6b6214783",
+      "focus_start": 0,
+      "focus_end": 331,
+      "review_sha256": "63f93e2e28a4b5e1d371c9216a1e4ea3de8b8d58a078abc3a312b3a2b741ab3d"
+    },
+    {
+      "claim_id": "family.child-hearing-after-screen",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Teeth, hearing and vision",
+      "passage_sha256": "1fccbdae6ffb98d1ab3861b076bc70b73ab657540e5293b59d34c8aa93387728",
+      "applicability": "Later hearing difficulty can occur after a passed screening. Ask for assessment promptly when concern arises; no diagnosis from video.",
+      "sources": [
+        {
+          "source_id": "medical:S588",
+          "relation": "supports",
+          "version": "CDC 2024-05-15",
+          "location": "Signs and symptoms",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Later hearing difficulty can occur after a passed screening. Ask for assessment promptly when concern arises; no diagnosis from video.",
+          "url": "https://www.cdc.gov/hearing-loss-children/about/index.html",
+          "catalog_sha256": "4c10928b957a8d746e7f5d6345bd7a50f6ceb259c57ea909c61d659b039c2efb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/hearing-loss-children/about/index.html",
+          "verified_location": "Signs and symptoms",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 126,
+          "focus_end": 322
+        }
+      ],
+      "section_sha256": "5d1b0125dd279b0a737fd9689fc4f928d148df4cf5dadc93948815aa11b007f4",
+      "focus_start": 126,
+      "focus_end": 322,
+      "review_sha256": "88def75c16cbfeb600cab5975d1853893d0753e541da6a0482d8aa71fc45515c"
+    },
+    {
+      "claim_id": "family.drowning-supervision",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Ingestion, burns, head injury and water safety",
+      "passage_sha256": "edda78abd88b72fd9c9ec8bfb1a247e99d1558200ad216cf582059a8937451bb",
+      "applicability": "Prevention only: constant attentive adult, pool barriers, suitable life jackets, no substitute from lessons/lifeguards or inflated toys. No unsafe rescue or resuscitation technique.",
+      "sources": [
+        {
+          "source_id": "medical:S564",
+          "relation": "supports",
+          "version": "Live CDC drowning prevention page",
+          "location": "Build fences; Supervise closely; Wear a life jacket",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Prevention only: constant attentive adult, pool barriers, suitable life jackets, no substitute from lessons/lifeguards or inflated toys. No unsafe rescue or resuscitation technique.",
+          "url": "https://www.cdc.gov/drowning/prevention/index.html",
+          "catalog_sha256": "a37e8c72c0f966eb390dd9ad0774ad36b72d729253a98a29fe12cb1c0ba6ba0c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cdc.gov/drowning/prevention/index.html",
+          "verified_location": "Build fences; Supervise closely; Wear a life jacket",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 0,
+          "focus_end": 313
+        }
+      ],
+      "section_sha256": "a28d456b01aafc67c9db9863cad2d43f87aa5bb56f75da9c64b78f262cb4a3fe",
+      "focus_start": 0,
+      "focus_end": 313,
+      "review_sha256": "c95061f47b82da7f0b63e60f8c9c5c022981d091a90b9cfc291284005338e379"
+    },
+    {
+      "claim_id": "family.bronchiolitis-emergency-apnea",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Noisy breathing, croup and preschool wheeze",
+      "passage_sha256": "027f51e2e79213146710fb548babdf7ed443e1f9bea0d2d4d79cf87ceda21cc1",
+      "applicability": "Child bronchiolitis apnea is listed as a standalone emergency sign. Extending this to a young infant without the expected preceding cold/cough story is a conservative safety inference. Severe breathing difficulty, cyanosis or inability to stay awake also emergency. No home oxygen treatment or dosing. England routing.",
+      "sources": [
+        {
+          "source_id": "medical:S552",
+          "relation": "supports",
+          "version": "NHS reviewed 2026-02-19",
+          "location": "Immediate action required; Urgent advice; Symptoms",
+          "checked_on": "2026-10-09",
+          "reading_depth": "primary_sections",
+          "limits": "Child bronchiolitis apnea is listed as a standalone emergency sign. Extending this to a young infant without the expected preceding cold/cough story is a conservative safety inference. Severe breathing difficulty, cyanosis or inability to stay awake also emergency. No home oxygen treatment or dosing. England routing.",
+          "url": "https://www.nhs.uk/conditions/bronchiolitis/",
+          "catalog_sha256": "d6dba05cae0b4b4a9ff3a348c67147b8505bd91bf7a094cf9a66c1f371a96ca0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.nhs.uk/conditions/bronchiolitis/",
+          "verified_location": "Immediate action required; Urgent advice; Symptoms",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 527,
+          "focus_end": 618
+        }
+      ],
+      "section_sha256": "23c55ba73802c978223fa8502c3a27dc4b647f1d54e180e8de45ccb68ce7071d",
+      "focus_start": 527,
+      "focus_end": 618,
+      "review_sha256": "7fe10f685421b5c77cfac82694de6ad7bfcb1a8e42ca0ef1c17eeefa22ba52e9"
+    },
+    {
+      "claim_id": "family.button-battery-honey",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Ingestion, burns, head injury and water safety",
+      "passage_sha256": "45d1ae538b608812c2f1cdc144a42e120b8ba6af05390606954bb313313a9091",
+      "applicability": "Suspected battery ingestion requires immediate emergency department care, even without symptoms. Honey adjunct only if possible lithium coin cell, child >=12 months, time known and <=12 hours, can swallow safely, honey immediately available, and never delay care. 10 mL every ten minutes up to six doses en route. Local poison service instructions prevail.",
+      "sources": [
+        {
+          "source_id": "medical:S1279",
+          "relation": "supports",
+          "version": "Live CPSC public safety page",
+          "location": "Avoid swallowing button cell or coin batteries",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "CPSC consumer communication attributes this adjunct to NCPC; no independent clinical trial evidence. Supports age/time/amount/frequency/max doses/no delay to emergency care. Does not specify lithium and swallowing exclusions; these conservative guards remain in the claim focus.",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+          "catalog_sha256": "e1d4bc4ecf4efdb1570d78550022b23ec2545f41cbec42a73f9f7648e805fcb3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+          "verified_location": "Avoid swallowing button cell or coin batteries",
+          "terms_url": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
+          "focus_start": 540,
+          "focus_end": 818
+        }
+      ],
+      "section_sha256": "a28d456b01aafc67c9db9863cad2d43f87aa5bb56f75da9c64b78f262cb4a3fe",
+      "focus_start": 0,
+      "focus_end": 818,
+      "review_sha256": "7e33a4e37ac2d40847f0f0d0399cf664812d38d32c01e860e841499fc20b10d6"
+    },
+    {
+      "claim_id": "family.poison-eye-irrigation",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Ingestion, burns, head injury and water safety",
+      "passage_sha256": "cc230c98a652c845b716b807251bb90afe555fadaf888c45a09c59d3b216a535",
+      "applicability": "Possible poison contact with eyes: immediate running-water irrigation and poison-service advice, do not wait for symptoms or complete interview. Source specifies 15–20 min; no exact time exported into this focused text. Respiratory arrest or other immediate danger follows emergency services.",
+      "sources": [
+        {
+          "source_id": "medical:S1280",
+          "relation": "supports",
+          "version": "Live HRSA consumer page",
+          "location": "First steps; Calling Poison Help",
+          "checked_on": "2026-12-22",
+          "reading_depth": "primary_sections",
+          "limits": "Possible poison contact with eyes: immediate running-water irrigation and poison-service advice, do not wait for symptoms or complete interview. Source specifies 15–20 min; no exact time exported into this focused text. Respiratory arrest or other immediate danger follows emergency services.",
+          "url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "catalog_sha256": "4866ad40c9059280f956b85981f9667017ae61d05ffb1e88453885a42a0840cf",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-22",
+          "verified_url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "verified_location": "First steps; Calling Poison Help",
+          "terms_url": "https://www.hhs.gov/digital/policies/disclaimers/index.html",
+          "focus_start": 638,
+          "focus_end": 778
+        }
+      ],
+      "section_sha256": "a28d456b01aafc67c9db9863cad2d43f87aa5bb56f75da9c64b78f262cb4a3fe",
+      "focus_start": 638,
+      "focus_end": 778,
+      "review_sha256": "a6e750ed03666b5791b6e744696a9d8a7cc999be525a3282d0fe63d0130523fe"
     }
   ]
 }

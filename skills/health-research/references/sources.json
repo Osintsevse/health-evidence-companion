@@ -2497,8 +2497,8 @@
     "title": "First aid: Act fast!",
     "url": "https://www.poison.org/first-aid-for-poisonings",
     "region": "US National Capital Poison Center",
-    "retrieval_status": "relevant_sections_opened_and_read",
-    "use": "US number; eye/skin irrigation; caustic exception",
+    "retrieval_status": "historical relevant sections opened and read; 2026-12-22 terms-only review, policy-held for active knowledge reuse",
+    "use": "Bibliographic history only. See later clinical source-review record and permitted independent sources.",
     "checked_on": "2026-10-09"
   },
   {
@@ -2515,8 +2515,8 @@
     "title": "What is naloxone?",
     "url": "https://www.poison.org/articles/what-is-naloxone",
     "region": "US National Capital Poison Center",
-    "retrieval_status": "relevant_sections_opened_and_read",
-    "use": "Temporary reversal; product/local instructions; emergency assessment after response",
+    "retrieval_status": "historical relevant sections opened and read; 2026-12-22 terms-only review, policy-held for active knowledge reuse",
+    "use": "Bibliographic history only. See later clinical source-review record and permitted independent sources.",
     "checked_on": "2026-10-09"
   },
   {
@@ -2587,8 +2587,8 @@
     "title": "EpiPen Adrenaline (Epinephrine) Auto-Injector 0.3mg SmPC",
     "url": "https://www.medicines.org.uk/emc/medicine/26974",
     "region": "UK product label",
-    "retrieval_status": "relevant_sections_opened_and_read",
-    "use": "Outer thigh, actual device instructions, 3-second hold",
+    "retrieval_status": "historical relevant sections opened and read; 2026-12-22 terms-only review, policy-held for active knowledge reuse",
+    "use": "Bibliographic history only. See later clinical source-review record and permitted independent sources.",
     "checked_on": "2026-10-09"
   },
   {
@@ -5053,8 +5053,8 @@
     "title": "National Capital Poison Center button battery ingestion triage and treatment guideline",
     "url": "https://www.poison.org/battery/guideline",
     "region": "US",
-    "retrieval_status": "relevant_sections_opened_and_read",
-    "use": "Immediate care, conditional honey protocol, no delayed symptom waiting",
+    "retrieval_status": "historical relevant sections opened and read; 2026-12-22 website terms review; policy-held, no active source text use",
+    "use": "Bibliographic history only. US CPSC S1279 provides the current permitted public safety pointer.",
     "checked_on": "2026-10-09"
   },
   {
@@ -11500,5 +11500,23 @@
     "retrieval_status": "Updated June 4, 2026. Read the life-threatening symptoms section, including breathing difficulty and uncontrolled bleeding.",
     "use": "Interrupt history intake for immediate emergency help.",
     "checked_on": "2026-12-21"
+  },
+  {
+    "id": "S1279",
+    "title": "US Consumer Product Safety Commission — Button Cell and Coin Batteries",
+    "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+    "region": "US",
+    "retrieval_status": "Read Avoid swallowing button cell or coin batteries section; immediate medical attention and conditional honey protocol.",
+    "use": "Emergency assessment without delay; US conditional honey adjunct, age, time, amount, frequency and maximum doses.",
+    "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1280",
+    "title": "US HRSA - Poison Help: What You Can Do",
+    "url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+    "region": "US",
+    "retrieval_status": "Read first steps, calling Poison Help and information to report.",
+    "use": "Local US poison hotline immediately before symptoms, running-water skin/eye irrigation for 15–20 minutes, product and exposure details. No substance-specific oral dilution recommendation.",
+    "checked_on": "2026-12-22"
   }
 ]

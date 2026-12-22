@@ -2241,8 +2241,8 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S278 - First aid: Act fast!
 - URL: https://www.poison.org/first-aid-for-poisonings
 - Region: US National Capital Poison Center
-- Reading status: relevant_sections_opened_and_read
-- Purpose: US number; eye/skin irrigation; caustic exception
+- Reading status: historical relevant sections opened and read; 2026-12-22 terms-only review, policy-held for active knowledge reuse
+- Purpose: Bibliographic history only. See later clinical source-review record and permitted independent sources.
 - Checked: 2026-10-09
 - Active-use disposition: not_determined (not a permission grant)
 
@@ -2257,8 +2257,8 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S280 - What is naloxone?
 - URL: https://www.poison.org/articles/what-is-naloxone
 - Region: US National Capital Poison Center
-- Reading status: relevant_sections_opened_and_read
-- Purpose: Temporary reversal; product/local instructions; emergency assessment after response
+- Reading status: historical relevant sections opened and read; 2026-12-22 terms-only review, policy-held for active knowledge reuse
+- Purpose: Bibliographic history only. See later clinical source-review record and permitted independent sources.
 - Checked: 2026-10-09
 - Active-use disposition: not_determined (not a permission grant)
 
@@ -2321,8 +2321,8 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S288 - EpiPen Adrenaline (Epinephrine) Auto-Injector 0.3mg SmPC
 - URL: https://www.medicines.org.uk/emc/medicine/26974
 - Region: UK product label
-- Reading status: relevant_sections_opened_and_read
-- Purpose: Outer thigh, actual device instructions, 3-second hold
+- Reading status: historical relevant sections opened and read; 2026-12-22 terms-only review, policy-held for active knowledge reuse
+- Purpose: Bibliographic history only. See later clinical source-review record and permitted independent sources.
 - Checked: 2026-10-09
 - Active-use disposition: not_determined (not a permission grant)
 
@@ -4513,8 +4513,8 @@ The clinical navigation extension has additional reading records in knowledge/cl
 ### S562 - National Capital Poison Center button battery ingestion triage and treatment guideline
 - URL: https://www.poison.org/battery/guideline
 - Region: US
-- Reading status: relevant_sections_opened_and_read
-- Purpose: Immediate care, conditional honey protocol, no delayed symptom waiting
+- Reading status: historical relevant sections opened and read; 2026-12-22 website terms review; policy-held, no active source text use
+- Purpose: Bibliographic history only. US CPSC S1279 provides the current permitted public safety pointer.
 - Checked: 2026-10-09
 - Active-use disposition: not_determined (not a permission grant)
 
@@ -10244,4 +10244,20 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Reading status: Updated June 4, 2026. Read the life-threatening symptoms section, including breathing difficulty and uncontrolled bleeding.
 - Purpose: Interrupt history intake for immediate emergency help.
 - Checked: 2026-12-21
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1279 - US Consumer Product Safety Commission — Button Cell and Coin Batteries
+- URL: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center
+- Region: US
+- Reading status: Read Avoid swallowing button cell or coin batteries section; immediate medical attention and conditional honey protocol.
+- Purpose: Emergency assessment without delay; US conditional honey adjunct, age, time, amount, frequency and maximum doses.
+- Checked: 2026-12-22
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1280 - US HRSA - Poison Help: What You Can Do
+- URL: https://poisonhelp.hrsa.gov/what-you-can-do
+- Region: US
+- Reading status: Read first steps, calling Poison Help and information to report.
+- Purpose: Local US poison hotline immediately before symptoms, running-water skin/eye irrigation for 15–20 minutes, product and exposure details. No substance-specific oral dilution recommendation.
+- Checked: 2026-12-22
 - Active-use disposition: not_determined (not a permission grant)
