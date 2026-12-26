@@ -256,9 +256,11 @@ class KnowledgeSearchTests(unittest.TestCase):
         for note in ('search-aliases.json', 'clinical/SYMPTOMS.md', 'clinical/ORGAN_SYSTEMS.md'):
             self.write(note, (knowledge / note).read_text(encoding='utf-8'))
         self.write('43_SPEECH.md', '# Speech and stroke\nSudden speech changes.\n')
-        for query in (
+        sudden = (
             '\u0432\u0447\u0435\u0440\u0430 \u0432\u043d\u0435\u0437\u0430\u043f\u043d\u043e \u043f\u0435\u0440\u0435\u0441\u0442\u0430\u043b \u0441\u043b\u044b\u0448\u0430\u0442\u044c \u043e\u0434\u043d\u0438\u043c \u0443\u0445\u043e\u043c',
             '\u0432\u043d\u0435\u0437\u0430\u043f\u043d\u043e \u043f\u0440\u043e\u043f\u0430\u043b \u0441\u043b\u0443\u0445 \u043d\u0430 \u043e\u0434\u043d\u043e \u0443\u0445\u043e',
+        )
+        for query in sudden + (
             '\u043f\u0440\u0430\u0432\u043e\u0435 \u0443\u0445\u043e \u043d\u0435 \u0441\u043b\u044b\u0448\u0438\u0442',
             '\u0440\u0435\u0437\u043a\u043e \u043e\u0433\u043b\u043e\u0445\u043b\u043e \u043b\u0435\u0432\u043e\u0435 \u0443\u0445\u043e',
             'odjednom ne \u010dujem na jedno uvo',
@@ -269,7 +271,11 @@ class KnowledgeSearchTests(unittest.TestCase):
         ):
             with self.subTest(query=query):
                 hit = searcher.search(self.root, query, limit=1)['results'][0]
-                self.assertEqual(hit['heading'], 'Sudden or progressive hearing loss')
+                if query in sudden:
+                    self.assertTrue(hit['heading'].startswith('ENT-1 '), hit['heading'])
+                    self.assertIn('immediate medical assessment', hit['snippet'])
+                else:
+                    self.assertEqual(hit['heading'], 'Sudden or progressive hearing loss')
         for query in ('speech in noise', '\u043f\u043b\u043e\u0445\u043e \u0440\u0430\u0437\u0431\u0438\u0440\u0430\u044e \u0440\u0435\u0447\u044c \u0432 \u0448\u0443\u043c\u0435', 'te\u0161ko razumem govor u buci'):
             with self.subTest(query=query):
                 hit = searcher.search(self.root, query, limit=1)['results'][0]
