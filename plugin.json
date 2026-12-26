@@ -66,7 +66,7 @@
       },
       "onboardingSkill": "./skills/health-explain/SKILL.md",
       "publication": {
-        "release_notes": "Version 0.18.0 adds multilingual source discovery, topic and claim lookup, and checks for conflicting evidence metadata."
+        "release_notes": "Version 0.20.0 adds checked file archive access, document search, a follow-up register and missing reader page repair."
       }
     }
   }
