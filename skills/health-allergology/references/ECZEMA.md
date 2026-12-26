@@ -1,0 +1,120 @@
+# Atopic dermatitis, dyshidrotic eczema and recurrent hand disease
+
+A new painful eruption over eczema changes the urgency. A familiar crop of intensely itchy palm blisters raises a different question. Ask first what changed, how fast, whether the person is ill and whether the eyes or mouth are affected. Skip further questions when urgent action is clear. [S1112] [S1129] [S1337]
+
+## When should someone seek help now?
+
+- **Emergency care now for suspected eczema herpeticum.** A sudden cluster of similar painful blisters or small round, punched-out sores on eczematous skin can signal spreading herpes simplex. Fever can be absent and older spots can crust. Bacteria can coexist. Early antiviral assessment matters. Do not wait for a photo, laboratory result or response to an antibiotic. A child with hand, foot and mouth disease can have a similar eruption. These cannot be reliably separated by chat. [S1337] [S1358]
+- **Protect vision.** Flag lesions near an eye immediately to the emergency team for ophthalmology assessment. Suspected herpes of the eye needs urgent same-day eye care. A red eye with altered sight or pain on looking at light needs emergency assessment now. [S1337] [S1340] [S478]
+- **Call emergency services now** for suspected skin infection accompanied by confusion, fast breathing, very high temperature, shaking chills, faintness or new purple patches. Widespread blistering or peeling, especially with mouth or eye sores after a new medicine, also needs immediate hospital care. Severe skin infection under immunosuppression is an emergency. [S1117] [S488] [S1358]
+- **Possible anaphylaxis** after food, gloves or medicine with sudden tongue or throat swelling, breathing difficulty or collapse requires immediate prescribed emergency adrenaline if available and an ambulance now. Follow the device instructions. Do not wait for a rash. Lie down, on the left side in pregnancy. Raise the shoulders or sit up slowly if breathing is difficult. Avoid standing or walking. [S177] [S333] [S1349]
+- **Seek urgent assessment today** for new blistering, crusting, oozing, pus, pain, swelling, heat, rapid deterioration or fever with atopic eczema. On darker skin, compare with nearby skin and ask about warmth and tenderness even if redness is hard to see. Use the emergency actions above if applicable. [S1112] [S1117]
+
+## Does a crust or positive skin swab mean antibiotics will help?
+
+A clinician needs to distinguish inflamed eczema, bacterial infection, cellulitis and viral disease. Paediatric emergency guidance supports targeted testing and antibiotics for a superimposed bacterial infection. A positive bacterial culture alone cannot settle which problem is driving symptoms. Avoid using leftover medicines. [S1337] [S1342]
+
+The UK CREAM trial randomised 113 community children aged 3 months to under 8 years with suspected infection. Many had *S. aureus* on a swab. Everyone received usual emollient and topical steroid care. After a week of added oral flucloxacillin or topical fusidic acid, symptom scores at two weeks differed from placebo by +1.52 points (95% confidence interval −1.35 to 4.40) and +1.49 (−1.55 to 4.53) respectively. Higher scores meant worse symptoms. Both intervals include no difference and exclude the trial’s 3.4-point benchmark for a meaningful benefit. Recruitment fell short and severe infection was often excluded. These data cannot justify delaying care for cellulitis, systemic illness or possible herpes. [S1342] [S1117] [S1337]
+
+## How do we recognise a likely atopic pattern and measure its burden?
+
+Itch, recurrence and the distribution over time guide clinical assessment. Infants often have face, neck or outer limb involvement. Ask about current or previous elbow or knee crease disease, thickening from rubbing and adult face, neck, hand or foot symptoms. Skin may look lighter, darker, purple or grey. Dryness and family atopy support the history. Normal total IgE can coexist with atopic dermatitis (AD). Elevated IgE alone cannot establish AD or identify its cause. [S1335] [S1337] [S1112]
+
+Ask what itch interrupts, how often sleep breaks, which tasks hurt, how much school or work is missed and what gets in the way of treatment. Ask children privately when appropriate about teasing and distress. Even limited hand disease may prevent work. Poor control, diagnostic uncertainty or substantial disruption warrants review and possible dermatology referral. [S1337] [S1338] [S1358] [S1112]
+
+A UK cohort linked childhood rash with bullying, with limited information on rash severity and timing. A separate industry-sponsored single-visit study found average attention performance near population norms in 44 adolescents with moderate to severe AD. It excluded diagnosed ADHD. Neither result explains an individual’s inattention. Address skin pain and sleep while exploring persistent learning or developmental concerns separately. Offer a manageable routine and choices of texture. [S1357] [S1356] [S1352]
+
+## Which moisturiser is worth using?
+
+For established eczema, choose a tolerated fragrance-free emollient that fits the day, use it regularly between flares and cleanse gently with lukewarm water and a suitable soap substitute. Ask about stinging, stickiness, cost and whether a product repeatedly worsens the rash. Review possible contact allergy if needed. Active inflammation may also require prescribed treatment. [S1336] [S1112] [S1338]
+
+The UK BEE trial compared lotions, creams, gels and ointments alongside usual care in 550 children aged 6 months to 12 years. In 524 analysed, no type clearly outperformed the others on average symptom scores over 16 weeks. For ointment versus lotion the adjusted difference was −0.01 points (95% CI −0.93 to 0.91). Families knew the treatment and individual preferences varied. This leaves room for a particular formulation to suit one child better. [S1352]
+
+A separate synthesis found a small average reduction in water loss through skin across nine studies (standardised mean difference −0.27, 95% CI −0.43 to −0.12). Short follow-up and uncertain blinding limit interpretation. A barrier measurement cannot tell a family how much sleep they will regain. [S1355]
+
+**Fire safety applies even to paraffin-free products.** Dried residue on clothing, dressings or bedding increases ignition risk. Keep away from smoking and flames. Washing may leave residue. [S1360] [S1112]
+
+## How should a flare plan differ from maintenance?
+
+Ask for the product name, active ingredient, strength, vehicle, body site, age, actual frequency and duration, previous response and the written plan. A clinician selects a topical corticosteroid for active inflammation. At frequently relapsing sites, the clinician may plan intermittent anti-inflammatory maintenance after control. Clarify the switch and review date. Regional guidance differs on flare frequency. Avoid combining instructions from different products or settings. [S1336] [S1337] [S1341]
+
+Face, eyelids and folds need particular caution with strong or prolonged steroid exposure because skin can thin. Ask about steroid-sparing topical calcineurin inhibitors such as tacrolimus or pimecrolimus, local age limits and initial burning. Wet wraps require specific instruction. Do not improvise steroid dilutions, occlusive coverings or transfer a hand prescription to eyelids. In pregnancy or breastfeeding, check the actual product. For example, NHS advice on skin hydrocortisone recommends professional review and removal of cream from the breast before feeding. [S1336] [S1341] [S1359]
+
+**When symptoms return after stopping**, record timing, location and sensations. Relapse is common. New burning, stinging, peeling or colour changes extending beyond treated skin after prolonged frequent use of strong steroids raise concern about topical steroid withdrawal. Its frequency is uncertain. Reassess infection, contact allergy and the original diagnosis. UK advice for recurrence within two weeks is to consult the prescriber before restarting unless explicit prior instructions cover this. Seek medical advice before retreating spreading burning skin. Avoid abrupt unsupervised changes to prolonged treatment. [S1341] [S1359] [S1338] [S1112]
+
+## Is a food or pollen test enough to change the diet?
+
+Separate reproducible hives, vomiting or airway symptoms after a food from local irritation where food touched a baby’s face and from a fluctuating eczema course. Record timing, food form, prior tolerance and other symptoms. Separate seasonal nose and eye symptoms from skin flares. Antihistamines may help allergic rhinitis but offer little relief of eczema itch in children. [S333] [S1337]
+
+A positive food-specific IgE test can reflect sensitisation without illness. A negative skin-prick test cannot clear a home challenge after a convincing reaction. Seek targeted allergy assessment. Avoid broad exclusions based on panels or a pollen allergy. Keep tolerated foods in the diet unless clinically advised otherwise. Discuss nutrition and growth if intake is narrowing. [S691] [S692] [S1336] [S602] [S333]
+
+Prioritise follow-up for moderate to severe eczema starting before 6 months. For a baby approaching complementary feeding, check developmental readiness and seek timely guidance before peanut introduction with severe eczema or egg allergy. Some countries advise consultation for a broader group. Avoid blanket delay and do not turn prevention advice into re-exposure after symptoms. [S1337] [S818] [S602] [S692]
+
+## Can daily moisturiser prevent eczema in a healthy newborn?
+
+This question concerns primary prevention. Continue appropriate care for established disease. Two randomised studies asked different questions. [S1352] [S1353] [S1354]
+
+- UK BEEP enrolled 1,394 high-risk term infants. Daily emollient in the first year plus advice was compared with advice alone. At age two, masked assessment found eczema in the preceding year in 139/598 versus 150/612. The adjusted difference was −1.2 percentage points (95% CI −5.9 to 3.6). The first-year skin infection rate was higher with emollient (adjusted rate ratio 1.55, 95% CI 1.15 to 2.09). [S1353]
+- US CASCADE enrolled a broader population. Families chose among five emollients for daily use through age two. Controls could moisturise dry skin. ClinicalTrials.gov reports fewer clinician-recorded diagnoses by age two (adjusted risk ratio 0.84, 95% CI 0.73 to 0.97). Of 1,228 in the primary analysis, 199 outcomes were imputed. A secondary parent assessment using modified criteria was less precise (0.86, 0.65 to 1.15). The chart-based infection outcome (0.92, 0.73 to 1.17) counted affected children, whereas BEEP counted episodes over time. [S1354]
+
+Different populations, duration, outcome definitions and missing data limit direct comparisons. These findings leave uncertainty about which babies might benefit and do not support promising prevention to every family. [S1353] [S1354]
+
+## Could recurrent blisters on palms or soles be pompholyx?
+
+Dyshidrotic eczema, also called pompholyx or vesicular hand eczema when it affects the hands, often causes intensely itchy, deep little blisters on both palms or the sides of fingers. Soles can be involved. Episodes may last two to three weeks, then peel and crack. Avoid bursting the blisters. Protect the skin and use a tolerated emollient. Seek review for a first episode, a change from the usual pattern, recurrence, loss of function or suspected infection. [S1129] [S1338]
+
+- One newly painful swollen fingertip with grouped blisters raises concern about herpetic whitlow. Seek prompt assessment. Keep it covered, avoid contact with eyes and other people’s skin and do not squeeze or drain it. Increasing heat, swelling or illness raises urgency. [S1339] [S1117]
+- Examine the feet and the rest of the skin, especially with one-sided hand scaling, toe-web changes or poor response to treatment. A clinician may test for a fungal infection of the hand or foot. Foot fungus can also trigger a separate inflammatory rash on the hands. Avoid self-starting a steroid on suspected ringworm. [S1338] [S925]
+- Thick scaly plaques, pustules or itching among close contacts can change the assessment toward psoriasis, palmoplantar pustulosis or scabies. Ask for an examination. A photograph cannot settle the diagnosis. [S1338] [S1337]
+
+## What should be investigated when hand eczema keeps returning?
+
+Blisters describe the appearance. Wet work, irritant damage, delayed contact allergy and underlying atopy can overlap. Disease lasting more than three months or relapsing at least twice a year is commonly termed chronic hand eczema (CHE). Investigate severe or disabling symptoms sooner. [S1338] [S1358]
+
+Map work, hobbies and household tasks to symptoms on workdays and days off. Include detergents, repeated washing, gloves, time spent with damp hands, personal care products and topical medicines. Bring ingredient lists and workplace safety data sheets. Reduce avoidable contact first. Ask occupational health about hazard-specific gloves, task and fit, safe breaks and suitable liners for sweat. Preserve required protection, hygiene and infection control. No glove material protects against every chemical. [S1338] [S1348]
+
+**Timing changes the kind of allergy assessment.** Hives or wheezing soon after natural rubber latex exposure can reflect immediate protein allergy. Delayed eczema can follow contact with rubber accelerators, including thiurams. Sweating and friction can also aggravate irritation. Avoid deliberate re-exposure. Use the emergency pathway for breathing symptoms. [S1349] [S1338] [S177]
+
+For suspected delayed allergy, persistent CHE or poor response, discuss dermatologist-led patch testing. Standard allergens may need supplementing with workplace or product-specific candidates. Delayed readings and a plausible current exposure in the right location matter. A positive result may be incidental and a negative series can miss a cause. Patch testing does not answer an immediate food or latex question. Avoid testing chemicals at home. [S1338] [S1124] [S1349] [S333]
+
+## When does delgocitinib evidence apply?
+
+The EU and US product information checked in December 2026 covers delgocitinib 20 mg/g cream (Anzupgo) from age 12 for moderate to severe CHE when topical corticosteroids are unsuitable or insufficient. The treatment area is the hands and wrists. A sole eruption or isolated first blister does not meet that description. Verify the local label and diagnosis with the prescriber. The EU stopping criterion for no improvement after 12 continuous weeks differs from the 16-week trial endpoint. Discuss it promptly if it applies. [S1343] [S1350]
+
+Before treatment, review infections, vaccines, other immune therapies and skin cancer history. US labelling advises avoiding use during active or serious infection and avoiding combinations with other JAK inhibitors or potent immunosuppressants. Check live vaccine timing with the clinician and arrange periodic checks of treated skin. EU information discourages layering topical medicines on the same site, favours avoidance in pregnancy and includes precautions against transferring cream to infants or the nipple. Oral alitretinoin, a separate option in some settings for severe CHE, is teratogenic and contraindicated in pregnancy. Check the local pregnancy prevention programme with the specialist. [S1350] [S1343] [S1344]
+
+## Why do the European and US numbers look different?
+
+In adult DELTA 1 and 2 trials, the endpoint required an investigator rating of clear or almost clear with at least two grades of improvement at week 16. Delgocitinib versus the cream vehicle yielded 64/325 versus 16/162 responders and 91/313 versus 11/159. The US label reports gains of 10 and 22 percentage points respectively (95% CIs 4 to 16 and 16 to 29). Rescue therapy, permanent discontinuation and missing responses counted as failure. Only 9.1% had vesicular eczema as their main subtype. [S1343] [S1350]
+
+For the same endpoint in DELTA TEEN, ages 12 to 17, the response counts were 47/74 and 7/24 (63.5% and 29.2% in the EU report). The US table shows the same counts and Bayesian estimates of 63% and 25%. The model incorporated information from both adult trials. Its estimated gain was 38 percentage points (95% credible interval 14 to 58). Count the adolescent trial once. Its small control group and limited representation of primary vesicular eczema (7.1%) preclude a reliable pompholyx-specific prediction. [S1343] [S1350] [S1351]
+
+An active comparison, DELTA FORCE, randomised 513 adults with severe CHE. At week 12, adjusted mean Hand Eczema Severity Index changes were −67.6 with cream and −51.5 with oral alitretinoin (standard errors 3.37 and 3.36, analysis groups 250 and 253). Assessors were blinded. Permanent discontinuation differed (13.4% versus 35.9%) and worst observations were carried forward after discontinuation, rescue or missing data. This complicates interpretation of the apparent advantage. It cannot establish the best long-term treatment for every subtype. [S1343]
+
+## When does atopic disease change the specialist discussion?
+
+With persistent impairment, check application technique, tolerance, diagnosis, ongoing exposure and infection before discussing specialist systemic options. Agree on what improvement should look like for itch, sleep, function and visible disease. Avoid chronic systemic corticosteroids for routine AD management. Switching targeted treatments or combining immune therapies needs a specific risk and label review. Some evidence on switching comes from small observational studies. [S1336] [S1338] [S1361]
+
+For candidates for systemic therapy, the EU dupilumab indication includes severe AD at ages 6 months to 11 years and moderate to severe AD from age 12. AD-1924 enrolled 133 adults and adolescents with moderate to severe **atopic** hand and foot dermatitis and inadequate response or intolerance to topical therapy. At 16 weeks, 40.3% on dupilumab and 16.7% on placebo were clear or almost clear (difference 23.6 percentage points, 95% CI 8.84 to 38.42). A separate itch endpoint improved by at least four points in 52.2% versus 13.6% (difference 38.6 percentage points, 95% CI 24.06 to 53.15). This was a different population, endpoint and comparator from the CHE trials. Avoid ranking medicines by these percentages. [S1346] [S1343]
+
+Ask promptly about new or worsening eye symptoms on dupilumab. Arrange urgent assessment for eye pain and immediate emergency assessment for red eye with vision change or light sensitivity. Review live vaccine timing, pregnancy plans and coexisting asthma with the prescriber. Do not independently change asthma therapy. [S1346] [S1347] [S478]
+
+## Can eye symptoms be put down to pollen?
+
+Ask whether the problem involves itchy eyelid skin, the eye itself or both. Atopic disease can accompany blepharitis, allergic conjunctivitis, corneal inflammation and ocular surface infection. Seasonal timing alone cannot distinguish these. Dupilumab users should report new or worsening symptoms promptly because keratitis can threaten sight. A red eye in a contact lens wearer needs urgent assessment even with apparently normal vision. Leave lenses out while symptomatic. [S1364] [S1347] [S478]
+
+Vision change or light sensitivity with a red eye warrants emergency assessment now. Painful red eye requires urgent same-day care. Suspected eczema herpeticum near the eye requires emergency care and ophthalmology input. Do not put skin creams in the eye or improvise steroid eye drops. Ask the prescriber about eyelid treatment, especially with prolonged exposure to potent steroids. [S1337] [S1340] [S478] [S1336] [S1341]
+
+## Which safety questions matter before an oral JAK inhibitor?
+
+For the systemic Janus kinase (JAK) medicines in its review, EMA restricts use to situations without suitable alternatives in people aged 65 or older, current or long-term former smokers and those at increased cardiovascular or cancer risk. Review serious infection and clot risks too. Data from rheumatoid arthritis informed these precautions. They cannot quantify an individual’s absolute AD risk or substitute for a topical medicine’s own label. [S1345] [S1350]
+
+With oral upadacitinib (Rinvoq), ask about prior clots, combined hormonal contraception, hormone replacement therapy, major surgery and immobility. Include all prescribers in planning. EU information contraindicates use in pregnancy and with active tuberculosis or serious active infection, and advises against use while breastfeeding. Discuss pregnancy prevention, other immune therapies, tuberculosis and hepatitis screening, vaccines, blood counts, liver tests and lipids with the treating team. Verify the actual regional product and current guidance. [S1362] [S1361]
+
+New one-sided leg pain and swelling warrant urgent assessment for a clot. **Call emergency services now** for sudden breathing difficulty or chest pain, with or without leg symptoms. Do not drive yourself. [S1362] [S522] [S1270]
+
+## Reading limits and credits
+
+Selected evidence checked on 26 December 2026. US, EU, UK, Australian and Korean materials have different scopes. Check current local recommendations, access and product information before applying any claim. The Serbian product file is a bibliographic lead only [S1363]. Current Russian clinical guidance was not independently verified. ClinicalTrials.gov results [S1351] [S1354] reflect the database processed on 22 December 2026. Check current records before reuse.
+
+Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence. CDC materials are freely available online. Use implies no endorsement by CDC, ATSDR, HHS or the US government.

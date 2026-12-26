@@ -1431,10 +1431,10 @@
           "focus_end": 173
         }
       ],
-      "section_sha256": "f4b178b4530c69bc119a6e62c285c8779c5fab05635b5ea2a0524a517585b988",
+      "section_sha256": "d52f208bb458ab5be2602d7a09543771b9e46000601490f13b07ef4aca57560b",
       "focus_start": 136,
       "focus_end": 173,
-      "review_sha256": "616044d43854cee069d54dc65248a172cb2c8c8086fb26ea089e08c9a3ddfbec"
+      "review_sha256": "29d536f2d3d57f718ac4ce8bdb0ca713c7e56cd1c122028631146935bece7fdd"
     },
     {
       "claim_id": "medical-note.15-allergology-6cf72391",

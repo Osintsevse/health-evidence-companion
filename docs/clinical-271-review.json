@@ -316,7 +316,7 @@
     },
     {
       "section_id": "949c83f38a7429b57a1edfd5",
-      "content_sha256": "f4b178b4530c69bc119a6e62c285c8779c5fab05635b5ea2a0524a517585b988",
+      "content_sha256": "d52f208bb458ab5be2602d7a09543771b9e46000601490f13b07ef4aca57560b",
       "decision": "partial",
       "source_ids": [
         "medical:S177"

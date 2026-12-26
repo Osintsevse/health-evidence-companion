@@ -58,3 +58,5 @@ Address emergencies first. For other questions, open only the relevant section. 
 - [Harm reduction and dependence](references/HARMFUL_HABITS.md)
 
 After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.
+
+For lifelong attention or social communication differences, see [autism and ADHD](references/NEURODEVELOPMENT.md). Assess new loss of skills, distress and safety first.

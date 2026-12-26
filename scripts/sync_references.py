@@ -106,7 +106,8 @@ CLINICAL_TOPICS = ['EMERGENCY','MEDICINES','NUTRITION','ANATOMY','CHRONIC','NEUR
                    'LIVING_WITH_CONDITIONS', 'MULTIMORBIDITY', 'AFTER_SURGERY', 'OPERATIONS',
                    'PERIOPERATIVE', 'ORGAN_SYSTEMS', 'SEXUAL_HEALTH', 'DERMATOLOGY',
                    'OPEN_SOURCES', 'JOURNAL_APPRAISAL', 'WEEKLY_ACTIVITY', 'CHOOSING_ACTIVITIES',
-                   'YOGA', 'HABITS', 'HARMFUL_HABITS']
+                   'YOGA', 'HABITS', 'HARMFUL_HABITS',
+                   'CERVICAL_PRECANCER', 'ECZEMA', 'BILIARY', 'WEED_POLLEN', 'NEURODEVELOPMENT']
 CLINICAL_PACK = ['knowledge/clinical/'+name+'.md' for name in CLINICAL_TOPICS] + [
     'knowledge/clinical/VERIFY_EVIDENCE.md', 'knowledge/clinical/CLINICAL_INDEX.md','knowledge/clinical/navigation.json',
     'knowledge/clinical/routes.json','knowledge/clinical/source-review.json','knowledge/clinical/claim-review.json',
@@ -122,7 +123,8 @@ for _skill in MAP:
 
 MAP['health-history-intake'] += ['docs/history-questionnaire.md', 'docs/history-interview.md']
 MAP['health-feedback'] = ['docs/feedback.md']
-MAP['health-contribute'] += ['docs/feedback.md']
+MAP['health-contribute'] += ['docs/feedback.md', 'docs/research-queue.md']
+MAP['health-research'] += ['docs/research-queue.md']
 
 for _skill in ['health-explain','health-record-design','health-record-import','health-research','health-contribute']:
     MAP[_skill] += ['knowledge/38_BLOOD_PRESSURE_AND_MEASUREMENT.md']
@@ -162,6 +164,7 @@ MAP['health-allergology'] = COMMON + [
     'knowledge/05_ALLERGY_SKIN_EYES.md', 'knowledge/15_ALLERGOLOGY.md',
     'knowledge/44_LABS_BP_ALLERGY_CHILDREN.md', 'knowledge/clinical/EMERGENCY.md',
     'knowledge/clinical/IMMUNE_HEALTH.md', 'knowledge/clinical/VERIFY_EVIDENCE.md',
+    'knowledge/clinical/ECZEMA.md', 'knowledge/clinical/WEED_POLLEN.md',
     'knowledge/clinical/DERMATOLOGY.md', 'knowledge/clinical/LIVING_WITH_CONDITIONS.md',
     'knowledge/clinical/JOURNAL_APPRAISAL.md', 'knowledge/clinical/AFTER_SURGERY.md',
     'knowledge/clinical/source-review.json', 'docs/medical-source-attribution.md',

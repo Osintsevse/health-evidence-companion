@@ -66,3 +66,5 @@ For cuff choice, BP readings or charts, follow [blood pressure and measurement](
 ## Longevity evidence
 
 For longevity, ageing, smoking cessation or rejuvenation, read [the longevity entry](references/57_LONGEVITY_AND_PREVENTION.md) and the relevant full card in `references/longevity/`. Use the [statistics guide](references/longevity/40_STATISTICS_GUIDE.md) for numbers. Report reading scope, outcome, denominator, comparator, duration and uncertainty. Separate observational findings, randomized outcomes, biomarkers, animal results and sponsor reports. Recheck changing trials. Never predict personal breakthroughs or prescribe experimental regimens.
+
+Use [biliary pain](references/BILIARY.md) for gallbladder emptying and post-surgery symptoms. Distinguish [endometriosis](references/ENDOMETRIOSIS.md) from [cervical precancer](references/CERVICAL_PRECANCER.md). For overlapping developmental features see [autism and ADHD](references/NEURODEVELOPMENT.md).

@@ -50,3 +50,5 @@ For integrations consult [AI systems](references/08_MEDICAL_AI.md) or [free tool
 Use [learning resources](references/27_FOUNDATIONS_AND_LEARNING_INDEX.md) for foundations, books and lectures and [source maintenance](references/31_SOURCE_MAINTENANCE.md) for dated checks. Verify redistribution rights before including full texts. Draft original general evidence cards with health-contribute. Exclude real cases, even without names.
 
 After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.
+
+For time-limited work on open questions, consult the [research queue](references/research-queue.md). Record progress in the source project. Pending questions provide no clinical support.

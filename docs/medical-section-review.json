@@ -933,10 +933,10 @@
     {
       "section_id": "949c83f38a7429b57a1edfd5",
       "canonical_module": "knowledge/15_ALLERGOLOGY.md",
-      "content_sha256": "f4b178b4530c69bc119a6e62c285c8779c5fab05635b5ea2a0524a517585b988",
+      "content_sha256": "d52f208bb458ab5be2602d7a09543771b9e46000601490f13b07ef4aca57560b",
       "kind": "clinical",
-      "assessment": "Prioritizes suspected anaphylaxis, prescribed auto-injector and emergency assistance.",
-      "remaining": "Observation or discharge clearance requires separate guidance."
+      "assessment": "Prioritizes prescribed adrenaline and emergency help, distinguishing nasal and injectable rescue products.",
+      "remaining": "Follow the prescribed device plan. Discharge and observation remain separate decisions."
     },
     {
       "section_id": "6cf7239124a040c4a46c1cf4",
@@ -4629,10 +4629,10 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "085d5833fc6f614ce3b81a72c63387fd61a0662ebe787ab51c6055936dbabef1",
+      "content_sha256": "e2515fb4d44ca4612fcb1a17ee259d28bc769ad78185674ca6ae5127bfdf5214",
       "kind": "navigation",
-      "assessment": "Counts cases, routes and records by specialty.",
-      "remaining": "Overlapping sources are not independent studies."
+      "assessment": "Maps topics, evidence records, routes and scenarios after adding the specialty chapters.",
+      "remaining": "Counts indicate navigation coverage only. The target sources and populations still need review."
     },
     {
       "section_id": "6f2855fc0e331ac05067c5bf",
@@ -4725,10 +4725,10 @@
     {
       "section_id": "740fa28d1e7d093f1ad09a46",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "05eaf7772366d7b316a3fec529cb39184266c296674b00b19cd02c5a8fc942e4",
+      "content_sha256": "03c0009f6cb7843f449500a75cc0f8bb320e9b3c8c651e9bc122eef9d2eaa14c",
       "kind": "navigation",
-      "assessment": "Routes endometriosis treatment and fertility questions.",
-      "remaining": "Long-term and fertility outcomes remain uncertain."
+      "assessment": "Summarizes reading scope and selected evidence for Endometriosis, fertility and emerging evidence.",
+      "remaining": "Confirm the original section, specific evidence limits and current local guidance for Endometriosis, fertility and emerging evidence."
     },
     {
       "section_id": "16cec4ed35ad6e5403ccd248",
@@ -5453,10 +5453,10 @@
     {
       "section_id": "828ce1a2f11e39baba24173e",
       "canonical_module": "knowledge/clinical/EMERGENCY.md",
-      "content_sha256": "91995b41e65bf3f2ed727e32eb8fe0441b5c660eb73799288edd4f849cc77fa8",
+      "content_sha256": "3fcc50cbfc46c8dd3a7bddccb8660a7f2df7cdee3011dd554e340bbf1489d817",
       "kind": "workflow",
-      "assessment": "First response prioritizes immediate action before questions.",
-      "remaining": "Word limits are editorial conventions."
+      "assessment": "Leads with emergency action and the appropriate prescribed rescue device.",
+      "remaining": "Follow dispatcher and product-specific instructions."
     },
     {
       "section_id": "653a5557cf74fec1e0d05f81",
@@ -5509,10 +5509,10 @@
     {
       "section_id": "0c1fc6286c161214ed2ea404",
       "canonical_module": "knowledge/clinical/EMERGENCY.md",
-      "content_sha256": "7a5634d674faa8535bc44b46fcfac07fa2089a44aa3bbb78cbe08f6f5dbeabaa",
+      "content_sha256": "71028b58e65638fdcc289536fe618a6368046cbeaf4c5ac442f384b898193b27",
       "kind": "clinical",
-      "assessment": "Anaphylaxis response uses the prescribed injector and emergency assessment.",
-      "remaining": "Hold times vary by device and the repeat interval is jurisdiction-specific."
+      "assessment": "Distinguishes immediate use of prescribed adrenaline devices and emergency calls from repeat instructions.",
+      "remaining": "A nasal rescue product can have different instructions from an injector."
     },
     {
       "section_id": "4a7db2329878da9eb8804092",
@@ -5661,10 +5661,10 @@
     {
       "section_id": "2e036ac8c4a34e37822f3ef5",
       "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
-      "content_sha256": "9a463b7a2c98ddbf013d7c00b1d261e6275eb2c08810755e8b890f59bf77d946",
+      "content_sha256": "680c84b99a870c9a6b0056037eefad2edb11a2fa1144abd7ad407d4430cb7008",
       "kind": "navigation",
-      "assessment": "Frames endometriosis care around symptoms, anatomy and goals.",
-      "remaining": "Local product and reproductive context determine applicability."
+      "assessment": "Dates the selected expansion of imaging, fertility, pregnancy and trial interpretation.",
+      "remaining": "Previous review dates remain relevant outside the stated areas."
     },
     {
       "section_id": "e5d42ff8a9fcce17c9c88375",
@@ -5709,10 +5709,10 @@
     {
       "section_id": "4bd9b5ba1bce0981ffea92ce",
       "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
-      "content_sha256": "49fa9bf2ff36d1b866209d0c5ac606c1bf82b4afa96ca3f029a3b8926e8d74e2",
+      "content_sha256": "9ec49d282ebc466f544a8658d5406e0e0bf04ebf282ea4450924d0a18f4a0b4c",
       "kind": "method",
-      "assessment": "Evaluates prior response, alternatives and goals.",
-      "remaining": "An ineffective treatment warrants diagnostic reassessment."
+      "assessment": "Connects treatment goals and contraceptive risks with concurrent cervical disease.",
+      "remaining": "Contraceptive eligibility does not determine clearance for a specific endometriosis drug."
     },
     {
       "section_id": "db4a45e86a4f3394dea261d0",
@@ -5725,10 +5725,10 @@
     {
       "section_id": "99138bc382d552ca087becf3",
       "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
-      "content_sha256": "a3fd12e8063e1973179a1c49b4e0e9bc7621005172f75d649d9a4be0777e6258",
+      "content_sha256": "7f9ab08c58885f12f1ab37132d8e304fc5a8bb62a2e534e0a3fbe9c79f400d7b",
       "kind": "method",
-      "assessment": "Compares pivotal and comparative trial outcomes.",
-      "remaining": "Population composition limits transfer of recurrence estimates."
+      "assessment": "Separates responder endpoints, observed populations and postoperative retreatment events.",
+      "remaining": "Extension selection, inconsistent published wording and missing outcomes limit interpretation."
     },
     {
       "section_id": "bd21a53c4616e17348408c9d",
@@ -5741,10 +5741,10 @@
     {
       "section_id": "a76b880372541797b80705e6",
       "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
-      "content_sha256": "e7ee9ea5896b2d82f4edf301519830eab230435e5befc0318557c0899e80e0ed",
+      "content_sha256": "e63bb8bbb4cc5c360d9b9a5861acfd74863cf83557b7d31fa1f5d3209061b521",
       "kind": "method",
-      "assessment": "Chooses the fertility outcome before comparing interventions.",
-      "remaining": "Pain relief and improved pregnancy outcomes require distinct evidence."
+      "assessment": "Distinguishes weak ongoing-pregnancy guidance in stage I or II from surgery before assisted reproduction.",
+      "remaining": "Potential ovarian harm and live birth require separate assessment."
     },
     {
       "section_id": "b077942864bc82217eb5428b",
@@ -5773,10 +5773,10 @@
     {
       "section_id": "39bc20246f38e4f72f376206",
       "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
-      "content_sha256": "b7efa10a90e71d179d29da14144d1b5ee9f932e28d6e66e4c8fe5712bd869c4d",
+      "content_sha256": "1cb01ee0c2b3e9ff5e76b4b78c7e2adc92d064f00bd80958245d87262a72f3bb",
       "kind": "bibliography",
-      "assessment": "Registers primary trials and regulatory appraisals.",
-      "remaining": "Repeat appraisal of a submitted trial is not replication."
+      "assessment": "Records updated guideline, registry, trial and regulator reading alongside historical limits.",
+      "remaining": "Independent verification of reported counts does not replicate the trial."
     },
     {
       "section_id": "ddaf40fc1c79b4ffc5512953",
@@ -9113,6 +9113,582 @@
       "kind": "bibliography",
       "assessment": "Records targeted sensory-health search and the excluded retracted cohort analysis.",
       "remaining": "CHOICE results and two trials have limited reading depth."
+    },
+    {
+      "section_id": "6b9e2a26c756cc7e463239b2",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "276ee907eb5f721804df6d787dfd3ce2562122cf15a640483dfe0f8bac76de3d",
+      "kind": "navigation",
+      "assessment": "Frames biliary pain around the gallbladder, surgery and postoperative symptoms.",
+      "remaining": "Local urgent care, pregnancy and pediatric assessment require separate context."
+    },
+    {
+      "section_id": "080956a067d57bfadfc157af",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "c5501e978502c4916fecc2060a6c444ca46e80cfe3ddb2e8a9d7b953c59657eb",
+      "kind": "clinical",
+      "assessment": "Prioritizes severe pain, jaundice and possible acute complications.",
+      "remaining": "A previous functional label cannot rule out obstruction or pancreatitis."
+    },
+    {
+      "section_id": "97477f65f92e4bd238ea0bfc",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "29d622d2d5a151b40c8686c302ec1d2e39e903daac67c74b3a7078e48adc81ca",
+      "kind": "clinical",
+      "assessment": "Reconstructs the original diagnosis and distinguishes duct disease from gallbladder function.",
+      "remaining": "Prior wording and records may be ambiguous."
+    },
+    {
+      "section_id": "17302287ec0a018cac6b9d88",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "114565f769d425a7ef14848d68e72c3c278497c12b5f639cee80f9bde0bceee2",
+      "kind": "method",
+      "assessment": "Separates the Rome V adult discussion from earlier ejection fraction criteria.",
+      "remaining": "Test technique and the target population constrain interpretation."
+    },
+    {
+      "section_id": "8fa485bbecd837d5ea0f0f3e",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "a743e6c59b16f7ec01986c3abbd18d9e7bf70d619429c56f95b4dd0941a51c75",
+      "kind": "method",
+      "assessment": "Weighs surgery against continued evaluation across low and high ejection fractions.",
+      "remaining": "A scan result alone cannot predict individual relief."
+    },
+    {
+      "section_id": "1c96b2f48b4f22fcae82b6f5",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "67bb632d400a51e12724e62eb4ed4907f7b7ec2ec722db0ba23e5fc965c32c8e",
+      "kind": "clinical",
+      "assessment": "Addresses growth, school and competing explanations for pediatric symptoms.",
+      "remaining": "Adult definitions and surgical evidence cannot establish a pediatric indication."
+    },
+    {
+      "section_id": "324e0ef22f2c886e931276b9",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "8a72459cbd3d7de4827aae9ce8e987e772689ecb9495a89f65447feb618ce1d6",
+      "kind": "clinical",
+      "assessment": "Distinguishes acute complications from recurring pain after cholecystectomy.",
+      "remaining": "The timing and clinical findings determine the next investigation."
+    },
+    {
+      "section_id": "fbe18f3fde777012912c6f3b",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "1632c77efebf2ab5f87d17b45a42ded2e2b4cd821bf0bd64a0222b245ab033c5",
+      "kind": "clinical",
+      "assessment": "Triages watery diarrhea and discusses bile acid mechanisms after surgery.",
+      "remaining": "Dehydration or bleeding can change urgency and other causes remain possible."
+    },
+    {
+      "section_id": "1d46531166e2d3027e4a1b56",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "ab209ab3d57c1b52742f159d1ca290b80f788e41f0a7ce702efb3713d8ba3c91",
+      "kind": "clinical",
+      "assessment": "Separates selected ursodiol uses, eating patterns and contraceptive safety.",
+      "remaining": "Product and contraceptive guidance depends on indication and current disease."
+    },
+    {
+      "section_id": "c2c59c3c6b7a973da6fc5cec",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "31a99a2b31ec724db67040009f0ea11e26e325e18bbafe1607b4e7f79a63ca60",
+      "kind": "workflow",
+      "assessment": "Prepares questions on attack pattern, imaging, laboratory data and treatment goals.",
+      "remaining": "Original reports and specialist assessment are still needed."
+    },
+    {
+      "section_id": "f7c9d65fd319df07fd7fb0e8",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "61952b9001b9f51ab54c333401941a9705fc44c463941ffe1b182def1f469214",
+      "kind": "navigation",
+      "assessment": "Frames biopsy-confirmed CIN 2 with separate US and England pathways.",
+      "remaining": "Verify current local protocols and the treating service's plan."
+    },
+    {
+      "section_id": "8bd21b770484066ed9372ae2",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "f2ad415f0a198205aa0cc2b718899cbe848da5557f7fd1d759f17855ed93f39e",
+      "kind": "clinical",
+      "assessment": "Separates HPV detection, cytology, tissue grade, p16 and suspected invasion.",
+      "remaining": "The specimen and final pathology must be verified."
+    },
+    {
+      "section_id": "50165d2e62b7bdcb4600a620",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "259ed7eae3a14323457446e9fac9825c81badbada6adcfe9d44449e6a4dcd3ba",
+      "kind": "clinical",
+      "assessment": "Distinguishes age, visualization, canal findings and follow-up under observation.",
+      "remaining": "Pregnancy and immune compromise require separate assessment."
+    },
+    {
+      "section_id": "46cf7ac5845f3065b916b0b3",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "f0ffd44513954490044eb5a69cb2f50ca0b6c55a85426c8de4c6d03d35526807",
+      "kind": "method",
+      "assessment": "Contrasts short-term lesion progression with later invasive cancer diagnoses.",
+      "remaining": "Heterogeneous definitions and observational confounding limit individual predictions."
+    },
+    {
+      "section_id": "1211544297312b3b0179f45c",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "50d9306ebbb6a05a9c49e03211dd5e4d0b03bad66a4d5e64632fa7e7e7d01629",
+      "kind": "clinical",
+      "assessment": "Relates excision, pathology and pregnancy outcomes to cervical management.",
+      "remaining": "Subsequent birth cohorts cannot estimate chances of conception."
+    },
+    {
+      "section_id": "4409bc5957c1643ee37cb4f6",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "e5501a110a426b2b8cdf5d75ec0859a11eb1d08994f0f2b241fedad3cb262972",
+      "kind": "clinical",
+      "assessment": "Separates pregnancy colposcopy, indicated biopsies and postpartum review.",
+      "remaining": "Suspected invasion and acute pregnancy symptoms need expedited care."
+    },
+    {
+      "section_id": "64753c849bc77df6b7a5aa2b",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "287fb0bd74df25e21b71f3a51407da161c3bab3f086e60712fce78906364acf0",
+      "kind": "clinical",
+      "assessment": "Separates immediate recovery, margins and country-specific surveillance after treatment.",
+      "remaining": "Testing method, age and abnormal results can change follow-up."
+    },
+    {
+      "section_id": "5969ce035d60819ed798051c",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "63e39d26a00e8d1f527d088c7f8dede8e3b934258ae00459d3e759ff13f368c2",
+      "kind": "clinical",
+      "assessment": "Distinguishes self-collection from diagnostic assessment and offers consent-based adjustments.",
+      "remaining": "Monitoring after CIN 2 and actual immune exposure require specialist review."
+    },
+    {
+      "section_id": "e7b63ac6bfa29e2d60cd426e",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "99f2a4f2e625d38eb27195ff7074143351345a78ed30e06aaced7b1b11f60f04",
+      "kind": "clinical",
+      "assessment": "Connects contraceptive eligibility, bleeding and existing devices with cervical care.",
+      "remaining": "US contraception criteria cannot establish drug or procedure clearance."
+    },
+    {
+      "section_id": "72ce5502ce318094843504da",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "5f9ae09e8b0a6c440769f1c0d573064b58f4cc9dbcbb0fa192c110f04c6f5b04",
+      "kind": "clinical",
+      "assessment": "Distinguishes prevention and possible post-excision benefit from clearance of infection.",
+      "remaining": "Vaccine eligibility and optimal timing depend on current local advice and evidence."
+    },
+    {
+      "section_id": "f5098668865576ef7f8d6d32",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "5da2548e0af1f9756c29872a6de31717ef9f739efd7e24e6b41cd6375d3d6753",
+      "kind": "bibliography",
+      "assessment": "Identifies evidence overlap and clinical limits of the cervical review.",
+      "remaining": "No individual risk calculator or complete specialist cancer pathway is supplied."
+    },
+    {
+      "section_id": "58b19492b15f65025822b058",
+      "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
+      "content_sha256": "94a5fc7cb70c39416f5b978e8f61827fdf49f4be307ab68b4403f152bec54947",
+      "kind": "navigation",
+      "assessment": "Summarizes reading scope and selected evidence for Cervical dysplasia, histologic CIN 2 and follow-up.",
+      "remaining": "Confirm the original section, specific evidence limits and current local guidance for Cervical dysplasia, histologic CIN 2 and follow-up."
+    },
+    {
+      "section_id": "f04c036b5c52ddcecaf5f7c8",
+      "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
+      "content_sha256": "515c5181fc06d5ec87d301fc8510ab2ce43d8673625ad5e3848207b526adc8e2",
+      "kind": "navigation",
+      "assessment": "Summarizes reading scope and selected evidence for Atopic dermatitis, dyshidrotic eczema and recurrent hand disease.",
+      "remaining": "Confirm the original section, specific evidence limits and current local guidance for Atopic dermatitis, dyshidrotic eczema and recurrent hand disease."
+    },
+    {
+      "section_id": "3f717ca5ac96af477d4f1004",
+      "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
+      "content_sha256": "e8cec69ed55a369c3c77a3bdb02eceb81ff061a91db6293a2c8c09d460d28b3e",
+      "kind": "navigation",
+      "assessment": "Summarizes reading scope and selected evidence for Biliary dyskinesia, gallbladder emptying and pain after surgery.",
+      "remaining": "Confirm the original section, specific evidence limits and current local guidance for Biliary dyskinesia, gallbladder emptying and pain after surgery."
+    },
+    {
+      "section_id": "702ecc69c02d7abc6031f735",
+      "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
+      "content_sha256": "11503e950ce4bd5bd46b89f6443cada31cf23319cdf9437df3c0997695d3c863",
+      "kind": "navigation",
+      "assessment": "Summarizes reading scope and selected evidence for Weed pollen allergy, ragweed and mugwort.",
+      "remaining": "Confirm the original section, specific evidence limits and current local guidance for Weed pollen allergy, ragweed and mugwort."
+    },
+    {
+      "section_id": "8f04bab98f569bb6b62d65e2",
+      "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
+      "content_sha256": "bee4903dfcd6bf11e27be8496a5b72af2a155f88bdeeeeae71eb0311c90a68a0",
+      "kind": "navigation",
+      "assessment": "Summarizes reading scope and selected evidence for Autism, ADHD and co-occurrence in children and adults.",
+      "remaining": "Confirm the original section, specific evidence limits and current local guidance for Autism, ADHD and co-occurrence in children and adults."
+    },
+    {
+      "section_id": "1e12a694bc5f2f27e20f0a36",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "e26df886a27ea4f4e602f25acab10a34905bf44377229b5bd193eb03f8930683",
+      "kind": "navigation",
+      "assessment": "Introduces change from baseline, pain, extent and ocular involvement.",
+      "remaining": "Urgent illness takes priority over exposure history."
+    },
+    {
+      "section_id": "727457ad2be0a61b7b41bc08",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "5f91dbe6330eb98c88584edb9900b721802fe5dc7ad687793acec5ca50496954",
+      "kind": "clinical",
+      "assessment": "Flags painful clusters and possible eczema herpeticum for immediate care.",
+      "remaining": "Remote inspection cannot exclude infection or ocular complications."
+    },
+    {
+      "section_id": "e204940d5f0c62e9749d2485",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "7cd38782dc646ce74e4be7c5a2dfc1f3c52f7fe9c0c9f8a08ae234a60e8bc477",
+      "kind": "clinical",
+      "assessment": "Separates colonization and inflammation from bacterial and viral complications.",
+      "remaining": "The site, spread and systemic state determine the need for treatment."
+    },
+    {
+      "section_id": "81612cb0cd92bbfdd05f541b",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "e554c1a1416a9f23fe806771df185acbc22be5c5ae4c1c69872f8876b05270a1",
+      "kind": "clinical",
+      "assessment": "Uses recurrence, itch, distribution and functional impact to guide assessment.",
+      "remaining": "A pattern or burden score cannot independently establish diagnosis."
+    },
+    {
+      "section_id": "bbbeec7d906422dbc893f941",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "796df75f91c7563ed9cfb23412518a8453c9d12a18a2b2d9c0b135b97b0cd520",
+      "kind": "clinical",
+      "assessment": "Evaluates emollient choice by tolerance, practicality and continued use.",
+      "remaining": "Product formulations and access vary."
+    },
+    {
+      "section_id": "1350f2ba43d842dfdc2ed2b4",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "b13a6d5e6203266d0308bae9b1ef809307355697b9cb4b52facbf9c5ec6bda7a",
+      "kind": "clinical",
+      "assessment": "Distinguishes flare treatment from maintenance by site, age and exact formulation.",
+      "remaining": "Potency and duration require a product-specific plan."
+    },
+    {
+      "section_id": "61d5acd420e3b4d544bff775",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "eee17100b346eeeffc5bacf4a83eb3cfad4cbb0b93e9bd7a0c99b73568dd3b5b",
+      "kind": "clinical",
+      "assessment": "Distinguishes sensitization and local irritation from reproducible food reactions.",
+      "remaining": "Dietary restriction can harm nutrition and needs a separate assessment."
+    },
+    {
+      "section_id": "81746c206d31f994293dfe39",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "42f42ad72602484d2ae41c8a1b78a0e7b7d889acc93f3f780ffcc2c43d9866ac",
+      "kind": "method",
+      "assessment": "Compares newborn primary prevention trials and care of established eczema.",
+      "remaining": "Different trial populations and interventions limit comparisons."
+    },
+    {
+      "section_id": "167f41e083354c4befcf0bc3",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "fda806c17af3e7dc9d4fe9358e6556bc4b65efd55891b74359dcc1137413ab29",
+      "kind": "clinical",
+      "assessment": "Recognizes a recurrent vesicular hand or foot pattern and competing diagnoses.",
+      "remaining": "Unilateral, painful or infected eruptions need reassessment."
+    },
+    {
+      "section_id": "1e769de6c11d8ac61d14030f",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "145ace878c24fa7396498883fa89d5a6ebae4c6e8645bac7a5efc0dacabeecf7",
+      "kind": "clinical",
+      "assessment": "Investigates wet work, irritants and contact allergy in persistent hand disease.",
+      "remaining": "Testing depends on actual exposures and selected allergens."
+    },
+    {
+      "section_id": "fac5f184b830cfb5546b2fe8",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "b148ebfbe4e9e6fed9cf3de7bd49a6b519d176c1ad5baefab06d53167e1b7c27",
+      "kind": "clinical",
+      "assessment": "Identifies the product, eligible ages and clinical setting for delgocitinib cream.",
+      "remaining": "Verify current local authorization and the exact label."
+    },
+    {
+      "section_id": "362948002233c77304f4aaec",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "2fa615e238d942a57b5fc3fdb592f6ecc4498b13afbb7e72da20b11071f1820c",
+      "kind": "method",
+      "assessment": "Compares DELTA trial endpoints and regulatory summaries across jurisdictions.",
+      "remaining": "Different analyses of the same studies do not add independent trials."
+    },
+    {
+      "section_id": "6700d480505e0d1a966f823d",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "fc587670e3d9f45153db23cf7ba7b5d736c80e11efd04189f661d9a02704cd2c",
+      "kind": "clinical",
+      "assessment": "Reviews persistent impairment and reasons for specialist assessment before escalation.",
+      "remaining": "Individual risks and treatment preferences determine selection."
+    },
+    {
+      "section_id": "2f78a3dae6b41676f5b7ac22",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "e48b32b81104e750901eaef7093439dcda8a09bb3f00343c898705d6c70c2d87",
+      "kind": "clinical",
+      "assessment": "Distinguishes eyelid disease from ocular inflammation and warning symptoms.",
+      "remaining": "An eye examination may be needed even with known pollen allergy."
+    },
+    {
+      "section_id": "61175c7127db51401f23d774",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "3ccee4fce56f2e227ed974d1748095b999f952c88f5efce9eb90e6ac7bf29ce6",
+      "kind": "clinical",
+      "assessment": "Reviews restrictions and risk factors for systemic JAK treatment.",
+      "remaining": "Applicability depends on the individual drug, route, indication and country."
+    },
+    {
+      "section_id": "3d45bc7f4ce633cbd624ea30",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "d12d9ba420cf4b5866f9a03a545b7a19056e0ee58748112addb47d853e574bf8",
+      "kind": "bibliography",
+      "assessment": "Records geography, reading dates and source credits for skin disease.",
+      "remaining": "Selected evidence requires ongoing product and local guidance checks."
+    },
+    {
+      "section_id": "9c9890faec365853b02c9f4b",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "4352578ea264a737117abc663a5d77201ed7f94d10b33ddc8c77e5aa27d4ae20",
+      "kind": "clinical",
+      "assessment": "Matches specialist imaging questions to superficial, deep and urinary tract disease.",
+      "remaining": "Low pain and negative imaging cannot exclude all significant disease."
+    },
+    {
+      "section_id": "7923eada61c24425ad0c9cfd",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "46c6aa5961a1731a36cd335faad6d2195738a69afd756a855b1dd37c733cfcf0",
+      "kind": "clinical",
+      "assessment": "Connects uterine disease, anaemia assessment and reproductive implications of surgery.",
+      "remaining": "Pregnancy evidence after adenomyomectomy is largely observational."
+    },
+    {
+      "section_id": "1c8e8675d7033b59a8539fc4",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "93610519e155a6493c965593783d2f140b5d43ddba71ccedd1d40be5203bee16",
+      "kind": "method",
+      "assessment": "Separates reserve markers after ovarian surgery from spontaneous pregnancy prediction.",
+      "remaining": "Assay variability and overlapping studies constrain applicability."
+    },
+    {
+      "section_id": "9e2773450c60b6aa0005a8bd",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "821bf04855288d7670f7b1d234c1e7d5cabaa444a8a5064104af60a5c9d88fd2",
+      "kind": "clinical",
+      "assessment": "Addresses changing endometriomas and symptom urgency in pregnancy.",
+      "remaining": "Population associations cannot determine an individual obstetric plan."
+    },
+    {
+      "section_id": "90c514165f1f9ffbac747e72",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "9d0369956bc3d9de833657b867b8e7dea4d2520de6f472b3b86c21eca3e2fbb6",
+      "kind": "clinical",
+      "assessment": "Separates incidental disease from mass evaluation and cancer screening.",
+      "remaining": "No general interval follows from weak evidence for optional monitoring."
+    },
+    {
+      "section_id": "3d77b7bb361412aae3c2f980",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "5cd408da623f4e033424688f562681cb3622639006c250c6196965c35f95c88f",
+      "kind": "method",
+      "assessment": "Critically appraises adjunctive CBT and gastrointestinal dietary interventions.",
+      "remaining": "Attrition and short follow-up restrict claims about durable benefit."
+    },
+    {
+      "section_id": "2c402a6ba021b8c985462785",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "d3d09c182caa8f22d960c6b33af420173d63bf1976efbd0771ddaf169a148d51",
+      "kind": "method",
+      "assessment": "Interprets ESPriT1 as feasibility research in isolated superficial disease.",
+      "remaining": "Seven randomized participants cannot settle comparative pain outcomes."
+    },
+    {
+      "section_id": "5ed729b19249ca833a86034e",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "cf8d8d2fc09fa36aa874fabeab881acfb91d10f553681029a710c544be778b18",
+      "kind": "navigation",
+      "assessment": "Introduces autism and ADHD assessment, preferred communication and support goals.",
+      "remaining": "Screening alone cannot establish a diagnosis."
+    },
+    {
+      "section_id": "83851385fe506355fc2d6a0f",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "2fe41edf52ff94dd3391b9313d170b78f5fe25bcb840b6f1db3fc2ce0d08513e",
+      "kind": "clinical",
+      "assessment": "Prioritizes acute change, immediate danger, missing-person risk and possible overdose.",
+      "remaining": "Emergency services and poison advice depend on location."
+    },
+    {
+      "section_id": "81485b19c1eee536682ab5fb",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "a87b9d6e937fefe40c7d1000f60d95f6fe1f3ba5d553736c0f0f5a50b8400cb5",
+      "kind": "clinical",
+      "assessment": "Distinguishes delayed acquisition from loss of skills and early support needs.",
+      "remaining": "Regression may require medical assessment beyond a developmental referral."
+    },
+    {
+      "section_id": "333d116ef904f4bc70eb345a",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "8dacb58c80e916a75a4a7b22f2e733784d2dae7b1d4ba192ea0b89bc410be0f5",
+      "kind": "clinical",
+      "assessment": "Explores inattentive symptoms, impairment and evidence across settings.",
+      "remaining": "A historical ADD label does not confirm current diagnostic criteria."
+    },
+    {
+      "section_id": "c46c65095dc3f94a3d07abe3",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "30674532939e0a79df52ec861f40c09d83ef65280a18a064154c75117072474e",
+      "kind": "clinical",
+      "assessment": "Reviews childhood evidence, masking and limitations of adult screeners.",
+      "remaining": "Recall and available collateral information may be incomplete."
+    },
+    {
+      "section_id": "e21df9b84b712581891bd96c",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "b4a9892a35f3191f5850950d9c3c172d71ff6c9d5b9044014bcb39a26c4c2132",
+      "kind": "clinical",
+      "assessment": "Separates evidence for each condition when autism and ADHD coexist.",
+      "remaining": "Informal shorthand does not resolve diagnostic uncertainty."
+    },
+    {
+      "section_id": "806cf863ba03ff3793f6505f",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "009b06280fb6a8ebc3e67ab803eb0aeeb44a4684863b395c44b841842428e798",
+      "kind": "clinical",
+      "assessment": "Considers physical pain, sleep, communication and environment in new distress.",
+      "remaining": "Acute self-injury and deterioration need safety assessment first."
+    },
+    {
+      "section_id": "91b09fdf3e51ae4b225c4e5f",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "51789a708dd85b40ea477616f4db83f57e00d0cdee871e78f9de6f5e8a39ec98",
+      "kind": "clinical",
+      "assessment": "Distinguishes age-specific ADHD support and treatment discussions.",
+      "remaining": "Local licensing and family context constrain transfer."
+    },
+    {
+      "section_id": "f9b197b649319bea36fea6aa",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "603591676efabf563a6e23f2f8d3489503c37e89e70791b96677a75299efc26e",
+      "kind": "clinical",
+      "assessment": "Relates co-occurring ADHD treatment to explicit targets and product precautions.",
+      "remaining": "Prescribing and medication changes require a clinician."
+    },
+    {
+      "section_id": "551a5c9d2b0b37070f7b6bfb",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "c17d37ff766d711ed0a4ab067aead8fc7fad49e63f363615a73a170d2af74d70",
+      "kind": "clinical",
+      "assessment": "Connects cyclic deterioration with sleep, pain and pregnancy planning.",
+      "remaining": "Temporal associations cannot establish a cause or justify dose changes."
+    },
+    {
+      "section_id": "537c3a5bf190a8683dec0f7f",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "29e5e0b8ab2d517aa1dc1e0e019118f81ea6d1218c09271bf00397130a4b5f37",
+      "kind": "clinical",
+      "assessment": "Distinguishes sleep onset, disrupted sleep and daytime impairment.",
+      "remaining": "Melatonin evidence depends on formulation, age and indication."
+    },
+    {
+      "section_id": "bada0787268e868d6bbb430d",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "70521614784702c472d095c011463ddb8414901454835a0665da18a79445dbf4",
+      "kind": "clinical",
+      "assessment": "Checks the scope of folinic acid approval and addresses unsafe treatment claims.",
+      "remaining": "A rare disease indication cannot be extended to autism generally."
+    },
+    {
+      "section_id": "3f15d30fc25a07286cbb75af",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "1624aa314dc404e5a0d3db704480d4505e73096009afcb7bf63954d54be4f35c",
+      "kind": "navigation",
+      "assessment": "Frames weed pollen symptoms, food reactions and allergen-specific treatment.",
+      "remaining": "Species, location and available extracts determine relevance."
+    },
+    {
+      "section_id": "728003a2397bc993dc1413b2",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "589fbcb16a7e99872eadee99968f317adb5c36895a32141f6d8ce165fd52e7d3",
+      "kind": "clinical",
+      "assessment": "Prioritizes airway, circulatory and ocular danger over seasonal symptoms.",
+      "remaining": "Absence of a rash cannot safely exclude anaphylaxis."
+    },
+    {
+      "section_id": "ff352b0af676ae9905dc0892",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "1c8225248c0062e7302c53997ea32e5b152a7dab8506ce9a6696063afff3b820",
+      "kind": "clinical",
+      "assessment": "Distinguishes prescribed adrenaline devices and urgent assistance from rhinitis treatment.",
+      "remaining": "Repeat instructions depend on the specific product and action plan."
+    },
+    {
+      "section_id": "675a34c33cca83f0c20cd2ee",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "1a4bdd1a5af166dcac11b11bae240d177bae09f404fa959d7f0512e77c89754c",
+      "kind": "clinical",
+      "assessment": "Links symptoms to local season, location and airway history.",
+      "remaining": "Pollen calendars do not prove causation."
+    },
+    {
+      "section_id": "29ee935720aacd23ef1ea9d0",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "a59805b1a6e07f7e003b96ff69a09b6c8b22c63f0c9e0800e2b54c2b901183a4",
+      "kind": "clinical",
+      "assessment": "Separates sensitization, exposure history and molecular test interpretation.",
+      "remaining": "Testing alone cannot establish reaction severity or treatment choice."
+    },
+    {
+      "section_id": "b957411ce79436e056a82835",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "43b95f8ebe28567bdd21d8e5cf52e8c431413702f3c991aa4f444e9c01a85d63",
+      "kind": "clinical",
+      "assessment": "Distinguishes isolated oral symptoms from systemic food and herbal reactions.",
+      "remaining": "Cross-reactivity varies and does not justify indiscriminate food avoidance."
+    },
+    {
+      "section_id": "6bae0be5c8c781ac0331ff8b",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "050317bb319e810e1bdedb0af51850d119371f907c9b9f0eb2dbfe892d8d39c4",
+      "kind": "clinical",
+      "assessment": "Reviews symptom targets, technique, adverse effects and product checks.",
+      "remaining": "Age, pregnancy and coexisting airway disease can alter management."
+    },
+    {
+      "section_id": "0c4cfd561959e5e1f3d2da44",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "a06a7d16a89a138ad9581ceefe7636bfafb2c689d6f128ae354d82cbc7dbc24a",
+      "kind": "clinical",
+      "assessment": "Explores when a weed-specific immunotherapy discussion is appropriate.",
+      "remaining": "Extract availability and clinical relevance need specialist verification."
+    },
+    {
+      "section_id": "13af6ae392dc5ad048dd06a4",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "f2cb11fecb14f932474ca9cb69321cbad5f500782fbe66d9f7e4dfd0a8c5d487",
+      "kind": "clinical",
+      "assessment": "Reviews US ragweed tablet eligibility, safety and missed-dose questions.",
+      "remaining": "Product-specific instructions cannot be transferred to other extracts."
+    },
+    {
+      "section_id": "b2b0070b0bdf3efab0345a41",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "bb246096157d5f6235ae22804dab96d68ee66b8bedab8983908668aac3c491c1",
+      "kind": "method",
+      "assessment": "Interprets the combined symptom and medication outcome of ragweed tablet trials.",
+      "remaining": "Group effects cannot predict an individual's response."
+    },
+    {
+      "section_id": "80c2b4c929ea0badf6ac30a7",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "ff0b5bfeddbd7da7ec02a9210a657b2edd9b51caff9e067ea360c112c0973df3",
+      "kind": "method",
+      "assessment": "Limits an Artemisia annua liquid trial to its species, preparation and setting.",
+      "remaining": "A single season does not establish cross-species interchangeability."
     }
   ]
 }

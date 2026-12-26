@@ -11563,5 +11563,1310 @@
     "retrieval_status": "Primary author abstract: 100 pediatric cases, trichoscopy, broken hairs and perifollicular scaling. Article notice CC BY-NC-ND 4.0. No photographs, tables or protocol reproduced.",
     "use": "Selected childhood scalp findings can prompt assessment for infection. Case series findings alone cannot establish specificity, performance for an unselected population or adult applicability.",
     "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1301",
+    "title": "Perkins et al., 2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147428/pdf/",
+    "region": "United States",
+    "retrieval_status": "Read selected PDF text, management principles 5 and 9, F.1, I.1–I.4, J.1–J.3, K.1–K.4 and licence. Consult the later correction in the separate update.",
+    "use": "Separate grade, specimen, symptoms, pregnancy, age, excision, follow-up and special populations.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1302",
+    "title": "Perkins et al., 2019 ASCCP Risk-Based Management Consensus Guidelines: Updates Through 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10755815/",
+    "region": "United States",
+    "retrieval_status": "Read selected HTML, abstract, revised I.3 on CIN 2 observation and correction of figure 7. Cross-checked at https://pubmed.ncbi.nlm.nih.gov/38117563/ and inspected article licence.",
+    "use": "Separate criteria by testing method in observation and count the three post-treatment HPV tests or cotests correctly.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1303",
+    "title": "Massad et al., Colposcopy Standards: Guidelines for Endocervical Curettage at Colposcopy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9770112/",
+    "region": "United States",
+    "retrieval_status": "Read abstract methods and results, opening rationale and licence. Confirmed abstract and DOI at https://pubmed.ncbi.nlm.nih.gov/36222824/",
+    "use": "ECC when observation of CIN 2 is under consideration, exceptions and exclusion in pregnancy.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1304",
+    "title": "National Cancer Institute, HPV and Pap Test Results: Next Steps after an Abnormal Cervical Cancer Screening Test",
+    "url": "https://www.cancer.gov/types/cervical/screening/abnormal-hpv-pap-test-results",
+    "region": "United States",
+    "retrieval_status": "Read HPV reactivation, cytology categories, colposcopy and biopsy, CIN grades, treatments and pregnancy paragraphs.",
+    "use": "Explain HPV detection, cytology, histology, biopsy and common procedures in plain language.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1305",
+    "title": "England cervical screening programme, chapter 4. Colposcopic diagnosis, treatment and follow up",
+    "url": "https://www.gov.uk/government/publications/cervical-screening-programme-and-colposcopy-management/3-colposcopic-diagnosis-treatment-and-follow-up",
+    "region": "England",
+    "retrieval_status": "Read official HTML, §§4.1–4.2, selected material on hysterectomy and high-grade referrals, §4.7 and licence.",
+    "use": "Specific lesion extent, multidisciplinary review, six-monthly visits, treatment offer at 24 months and test of cure after treatment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1306",
+    "title": "England screening programme, Cervical screening: having a colposcopy",
+    "url": "https://www.gov.uk/government/publications/cervical-screening-colposcopy/cervical-screening-having-a-colposcopy",
+    "region": "England",
+    "retrieval_status": "Read HTML on colposcopy, results, management of high-grade changes, follow-up and complications, pregnancy after treatment and licence.",
+    "use": "Explain LLETZ, the follow-up test and symptoms requiring reassessment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1307",
+    "title": "Tainio et al., Clinical course of untreated cervical intraepithelial neoplasia grade 2 under active surveillance: systematic review and meta-analysis",
+    "url": "https://www.bmj.com/content/360/bmj.k499",
+    "region": "International",
+    "retrieval_status": "Read selected methods, participant and outcome definitions, 24-month results, age subgroups, default, heterogeneity, limitations, funding and licence.",
+    "use": "Separate pooled regression and progression estimates from invasive cancer and individual prognosis.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1308",
+    "title": "Lycke et al., Untreated cervical intraepithelial neoplasia grade 2 and subsequent risk of cervical cancer: population based cohort study",
+    "url": "https://www.bmj.com/content/383/bmj-2023-075925",
+    "region": "Denmark",
+    "retrieval_status": "Read eligibility, weighting, model 1 and ancillary analyses, results around tables 1 and 3 and age strata, discussion of confounding, funding, disclosures and licence.",
+    "use": "Contrast long-term registry cancer estimates by initial strategy with short-term lesion regression.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1309",
+    "title": "Lycke et al., Preterm Birth Following Active Surveillance vs Loop Excision for Cervical Intraepithelial Neoplasia Grade 2",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2816196",
+    "region": "Denmark",
+    "retrieval_status": "Read table 2 preterm counts and estimates, delayed LEEP analysis, discussion, limitations, disclosures, funding and licence.",
+    "use": "Compare subsequent singleton births after two initial CIN 2 strategies. Separate delayed excision from the baseline decision.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1310",
+    "title": "National Cancer Institute, Human Papillomavirus (HPV) Vaccine",
+    "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-vaccine-fact-sheet",
+    "region": "United States",
+    "retrieval_status": "Read sections on prior infection or abnormal results, screening after vaccination and reuse notice.",
+    "use": "Explain prophylaxis for other types, the absence of therapeutic clearance and continuing surveillance.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1311",
+    "title": "Wentzensen et al., Self-Collected Vaginal Specimens for HPV Testing: Recommendations From the Enduring Consensus Cervical Cancer Screening and Management Guidelines Committee",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939108/",
+    "region": "United States",
+    "retrieval_status": "Read abstract, recommendation 6 and its surveillance rationale, plus limitations. Checked journal notice in the linked-publication PDF.",
+    "use": "Clinician collection preferred for surveillance and CIII contingency if cervical sampling is impossible.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1312",
+    "title": "ASCCP Practice Advisory: Self Collection for Cervical Cancer Screening",
+    "url": "https://asccp.org/wp-content/uploads/2025/11/ASCCP-Practice-Advisory-Self-Collection-for-Cervical-Cancer-Screening-final-updated-10-2-25.pdf",
+    "region": "United States",
+    "retrieval_status": "Read PDF opening sections on eligibility, sample differences, exclusions and follow-up logistics.",
+    "use": "US routine screening excludes surveillance and symptomatic patients from self-collection candidates.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1313",
+    "title": "East Kent Hospitals, Large Loop Excision Transformation Zone (LLETZ): aftercare advice",
+    "url": "https://leaflets.ekhuft.nhs.uk/large-loop-excision-transformation-zone-lletz-aftercare-advice/html/",
+    "region": "England",
+    "retrieval_status": "Read HTML on bleeding, discharge, infection concern, out-of-hours emergency care, review date and copyright.",
+    "use": "Distinguish expected light losses, persistent or malodorous discharge and heavy bleeding after LLETZ.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1314",
+    "title": "ASCCP, Tips for Best Practices on Management of Abnormal Cervical Cancer Screening Tests in Pregnancy",
+    "url": "https://www.asccp.org/clinical-practice/practice-pearls/tips-for-best-practices-on-management-of-abnormal-cervical-cancer-screening-tests-in-pregnancy/",
+    "region": "United States",
+    "retrieval_status": "Read practice pearl on pregnancy colposcopy, biopsy, surveillance intervals, indications for reassessment and postpartum evaluation.",
+    "use": "Distinguish directed biopsy from ECC and repeat colposcopy from initial assessment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1315",
+    "title": "ASCCP Statement on HPV Vaccination",
+    "url": "https://www.asccp.org/asccp-statement-on-hpv-vaccination-10-22-2025/",
+    "region": "United States",
+    "retrieval_status": "Read dated society statement, adult shared decision-making and adjuvant vaccination paragraphs.",
+    "use": "Identify the recommendation to offer adjuvant vaccination to eligible previously unvaccinated individuals at treatment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1316",
+    "title": "Maiorano et al., Impact of HPV vaccine on CIN2+ recurrence after conization: a systematic review and meta-analysis of vaccination timing, valency and surgical margins",
+    "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1748972/full",
+    "region": "International",
+    "retrieval_status": "Read abstract, eligibility, search, §3.5, design effects, risk of bias, safety limits, funding, disclosures and licence.",
+    "use": "Recurrent histologic CIN 2+ after excision versus treatment of current infection. Interpret mixed-design estimates cautiously.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1317",
+    "title": "Enduring Guidelines Committee, Re: Self-Collected Vaginal Specimens at Home for HPV Testing",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994907/",
+    "region": "United States",
+    "retrieval_status": "Read committee letter on device and assay combinations, Self-CERV limits, home extension, prior abnormal results, exclusions and follow-up process.",
+    "use": "Distinguish home collection with a validated combination from clinical eligibility. A surveillance exception needs clinician involvement.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1318",
+    "title": "Moscicki et al., Updated Review for Guidelines for Cervical Cancer Screening in Immunosuppressed Women Without HIV Infection",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939099/pdf/",
+    "region": "United States",
+    "retrieval_status": "Read PDF abstract, scope and exclusions, discussion of disease-modifying therapies and monoclonal antibodies, Table 1 notes, conclusions and licence.",
+    "use": "Separate established high-risk groups and uncertain agent-specific risks. Screening advice cannot determine management of a biopsy result.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1319",
+    "title": "England cervical screening programme, chapter 6. Screening and management of immunosuppressed individuals",
+    "url": "https://www.gov.uk/government/publications/cervical-screening-programme-and-colposcopy-management/5-screening-and-management-of-immunosuppressed-individuals",
+    "region": "England",
+    "retrieval_status": "Read §§2.1–2.4 and 2.6 on transplants, multifocal disease, biologic therapy and HIV.",
+    "use": "Differentiate routine screening under biologic therapy from special local protocols and previous CIN follow-up.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1320",
+    "title": "England NHS cervical sample taker training, Topic 4. Equality of access to cervical screening",
+    "url": "https://www.gov.uk/government/publications/nhs-cervical-screening-cervical-sample-taker-training/4-equality-of-access-to-cervical-screening",
+    "region": "England",
+    "retrieval_status": "Read access, disability, communication, trauma, pain and examination accommodation sections.",
+    "use": "Offer practical options with consent and discuss arrangements in advance.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1321",
+    "title": "England NHS cervical sample taker training, Topic 9. hrHPV self-testing",
+    "url": "https://www.gov.uk/government/publications/nhs-cervical-screening-cervical-sample-taker-training/topic-9-hrhpv-self-testing",
+    "region": "England",
+    "retrieval_status": "Read opening scope, pathway for positive or unavailable results and follow-up.",
+    "use": "Distinguish outreach to eligible screening non-participants from management after CIN 2.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1322",
+    "title": "Thomassin-Naggara et al., ESUR consensus MRI for endometriosis: indications, reporting, and classifications",
+    "url": "https://link.springer.com/article/10.1007/s00330-025-11579-0",
+    "region": "European radiology society, international expert panel",
+    "retrieval_status": "Publisher abstract and selected indications text, Statement 1. Version-of-record licence checked via Crossref and Europe PMC.",
+    "use": "Complementary MRI when symptoms and ultrasound disagree, TVUS is infeasible, before intervention or for persistent postoperative symptoms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1323",
+    "title": "Thomassin-Naggara et al., ESUR consensus MRI for endometriosis: protocol, lexicon, and compartment-based analysis",
+    "url": "https://link.springer.com/article/10.1007/s00330-025-11611-3",
+    "region": "European radiology society, international expert panel",
+    "retrieval_status": "Publisher HTML unavailable. Licence verified. Read open full article XML https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12559084/fullTextXML selected protocol, Statements 3 and 8, lateral compartment, ureter reporting and information for surgeons.",
+    "use": "Adenomyosis versus outside-in uterine involvement, kidney coverage and actionable rectal and ureteral mapping details.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1324",
+    "title": "Younis and Taylor, The impact of ovarian endometrioma and endometriotic cystectomy on anti-Müllerian hormone, and antral follicle count: a contemporary critical appraisal of systematic reviews",
+    "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2024.1397279/full",
+    "region": "International evidence synthesis",
+    "retrieval_status": "Publisher methods, critical assessment of included systematic reviews, discussion, conclusions, funding and licence.",
+    "use": "AMH versus antral follicle count after stripping cystectomy, bilateral and repeat procedures, uncertainties about size and untreated cysts.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1325",
+    "title": "Lin et al., The Value of Anti-Müllerian Hormone in the Prediction of Spontaneous Pregnancy: A Systematic Review and Meta-Analysis",
+    "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2021.695157/full",
+    "region": "International evidence synthesis",
+    "retrieval_status": "Read publisher abstract, study selection and search through August 2020, diagnostic discrimination estimates, limitations, funding and licence.",
+    "use": "Distinguish ovarian reserve from prediction of spontaneous pregnancy using AMH alone.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1326",
+    "title": "ClinicalTrials.gov NCT04335591, EDELWEISS 6 extension. Study results",
+    "url": "https://clinicaltrials.gov/study/NCT04335591?tab=results",
+    "region": "US registry, multinational industry study",
+    "retrieval_status": "https://clinicaltrials.gov/api/v2/studies/NCT04335591 statusModule, lead sponsor and resultsSection.outcomeMeasuresModule. Two primary outcomes at the end of Month 6–12 treatment. Group OG001 denominators and corresponding responder counts. Processing timestamp from https://clinicaltrials.gov/api/v2/version",
+    "use": "Cross-check observed counts against article and EMA percentages under the Month 3 meaningful-change definition. Numerators read from the registry, not inferred from rounded percentages.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1327",
+    "title": "National Cancer Institute, What Cancer Screening Tests Check for Cancer?",
+    "url": "https://www.cancer.gov/about-cancer/screening/screening-tests",
+    "region": "United States",
+    "retrieval_status": "Public patient page, CA-125 test and Transvaginal ultrasound sections.",
+    "use": "Separate general screening from evaluation of a new ovarian mass or symptoms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1328",
+    "title": "Watrowski et al., Low-FODMAP Diet for Gastrointestinal Symptoms in Endometriosis: A Systematic Review",
+    "url": "https://www.mdpi.com/2072-6643/18/13/2164",
+    "region": "International evidence synthesis",
+    "retrieval_status": "Read publisher §§3.3–3.4 and risk-of-bias and clinical discussion, plus selected methods, acceptability, feasibility, limitations, conclusions, conflicts and funding in licensed open XML PMC13364091.",
+    "use": "Selected gastrointestinal symptoms, the short controlled EndoFOD crossover experiment and cautions around restriction, reintroduction, nutritional burden and attrition.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1329",
+    "title": "Rabelo et al., Effects of a Low-FODMAP Diet on Symptoms and Quality of Life in Women With Endometriosis: A Systematic Review and Meta-Analysis",
+    "url": "https://doi.org/10.1111/jhn.70353",
+    "region": "International evidence synthesis",
+    "retrieval_status": "Version-of-record CC BY confirmed via https://api.crossref.org/works/10.1111/jhn.70353 and article licence in https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13669521/fullTextXML. Selected abstract, quality assessment, pooled results, certainty, methodological limitations and disclosures.",
+    "use": "Differentiate pooled post-diet quality-of-life scores and evidence of an incremental effect over control.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1330",
+    "title": "Evans et al., Telehealth cognitive behavioural therapy improves health-related quality of life and pain in endometriosis: the Healing Pelvic Pain Intervention (HaPPI)",
+    "url": "https://academic.oup.com/hropen/article/2026/1/hoag006/8438650",
+    "region": "Australia",
+    "retrieval_status": "Publisher abstract, design, participant flow, eligibility, outcomes and analysis, Tables 3–4 text and results, clinical importance discussion, funding and disclosures. Licence verified via Crossref and Europe PMC.",
+    "use": "Adjunctive therapist-led telehealth CBT versus emailed educational materials at eight weeks. Separate pain impact and self-rated global health from total score, attrition and lesion outcomes.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1331",
+    "title": "Correction to Evans et al., HaPPI randomized controlled trial",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13310949/",
+    "region": "Australia",
+    "retrieval_status": "Read correction notice text including corrected yoga session duration and authors' statement about results.",
+    "use": "Record correction to session description and keep its scope distinct from CBT efficacy.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1332",
+    "title": "Whitaker et al., ESPriT1: the effectiveness of laparoscopic treatment of isolated superficial peritoneal endometriosis for managing chronic pelvic pain in women: a randomised controlled feasibility trial",
+    "url": "https://doi.org/10.1530/RAF-26-0043",
+    "region": "United Kingdom",
+    "retrieval_status": "Publisher research letter, PDF pp. 1–3. Aim, primary endpoint, consent, randomisation and retention narrative, Figure 1 flow text, support and competing interests. https://raf.bioscientifica.com/downloadpdf/view/journals/raf/aop/RAF-26-0043/RAF-26-0043.pdf",
+    "use": "Differentiate feasibility of a blinded trial in isolated superficial disease from estimation of pain relief.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1333",
+    "title": "NHS, Heavy periods",
+    "url": "https://www.nhs.uk/conditions/heavy-periods/",
+    "region": "England",
+    "retrieval_status": "Read symptom burden and possible causes, when to seek help and blood tests for anaemia.",
+    "use": "Separate heavy menstrual bleeding and anaemia assessment from bleeding between periods or after sex.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1334",
+    "title": "ClinicalTrials.gov NCT03992846, EDELWEISS 3 parent study. Participant flow",
+    "url": "https://clinicaltrials.gov/study/NCT03992846?tab=results",
+    "region": "US registry, multinational industry study",
+    "retrieval_status": "https://clinicaltrials.gov/api/v2/studies/NCT03992846 protocolSection.statusModule and designModule enrollment, resultsSection.participantFlowModule recruitment and participant milestones through Month 6. Timestamp via https://clinicaltrials.gov/api/v2/version",
+    "use": "Compare randomized, started and completed groups with S737 and wording in the subsequent extension report.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1335",
+    "title": "Lee et al. 2023 Consensus Korean Diagnostic Criteria for Atopic Dermatitis",
+    "url": "https://anndermatol.org/DOIx.php?id=10.5021/ad.24.049",
+    "region": "South Korea",
+    "retrieval_status": "Read abstract, Methods (literature review and panel), Discussion (diagnostic criteria and diagnostic aids, especially age distributions and IgE), funding, conflicts and licence.",
+    "use": "Clinical pattern across ages and differentiation of supporting findings from diagnostic evidence.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1336",
+    "title": "Ko et al. Consensus-Based Guidelines for the Treatment of Atopic Dermatitis in Korea (Part I)",
+    "url": "https://anndermatol.org/DOIx.php?id=10.5021/ad.24.153",
+    "region": "South Korea",
+    "retrieval_status": "Read database search, Basic therapies §§1–4, Topical therapies §§1–2, systemic corticosteroid recommendation, Discussion, funding, conflicts and licence. Selected text only.",
+    "use": "Moisturising and cleansing, avoiding unsupported elimination, education, site-specific anti-inflammatory choices, wet wraps, prevention of relapses and long-term systemic steroid limits.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1337",
+    "title": "Children’s Health Queensland — Eczema, emergency management in children",
+    "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/eczema",
+    "region": "Australia",
+    "retrieval_status": "Read introduction, history, clinical features of superimposed infections, investigations and ophthalmology, selected management (food, anti-inflammatory treatment, antihistamines and antimicrobial cautions), disposition and approval history.",
+    "use": "Suspected eczema herpeticum with or without fever, mimics and coinfection, urgent eye risk, paediatric impairment and referral.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1338",
+    "title": "Kim et al. 2020 Korean Consensus Guidelines for Diagnosis and Treatment of Chronic Hand Eczema",
+    "url": "https://anndermatol.org/DOIx.php?id=10.5021/ad.2021.33.4.351",
+    "region": "South Korea",
+    "retrieval_status": "Read Introduction and Delphi process, Results and Discussion (Classification, Definitions, Diagnostic evaluation, Treatment through gloves and topical corticosteroids), notes and licence.",
+    "use": "Distinguish cause from morphology, examine feet, target fungal tests and delayed patch tests, check exposure relevance and glove ingredients.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1339",
+    "title": "England — Herpetic whitlow (whitlow finger)",
+    "url": "https://www.nhs.uk/conditions/herpetic-whitlow/",
+    "region": "UK",
+    "retrieval_status": "Read symptoms, consultation, early treatment and steps to limit spread.",
+    "use": "Consider HSV with painful focal finger blisters and prompt review. Avoid draining or touching the eyes.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1340",
+    "title": "England — Herpes simplex eye infections",
+    "url": "https://www.nhs.uk/conditions/Herpes-simplex-eye-infections/",
+    "region": "UK",
+    "retrieval_status": "Read symptoms, urgent assessment and eye referral under Treatment.",
+    "use": "Possible ocular HSV, eye involvement near lid blisters and same-day evaluation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1341",
+    "title": "MHRA — Topical corticosteroids and withdrawal reactions",
+    "url": "https://www.gov.uk/guidance/topical-corticosteroids-and-withdrawal-reactions",
+    "region": "UK",
+    "retrieval_status": "Read key safety points, potency and body sites, safe use and considerations for children, recurrence and withdrawal after stopping.",
+    "use": "Distinguish ordinary relapse from possible topical steroid withdrawal, check prior instructions and contact prescriber.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1342",
+    "title": "Francis et al. ChildRen with Eczema, Antibiotic Management (CREAM) study",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK348956/",
+    "region": "UK",
+    "retrieval_status": "Read report abstract from objective to conclusions, funding and declared interests. Checked issue-specific rights separately.",
+    "use": "Additional oral flucloxacillin or topical fusidic acid versus placebo in children with eczema and suspected infection, adjusted symptom outcome at two weeks.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1343",
+    "title": "European Medicines Agency — Anzupgo, delgocitinib 20 mg/g cream, EU product information",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/anzupgo-epar-product-information_en.pdf",
+    "region": "EU",
+    "retrieval_status": "Read EPAR indication and revision. SmPC §§2, 4.1–4.6, 4.8, 5.1. DELTA 1/2 design, subtypes and Table 3, DELTA FORCE design and Table 5, DELTA TEEN design and Table 6, including rescue and missing data notes. Visually checked Table 6 on p. 12.",
+    "use": "Select eligible chronic hand eczema population and application site. Distinguish response at week 16 from a 12-week check for no improvement. Separate outcomes by age, severity and comparator.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1344",
+    "title": "MHRA — Oral retinoid medicines, pregnancy prevention educational materials",
+    "url": "https://www.gov.uk/drug-safety-update/oral-retinoid-medicines-revised-and-simplified-pregnancy-prevention-educational-materials-for-healthcare-professionals-and-women",
+    "region": "UK",
+    "retrieval_status": "Read advice on teratogenic risk and review of prevention measures identifying alitretinoin and severe chronic hand eczema.",
+    "use": "Flag a distinct oral retinoid and pregnancy prevention requirement.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1345",
+    "title": "European Medicines Agency — Janus kinase inhibitors (JAKi), Article 20 referral",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/janus-kinase-inhibitors-jaki",
+    "region": "EU",
+    "retrieval_status": "Read EMA measures, patient and professional information, scope in More about the medicines and procedure history.",
+    "use": "Regulator-level cautions for named systemic JAK inhibitors used in chronic inflammatory disorders, including AD. Confirm exact indication and risk group.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1346",
+    "title": "European Medicines Agency — Dupixent, dupilumab, EU product information",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/dupixent-epar-product-information_en.pdf",
+    "region": "EU",
+    "retrieval_status": "Read EPAR indication and revision. First SmPC §§4.1, 4.4–4.6 (eye, asthma, vaccines, pregnancy, lactation), selected 4.8 and 5.1 (AD-1539 Table 15 and AD-1924, pp. 26–29). Visually checked AD-1924 on p. 28.",
+    "use": "Age and severity in the EU systemic treatment indication. Atopic hand and foot trial itch and appearance outcomes, limits of subgroup inference and vaccine safety checks.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1347",
+    "title": "MHRA — Dupilumab (Dupixent), ocular adverse reactions and prompt management",
+    "url": "https://www.gov.uk/drug-safety-update/dupilumab-dupixentv-risk-of-ocular-adverse-reactions-and-need-for-prompt-management",
+    "region": "UK",
+    "retrieval_status": "Read advice for clinicians and patients plus selected risk review of eye symptoms and keratitis.",
+    "use": "Prompt evaluation of new eye symptoms on dupilumab and urgent attention to pain or visual symptoms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1348",
+    "title": "Health and Safety Executive — Choosing the right gloves to protect skin",
+    "url": "https://www.hse.gov.uk/skin/employ/gloves.htm",
+    "region": "UK",
+    "retrieval_status": "Read prevention hierarchy, wet work, handling chemicals, type and duration, wearer and task.",
+    "use": "Match protection to task, check safety data and compatibility, address sweat and fit without compromising safety.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1349",
+    "title": "Health and Safety Executive — Latex allergies in health and social care",
+    "url": "https://www.hse.gov.uk/healthservices/latex/",
+    "region": "UK",
+    "retrieval_status": "Read natural rubber latex proteins and clinical patterns including irritation, delayed reactions to accelerators and immediate responses.",
+    "use": "Separate immediate latex protein allergy from delayed contact reactions and occlusion.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1350",
+    "title": "FDA — ANZUPGO (delgocitinib) cream, US prescribing information",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219155s005lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read highlights, §§1–3, selected 5–6, 8 and 14. Visually verified Tables 1–2 and notes on pp. 10, 12–13. Confirmed updated age via application metadata, newer than S-004.",
+    "use": "Current US age and eligibility, combination, infection and vaccine cautions. Adult response differences and adolescent Bayesian uncertainty.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1351",
+    "title": "ClinicalTrials.gov — DELTA TEEN (NCT05355818), LEO Pharma",
+    "url": "https://clinicaltrials.gov/study/NCT05355818",
+    "region": "Multinational",
+    "retrieval_status": "Read registry via https://clinicaltrials.gov/api/v2/studies/NCT05355818 identification, sponsor, posted week 16 primary result, Bayesian method, imputation, adverse event groups.",
+    "use": "Verify denominator and relationship of observed responder fractions to the industry-sponsored trial analysis with information from adult studies.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1352",
+    "title": "Ridd et al. Comparison of lotions, creams, gels and ointments for the treatment of childhood eczema, the BEE RCT",
+    "url": "https://njl-admin.nihr.ac.uk/document/download/2044159",
+    "region": "UK",
+    "retrieval_status": "Read report abstract (design, eligibility, allocation, masking, results and limitations), statistical analysis and missing data excerpts, selected tolerability discussion, interests and copyright.",
+    "use": "Emollient type for established childhood eczema. No clear average symptom winner, variation in acceptability.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1353",
+    "title": "Bradshaw et al. Emollient application from birth to prevent eczema in high-risk children, the BEEP RCT",
+    "url": "https://njl-admin.nihr.ac.uk/document/download/2045574",
+    "region": "UK",
+    "retrieval_status": "Read report abstract (eligibility, intervention, masking, primary and infection outcomes, limitations), selected Disclosure of interests and licence.",
+    "use": "Primary prevention from birth in high-risk term infants. Two-year eczema outcome and infection rate in year one.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1354",
+    "title": "ClinicalTrials.gov — CASCADE infant emollient prevention trial (NCT03409367)",
+    "url": "https://clinicaltrials.gov/study/NCT03409367",
+    "region": "United States",
+    "retrieval_status": "Read https://clinicaltrials.gov/api/v2/studies/NCT03409367 protocol, eligibility, sponsorship, masking, participant flow, posted primary and selected secondary and subgroup results. Checked API data timestamp.",
+    "use": "Community eczema prevention trial. Compare clinical records by age two with a secondary parent questionnaire and with high-risk populations elsewhere.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1355",
+    "title": "Yang and Zhang. Effect of emollients on skin barrier function in patients with atopic dermatitis, a systematic review and meta-analysis",
+    "url": "https://acta-apa.org/journals/acta-dermatovenerol-apa/papers/10.15570/actaapa.2026.33/actaapa.2026.33.pdf",
+    "region": "International",
+    "retrieval_status": "Read abstract, search strategy, risk-of-bias assessment, study duration and pooled results for water loss, hydration and pH around Figures 3–5, and licence.",
+    "use": "Physiological outcomes and their distance from patient-centred outcomes.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1356",
+    "title": "Paller et al. Attentiveness and mental health in adolescents with moderate-to-severe atopic dermatitis without ADHD",
+    "url": "https://link.springer.com/article/10.1007/s00403-024-03210-x",
+    "region": "United States",
+    "retrieval_status": "Verified publisher article licence. Read abstract, enrolment, primary attention result and correlations, limitations and sponsorship in CC BY text via https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11288989/fullTextXML",
+    "use": "Limits of inferring attention disorders from itch or sleep complaints and of ruling them out with a group average.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1357",
+    "title": "Teyhan, Galobardes and Henderson. Child Allergic Symptoms and Well-Being at School, Findings from ALSPAC, a UK Cohort Study",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0135271",
+    "region": "UK",
+    "retrieval_status": "Read abstract, comparison of reports and limitations in Discussion, funding, conflicts and licence.",
+    "use": "Ask about school experiences including bullying and well-being without inferring cause.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1358",
+    "title": "Gold Coast Health — All dermatological conditions",
+    "url": "https://www.goldcoast.health.qld.gov.au/referrals/conditions/all-dermatological-conditions",
+    "region": "Queensland, Australia",
+    "retrieval_status": "Read adult Emergency Referrals and selected Minimum Referral Criteria.",
+    "use": "Adult emergency pathway for suspected eczema herpeticum and severe skin infection under immunosuppression. Functional impact supports referral.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1359",
+    "title": "NHS — Hydrocortisone for skin",
+    "url": "https://www.nhs.uk/medicines/hydrocortisone-for-skin/",
+    "region": "UK",
+    "retrieval_status": "Read how to use, cautions on treatment site, withdrawal and young children, side effects and pregnancy and breastfeeding sections.",
+    "use": "Check exact skin product, age and site with clinician or pharmacist. Prevent direct infant exposure to residue on the breast.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1360",
+    "title": "MHRA — Emollients and burn risk with and without paraffin",
+    "url": "https://www.gov.uk/drug-safety-update/emollients-new-information-about-risk-of-severe-and-fatal-burns-with-paraffin-containing-and-paraffin-free-emollients",
+    "region": "UK",
+    "retrieval_status": "Read warning, 2020 campaign note and advice for health professionals on all products and on washing.",
+    "use": "Fabrics with dried residue, washing limits and fire safety across formulations.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1361",
+    "title": "Ko et al. Consensus-Based Guidelines for the Treatment of Atopic Dermatitis in Korea (Part II)",
+    "url": "https://anndermatol.org/DOIx.php?id=10.5021/ad.24.154",
+    "region": "South Korea",
+    "retrieval_status": "Read literature search, selected biologic recommendations (dupilumab, tralokinumab, additional therapy), JAK monitoring and switching, limitations on switching evidence, funding, conflicts and licence.",
+    "use": "Review systemic options after inadequate control, check monitoring requirements for oral JAK inhibitors and distinguish weak evidence for combinations from an approved regimen.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1362",
+    "title": "European Medicines Agency — Rinvoq, upadacitinib, EU product information",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/rinvoq-epar-product-information_en.pdf",
+    "region": "EU",
+    "retrieval_status": "Read EPAR indication and revision, selected SmPC §§4.2–4.4, 4.6 on contraindications, precautions, infection screening, monitoring, venous thromboembolism, pregnancy and lactation, and leaflet §2 warnings, p. 139.",
+    "use": "Oral JAK example. Discuss clot risk with combined hormonal contraception and surgery, urgent symptoms, infection precautions, combinations, pregnancy and lactation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1363",
+    "title": "ALIMS — Rinvoq, Serbian SmPC",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/000461474%202023%2059010%20007%20000%20515%20020%2004%20001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Bibliographic pointer only. Product file identified, version locator §10 p. 60. Clinical content excluded after the provider terms check.",
+    "use": "Locate the Serbian product file for independent local verification.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1364",
+    "title": "Thyssen et al. Management of Ocular Manifestations of Atopic Dermatitis, Nordic consensus",
+    "url": "https://medicaljournalssweden.se/actadv/article/view/1784",
+    "region": "Nordic countries",
+    "retrieval_status": "Verified publisher licence. Read selected methods, ocular manifestations and referral discussions, limitations and funding in licensed XML via https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9235002/fullTextXML",
+    "use": "Ocular surface and lid differential in AD and importance of discussing eye symptoms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1365",
+    "title": "Gallstones, symptoms and getting urgent help",
+    "url": "https://www.nhs.uk/conditions/gallstones/",
+    "region": "England",
+    "retrieval_status": "Read symptoms, urgent advice and immediate action.",
+    "use": "Escalation for duration, severity, radiation with vomiting, jaundice and systemic illness during suspected gallstone attacks.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1366",
+    "title": "NIDDK, Symptoms and causes of gallstones",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes",
+    "region": "US",
+    "retrieval_status": "Read attacks, silent stones, urgency and complications.",
+    "use": "Upper abdominal attacks can settle despite recurrent risk. Fever, vomiting, urine or stool colour change and persistent pain merit attention.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1367",
+    "title": "NIDDK, Diagnosis of gallstones",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/diagnosis",
+    "region": "US",
+    "retrieval_status": "Read history, blood tests, ultrasound, CT, MRI, cholescintigraphy and ERCP.",
+    "use": "Differentiate evidence of stones, inflammation, obstruction and emptying. CT can miss stones.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1368",
+    "title": "NIDDK, Endoscopic retrograde cholangiopancreatography (ERCP)",
+    "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography",
+    "region": "US",
+    "retrieval_status": "Read indications, diagnostic alternatives, pregnancy disclosure, risks and urgent post-procedure symptoms.",
+    "use": "Separate a therapeutic target from diagnostic evaluation. Explain complications and alternatives.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1369",
+    "title": "Krause and Chang, Rome V criteria for adults, what changed and why",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13653318/",
+    "region": "International adult framework, US reviewers",
+    "retrieval_status": "Read the article PDF on PMC, section 9 on gallbladder and sphincter disorders, selected transition comments, publication data, licence and disclosures.",
+    "use": "The adult review describes a shift away from using ejection fraction as a supporting criterion and toward assessing persistent characteristic attacks and objective obstruction.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1370",
+    "title": "Tulchinsky et al., SNM Practice Guideline for Hepatobiliary Scintigraphy 4.0",
+    "url": "https://captions.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2010/Hepatobiliary_Scintigraphy_V4.0b.pdf",
+    "region": "US nuclear medicine",
+    "retrieval_status": "Read history and preparation, interventions VI.E on gallbladder ejection fraction, interpretation of filling and reduced ejection, errors and report contents including short-infusion symptoms.",
+    "use": "Separate filling from emptying. Check fasting, medicines, illness, stimulus, administration time and protocol-specific reference.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1371",
+    "title": "Richmond, Biliary dyskinesia, controversies, diagnosis and management",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38959007/",
+    "region": "US review",
+    "retrieval_status": "PubMed abstract only, Observations and Conclusions.",
+    "use": "Explains the rationale for discussing surgery in selected adults despite variation in test protocols, definitions and duration of follow-up.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1372",
+    "title": "Simon et al., Biliary dyskinesia in children and adolescents, a mini review",
+    "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2020.00122/full",
+    "region": "Pediatric review, US",
+    "retrieval_status": "Read symptom selection, cholescintigraphy, short and longer follow-up, nonrandomized comparisons, conflicts and licence.",
+    "use": "Distinguish short-term improvement from sustained resolution and compare common test thresholds with clinical outcomes in children.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1373",
+    "title": "Quach et al., Role of cholecystectomy in hyperkinetic biliary dyskinesia, systematic review and meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12169789/",
+    "region": "Adult literature review",
+    "retrieval_status": "Read abstract, study types and reported outcomes including Williford, discussion of comparators, limitations, funding, conflicts and licence.",
+    "use": "Only one included study supplied nonoperative outcome data. Most reported improvement in selected surgical patients.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1374",
+    "title": "Elek et al., Clinical significance of hyperkinetic biliary dyskinesia on HIDA scan, systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42912575/",
+    "region": "Surgical studies",
+    "retrieval_status": "PubMed abstract only, eligibility, pooled resolution and improvement, pathology, heterogeneity and conclusions.",
+    "use": "Symptom resolution and any improvement in selected operated patients answer different questions. A histological comparison cannot establish surgery versus observation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1375",
+    "title": "Cotton et al., EPISOD randomized trial of endoscopic sphincterotomy after cholecystectomy",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24867013/",
+    "region": "US referral centers",
+    "retrieval_status": "PubMed abstract design, interventions, primary outcome, results, pancreatitis and grant field. Public trial results checked separately.",
+    "use": "Sham-controlled randomized comparison of additional sphincterotomy after ERCP for selected unexplained pain after gallbladder removal.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1376",
+    "title": "Medical University of South Carolina, Evaluating Predictors and Interventions in Sphincter of Oddi Dysfunction, EPISOD registry results",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT00688662",
+    "region": "US",
+    "retrieval_status": "Read API v2 selected eligibility, sponsor, primary outcome measurements, logistic analysis and adverse event groups for pancreatitis.",
+    "use": "Verify arm order, denominators, risk difference, composite endpoint rules and pancreatic harms against the publication.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1377",
+    "title": "NIDDK, Dieting and gallstones",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/dieting",
+    "region": "US",
+    "retrieval_status": "Read fast weight loss, prolonged intervals without food, crash diets and prevention.",
+    "use": "Rapid weight loss can increase stone risk. Check diet and bariatric history in the evaluation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1378",
+    "title": "American Health Packaging, ursodiol 300 mg capsules, prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=URSODIOL&setid=9ae9412b-36d5-4634-8d5c-cc96110821c0",
+    "region": "US",
+    "retrieval_status": "Read Indications and usage, Contraindications, Drug interactions and packaging.",
+    "use": "Selected stone dissolution or prevention settings differ from treating unexplained pain. Obstruction and cholangitis require other care.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1379",
+    "title": "CDC, Combined hormonal contraceptives, Appendix D",
+    "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html",
+    "region": "US",
+    "retrieval_status": "Read combined method scope, category definitions in Box D1 and rows for endometriosis, cervical intraepithelial neoplasia and gallbladder disease.",
+    "use": "Distinguish current symptoms and treatment history for contraceptive eligibility. Risk assessments are condition and method specific.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1380",
+    "title": "Sadowski et al., Canadian Association of Gastroenterology clinical practice guideline on bile acid diarrhea",
+    "url": "https://academic.oup.com/jcag/article-pdf/3/1/e10/32091765/gwz038.pdf",
+    "region": "Canada",
+    "retrieval_status": "Read introduction, risk and test statements 1–6, selected treatment discussion, statements 16–17 and disclosures.",
+    "use": "Consider prior cholecystectomy with chronic nonbloody diarrhea. Symptoms alone are insufficient. Test availability differs. Check medication interactions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1381",
+    "title": "Farrugia et al., Rates of bile acid diarrhoea after cholecystectomy, a multicentre audit",
+    "url": "https://link.springer.com/article/10.1007/s00268-021-06147-8",
+    "region": "UK",
+    "retrieval_status": "Read publisher PDF abstract, methods, results, discussion on selection and treatment follow-up, funding and HTML licence.",
+    "use": "Contrast the number operated, the number tested and diagnoses among those selected for investigation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1382",
+    "title": "Ziessman et al., Sincalide-stimulated cholescintigraphy, multicenter infusion methodology and gallbladder ejection fraction reference study",
+    "url": "https://jnm.snmjournals.org/content/jnumed/51/2/277.full.pdf",
+    "region": "US",
+    "retrieval_status": "Read publisher PDF, methods, randomized order, variation endpoint, abstract confidence intervals, results, discussion and grant statement.",
+    "use": "Healthy volunteer variation depended on infusion duration and readout time. Reference limits describe the specific protocol.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1383",
+    "title": "ALIMS, Ursofalk 250 mg hard capsules, Serbian regulatory document locator",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-03171-21-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Matched the public entry https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=451635 to the PDF. Checked identity, selected sections 4.1 to 4.8 and revision for navigation.",
+    "use": "Bibliographic pointer only. Check the exact current Serbian indication, gallbladder function restrictions and interactions with a clinician.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1384",
+    "title": "Agencija za zaštitu životne sredine — Alergeni polen",
+    "url": "https://sepa.gov.rs/polen/",
+    "region": "Serbia",
+    "retrieval_status": "Read monitoring method, network coverage, seasonal ranges, list of pollen groups and links distinguishing observations and forecast.",
+    "use": "Locate Serbian measurements by place, week and taxon. Seasonal context for ragweed and other weeds.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1385",
+    "title": "Preda, Smolinska and Popescu — Diagnostic workup in IgE-mediated allergy to Asteraceae weed pollen and herbal medicine products in Europe",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11433692/",
+    "region": "Europe",
+    "retrieval_status": "Read selected full text including introduction, plant products, molecular workup of ragweed and mugwort, funding, disclosures and article licence.",
+    "use": "Separate plants, exposure routes, primary sensitization signals and shared molecules. Guide targeted questions about foods and herbal products.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1386",
+    "title": "Min et al. — The KAAACI guidelines for sublingual immunotherapy",
+    "url": "https://e-aair.org/pdf/10.4168/aair.2024.16.1.9",
+    "region": "South Korea",
+    "retrieval_status": "Read selected full text, particularly indications and contraindications around journal p. 12, publication notice and disclosures.",
+    "use": "Require clinically relevant sensitization. Discuss candidacy, uncontrolled asthma and the distinction between starting and established maintenance during pregnancy.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1387",
+    "title": "FDA — RAGWITEK, short ragweed pollen allergen extract, prescribing information",
+    "url": "https://www.fda.gov/media/88712/download",
+    "region": "United States",
+    "retrieval_status": "Read box, sections 1–2, 4–6 and 14 in part. Visually verified trial tables 4–6 including analysis denominators, scales and footnotes on pp. 10–12.",
+    "use": "Ragweed tablet study populations, peak-season combined endpoints, uncertainty, administration and safety.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1388",
+    "title": "ALK — RAGWITEK Ambrosia artemisiifolia pollen tablet, US label and Medication Guide",
+    "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70216cba-11b5-40fd-8656-9f27b24f7b60",
+    "region": "United States",
+    "retrieval_status": "Read boxed warning, sections 1–5, adult adverse reactions in 6.1, selected pediatric outcomes in 14, Medication Guide on missed doses and restarting.",
+    "use": "Product-specific prerequisites, first dose, epinephrine, harms, contraindications, illness, interruptions, oral wounds and possible esophagitis.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1389",
+    "title": "Lou et al. — Artemisia annua sublingual immunotherapy for seasonal allergic rhinitis, a multicenter randomized trial",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7490724/",
+    "region": "China",
+    "retrieval_status": "Read full-text PDF passages in Methods, participant flow and results including Tables 2, 4 and 5, funding, conflicts and licence. Text review, no independent extraction of plotted values.",
+    "use": "Selected adults, one season, species and formulation specificity, adjusted outcome versus reported group means, adverse events.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1390",
+    "title": "Beijing Tongren Hospital — Artemisia annua sublingual trial NCT03990272",
+    "url": "https://clinicaltrials.gov/study/NCT03990272",
+    "region": "China",
+    "retrieval_status": "Read official structured record https://clinicaltrials.gov/api/v2/studies/NCT03990272 for sponsor, collaborator, dates, design, primary measure and results status.",
+    "use": "Compare timing, sponsorship and outcome definition against the Lou report of the same study.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1391",
+    "title": "ALIMS — Ragwizax, Serbian product record",
+    "url": "https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=496453",
+    "region": "Serbia",
+    "retrieval_status": "Bibliographic pointer only. Checked national search by product and record, pack identity and link to SmPC. No label instructions imported.",
+    "use": "Locate the national record and verify the exact pack before a local question.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1392",
+    "title": "NHS — Hay fever",
+    "url": "https://www.nhs.uk/conditions/hay-fever/",
+    "region": "England",
+    "retrieval_status": "Read symptoms, pollen and practical self-care sections.",
+    "use": "Practical measures such as changing clothes after outdoor exposure and reducing pollen entry.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1393",
+    "title": "CDC — How to safely rinse sinuses",
+    "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
+    "region": "United States",
+    "retrieval_status": "Read nasal rinse water safety and risks of contaminated water.",
+    "use": "Safe water distinctions for nasal rinsing.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1394",
+    "title": "MHRA — Recommended use of some nasal decongestant sprays limited to five days by UK regulator",
+    "url": "https://www.gov.uk/government/news/recommended-use-of-some-nasal-decongestant-sprays-limited-to-five-days-by-uk-regulator",
+    "region": "United Kingdom",
+    "retrieval_status": "Read public warning, affected ingredients, duration, rebound and transitional packaging.",
+    "use": "UK topical xylometazoline and oxymetazoline limit and advice for prolonged use.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1395",
+    "title": "MHRA — Eat, drink and be wary, stay safe this festive season",
+    "url": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+    "region": "United Kingdom",
+    "retrieval_status": "Read public advice on adrenaline auto-injectors, positioning and emergency services.",
+    "use": "UK emergency response and second auto-injector advice if unimproved.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1396",
+    "title": "FDA — neffy, epinephrine nasal spray",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214697Orig1s004lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read selected prescribing information including indication, weight-based eligibility, second spray timing, device and nostril in highlights and 2.1. Revision cross-checked on DailyMed.",
+    "use": "An example of US nasal epinephrine instructions for someone already prescribed this product.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1397",
+    "title": "European Medicines Agency — EURneffy, epinephrine nasal spray, EU product information",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/eurneffy-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read selected SmPC sections 4.1–4.4, emergency help, device operation, second dose, age and weight. Cross-checked https://www.ema.europa.eu/en/medicines/human/EPAR/eurneffy .",
+    "use": "Show why intranasal adrenaline instructions must follow the exact product and country.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1398",
+    "title": "Ellis et al. — Focused allergic rhinitis practice parameter for Canada",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11311964/",
+    "region": "Canada",
+    "retrieval_status": "Read selected full-text methods and conclusions on testing, nasal and oral treatment comparisons, route of immunotherapy, limitations, acknowledgements and disclosures.",
+    "use": "Skin prick or specific IgE in context. Compare treatment routes with different comparators and real-world constraints.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1399",
+    "title": "Kim et al. — Clinical manifestations and risk factors of anaphylaxis in pollen-food allergy syndrome",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6753338/",
+    "region": "South Korea",
+    "retrieval_status": "Read selected full-text survey definitions, results including multivariable associations, limitations and funding.",
+    "use": "Systemic reactions in a selected sample, association with atopic dermatitis and ragweed sensitization. Illustrate limits of odds estimates.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1400",
+    "title": "Iovin et al. — Grass pollen sensitization and its overlap with ragweed in western Romania",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804651/",
+    "region": "Romania",
+    "retrieval_status": "Read selected full text on selection, exclusions, results and group definitions including Figure 1 counts, limitations, funding and disclosures.",
+    "use": "Grass and ragweed sensitization can overlap in a referred regional cohort.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1401",
+    "title": "Zbîrcea et al. — Relationship between IgE levels specific for ragweed pollen extract, Amb a 1 and cross-reactive allergen molecules",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962666/",
+    "region": "Romania",
+    "retrieval_status": "Read selected participant methods, quantitative serum comparisons and profilin inhibition findings around Tables 1 and 3, funding, disclosures and licence.",
+    "use": "Assay cut points and overlap among ragweed, grass, birch and mugwort molecules.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1402",
+    "title": "Santos et al. — EAACI guidelines on the management of IgE-mediated food allergy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11724237/",
+    "region": "Europe",
+    "retrieval_status": "Read article-specific open notice on first page. Selected full text on dietary avoidance, processing, continuing tolerated foods, evidence strength, funding and competing interests.",
+    "use": "Limit exclusions to implicated forms. Protect foods already tolerated and consider supervised clarification of uncertainty.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1403",
+    "title": "Duke and Chan — Pollen-food allergy syndrome, an overview",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795164/",
+    "region": "Canada and international evidence",
+    "retrieval_status": "Read selected full text on labile and stable allergens, diagnostic overlap with primary food allergy, risk factors, esophageal symptoms, management, evidence limits and disclosures.",
+    "use": "Clarify oral versus systemic symptoms, preparation, intake, cofactors, need for specialist review and uncertainty about pollen immunotherapy for food symptoms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1404",
+    "title": "NLM MedlinePlus — Allergy skin test",
+    "url": "https://medlineplus.gov/lab-tests/allergy-skin-test/",
+    "region": "United States",
+    "retrieval_status": "Read test types, preparation and reasons for considering blood tests.",
+    "use": "Prior antihistamines or antidepressants and severe eczema at test sites. Distinguish contact patches.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1405",
+    "title": "Sousa-Pinto et al. — ARIA-EAACI 2024–2025 revision, Part I, intranasal treatments",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040648/",
+    "region": "International",
+    "retrieval_status": "Read article licence, GRADE methods, selected recommendations including decongestants and section 5.2.3 on fixed combinations versus nasal steroid, justification and disclosures.",
+    "use": "Separate comparison against no treatment from active control, seasonality, conditional preference and average effect.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1406",
+    "title": "Vieira et al. — ARIA-EAACI 2024–2025 revision, Part II, oral and ocular treatments",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256267/",
+    "region": "International",
+    "retrieval_status": "Read article licence, GRADE overview, selected oral, nasal and ocular comparisons, considerations for age and pregnancy, discussion and funding and conflict sections.",
+    "use": "Tradeoffs in nasal steroid, oral H1 and leukotriene therapy. Limited role for ocular antihistamine in seasonal disease.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1407",
+    "title": "NHS — Help for suicidal thoughts",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/",
+    "region": "England",
+    "retrieval_status": "Read the section on imminent harm and emergency help.",
+    "use": "Immediate danger requires local emergency care.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1408",
+    "title": "National Institute of Mental Health — Autism Spectrum Disorder",
+    "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder",
+    "region": "US",
+    "retrieval_status": "Read overview, signs and strengths, diagnosis in young children, older children and adults, interventions, medication and reprints.",
+    "use": "Developmental profile, assessment at different ages, individualized support and specific targets.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1409",
+    "title": "National Institute of Mental Health — ADHD in Adults: 4 Things to Know",
+    "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know",
+    "region": "US",
+    "retrieval_status": "Read sections 1, 3 and 4 including childhood evidence, delayed recognition, support and reprints.",
+    "use": "ADHD presentations, functional impact, adult history and treatment discussion.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1410",
+    "title": "CDC — Clinical Care of ADHD in Children",
+    "url": "https://www.cdc.gov/adhd/hcp/clinical-care/index.html",
+    "region": "US",
+    "retrieval_status": "Read duration and setting conditions, diagnosis and evaluation steps, age groups and treatment recommendations including school supports.",
+    "use": "US clinical overview of developmental fit, informants, alternatives, coexisting conditions, management and escalation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1411",
+    "title": "CDC — Diagnosing ADHD",
+    "url": "https://www.cdc.gov/adhd/diagnosis/",
+    "region": "US",
+    "retrieval_status": "Read How is ADHD diagnosed, especially Diagnosing ADHD in children.",
+    "use": "Medical and sensory assessment, corroboration and conditions that mimic or accompany ADHD.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1412",
+    "title": "CDC — Behavior Therapy First for Young Children with ADHD",
+    "url": "https://www.cdc.gov/adhd/treatment/behavior-therapy-first-young-children.html",
+    "region": "US",
+    "retrieval_status": "Read key points, Behavior therapy first and Behavior therapy first for young children.",
+    "use": "US emphasis on caregiver training in behavior management before medicine under six.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1413",
+    "title": "CDC — ADHD in the Classroom",
+    "url": "https://www.cdc.gov/adhd/treatment/classroom.html",
+    "region": "US",
+    "retrieval_status": "Read key points, classroom management, organizational training, examples of accommodations and tips for classroom success.",
+    "use": "School strategies to discuss with learners and educators.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1414",
+    "title": "CDC — Treatment and Intervention for Autism Spectrum Disorder",
+    "url": "https://www.cdc.gov/autism/treatment/index.html",
+    "region": "US",
+    "retrieval_status": "Read developmental, educational, pharmacological and psychological approaches.",
+    "use": "Communication options, visual supports, coexisting conditions and medication targets.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1415",
+    "title": "US FDA — Updating warnings to improve safe use of prescription stimulants used to treat ADHD and other conditions",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions",
+    "region": "US",
+    "retrieval_status": "Read What is FDA doing, professional and patient actions, Facts about Prescription Stimulants, overdose and storage sections.",
+    "use": "Stimulant adverse effects, misuse risk, secure storage, no sharing and symptomatic overdose escalation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1416",
+    "title": "US FDA — Expanded labeling about weight loss risk under six with extended-release stimulants for ADHD",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended",
+    "region": "US",
+    "retrieval_status": "Read safety concern, labeling action, formulation context, advice for parents and health professionals.",
+    "use": "Under-six exposure and weight safety signal, US indication limits and clinician review.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1417",
+    "title": "Young et al. — Guidance for identification and treatment of individuals with attention deficit/hyperactivity disorder and autism spectrum disorder based upon expert consensus",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7247165/pdf/",
+    "region": "UK",
+    "retrieval_status": "Read PDF first page and licence, assessment (Table 1 and discussion of presentation, overlap, rating scales and risks), psychoeducation, transitions, pharmacological treatment, funding and competing interests.",
+    "use": "Coexisting profiles, avoiding double counting, compensation, culture, communication access, risk, transitions and treatment goals.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1418",
+    "title": "Adamou et al. — The adult ADHD assessment quality assurance standard",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11327143/pdf/",
+    "region": "UK",
+    "retrieval_status": "Read PDF §3.1, functional, developmental and mental health history in §3.1.1, funding and disclosures. Licence also checked on the journal page.",
+    "use": "Persistence versus episodes, alternatives and real-world impairment. Limits of biomarkers, cognitive tasks and scans in adults.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1419",
+    "title": "Fuentes, Hervás, Howlin and ESCAP ASD Working Party — ESCAP practice guidance for autism",
+    "url": "https://link.springer.com/content/pdf/10.1007/s00787-020-01587-4.pdf",
+    "region": "Europe",
+    "retrieval_status": "Read PDF sections on regression, physical and sensory assessment, behavioral assessment, adulthood, women and girls, diagnostic limits, interventions, communication, coexisting conditions, ethics and licence.",
+    "use": "Neurological indications, physical contributors to distress, adult developmental history, individualized communication and participation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1420",
+    "title": "Parsons et al. — A randomized controlled trial of a play-based, peer-mediated pragmatic language intervention for children with autism",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.01960/full",
+    "region": "Australia",
+    "retrieval_status": "Read abstract, participants, POM-2 assessment, randomization, analysis, between-group results and Table 3, limitations, acknowledgements, conflicts and licence.",
+    "use": "Ten-week pragmatic performance change against waiting in a selected school-age sample. Distinguish follow-up from the randomized comparison.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1421",
+    "title": "Lilja et al. — The effect of autistic traits on response to and side-effects of pharmacological ADHD treatment in children with ADHD",
+    "url": "https://link.springer.com/article/10.1186/s11689-022-09424-2",
+    "region": "Sweden",
+    "retrieval_status": "Read design and sample, parent ratings, missing data, three-month results, limitations, funding and competing interests. Licence checked in journal PDF p. 1.",
+    "use": "Compare higher and lower autistic trait scores among children starting ADHD medication and distinguish these from confirmed dual diagnoses.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1422",
+    "title": "European Medicines Agency — Intuniv (guanfacine), EU product information",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/intuniv-epar-product-information_en.pdf",
+    "region": "EU",
+    "retrieval_status": "Read Annex I §§4.1, 4.2, 4.4 and §§8–10. Verified product information and update at https://www.ema.europa.eu/en/medicines/human/EPAR/intuniv.",
+    "use": "Specific pediatric indication, monitoring, sedation, swallowing whole, stopping precautions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1423",
+    "title": "National Institute of Mental Health — 5 Action Steps to Help Someone Having Thoughts of Suicide",
+    "url": "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+    "region": "US",
+    "retrieval_status": "Read five action steps, safe connection and reprints.",
+    "use": "Direct questions on suicidal thoughts, plan and safety, connection to human support.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1424",
+    "title": "CDC — First Aid for Seizures",
+    "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+    "region": "US",
+    "retrieval_status": "Read timing, When to call for help and What to avoid.",
+    "use": "Emergency escalation examples for first seizures and difficulty waking.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1425",
+    "title": "Bezemer, Blijd-Hoogewys and Meek-Heekelaar — The Predictive Value of the AQ and the SRS-A in the Diagnosis of ASD in Adults in Clinical Practice",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10803-020-04699-7.pdf",
+    "region": "Netherlands",
+    "retrieval_status": "Read participants, procedure, analysis, classification comparison preceding Table 6, discussion of predictive values, funding and conflicts. Licence checked in article PDF p. 12.",
+    "use": "Adult referral sample. Discordant self-reports and the limits of a negative result.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1426",
+    "title": "European Medicines Agency — Slenyto (melatonin), EU product information",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/slenyto-epar-product-information_en.pdf",
+    "region": "EU",
+    "retrieval_status": "Read Annex I §§4.1–4.5 and §5.1, especially 13-week randomized results, open follow-up and ADHD subgroup. Checked listing date at https://www.ema.europa.eu/en/medicines/human/EPAR/slenyto.",
+    "use": "Indications by age and condition, sleep hygiene, daytime function, fluvoxamine and interpretation of the trial.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1427",
+    "title": "European Medicines Agency — Slenyto, public assessment report",
+    "url": "https://www.ema.europa.eu/en/documents/assessment-report/slenyto-epar-public-assessment-report_en.pdf",
+    "region": "EU",
+    "retrieval_status": "Read applicant, sleep diary endpoint, randomized counts, efficacy tables pp. 43–48, especially multiple imputation and baseline observation carried forward analysis of total sleep time, and discussion of missing data.",
+    "use": "Placebo comparison, model-specific uncertainty and relation between repeated-measures and imputation estimates.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1428",
+    "title": "US FDA — Wellcovorin (leucovorin calcium) approval letter",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/018342Orig1s015ltr.pdf",
+    "region": "US",
+    "retrieval_status": "Read first page new indication and electronic signature date.",
+    "use": "Exact scope of the US indication for cerebral folate transport deficiency with a confirmed FOLR1 variant.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1429",
+    "title": "US FDA — Wellcovorin, multidisciplinary review and evaluation",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/018342Orig1s015Unireview.pdf",
+    "region": "US",
+    "retrieval_status": "Read recommended indication, §1.2 efficacy assessment, evidence and safety limitations, CFD Due to Folate Receptor Alpha Autoantibodies and labeling discussion.",
+    "use": "Rare genetic condition supported by case literature and mechanism. Distinguish autoantibody test from variant confirmation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1430",
+    "title": "US FDA — Questions and Answers on Unapproved Chelation Products",
+    "url": "https://www.fda.gov/drugs/medication-health-fraud/questions-and-answers-unapproved-chelation-products",
+    "region": "US",
+    "retrieval_status": "Read introduction, Q1, risk discussion and Q5–6 including home tests.",
+    "use": "Risks of marketing unapproved chelation to autistic people and role of supervised treatment for selected poisonings.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1431",
+    "title": "World Health Organization — Global Advisory Committee on Vaccine Safety statement on vaccines and autism",
+    "url": "https://www.who.int/news/item/11-12-2025-statement-gacvs-vaccines-autism",
+    "region": "International",
+    "retrieval_status": "Read opening conclusions and appraisal of vaccines and thiomersal evidence through August 2025.",
+    "use": "Address a claimed causal link, temporality and unequal study quality.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1432",
+    "title": "Institute of Mental Health, Belgrade — Autism screening, diagnosis and intervention guidance for children and adults, edited by M. Pejović Milovančević",
+    "url": "https://www.zdravlje.gov.rs/view_file.php?cache=sr&file_id=2696",
+    "region": "Serbia",
+    "retrieval_status": "Read publication credits, early detection and developmental counseling referral around p. 42, support pending evaluation and opening of Diagnostic assessment, persistent concerns near p. 49.",
+    "use": "Serbian developmental counseling and early intervention options for children with persistent concerns.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1433",
+    "title": "Serbian ALIMS — Concerta prolonged-release methylphenidate tablets, summary of product characteristics",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-03917-21-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read §§1–3, 4.1, selected 4.2 including pretreatment checks, monitoring and swallowing, and §§7–10.",
+    "use": "Serbian example of product-specific age, clinical oversight, administration and monitoring.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1434",
+    "title": "Strålin et al. — Cognitive behavioral therapy for ADHD predominantly inattentive presentation: randomized controlled trial of two psychological treatments",
+    "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1564506/full",
+    "region": "Sweden",
+    "retrieval_status": "Read participants and allocation, interventions, primary outcomes, analysis, Tables 3 and 4 including model legend, limitations, funding and interests. Licence in PDF p. 1.",
+    "use": "Adult ADHD inattentive presentation. Distinguish the between-group estimate for self-rated behavioral activation from changes over time and a second primary outcome.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1435",
+    "title": "US FDA — SIMTRIYO (centanafadine) extended-release capsules, initial prescribing information",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218145s000lbl.pdf",
+    "region": "US",
+    "retrieval_status": "Read Highlights, boxed warning, §§1, 5.1–5.2, 6.1, adult studies 3 and 4 with Table 8 in §14, §17 and Medication Guide.",
+    "use": "Product-specific class, pediatric age and weight limits, monitoring, suicide risk and misuse warnings. Distinguish adult trial formulation and short-term outcome.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1436",
+    "title": "US FDA — Strattera (atomoxetine) capsules, prescribing information",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s000lbl.pdf",
+    "region": "US",
+    "retrieval_status": "Read Highlights, boxed warning, §§5.1–5.3, 7, 8.1 pregnancy risk summary and 12.3 for CYP2D6 interactions, and corresponding safety material in Medication Guide.",
+    "use": "Suicidal ideation warning and pooled counts, urgent assessment of possible liver injury, cardiovascular signs and interaction with fluoxetine. Uncertainty about pregnancy outcomes.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1437",
+    "title": "CDC — Autism Wandering Is an Emergency",
+    "url": "https://www.cdc.gov/priorities/autism/autism-wandering-and-elopement-is-an-emergency.html",
+    "region": "US",
+    "retrieval_status": "Read Understanding wandering and elopement, Drowning is the leading safety risk, What families should do immediately and How the public can help.",
+    "use": "Immediate emergency response, nearby water, traffic and other hazards, communication needs, calm approach.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1438",
+    "title": "Ventura et al. — Methylphenidate in autism spectrum disorder: a long-term follow up naturalistic study",
+    "url": "https://www.mdpi.com/2077-0383/9/8/2566",
+    "region": "Italy",
+    "retrieval_status": "Read §2 participants and procedures, results §3.2 for global improvement, adverse effects and discontinuations, follow-up duration, funding, disclosures and licence.",
+    "use": "Contrast treated groups with and without a clinical autism diagnosis and distinguish these from trait-screen groups.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1439",
+    "title": "Dunlop, Wu and Helms — Performance of the Adult ADHD Self-Report Scale-v1.1 in adults with major depressive disorder",
+    "url": "https://www.mdpi.com/2076-328X/8/4/37",
+    "region": "US",
+    "retrieval_status": "Read participants, structured interviews and case definitions in §2, diagnostic performance in §3, false negative profiles, discussion, disclosures and licence.",
+    "use": "Selection and case definition affect screening accuracy. Discordance in both directions in a depressed outpatient sample.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1440",
+    "title": "Hull et al. — “Putting on My Best Normal”: Social camouflaging in adults with autism spectrum conditions",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10803-017-3166-5.pdf",
+    "region": "International",
+    "retrieval_status": "Read participants and procedure, themes about coping and effort, Strengths and Limitations, acknowledgments, conflicts and licence.",
+    "use": "Ask about hidden effort, personal goals and exhaustion across genders.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1441",
+    "title": "NHLBI — What Is Respiratory Failure?",
+    "url": "https://www.nhlbi.nih.gov/health/respiratory-failure",
+    "region": "US",
+    "retrieval_status": "Read emergency advice at the beginning of the overview.",
+    "use": "Emergency help for sudden breathing trouble or blue lips.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1442",
+    "title": "Broughton et al. — Increased risk of provisional premenstrual dysphoric disorder among females with ADHD: cross-sectional survey study",
+    "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/increased-risk-of-provisional-premenstrual-dysphoric-disorder-pmdd-among-females-with-attentiondeficit-hyperactivity-disorder-adhd-crosssectional-survey-study/CD1DC6B31D4B009AB04F580C1189BC86",
+    "region": "UK",
+    "retrieval_status": "Read participant recruitment and definitions, Results under ADHD and provisional PMDD, limitations, data availability, funding and licence.",
+    "use": "Selected online survey, provisional PMDD in self-reported clinical ADHD compared with the reference group.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1443",
+    "title": "de Jong et al. — Female-specific pharmacotherapy in ADHD: premenstrual adjustment of psychostimulant dosage",
+    "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2023.1306194/full",
+    "region": "Netherlands",
+    "retrieval_status": "Read study overview, specialist setting and follow-up, discussion, §5 limitations, funding and conflicts. Licence in PDF p. 1.",
+    "use": "Small uncontrolled series describing premenstrual changes in attention and mood and clinician-supervised management.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1444",
+    "title": "Steward et al. — Autistic Experiences of Menstruation",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10803-018-3664-0.pdf",
+    "region": "International",
+    "retrieval_status": "Read survey, eligibility, sensory and regulation themes, limitations, funding, conflicts and licence.",
+    "use": "Menstruation and reported changes in sensory needs.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1445",
+    "title": "Gray and Durand — Experiences of dysmenorrhea and its treatment among allistic and autistic menstruators: a thematic analysis",
+    "url": "https://link.springer.com/content/pdf/10.1186/s12905-023-02370-8.pdf",
+    "region": "UK",
+    "retrieval_status": "Read PDF pp. 1–5, including abstract findings, recruitment and sample characteristics, plus article licence.",
+    "use": "Qualitative accounts of period pain, sensory overload and disruption to daily activities.",
+    "checked_on": "2026-12-26"
   }
 ]

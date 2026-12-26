@@ -1456,10 +1456,10 @@
       "module": "ENDOMETRIOSIS.md",
       "heading": "Choosing treatment without turning information into a prescription",
       "applicability": "US MEC contraceptive methods only.",
-      "passage_sha256": "4d97702bf5281215684476dff94b6d747a1bcd838106a4f3542a2d869e72dc98",
-      "section_sha256": "49fa9bf2ff36d1b866209d0c5ac606c1bf82b4afa96ca3f029a3b8926e8d74e2",
-      "focus_start": 397,
-      "focus_end": 481,
+      "passage_sha256": "e53d8a90a7dda4804bcfdf4e76483d3cedb7eeefb631abba28421f9b0dfd5829",
+      "section_sha256": "9ec49d282ebc466f544a8658d5406e0e0bf04ebf282ea4450924d0a18f4a0b4c",
+      "focus_start": 487,
+      "focus_end": 557,
       "sources": [
         {
           "source_id": "medical:S369",
@@ -1477,11 +1477,11 @@
           "verified_url": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html",
           "verified_location": "Summary table, breast disease, current breast cancer",
           "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
-          "focus_start": 397,
-          "focus_end": 481
+          "focus_start": 487,
+          "focus_end": 557
         }
       ],
-      "review_sha256": "83349c86b8dd7d19557b56582a5281e8c5c4df022ea44d3b5c71f671bab5f70e"
+      "review_sha256": "e61fd0424ac201ed669ef88967d46328166028b1dadcc017c15fad58f578193b"
     },
     {
       "claim_id": "gynaecology.postmenopausal-spotting",
@@ -2920,10 +2920,10 @@
           "focus_end": 542
         }
       ],
-      "section_sha256": "7a5634d674faa8535bc44b46fcfac07fa2089a44aa3bbb78cbe08f6f5dbeabaa",
+      "section_sha256": "71028b58e65638fdcc289536fe618a6368046cbeaf4c5ac442f384b898193b27",
       "focus_start": 327,
       "focus_end": 542,
-      "review_sha256": "5fe339ca6a5b5f394afb2dacf1e4900235fe39969b4212692c3647d22f4cce9b"
+      "review_sha256": "f2e3c4d370bda894560a3ed5e41cb9028afe49fede9797e98708d38f0616e961"
     },
     {
       "claim_id": "emergency.anaphylaxis-no-rash-needed",
@@ -2955,10 +2955,10 @@
           "focus_end": 181
         }
       ],
-      "section_sha256": "7a5634d674faa8535bc44b46fcfac07fa2089a44aa3bbb78cbe08f6f5dbeabaa",
+      "section_sha256": "71028b58e65638fdcc289536fe618a6368046cbeaf4c5ac442f384b898193b27",
       "focus_start": 0,
       "focus_end": 181,
-      "review_sha256": "64d2de1d62ff18f8a02ec011a2bbfdea91e670de979c8135c606653c3b171743"
+      "review_sha256": "e6b0a1582ada539e95056fb9dd4f54828ba3eb2dc5a778a51adea4a552d7bf8e"
     },
     {
       "claim_id": "emergency.seizure-five-minutes",

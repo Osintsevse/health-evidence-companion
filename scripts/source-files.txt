@@ -103,6 +103,7 @@ docs/psychology/source-link-check-2026-10-08.json
 docs/publication.md
 docs/quick-start.md
 docs/release-check.md
+docs/research-queue.md
 docs/research/drugbank-connector.md
 docs/research/free-medical-tools.md
 docs/research/secondary-medicine-lists.md
@@ -214,6 +215,8 @@ knowledge/clinical/AFTER_SURGERY.md
 knowledge/clinical/AGEING_REHAB.md
 knowledge/clinical/ANATOMY.md
 knowledge/clinical/ARCHITECTURE.md
+knowledge/clinical/BILIARY.md
+knowledge/clinical/CERVICAL_PRECANCER.md
 knowledge/clinical/CHOOSING_ACTIVITIES.md
 knowledge/clinical/CHRONIC.md
 knowledge/clinical/CLINICAL_INDEX.md
@@ -222,6 +225,7 @@ knowledge/clinical/DENTISTRY.md
 knowledge/clinical/DERMATOLOGY.md
 knowledge/clinical/DIAGNOSTICS.md
 knowledge/clinical/DRUG_INTERACTIONS.md
+knowledge/clinical/ECZEMA.md
 knowledge/clinical/EMERGENCY.md
 knowledge/clinical/EMERGING_THERAPIES.md
 knowledge/clinical/ENDOMETRIOSIS.md
@@ -240,6 +244,7 @@ knowledge/clinical/MEDICINE_REVIEW.md
 knowledge/clinical/MULTIMORBIDITY.md
 knowledge/clinical/NAVIGATION.md
 knowledge/clinical/NEURO.md
+knowledge/clinical/NEURODEVELOPMENT.md
 knowledge/clinical/NUTRITION.md
 knowledge/clinical/NUTRITION_EVIDENCE.md
 knowledge/clinical/ONCOLOGY.md
@@ -257,6 +262,7 @@ knowledge/clinical/SYMPTOMS.md
 knowledge/clinical/URGENT_SIGNS.md
 knowledge/clinical/UROLOGY.md
 knowledge/clinical/VERIFY_EVIDENCE.md
+knowledge/clinical/WEED_POLLEN.md
 knowledge/clinical/WEEKLY_ACTIVITY.md
 knowledge/clinical/YOGA.md
 knowledge/clinical/claim-review.json
@@ -367,11 +373,13 @@ skills/health-allergology/references/44_LABS_BP_ALLERGY_CHILDREN.md
 skills/health-allergology/references/60_DIGESTION_AND_FOOD_TOLERANCE.md
 skills/health-allergology/references/AFTER_SURGERY.md
 skills/health-allergology/references/DERMATOLOGY.md
+skills/health-allergology/references/ECZEMA.md
 skills/health-allergology/references/EMERGENCY.md
 skills/health-allergology/references/IMMUNE_HEALTH.md
 skills/health-allergology/references/JOURNAL_APPRAISAL.md
 skills/health-allergology/references/LIVING_WITH_CONDITIONS.md
 skills/health-allergology/references/VERIFY_EVIDENCE.md
+skills/health-allergology/references/WEED_POLLEN.md
 skills/health-allergology/references/knowledge-search-map.json
 skills/health-allergology/references/knowledge-search.md
 skills/health-allergology/references/medical-source-attribution.md
@@ -416,6 +424,8 @@ skills/health-care-navigation/references/AFTER_SURGERY.md
 skills/health-care-navigation/references/AGEING_REHAB.md
 skills/health-care-navigation/references/ANATOMY.md
 skills/health-care-navigation/references/ARCHITECTURE.md
+skills/health-care-navigation/references/BILIARY.md
+skills/health-care-navigation/references/CERVICAL_PRECANCER.md
 skills/health-care-navigation/references/CHOOSING_ACTIVITIES.md
 skills/health-care-navigation/references/CHRONIC.md
 skills/health-care-navigation/references/CLINICAL_INDEX.md
@@ -424,6 +434,7 @@ skills/health-care-navigation/references/DENTISTRY.md
 skills/health-care-navigation/references/DERMATOLOGY.md
 skills/health-care-navigation/references/DIAGNOSTICS.md
 skills/health-care-navigation/references/DRUG_INTERACTIONS.md
+skills/health-care-navigation/references/ECZEMA.md
 skills/health-care-navigation/references/EMERGENCY.md
 skills/health-care-navigation/references/EMERGING_THERAPIES.md
 skills/health-care-navigation/references/ENDOMETRIOSIS.md
@@ -442,6 +453,7 @@ skills/health-care-navigation/references/MEDICINE_REVIEW.md
 skills/health-care-navigation/references/MULTIMORBIDITY.md
 skills/health-care-navigation/references/NAVIGATION.md
 skills/health-care-navigation/references/NEURO.md
+skills/health-care-navigation/references/NEURODEVELOPMENT.md
 skills/health-care-navigation/references/NUTRITION.md
 skills/health-care-navigation/references/NUTRITION_EVIDENCE.md
 skills/health-care-navigation/references/ONCOLOGY.md
@@ -459,6 +471,7 @@ skills/health-care-navigation/references/SYMPTOMS.md
 skills/health-care-navigation/references/URGENT_SIGNS.md
 skills/health-care-navigation/references/UROLOGY.md
 skills/health-care-navigation/references/VERIFY_EVIDENCE.md
+skills/health-care-navigation/references/WEED_POLLEN.md
 skills/health-care-navigation/references/WEEKLY_ACTIVITY.md
 skills/health-care-navigation/references/YOGA.md
 skills/health-care-navigation/references/claim-review.json
@@ -532,6 +545,8 @@ skills/health-contribute/references/AFTER_SURGERY.md
 skills/health-contribute/references/AGEING_REHAB.md
 skills/health-contribute/references/ANATOMY.md
 skills/health-contribute/references/ARCHITECTURE.md
+skills/health-contribute/references/BILIARY.md
+skills/health-contribute/references/CERVICAL_PRECANCER.md
 skills/health-contribute/references/CHOOSING_ACTIVITIES.md
 skills/health-contribute/references/CHRONIC.md
 skills/health-contribute/references/CLINICAL_INDEX.md
@@ -540,6 +555,7 @@ skills/health-contribute/references/DENTISTRY.md
 skills/health-contribute/references/DERMATOLOGY.md
 skills/health-contribute/references/DIAGNOSTICS.md
 skills/health-contribute/references/DRUG_INTERACTIONS.md
+skills/health-contribute/references/ECZEMA.md
 skills/health-contribute/references/EMERGENCY.md
 skills/health-contribute/references/EMERGING_THERAPIES.md
 skills/health-contribute/references/ENDOMETRIOSIS.md
@@ -558,6 +574,7 @@ skills/health-contribute/references/MEDICINE_REVIEW.md
 skills/health-contribute/references/MULTIMORBIDITY.md
 skills/health-contribute/references/NAVIGATION.md
 skills/health-contribute/references/NEURO.md
+skills/health-contribute/references/NEURODEVELOPMENT.md
 skills/health-contribute/references/NUTRITION.md
 skills/health-contribute/references/NUTRITION_EVIDENCE.md
 skills/health-contribute/references/ONCOLOGY.md
@@ -575,6 +592,7 @@ skills/health-contribute/references/SYMPTOMS.md
 skills/health-contribute/references/URGENT_SIGNS.md
 skills/health-contribute/references/UROLOGY.md
 skills/health-contribute/references/VERIFY_EVIDENCE.md
+skills/health-contribute/references/WEED_POLLEN.md
 skills/health-contribute/references/WEEKLY_ACTIVITY.md
 skills/health-contribute/references/YOGA.md
 skills/health-contribute/references/agent-maintenance.md
@@ -605,6 +623,7 @@ skills/health-contribute/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-contribute/references/psychology/SOURCES.md
 skills/health-contribute/references/psychology/sources.json
 skills/health-contribute/references/release-check.md
+skills/health-contribute/references/research-queue.md
 skills/health-contribute/references/routes.json
 skills/health-contribute/references/search-aliases.json
 skills/health-contribute/references/source-catalog.json
@@ -687,6 +706,8 @@ skills/health-explain/references/AFTER_SURGERY.md
 skills/health-explain/references/AGEING_REHAB.md
 skills/health-explain/references/ANATOMY.md
 skills/health-explain/references/ARCHITECTURE.md
+skills/health-explain/references/BILIARY.md
+skills/health-explain/references/CERVICAL_PRECANCER.md
 skills/health-explain/references/CHOOSING_ACTIVITIES.md
 skills/health-explain/references/CHRONIC.md
 skills/health-explain/references/CLINICAL_INDEX.md
@@ -695,6 +716,7 @@ skills/health-explain/references/DENTISTRY.md
 skills/health-explain/references/DERMATOLOGY.md
 skills/health-explain/references/DIAGNOSTICS.md
 skills/health-explain/references/DRUG_INTERACTIONS.md
+skills/health-explain/references/ECZEMA.md
 skills/health-explain/references/EMERGENCY.md
 skills/health-explain/references/EMERGING_THERAPIES.md
 skills/health-explain/references/ENDOMETRIOSIS.md
@@ -714,6 +736,7 @@ skills/health-explain/references/MEDICINE_REVIEW.md
 skills/health-explain/references/MULTIMORBIDITY.md
 skills/health-explain/references/NAVIGATION.md
 skills/health-explain/references/NEURO.md
+skills/health-explain/references/NEURODEVELOPMENT.md
 skills/health-explain/references/NUTRITION.md
 skills/health-explain/references/NUTRITION_EVIDENCE.md
 skills/health-explain/references/ONCOLOGY.md
@@ -731,6 +754,7 @@ skills/health-explain/references/SYMPTOMS.md
 skills/health-explain/references/URGENT_SIGNS.md
 skills/health-explain/references/UROLOGY.md
 skills/health-explain/references/VERIFY_EVIDENCE.md
+skills/health-explain/references/WEED_POLLEN.md
 skills/health-explain/references/WEEKLY_ACTIVITY.md
 skills/health-explain/references/YOGA.md
 skills/health-explain/references/agent-setup.md
@@ -806,6 +830,8 @@ skills/health-family-care/references/AFTER_SURGERY.md
 skills/health-family-care/references/AGEING_REHAB.md
 skills/health-family-care/references/ANATOMY.md
 skills/health-family-care/references/ARCHITECTURE.md
+skills/health-family-care/references/BILIARY.md
+skills/health-family-care/references/CERVICAL_PRECANCER.md
 skills/health-family-care/references/CHOOSING_ACTIVITIES.md
 skills/health-family-care/references/CHRONIC.md
 skills/health-family-care/references/CLINICAL_INDEX.md
@@ -814,6 +840,7 @@ skills/health-family-care/references/DENTISTRY.md
 skills/health-family-care/references/DERMATOLOGY.md
 skills/health-family-care/references/DIAGNOSTICS.md
 skills/health-family-care/references/DRUG_INTERACTIONS.md
+skills/health-family-care/references/ECZEMA.md
 skills/health-family-care/references/EMERGENCY.md
 skills/health-family-care/references/EMERGING_THERAPIES.md
 skills/health-family-care/references/ENDOMETRIOSIS.md
@@ -832,6 +859,7 @@ skills/health-family-care/references/MEDICINE_REVIEW.md
 skills/health-family-care/references/MULTIMORBIDITY.md
 skills/health-family-care/references/NAVIGATION.md
 skills/health-family-care/references/NEURO.md
+skills/health-family-care/references/NEURODEVELOPMENT.md
 skills/health-family-care/references/NUTRITION.md
 skills/health-family-care/references/NUTRITION_EVIDENCE.md
 skills/health-family-care/references/ONCOLOGY.md
@@ -849,6 +877,7 @@ skills/health-family-care/references/SYMPTOMS.md
 skills/health-family-care/references/URGENT_SIGNS.md
 skills/health-family-care/references/UROLOGY.md
 skills/health-family-care/references/VERIFY_EVIDENCE.md
+skills/health-family-care/references/WEED_POLLEN.md
 skills/health-family-care/references/WEEKLY_ACTIVITY.md
 skills/health-family-care/references/YOGA.md
 skills/health-family-care/references/claim-review.json
@@ -890,6 +919,8 @@ skills/health-first-aid/references/AFTER_SURGERY.md
 skills/health-first-aid/references/AGEING_REHAB.md
 skills/health-first-aid/references/ANATOMY.md
 skills/health-first-aid/references/ARCHITECTURE.md
+skills/health-first-aid/references/BILIARY.md
+skills/health-first-aid/references/CERVICAL_PRECANCER.md
 skills/health-first-aid/references/CHOOSING_ACTIVITIES.md
 skills/health-first-aid/references/CHRONIC.md
 skills/health-first-aid/references/CLINICAL_INDEX.md
@@ -898,6 +929,7 @@ skills/health-first-aid/references/DENTISTRY.md
 skills/health-first-aid/references/DERMATOLOGY.md
 skills/health-first-aid/references/DIAGNOSTICS.md
 skills/health-first-aid/references/DRUG_INTERACTIONS.md
+skills/health-first-aid/references/ECZEMA.md
 skills/health-first-aid/references/EMERGENCY.md
 skills/health-first-aid/references/EMERGING_THERAPIES.md
 skills/health-first-aid/references/ENDOMETRIOSIS.md
@@ -916,6 +948,7 @@ skills/health-first-aid/references/MEDICINE_REVIEW.md
 skills/health-first-aid/references/MULTIMORBIDITY.md
 skills/health-first-aid/references/NAVIGATION.md
 skills/health-first-aid/references/NEURO.md
+skills/health-first-aid/references/NEURODEVELOPMENT.md
 skills/health-first-aid/references/NUTRITION.md
 skills/health-first-aid/references/NUTRITION_EVIDENCE.md
 skills/health-first-aid/references/ONCOLOGY.md
@@ -933,6 +966,7 @@ skills/health-first-aid/references/SYMPTOMS.md
 skills/health-first-aid/references/URGENT_SIGNS.md
 skills/health-first-aid/references/UROLOGY.md
 skills/health-first-aid/references/VERIFY_EVIDENCE.md
+skills/health-first-aid/references/WEED_POLLEN.md
 skills/health-first-aid/references/WEEKLY_ACTIVITY.md
 skills/health-first-aid/references/YOGA.md
 skills/health-first-aid/references/claim-review.json
@@ -962,6 +996,8 @@ skills/health-history-intake/references/AFTER_SURGERY.md
 skills/health-history-intake/references/AGEING_REHAB.md
 skills/health-history-intake/references/ANATOMY.md
 skills/health-history-intake/references/ARCHITECTURE.md
+skills/health-history-intake/references/BILIARY.md
+skills/health-history-intake/references/CERVICAL_PRECANCER.md
 skills/health-history-intake/references/CHOOSING_ACTIVITIES.md
 skills/health-history-intake/references/CHRONIC.md
 skills/health-history-intake/references/CLINICAL_INDEX.md
@@ -970,6 +1006,7 @@ skills/health-history-intake/references/DENTISTRY.md
 skills/health-history-intake/references/DERMATOLOGY.md
 skills/health-history-intake/references/DIAGNOSTICS.md
 skills/health-history-intake/references/DRUG_INTERACTIONS.md
+skills/health-history-intake/references/ECZEMA.md
 skills/health-history-intake/references/EMERGENCY.md
 skills/health-history-intake/references/EMERGING_THERAPIES.md
 skills/health-history-intake/references/ENDOMETRIOSIS.md
@@ -988,6 +1025,7 @@ skills/health-history-intake/references/MEDICINE_REVIEW.md
 skills/health-history-intake/references/MULTIMORBIDITY.md
 skills/health-history-intake/references/NAVIGATION.md
 skills/health-history-intake/references/NEURO.md
+skills/health-history-intake/references/NEURODEVELOPMENT.md
 skills/health-history-intake/references/NUTRITION.md
 skills/health-history-intake/references/NUTRITION_EVIDENCE.md
 skills/health-history-intake/references/ONCOLOGY.md
@@ -1005,6 +1043,7 @@ skills/health-history-intake/references/SYMPTOMS.md
 skills/health-history-intake/references/URGENT_SIGNS.md
 skills/health-history-intake/references/UROLOGY.md
 skills/health-history-intake/references/VERIFY_EVIDENCE.md
+skills/health-history-intake/references/WEED_POLLEN.md
 skills/health-history-intake/references/WEEKLY_ACTIVITY.md
 skills/health-history-intake/references/YOGA.md
 skills/health-history-intake/references/claim-review.json
@@ -1072,6 +1111,8 @@ skills/health-medicine-info/references/AFTER_SURGERY.md
 skills/health-medicine-info/references/AGEING_REHAB.md
 skills/health-medicine-info/references/ANATOMY.md
 skills/health-medicine-info/references/ARCHITECTURE.md
+skills/health-medicine-info/references/BILIARY.md
+skills/health-medicine-info/references/CERVICAL_PRECANCER.md
 skills/health-medicine-info/references/CHOOSING_ACTIVITIES.md
 skills/health-medicine-info/references/CHRONIC.md
 skills/health-medicine-info/references/CLINICAL_INDEX.md
@@ -1080,6 +1121,7 @@ skills/health-medicine-info/references/DENTISTRY.md
 skills/health-medicine-info/references/DERMATOLOGY.md
 skills/health-medicine-info/references/DIAGNOSTICS.md
 skills/health-medicine-info/references/DRUG_INTERACTIONS.md
+skills/health-medicine-info/references/ECZEMA.md
 skills/health-medicine-info/references/EMERGENCY.md
 skills/health-medicine-info/references/EMERGING_THERAPIES.md
 skills/health-medicine-info/references/ENDOMETRIOSIS.md
@@ -1098,6 +1140,7 @@ skills/health-medicine-info/references/MEDICINE_REVIEW.md
 skills/health-medicine-info/references/MULTIMORBIDITY.md
 skills/health-medicine-info/references/NAVIGATION.md
 skills/health-medicine-info/references/NEURO.md
+skills/health-medicine-info/references/NEURODEVELOPMENT.md
 skills/health-medicine-info/references/NUTRITION.md
 skills/health-medicine-info/references/NUTRITION_EVIDENCE.md
 skills/health-medicine-info/references/ONCOLOGY.md
@@ -1115,6 +1158,7 @@ skills/health-medicine-info/references/SYMPTOMS.md
 skills/health-medicine-info/references/URGENT_SIGNS.md
 skills/health-medicine-info/references/UROLOGY.md
 skills/health-medicine-info/references/VERIFY_EVIDENCE.md
+skills/health-medicine-info/references/WEED_POLLEN.md
 skills/health-medicine-info/references/WEEKLY_ACTIVITY.md
 skills/health-medicine-info/references/YOGA.md
 skills/health-medicine-info/references/claim-review.json
@@ -1182,6 +1226,8 @@ skills/health-mental-health/references/AFTER_SURGERY.md
 skills/health-mental-health/references/AGEING_REHAB.md
 skills/health-mental-health/references/ANATOMY.md
 skills/health-mental-health/references/ARCHITECTURE.md
+skills/health-mental-health/references/BILIARY.md
+skills/health-mental-health/references/CERVICAL_PRECANCER.md
 skills/health-mental-health/references/CHOOSING_ACTIVITIES.md
 skills/health-mental-health/references/CHRONIC.md
 skills/health-mental-health/references/CLINICAL_INDEX.md
@@ -1190,6 +1236,7 @@ skills/health-mental-health/references/DENTISTRY.md
 skills/health-mental-health/references/DERMATOLOGY.md
 skills/health-mental-health/references/DIAGNOSTICS.md
 skills/health-mental-health/references/DRUG_INTERACTIONS.md
+skills/health-mental-health/references/ECZEMA.md
 skills/health-mental-health/references/EMERGENCY.md
 skills/health-mental-health/references/EMERGING_THERAPIES.md
 skills/health-mental-health/references/ENDOMETRIOSIS.md
@@ -1208,6 +1255,7 @@ skills/health-mental-health/references/MEDICINE_REVIEW.md
 skills/health-mental-health/references/MULTIMORBIDITY.md
 skills/health-mental-health/references/NAVIGATION.md
 skills/health-mental-health/references/NEURO.md
+skills/health-mental-health/references/NEURODEVELOPMENT.md
 skills/health-mental-health/references/NUTRITION.md
 skills/health-mental-health/references/NUTRITION_EVIDENCE.md
 skills/health-mental-health/references/ONCOLOGY.md
@@ -1225,6 +1273,7 @@ skills/health-mental-health/references/SYMPTOMS.md
 skills/health-mental-health/references/URGENT_SIGNS.md
 skills/health-mental-health/references/UROLOGY.md
 skills/health-mental-health/references/VERIFY_EVIDENCE.md
+skills/health-mental-health/references/WEED_POLLEN.md
 skills/health-mental-health/references/WEEKLY_ACTIVITY.md
 skills/health-mental-health/references/YOGA.md
 skills/health-mental-health/references/claim-review.json
@@ -1283,6 +1332,8 @@ skills/health-nutrition/references/AFTER_SURGERY.md
 skills/health-nutrition/references/AGEING_REHAB.md
 skills/health-nutrition/references/ANATOMY.md
 skills/health-nutrition/references/ARCHITECTURE.md
+skills/health-nutrition/references/BILIARY.md
+skills/health-nutrition/references/CERVICAL_PRECANCER.md
 skills/health-nutrition/references/CHOOSING_ACTIVITIES.md
 skills/health-nutrition/references/CHRONIC.md
 skills/health-nutrition/references/CLINICAL_INDEX.md
@@ -1291,6 +1342,7 @@ skills/health-nutrition/references/DENTISTRY.md
 skills/health-nutrition/references/DERMATOLOGY.md
 skills/health-nutrition/references/DIAGNOSTICS.md
 skills/health-nutrition/references/DRUG_INTERACTIONS.md
+skills/health-nutrition/references/ECZEMA.md
 skills/health-nutrition/references/EMERGENCY.md
 skills/health-nutrition/references/EMERGING_THERAPIES.md
 skills/health-nutrition/references/ENDOMETRIOSIS.md
@@ -1309,6 +1361,7 @@ skills/health-nutrition/references/MEDICINE_REVIEW.md
 skills/health-nutrition/references/MULTIMORBIDITY.md
 skills/health-nutrition/references/NAVIGATION.md
 skills/health-nutrition/references/NEURO.md
+skills/health-nutrition/references/NEURODEVELOPMENT.md
 skills/health-nutrition/references/NUTRITION.md
 skills/health-nutrition/references/NUTRITION_EVIDENCE.md
 skills/health-nutrition/references/ONCOLOGY.md
@@ -1326,6 +1379,7 @@ skills/health-nutrition/references/SYMPTOMS.md
 skills/health-nutrition/references/URGENT_SIGNS.md
 skills/health-nutrition/references/UROLOGY.md
 skills/health-nutrition/references/VERIFY_EVIDENCE.md
+skills/health-nutrition/references/WEED_POLLEN.md
 skills/health-nutrition/references/WEEKLY_ACTIVITY.md
 skills/health-nutrition/references/YOGA.md
 skills/health-nutrition/references/claim-review.json
@@ -1405,6 +1459,8 @@ skills/health-prevention/references/AFTER_SURGERY.md
 skills/health-prevention/references/AGEING_REHAB.md
 skills/health-prevention/references/ANATOMY.md
 skills/health-prevention/references/ARCHITECTURE.md
+skills/health-prevention/references/BILIARY.md
+skills/health-prevention/references/CERVICAL_PRECANCER.md
 skills/health-prevention/references/CHOOSING_ACTIVITIES.md
 skills/health-prevention/references/CHRONIC.md
 skills/health-prevention/references/CLINICAL_INDEX.md
@@ -1413,6 +1469,7 @@ skills/health-prevention/references/DENTISTRY.md
 skills/health-prevention/references/DERMATOLOGY.md
 skills/health-prevention/references/DIAGNOSTICS.md
 skills/health-prevention/references/DRUG_INTERACTIONS.md
+skills/health-prevention/references/ECZEMA.md
 skills/health-prevention/references/EMERGENCY.md
 skills/health-prevention/references/EMERGING_THERAPIES.md
 skills/health-prevention/references/ENDOMETRIOSIS.md
@@ -1431,6 +1488,7 @@ skills/health-prevention/references/MEDICINE_REVIEW.md
 skills/health-prevention/references/MULTIMORBIDITY.md
 skills/health-prevention/references/NAVIGATION.md
 skills/health-prevention/references/NEURO.md
+skills/health-prevention/references/NEURODEVELOPMENT.md
 skills/health-prevention/references/NUTRITION.md
 skills/health-prevention/references/NUTRITION_EVIDENCE.md
 skills/health-prevention/references/ONCOLOGY.md
@@ -1448,6 +1506,7 @@ skills/health-prevention/references/SYMPTOMS.md
 skills/health-prevention/references/URGENT_SIGNS.md
 skills/health-prevention/references/UROLOGY.md
 skills/health-prevention/references/VERIFY_EVIDENCE.md
+skills/health-prevention/references/WEED_POLLEN.md
 skills/health-prevention/references/WEEKLY_ACTIVITY.md
 skills/health-prevention/references/YOGA.md
 skills/health-prevention/references/claim-review.json
@@ -1504,6 +1563,8 @@ skills/health-record-design/references/AFTER_SURGERY.md
 skills/health-record-design/references/AGEING_REHAB.md
 skills/health-record-design/references/ANATOMY.md
 skills/health-record-design/references/ARCHITECTURE.md
+skills/health-record-design/references/BILIARY.md
+skills/health-record-design/references/CERVICAL_PRECANCER.md
 skills/health-record-design/references/CHOOSING_ACTIVITIES.md
 skills/health-record-design/references/CHRONIC.md
 skills/health-record-design/references/CLINICAL_INDEX.md
@@ -1512,6 +1573,7 @@ skills/health-record-design/references/DENTISTRY.md
 skills/health-record-design/references/DERMATOLOGY.md
 skills/health-record-design/references/DIAGNOSTICS.md
 skills/health-record-design/references/DRUG_INTERACTIONS.md
+skills/health-record-design/references/ECZEMA.md
 skills/health-record-design/references/EMERGENCY.md
 skills/health-record-design/references/EMERGING_THERAPIES.md
 skills/health-record-design/references/ENDOMETRIOSIS.md
@@ -1531,6 +1593,7 @@ skills/health-record-design/references/MEDICINE_REVIEW.md
 skills/health-record-design/references/MULTIMORBIDITY.md
 skills/health-record-design/references/NAVIGATION.md
 skills/health-record-design/references/NEURO.md
+skills/health-record-design/references/NEURODEVELOPMENT.md
 skills/health-record-design/references/NUTRITION.md
 skills/health-record-design/references/NUTRITION_EVIDENCE.md
 skills/health-record-design/references/ONCOLOGY.md
@@ -1548,6 +1611,7 @@ skills/health-record-design/references/SYMPTOMS.md
 skills/health-record-design/references/URGENT_SIGNS.md
 skills/health-record-design/references/UROLOGY.md
 skills/health-record-design/references/VERIFY_EVIDENCE.md
+skills/health-record-design/references/WEED_POLLEN.md
 skills/health-record-design/references/WEEKLY_ACTIVITY.md
 skills/health-record-design/references/YOGA.md
 skills/health-record-design/references/archive_tables.json
@@ -1612,6 +1676,8 @@ skills/health-record-import/references/AFTER_SURGERY.md
 skills/health-record-import/references/AGEING_REHAB.md
 skills/health-record-import/references/ANATOMY.md
 skills/health-record-import/references/ARCHITECTURE.md
+skills/health-record-import/references/BILIARY.md
+skills/health-record-import/references/CERVICAL_PRECANCER.md
 skills/health-record-import/references/CHOOSING_ACTIVITIES.md
 skills/health-record-import/references/CHRONIC.md
 skills/health-record-import/references/CLINICAL_INDEX.md
@@ -1620,6 +1686,7 @@ skills/health-record-import/references/DENTISTRY.md
 skills/health-record-import/references/DERMATOLOGY.md
 skills/health-record-import/references/DIAGNOSTICS.md
 skills/health-record-import/references/DRUG_INTERACTIONS.md
+skills/health-record-import/references/ECZEMA.md
 skills/health-record-import/references/EMERGENCY.md
 skills/health-record-import/references/EMERGING_THERAPIES.md
 skills/health-record-import/references/ENDOMETRIOSIS.md
@@ -1639,6 +1706,7 @@ skills/health-record-import/references/MEDICINE_REVIEW.md
 skills/health-record-import/references/MULTIMORBIDITY.md
 skills/health-record-import/references/NAVIGATION.md
 skills/health-record-import/references/NEURO.md
+skills/health-record-import/references/NEURODEVELOPMENT.md
 skills/health-record-import/references/NUTRITION.md
 skills/health-record-import/references/NUTRITION_EVIDENCE.md
 skills/health-record-import/references/ONCOLOGY.md
@@ -1656,6 +1724,7 @@ skills/health-record-import/references/SYMPTOMS.md
 skills/health-record-import/references/URGENT_SIGNS.md
 skills/health-record-import/references/UROLOGY.md
 skills/health-record-import/references/VERIFY_EVIDENCE.md
+skills/health-record-import/references/WEED_POLLEN.md
 skills/health-record-import/references/WEEKLY_ACTIVITY.md
 skills/health-record-import/references/YOGA.md
 skills/health-record-import/references/archive_tables.json
@@ -1766,6 +1835,8 @@ skills/health-research/references/AFTER_SURGERY.md
 skills/health-research/references/AGEING_REHAB.md
 skills/health-research/references/ANATOMY.md
 skills/health-research/references/ARCHITECTURE.md
+skills/health-research/references/BILIARY.md
+skills/health-research/references/CERVICAL_PRECANCER.md
 skills/health-research/references/CHOOSING_ACTIVITIES.md
 skills/health-research/references/CHRONIC.md
 skills/health-research/references/CLINICAL_INDEX.md
@@ -1774,6 +1845,7 @@ skills/health-research/references/DENTISTRY.md
 skills/health-research/references/DERMATOLOGY.md
 skills/health-research/references/DIAGNOSTICS.md
 skills/health-research/references/DRUG_INTERACTIONS.md
+skills/health-research/references/ECZEMA.md
 skills/health-research/references/EMERGENCY.md
 skills/health-research/references/EMERGING_THERAPIES.md
 skills/health-research/references/ENDOMETRIOSIS.md
@@ -1792,6 +1864,7 @@ skills/health-research/references/MEDICINE_REVIEW.md
 skills/health-research/references/MULTIMORBIDITY.md
 skills/health-research/references/NAVIGATION.md
 skills/health-research/references/NEURO.md
+skills/health-research/references/NEURODEVELOPMENT.md
 skills/health-research/references/NUTRITION.md
 skills/health-research/references/NUTRITION_EVIDENCE.md
 skills/health-research/references/ONCOLOGY.md
@@ -1809,6 +1882,7 @@ skills/health-research/references/SYMPTOMS.md
 skills/health-research/references/URGENT_SIGNS.md
 skills/health-research/references/UROLOGY.md
 skills/health-research/references/VERIFY_EVIDENCE.md
+skills/health-research/references/WEED_POLLEN.md
 skills/health-research/references/WEEKLY_ACTIVITY.md
 skills/health-research/references/YOGA.md
 skills/health-research/references/claim-review.json
@@ -1836,6 +1910,7 @@ skills/health-research/references/psychology/35_SOCIAL_CONNECTION.md
 skills/health-research/references/psychology/SOURCES.md
 skills/health-research/references/psychology/sources.json
 skills/health-research/references/release-check.md
+skills/health-research/references/research-queue.md
 skills/health-research/references/routes.json
 skills/health-research/references/search-aliases.json
 skills/health-research/references/source-catalog.json

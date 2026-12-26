@@ -183,6 +183,14 @@
       "local_path": "ARCHITECTURE.md"
     },
     {
+      "canonical_path": "knowledge/clinical/BILIARY.md",
+      "local_path": "BILIARY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "local_path": "CERVICAL_PRECANCER.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/CHOOSING_ACTIVITIES.md",
       "local_path": "CHOOSING_ACTIVITIES.md"
     },
@@ -213,6 +221,10 @@
     {
       "canonical_path": "knowledge/clinical/DRUG_INTERACTIONS.md",
       "local_path": "DRUG_INTERACTIONS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/ECZEMA.md",
+      "local_path": "ECZEMA.md"
     },
     {
       "canonical_path": "knowledge/clinical/EMERGENCY.md",
@@ -287,6 +299,10 @@
       "local_path": "NEURO.md"
     },
     {
+      "canonical_path": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "local_path": "NEURODEVELOPMENT.md"
+    },
+    {
       "canonical_path": "knowledge/clinical/NUTRITION.md",
       "local_path": "NUTRITION.md"
     },
@@ -353,6 +369,10 @@
     {
       "canonical_path": "knowledge/clinical/VERIFY_EVIDENCE.md",
       "local_path": "VERIFY_EVIDENCE.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/WEED_POLLEN.md",
+      "local_path": "WEED_POLLEN.md"
     },
     {
       "canonical_path": "knowledge/clinical/WEEKLY_ACTIVITY.md",

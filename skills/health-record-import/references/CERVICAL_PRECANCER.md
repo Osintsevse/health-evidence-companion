@@ -1,0 +1,91 @@
+# Cervical dysplasia and biopsy-confirmed CIN 2
+
+Reviewed 2026-12-26. For questions about a cervix, cervical pathology, pregnancy or follow-up after treatment. Use local colposcopy guidance, previous reports and the treating team's plan. The US and England examples below differ. Neither establishes the protocol in another country. Do not compute personal cancer risk or select a procedure from a chat.
+
+## CIN 2 on a report, HSIL on a Pap test or HPV detected
+
+**Act on symptoms first.** Uncontrolled bleeding or pelvic pain with faintness, heavy bleeding, shoulder-tip pain or breathlessness needs emergency help now. Possible pregnancy plus pelvic pain needs urgent assessment even if mild. Symptoms such as bleeding after sex or a suspicious cervix need diagnostic assessment even after a reassuring screen. A known cervical lesion or endometriosis does not settle the cause. S368 S1301 S1306 S1313
+
+**Read the specimen and exact conclusion.** Ask which report, on what date, from which site and whether it describes cells, a directed biopsy, the cervical canal or a specimen removed in treatment. Keep the original wording. Ask what happened next. S1304 S1301
+
+- A high-risk human papillomavirus (HPV) result reports viral detection. A new positive after negative tests can reflect reactivation. It cannot date acquisition or establish infidelity. S1304
+- A Pap result describes sampled cells. A high-grade squamous intraepithelial lesion (HSIL) on cytology warrants prompt specialist follow-up. A colposcopy examines the cervix under magnification. The pathologist grades the tissue. Neither a positive HPV result nor a high-grade smear establishes biopsy-confirmed CIN 2. S1304 S1301
+- Cervical intraepithelial neoplasia grade 2 (CIN 2) is a high-grade squamous precancer. The grade describes tissue changes. It does **not** mean stage II invasive cancer. CIN 2+ is a wider outcome group. A report of HSIL without a tissue grade or CIN 2–3 leaves more uncertainty than specified CIN 2. Ask whether pathology review can clarify the grade. S1304 S1301
+- A pathologist may use tissue p16 immunostaining to support the microscopic interpretation. Positive staining alone cannot upgrade morphologic CIN 1. If high-grade cytology and low-grade biopsy disagree, arrange specialist reconciliation. Sampling may have missed disease. S1301
+- Glandular changes, adenocarcinoma in situ (AIS), suspected invasion or recurrent high-grade disease require a separate specialist pathway. Suspected cancer warrants expedited evaluation. Do not select CIN 2 observation from a summary that omits these distinctions. S1301 S1304
+
+## When can CIN 2 be observed instead of treated?
+
+Ask about age, current pregnancy, immune status, previous high-grade disease or treatment, future pregnancy goals and access to every follow-up visit. Request the colposcopy conclusion, visibility of the cell junction and upper lesion edge, endocervical findings and the highest tissue grade. Missing findings remain unknown. HIV, transplant history and some immunosuppressive conditions or therapies require dedicated guidance. S1301 S1302 S1303
+
+**US, nonpregnant, initial histologic CIN 2.** Under ASCCP guidance, before age 25 observation is preferred when safe, with treatment also an option. From 25 treatment is generally recommended. If concern about pregnancy consequences outweighs concern about cancer, discuss both options with a specialist. Incomplete visibility of the squamocolumnar junction or upper lesion edge, or a canal specimen showing CIN 2+ or ungraded CIN, precludes this observation pathway. US colposcopy standards recommend endocervical sampling by curettage (ECC) when considering observation, subject to procedural exceptions. Never assume a missing sample was negative. Nonpregnant CIN 3 warrants treatment at any age. S1301 S1302 S1303
+
+**What observation involves.** It is a booked programme of examinations. US guidance uses six-monthly colposcopy with cytology below age 25 or HPV-based testing from 25. Progression to CIN 3 or persistent CIN 2 at two years calls for treatment outside pregnancy. Recontact the clinic promptly about a missed visit, a new abnormality or barriers to return. Do not interpret the two years as a safe waiting period without testing. S1301 S1302
+
+For age 25 and up, one reassuring result is insufficient. US guidance permits moving to annual HPV-based surveillance after two qualifying reviews six months apart. Both require histology below CIN 2. The additional criterion depends on the test strategy. With cotesting, cytology must be below ASC-H (atypical squamous cells where HSIL cannot be excluded). With HPV testing alone, HPV must be negative. Three consecutive negative annual HPV-based surveillance tests are needed to move on to long-term surveillance. Have the clinic resolve discordant results and changes in age or test strategy. S1302
+
+**England.** The programme also considers lesion extent (no more than two cervical quadrants), adequate colposcopy excluding CIN 3 and invasion, multidisciplinary review of the histology and willingness to attend six-monthly colposcopy with sampling. More concerning findings can prompt another biopsy. Treatment must be offered if CIN 2 remains unresolved at 24 months. Do not combine selected criteria from different national pathways. S1305
+
+## Regression, progression and long-term cancer risk under surveillance
+
+Use the endpoint, denominator and time horizon together.
+
+- **Two-year lesion outcomes.** In Tainio et al. (2018, 36 studies overall, 3,160 women), pooled 24-month regression was 50% (95% CI 43–57%, 11 studies, 1,470 participants). Progression to CIN 3 or worse was estimated at 18% (11–27%, nine studies, 1,445 participants). That 18% is **not** an invasive cancer rate. Definitions, sampling and follow-up varied. Some studies used worsening cytology. The pooled groups differ and do not form one cohort. Younger groups had higher regression estimates. S1307
+- **Later cancer diagnoses.** Lycke et al. (2023) studied 27,524 women aged 18–40 with CIN 2 in Denmark. For initial surveillance compared with immediate loop excision, estimated adjusted 20-year cervical cancer risks were 2.65% (95% CI 2.07–3.23%) and 0.76% (0.58–0.95%). Groups differed in age and calendar period. Some initially observed patients later had excision. Registries lacked details such as lesion size. These associations support continued follow-up. They cannot estimate an individual's treatment effect, prove that delay caused cancer or set a universal age cutoff. S1308
+
+## Loop excision, LEEP, LLETZ, conization and later pregnancy
+
+In the US, excision is preferred when treating histologic HSIL. A loop excision removes tissue so the pathologist can look for higher-grade or glandular disease and assess the edges (margins). Ablation destroys the treated area and cannot provide that specimen. Its suitability depends on excluding invasion and fully assessing the lesion. A hysterectomy solely as initial treatment of squamous CIN 2 is inappropriate. A separate indication for uterine surgery needs coordinated review of the cervical findings and subsequent surveillance. S1301 S1304 S1305
+
+When future pregnancy matters, discuss how much tissue may need removal, previous procedures and preterm birth history alongside cancer prevention. Excision depth may affect preterm risk. Comparisons with people without CIN can be misleading because the background risks differ. S1301 S1306
+
+In a Danish cohort restricted to 10,537 later singleton births after CIN 2, delivery before 37 weeks occurred in 368/4,430 (8.3%) after initial surveillance and 501/6,107 (8.2%) after immediate loop excision. The adjusted risk ratio was 1.03 (95% CI 0.90–1.18). Those who later required excision had higher observed risk than those treated immediately. Disease severity and unmeasured risk factors could contribute. This comparison cannot prove equivalence, show what would happen to a particular pregnancy or estimate chances of conception. S1309
+
+## CIN 2 during pregnancy and postpartum
+
+Distinguish planning a future pregnancy from being pregnant now. In the US, arrange assessment with a colposcopist experienced in pregnancy. A clinically indicated directed biopsy is possible. ECC and endometrial biopsy are unacceptable during pregnancy. Suspected cancer needs urgent specialist evaluation and can justify diagnostic excision. Do not expedite treatment for CIN 2 itself during pregnancy. S1301 S1303 S1314
+
+For CIN 2 or CIN 3 diagnosed in pregnancy, US guidance favours surveillance with colposcopy and age-appropriate tests every 12–24 weeks. Specialist deferral of **repeat** colposcopy until after birth can be appropriate. Worsening appearance or concern for invasion calls for repeat biopsy. Arrange postpartum colposcopy no earlier than four weeks after delivery. A cervix with no visible lesion at that visit still needs full diagnostic assessment. Acute bleeding or pain requires its own maternity assessment without waiting for surveillance. S1301 S1314 S368 S967
+
+## After cervical treatment, clear or involved margins and the next HPV test
+
+**First separate recovery from surveillance.** Light bleeding or discharge can occur. Seek prompt clinical advice for persistent bleeding, foul-smelling discharge or ongoing abdominal pain. Heavy ongoing bleeding warrants immediate assessment, including emergency care out of hours. Uncontrolled bleeding or pelvic pain with faintness warrants emergency help now. Follow the clinic's specific discharge instructions. S1306 S1313 S368
+
+**Get the final pathology.** Record the procedure and date, highest grade, margin sites, canal results and any glandular or invasive disease. Involved margins increase the likelihood of persistent or recurrent disease. They do not prove residual disease or automatically mandate another operation. Clear margins do not establish cure. Ask who reviews results, when follow-up is due and who to call if it is missed. S1301 S1305
+
+- **US HPV-based pathway, age 25 and up, treated CIN 2+.** HPV testing alone or cotesting (HPV and cytology) is preferred at six months regardless of margins. A positive HPV-based result then requires colposcopy and appropriate biopsies. The corrected schedule requires three negative HPV tests or cotests in total at 6, 18 and 30 months before spacing to three-yearly surveillance. Continue surveillance for at least 25 years after treatment, including beyond age 65 if health permits. Hysterectomy during this period does not automatically end follow-up. Younger age, pregnancy, immunosuppression, a removed cervix, cytology-only testing or an abnormal result require review of the specific pathway. S1301 S1302
+- **England, treated squamous CIN with cervix retained.** The programme uses a six-month HPV test of cure. High-risk HPV positivity leads back to colposcopy. After a negative test, recall is at 36 months. Further recall depends on that result and programme criteria. In this setting the phrase “test of cure” names the test and does not guarantee permanent clearance. S1305 S1306
+
+## When a pelvic exam is difficult or a home HPV kit is offered
+
+Start by identifying the task. Routine screening of an asymptomatic person at average risk, evaluation of bleeding, observation of untreated CIN 2 and follow-up after treatment require different care. A self-collected vaginal sample can test for HPV. It cannot supply cervical cytology, show the lesion or replace a required colposcopy or biopsy. S1301 S1302 S1311 S1312
+
+**US guidance.** The October 2025 ASCCP routine screening advisory excludes people in surveillance. The Enduring Guidelines consensus and its 2026 home collection update prefer a clinician-collected cervical specimen for surveillance. If that cannot be obtained, a clinician may discuss whether self-collection is appropriate in an eligible person. Check the exact collection device, assay, setting and indication. Evidence in surveillance is limited. The home update does not extend this option to people with HIV or immunosuppression, pregnancy or abnormal bleeding. A negative commercial kit cannot independently cancel follow-up. S1311 S1312 S1317
+
+**England.** The 2026 self-testing programme guidance describes outreach to eligible screening non-participants. A positive result requires a clinician-collected cervical sample. Keep the colposcopy team's plan for known CIN 2. S1321 S1305
+
+**Immune status.** Ask for the exact disease, medicines, duration and other immune risks. A US expert review supports increased screening in defined groups such as solid organ transplant recipients. For many individual disease-modifying treatments and monoclonal antibodies the evidence is limited and shared decisions matter. England's routine programme generally does not intensify screening for biologic therapy alone, with local protocols possible. Neither source establishes an HIV-equivalent schedule for every atopic dermatitis medicine. Confirm the specific exposure with the prescriber and cervical team. Do not stop treatment or downgrade follow-up of known precancer. S1318 S1319 S1301
+
+**Access.** Ask what would help. Discuss communication preferences, a support person, accessible positioning, a smaller speculum where suitable and an agreed stop signal. Pause for pain and respect withdrawal of consent. If a necessary visit cannot be completed, contact the service promptly to agree a supported alternative and name who will arrange follow-up. S1320 S1312
+
+## When cervical precancer and endometriosis coexist
+
+Separate prevention of pregnancy, management of pain or heavy bleeding and the cervical treatment plan. Ask which method or medicine is proposed, whether an intrauterine device (IUD) is already in place, whether pregnancy is possible and whether the cause of abnormal bleeding is known. S369 S1301 S1333
+
+Under the 2024 US contraceptive eligibility criteria, CIN alone generally permits a levonorgestrel IUD. For this condition its advantages usually outweigh theoretical or demonstrated risks. The guidance mentions a theoretical concern about progression. It does not establish that a device caused CIN. Endometriosis alone imposes no restriction on this method. Other risks still matter. For example, migraine with aura makes combined hormonal contraception unacceptable under these criteria. Contraceptive classifications cannot clear a specific endometriosis drug or replace its product information. S369
+
+For invasive cervical cancer awaiting treatment or unexplained bleeding suspicious for serious disease before evaluation, the US guidance rules out **starting** an IUD. An existing device raises a different question. Do not advise self-removal. Arrange appropriate diagnostic assessment and have the treating team coordinate device management, pregnancy prevention and procedure timing. Continue the cervical follow-up plan. S369 S1301
+
+Source for contraceptive eligibility is the CDC. Its material is available free on the agency website. Use and links do not imply endorsement by CDC, ATSDR, HHS or the US government.
+
+## HPV vaccination after CIN 2 and claims about clearing HPV
+
+Preventive vaccination can protect against HPV types not yet acquired. It does not treat existing infection or remove a high-grade lesion. Vaccination cannot replace colposcopy, indicated treatment or follow-up. Check age, previous doses, pregnancy, immune status and local rules before discussing eligibility. S1310 S1301
+
+ASCCP's December 2025 statement supports offering vaccination at treatment to previously unvaccinated individuals with high-grade precancer. Maiorano et al. (2026) found fewer CIN 2+ recurrences following excision among vaccinated groups in a mixed-design synthesis. Thirteen of 17 studies were cohorts. Stronger designs showed smaller apparent benefits. Differences in uptake, follow-up and missing outcomes limit confidence in the size of benefit. Do not promise clearance, a specific reduction for an individual or an optimal timing from pooled results. S1315 S1316
+
+## Scope and reading limits
+
+The source records describe selected guidance sections, study results and access limits. These are original factual summaries. The US society documents and the clinical studies answer different questions. The two Danish cohorts use related registries for different outcomes. Do not count them as independent replications of one outcome. Review current national guidance, the exact pathology and the follow-up plan with the treating clinician. No individual risk calculator, treatment order, general screening schedule or comprehensive management of cancer or glandular lesions is provided.
+
+Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).

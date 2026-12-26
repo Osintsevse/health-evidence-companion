@@ -1249,6 +1249,544 @@
         "\u043f\u043e\u0432\u044b\u0448\u0435\u043d\u043d\u043e\u0435 \u0432\u0447\u0434"
       ],
       "limits": "Discovery only. The reported terms do not establish a measured pressure or diagnosis."
+    },
+    {
+      "id": "gynaecology.endometriosis",
+      "domain": "gynaecology",
+      "english": [
+        "endometriosis"
+      ],
+      "serbian_latin": [
+        "endometrioza"
+      ],
+      "russian": [
+        "\u044d\u043d\u0434\u043e\u043c\u0435\u0442\u0440\u0438\u043e\u0437"
+      ],
+      "limits": "A query cannot establish disease, extent or fertility prognosis."
+    },
+    {
+      "id": "gynaecology.endometrioma",
+      "domain": "gynaecology",
+      "english": [
+        "endometrioma",
+        "endometriomas",
+        "ovarian endometrioma"
+      ],
+      "serbian_latin": [
+        "endometriom",
+        "endometriom jajnika"
+      ],
+      "russian": [
+        "\u044d\u043d\u0434\u043e\u043c\u0435\u0442\u0440\u0438\u043e\u043c\u0430",
+        "\u044d\u043d\u0434\u043e\u043c\u0435\u0442\u0440\u0438\u043e\u0438\u0434\u043d\u0430\u044f \u043a\u0438\u0441\u0442\u0430 \u044f\u0438\u0447\u043d\u0438\u043a\u0430"
+      ],
+      "limits": "Do not assign a cyst type without the report."
+    },
+    {
+      "id": "gynaecology.adenomyosis",
+      "domain": "gynaecology",
+      "english": [
+        "adenomyosis"
+      ],
+      "serbian_latin": [
+        "adenomioza"
+      ],
+      "russian": [
+        "\u0430\u0434\u0435\u043d\u043e\u043c\u0438\u043e\u0437"
+      ],
+      "limits": "Keep adenomyosis distinct from endometriosis."
+    },
+    {
+      "id": "gynaecology.ovarian_reserve",
+      "domain": "gynaecology",
+      "english": [
+        "ovarian reserve"
+      ],
+      "serbian_latin": [
+        "ovarijalna rezerva",
+        "rezerva jajnika"
+      ],
+      "russian": [
+        "\u043e\u0432\u0430\u0440\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u0440\u0435\u0437\u0435\u0440\u0432",
+        "\u0437\u0430\u043f\u0430\u0441 \u044f\u0439\u0446\u0435\u043a\u043b\u0435\u0442\u043e\u043a"
+      ],
+      "limits": "A reserve marker alone cannot predict natural conception."
+    },
+    {
+      "id": "gynaecology.cervical_dysplasia",
+      "domain": "gynaecology",
+      "english": [
+        "cervical dysplasia",
+        "cervical precancer"
+      ],
+      "serbian_latin": [
+        "displazija grli\u0107a materice",
+        "cervikalna displazija"
+      ],
+      "russian": [
+        "\u0434\u0438\u0441\u043f\u043b\u0430\u0437\u0438\u044f \u0448\u0435\u0439\u043a\u0438 \u043c\u0430\u0442\u043a\u0438",
+        "\u0446\u0435\u0440\u0432\u0438\u043a\u0430\u043b\u044c\u043d\u0430\u044f \u0434\u0438\u0441\u043f\u043b\u0430\u0437\u0438\u044f"
+      ],
+      "limits": "Confirm the site, specimen and exact grade. No inference of CIN 2 or invasion."
+    },
+    {
+      "id": "gynaecology.cin2",
+      "domain": "gynaecology",
+      "english": [
+        "CIN 2",
+        "CIN2",
+        "cervical intraepithelial neoplasia grade 2"
+      ],
+      "serbian_latin": [
+        "CIN 2",
+        "cervikalna intraepitelna neoplazija drugog stepena"
+      ],
+      "russian": [
+        "\u0426\u0418\u041d 2",
+        "\u0426\u0418\u041d2",
+        "\u0446\u0435\u0440\u0432\u0438\u043a\u0430\u043b\u044c\u043d\u0430\u044f \u0438\u043d\u0442\u0440\u0430\u044d\u043f\u0438\u0442\u0435\u043b\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u043d\u0435\u043e\u043f\u043b\u0430\u0437\u0438\u044f 2 \u0441\u0442\u0435\u043f\u0435\u043d\u0438"
+      ],
+      "limits": "Verify biopsy findings. HPV, cytology and a reported grade are distinct."
+    },
+    {
+      "id": "gynaecology.hsil",
+      "domain": "gynaecology",
+      "english": [
+        "HSIL",
+        "high-grade squamous intraepithelial lesion"
+      ],
+      "serbian_latin": [
+        "skvamozna intraepitelna lezija visokog stepena"
+      ],
+      "russian": [
+        "\u043f\u043b\u043e\u0441\u043a\u043e\u043a\u043b\u0435\u0442\u043e\u0447\u043d\u043e\u0435 \u0438\u043d\u0442\u0440\u0430\u044d\u043f\u0438\u0442\u0435\u043b\u0438\u0430\u043b\u044c\u043d\u043e\u0435 \u043f\u043e\u0440\u0430\u0436\u0435\u043d\u0438\u0435 \u0432\u044b\u0441\u043e\u043a\u043e\u0439 \u0441\u0442\u0435\u043f\u0435\u043d\u0438"
+      ],
+      "limits": "Check whether this is cytology or tissue histology. Do not infer CIN 2."
+    },
+    {
+      "id": "gynaecology.colposcopy",
+      "domain": "gynaecology",
+      "english": [
+        "colposcopy"
+      ],
+      "serbian_latin": [
+        "kolposkopija"
+      ],
+      "russian": [
+        "\u043a\u043e\u043b\u044c\u043f\u043e\u0441\u043a\u043e\u043f\u0438\u044f"
+      ],
+      "limits": "A procedure name cannot establish biopsy results."
+    },
+    {
+      "id": "gynaecology.conization",
+      "domain": "gynaecology",
+      "english": [
+        "conization",
+        "conisation",
+        "cone biopsy"
+      ],
+      "serbian_latin": [
+        "konizacija",
+        "konizacija grli\u0107a materice"
+      ],
+      "russian": [
+        "\u043a\u043e\u043d\u0438\u0437\u0430\u0446\u0438\u044f",
+        "\u043a\u043e\u043d\u0438\u0437\u0430\u0446\u0438\u044f \u0448\u0435\u0439\u043a\u0438 \u043c\u0430\u0442\u043a\u0438"
+      ],
+      "limits": "Verify method, specimen, margins and clinical context."
+    },
+    {
+      "id": "gynaecology.loop_excision",
+      "domain": "gynaecology",
+      "english": [
+        "loop excision",
+        "LEEP",
+        "LLETZ"
+      ],
+      "serbian_latin": [
+        "ekscizija om\u010dom"
+      ],
+      "russian": [
+        "\u043f\u0435\u0442\u043b\u0435\u0432\u0430\u044f \u044d\u043a\u0441\u0446\u0438\u0437\u0438\u044f",
+        "\u043f\u0435\u0442\u043b\u0435\u0432\u0430\u044f \u044d\u043a\u0441\u0446\u0438\u0437\u0438\u044f \u0448\u0435\u0439\u043a\u0438 \u043c\u0430\u0442\u043a\u0438"
+      ],
+      "limits": "Confirm the exact procedure and pathology before interpreting follow-up."
+    },
+    {
+      "id": "dermatology.atopic_dermatitis",
+      "domain": "dermatology",
+      "english": [
+        "atopic dermatitis",
+        "atopic eczema"
+      ],
+      "serbian_latin": [
+        "atopijski dermatitis",
+        "atopijski ekcem"
+      ],
+      "russian": [
+        "\u0430\u0442\u043e\u043f\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0434\u0435\u0440\u043c\u0430\u0442\u0438\u0442",
+        "\u0430\u0442\u043e\u043f\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u044d\u043a\u0437\u0435\u043c\u0430"
+      ],
+      "limits": "Avoid inferring food allergy, infection or eligibility for a medicine."
+    },
+    {
+      "id": "dermatology.dyshidrotic_eczema",
+      "domain": "dermatology",
+      "english": [
+        "dyshidrotic eczema",
+        "dyshidrosis",
+        "pompholyx",
+        "dyshidrotic dermatitis"
+      ],
+      "serbian_latin": [
+        "dishidroti\u010dni ekcem",
+        "dishidroza",
+        "pomfoliks"
+      ],
+      "russian": [
+        "\u0434\u0438\u0441\u0433\u0438\u0434\u0440\u043e\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u044d\u043a\u0437\u0435\u043c\u0430",
+        "\u0434\u0438\u0441\u0433\u0438\u0434\u0440\u043e\u0437",
+        "\u043f\u043e\u043c\u0444\u043e\u043b\u0438\u043a\u0441"
+      ],
+      "limits": "Misspellings are search hints. Hand or foot blisters have other causes."
+    },
+    {
+      "id": "dermatology.hand_eczema",
+      "domain": "dermatology",
+      "english": [
+        "hand eczema",
+        "hand dermatitis"
+      ],
+      "serbian_latin": [
+        "ekcem \u0161aka",
+        "ekcem na rukama"
+      ],
+      "russian": [
+        "\u044d\u043a\u0437\u0435\u043c\u0430 \u043a\u0438\u0441\u0442\u0435\u0439",
+        "\u044d\u043a\u0437\u0435\u043c\u0430 \u0440\u0443\u043a",
+        "\u044d\u043a\u0437\u0435\u043c\u0430 \u043d\u0430 \u0440\u0443\u043a\u0430\u0445"
+      ],
+      "limits": "Location alone does not distinguish contact, atopic or vesicular disease."
+    },
+    {
+      "id": "dermatology.contact_dermatitis",
+      "domain": "dermatology",
+      "english": [
+        "contact dermatitis"
+      ],
+      "serbian_latin": [
+        "kontaktni dermatitis"
+      ],
+      "russian": [
+        "\u043a\u043e\u043d\u0442\u0430\u043a\u0442\u043d\u044b\u0439 \u0434\u0435\u0440\u043c\u0430\u0442\u0438\u0442"
+      ],
+      "limits": "Separate allergic contact disease from irritation."
+    },
+    {
+      "id": "dermatology.patch_testing",
+      "domain": "dermatology",
+      "english": [
+        "patch testing",
+        "patch tests",
+        "patch test"
+      ],
+      "serbian_latin": [
+        "epikutani testovi",
+        "epikutano testiranje"
+      ],
+      "russian": [
+        "\u0430\u043f\u043f\u043b\u0438\u043a\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0435 \u043f\u0440\u043e\u0431\u044b",
+        "\u043f\u0430\u0442\u0447-\u0442\u0435\u0441\u0442\u044b"
+      ],
+      "limits": "Keep patch testing separate from immediate skin prick testing."
+    },
+    {
+      "id": "dermatology.eczema_herpeticum",
+      "domain": "dermatology",
+      "english": [
+        "eczema herpeticum"
+      ],
+      "serbian_latin": [
+        "herpeti\u010dni ekcem"
+      ],
+      "russian": [
+        "\u0433\u0435\u0440\u043f\u0435\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u044d\u043a\u0437\u0435\u043c\u0430",
+        "\u044d\u043a\u0437\u0435\u043c\u0430 \u041a\u0430\u043f\u043e\u0448\u0438"
+      ],
+      "limits": "Prioritize urgent assessment of suspected severe infection."
+    },
+    {
+      "id": "biliary.dyskinesia",
+      "domain": "biliary",
+      "english": [
+        "biliary dyskinesia",
+        "gallbladder dyskinesia"
+      ],
+      "serbian_latin": [
+        "diskinezija \u017eu\u010dnih puteva",
+        "diskinezija \u017eu\u010dne kese"
+      ],
+      "russian": [
+        "\u0434\u0438\u0441\u043a\u0438\u043d\u0435\u0437\u0438\u044f \u0436\u0435\u043b\u0447\u0435\u0432\u044b\u0432\u043e\u0434\u044f\u0449\u0438\u0445 \u043f\u0443\u0442\u0435\u0439",
+        "\u0434\u0438\u0441\u043a\u0438\u043d\u0435\u0437\u0438\u044f \u0436\u0435\u043b\u0447\u043d\u043e\u0433\u043e \u043f\u0443\u0437\u044b\u0440\u044f",
+        "\u0414\u0416\u0412\u041f"
+      ],
+      "limits": "A historical label cannot establish a functional disorder, obstruction or surgical indication."
+    },
+    {
+      "id": "biliary.functional_gallbladder",
+      "domain": "biliary",
+      "english": [
+        "dysfunctional gallbladder disorder",
+        "functional gallbladder disorder",
+        "gallbladder function"
+      ],
+      "serbian_latin": [
+        "funkcionalni poreme\u0107aj \u017eu\u010dne kese"
+      ],
+      "russian": [
+        "\u0444\u0443\u043d\u043a\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u043e\u0435 \u0440\u0430\u0441\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u043e \u0436\u0435\u043b\u0447\u043d\u043e\u0433\u043e \u043f\u0443\u0437\u044b\u0440\u044f",
+        "\u0434\u0438\u0441\u0444\u0443\u043d\u043a\u0446\u0438\u044f \u0436\u0435\u043b\u0447\u043d\u043e\u0433\u043e \u043f\u0443\u0437\u044b\u0440\u044f"
+      ],
+      "limits": "Check the symptoms, test protocol and other causes."
+    },
+    {
+      "id": "biliary.ejection_fraction",
+      "domain": "biliary",
+      "english": [
+        "gallbladder ejection fraction",
+        "GBEF"
+      ],
+      "serbian_latin": [
+        "ejekciona frakcija \u017eu\u010dne kese"
+      ],
+      "russian": [
+        "\u0444\u0440\u0430\u043a\u0446\u0438\u044f \u0432\u044b\u0431\u0440\u043e\u0441\u0430 \u0436\u0435\u043b\u0447\u043d\u043e\u0433\u043e \u043f\u0443\u0437\u044b\u0440\u044f",
+        "\u0444\u0440\u0430\u043a\u0446\u0438\u044f \u0432\u044b\u0431\u0440\u043e\u0441\u0430 \u0416\u041f"
+      ],
+      "limits": "Do not apply cardiac ejection fraction thresholds or infer a need for surgery."
+    },
+    {
+      "id": "biliary.scintigraphy",
+      "domain": "biliary",
+      "english": [
+        "hepatobiliary scintigraphy",
+        "cholescintigraphy",
+        "HIDA scan"
+      ],
+      "serbian_latin": [
+        "hepatobilijarna scintigrafija"
+      ],
+      "russian": [
+        "\u0433\u0435\u043f\u0430\u0442\u043e\u0431\u0438\u043b\u0438\u0430\u0440\u043d\u0430\u044f \u0441\u0446\u0438\u043d\u0442\u0438\u0433\u0440\u0430\u0444\u0438\u044f",
+        "\u0445\u043e\u043b\u0435\u0441\u0446\u0438\u043d\u0442\u0438\u0433\u0440\u0430\u0444\u0438\u044f"
+      ],
+      "limits": "Check indication and acquisition protocol before interpreting findings."
+    },
+    {
+      "id": "biliary.pain",
+      "domain": "biliary",
+      "english": [
+        "biliary pain",
+        "biliary colic"
+      ],
+      "serbian_latin": [
+        "bilijarni bol",
+        "\u017eu\u010dna kolika"
+      ],
+      "russian": [
+        "\u0431\u0438\u043b\u0438\u0430\u0440\u043d\u0430\u044f \u0431\u043e\u043b\u044c",
+        "\u0436\u0435\u043b\u0447\u043d\u0430\u044f \u043a\u043e\u043b\u0438\u043a\u0430"
+      ],
+      "limits": "Assess emergency signs and alternative causes before interpreting a label."
+    },
+    {
+      "id": "biliary.cholecystectomy",
+      "domain": "biliary",
+      "english": [
+        "cholecystectomy",
+        "gallbladder removal"
+      ],
+      "serbian_latin": [
+        "holecistektomija",
+        "uklanjanje \u017eu\u010dne kese"
+      ],
+      "russian": [
+        "\u0445\u043e\u043b\u0435\u0446\u0438\u0441\u0442\u044d\u043a\u0442\u043e\u043c\u0438\u044f",
+        "\u0443\u0434\u0430\u043b\u0435\u043d\u0438\u0435 \u0436\u0435\u043b\u0447\u043d\u043e\u0433\u043e \u043f\u0443\u0437\u044b\u0440\u044f"
+      ],
+      "limits": "Confirm whether surgery was performed and when."
+    },
+    {
+      "id": "allergy.weed_pollen",
+      "domain": "allergy",
+      "english": [
+        "weed pollen",
+        "weed pollen allergy"
+      ],
+      "serbian_latin": [
+        "polen korova",
+        "alergija na polen korova"
+      ],
+      "russian": [
+        "\u043f\u044b\u043b\u044c\u0446\u0430 \u0441\u043e\u0440\u043d\u044b\u0445 \u0442\u0440\u0430\u0432",
+        "\u0430\u043b\u043b\u0435\u0440\u0433\u0438\u044f \u043d\u0430 \u0441\u043e\u0440\u043d\u044b\u0435 \u0442\u0440\u0430\u0432\u044b",
+        "\u0430\u043b\u043b\u0435\u0440\u0433\u0438\u044f \u043d\u0430 \u043f\u044b\u043b\u044c\u0446\u0443 \u0441\u043e\u0440\u043d\u044b\u0445 \u0442\u0440\u0430\u0432"
+      ],
+      "limits": "Identify plant, exposure, season and place. Grass pollen and weed pollen are distinct."
+    },
+    {
+      "id": "allergy.ragweed",
+      "domain": "allergy",
+      "english": [
+        "ragweed",
+        "Ambrosia artemisiifolia",
+        "ragweed pollen"
+      ],
+      "serbian_latin": [
+        "ambrozija",
+        "polen ambrozije"
+      ],
+      "russian": [
+        "\u0430\u043c\u0431\u0440\u043e\u0437\u0438\u044f",
+        "\u043f\u044b\u043b\u044c\u0446\u0430 \u0430\u043c\u0431\u0440\u043e\u0437\u0438\u0438"
+      ],
+      "limits": "Sensitization alone does not establish clinical allergy."
+    },
+    {
+      "id": "allergy.mugwort",
+      "domain": "allergy",
+      "english": [
+        "mugwort",
+        "Artemisia vulgaris"
+      ],
+      "serbian_latin": [
+        "obi\u010dni pelin",
+        "crni pelin"
+      ],
+      "russian": [
+        "\u043f\u043e\u043b\u044b\u043d\u044c \u043e\u0431\u044b\u043a\u043d\u043e\u0432\u0435\u043d\u043d\u0430\u044f",
+        "\u0447\u0435\u0440\u043d\u043e\u0431\u044b\u043b\u044c\u043d\u0438\u043a"
+      ],
+      "limits": "Generic plant names can refer to other species. Verify the species and extract."
+    },
+    {
+      "id": "allergy.hay_fever",
+      "domain": "allergy",
+      "english": [
+        "hay fever",
+        "seasonal allergic rhinitis"
+      ],
+      "serbian_latin": [
+        "polenska kijavica",
+        "sezonski alergijski rinitis"
+      ],
+      "russian": [
+        "\u043f\u043e\u043b\u043b\u0438\u043d\u043e\u0437",
+        "\u0441\u0435\u043d\u043d\u0430\u044f \u043b\u0438\u0445\u043e\u0440\u0430\u0434\u043a\u0430",
+        "\u0441\u0435\u0437\u043e\u043d\u043d\u044b\u0439 \u0430\u043b\u043b\u0435\u0440\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0440\u0438\u043d\u0438\u0442"
+      ],
+      "limits": "Symptoms alone do not identify the pollen."
+    },
+    {
+      "id": "allergy.immunotherapy",
+      "domain": "allergy",
+      "english": [
+        "allergen immunotherapy",
+        "allergen-specific immunotherapy"
+      ],
+      "serbian_latin": [
+        "alergenska imunoterapija",
+        "specifi\u010dna imunoterapija alergenima"
+      ],
+      "russian": [
+        "\u0430\u043b\u043b\u0435\u0440\u0433\u0435\u043d-\u0441\u043f\u0435\u0446\u0438\u0444\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u0438\u043c\u043c\u0443\u043d\u043e\u0442\u0435\u0440\u0430\u043f\u0438\u044f",
+        "\u0410\u0421\u0418\u0422"
+      ],
+      "limits": "Verify product, route, target allergen and local authorization."
+    },
+    {
+      "id": "neurodevelopment.autism",
+      "domain": "neurodevelopment",
+      "english": [
+        "autism",
+        "autistic",
+        "autism spectrum disorder"
+      ],
+      "serbian_latin": [
+        "autizam",
+        "poreme\u0107aj iz spektra autizma"
+      ],
+      "russian": [
+        "\u0430\u0443\u0442\u0438\u0437\u043c",
+        "\u0420\u0410\u0421",
+        "\u0440\u0430\u0441\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u043e \u0430\u0443\u0442\u0438\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u0441\u043f\u0435\u043a\u0442\u0440\u0430"
+      ],
+      "limits": "Clarify abbreviations and developmental context. Avoid conflating a screen and a diagnosis."
+    },
+    {
+      "id": "neurodevelopment.adhd",
+      "domain": "neurodevelopment",
+      "english": [
+        "ADHD",
+        "attention deficit hyperactivity disorder"
+      ],
+      "serbian_latin": [
+        "poreme\u0107aj pa\u017enje sa hiperaktivno\u0161\u0107u"
+      ],
+      "russian": [
+        "\u0421\u0414\u0412\u0413",
+        "\u0441\u0438\u043d\u0434\u0440\u043e\u043c \u0434\u0435\u0444\u0438\u0446\u0438\u0442\u0430 \u0432\u043d\u0438\u043c\u0430\u043d\u0438\u044f \u0441 \u0433\u0438\u043f\u0435\u0440\u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u044c\u044e"
+      ],
+      "limits": "ADD or an attention complaint requires clarification. Do not infer ADHD or a presentation."
+    },
+    {
+      "id": "neurodevelopment.co_occurrence",
+      "domain": "neurodevelopment",
+      "english": [
+        "AuDHD",
+        "co-occurring autism and ADHD"
+      ],
+      "serbian_latin": [
+        "autizam i ADHD"
+      ],
+      "russian": [
+        "\u0430\u0443\u0442\u0438\u0437\u043c \u0438 \u0421\u0414\u0412\u0413",
+        "\u0410\u0443\u0414\u0412\u0413"
+      ],
+      "limits": "Informal shorthand. Establish the history and needs for each condition separately."
+    },
+    {
+      "id": "neurodevelopment.inattentive",
+      "domain": "neurodevelopment",
+      "english": [
+        "inattentive presentation",
+        "inattentive ADHD"
+      ],
+      "serbian_latin": [
+        "prete\u017eno nepa\u017eljivi tip ADHD"
+      ],
+      "russian": [
+        "\u0421\u0414\u0412\u0413 \u0441 \u043f\u0440\u0435\u043e\u0431\u043b\u0430\u0434\u0430\u043d\u0438\u0435\u043c \u043d\u0435\u0432\u043d\u0438\u043c\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438",
+        "\u043d\u0435\u0432\u043d\u0438\u043c\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u0439 \u0442\u0438\u043f \u0421\u0414\u0412\u0413"
+      ],
+      "limits": "Inattention alone has multiple possible explanations."
+    },
+    {
+      "id": "neurodevelopment.masking",
+      "domain": "neurodevelopment",
+      "english": [
+        "camouflaging",
+        "autistic masking"
+      ],
+      "serbian_latin": [
+        "maskiranje autizma"
+      ],
+      "russian": [
+        "\u043c\u0430\u0441\u043a\u0438\u0440\u043e\u0432\u043a\u0430 \u043f\u0440\u0438 \u0430\u0443\u0442\u0438\u0437\u043c\u0435",
+        "\u0430\u0443\u0442\u0438\u0447\u043d\u0430\u044f \u043c\u0430\u0441\u043a\u0438\u0440\u043e\u0432\u043a\u0430"
+      ],
+      "limits": "Effort and compensation need context and are not diagnostic."
     }
   ]
 }

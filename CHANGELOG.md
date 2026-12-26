@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.0 - 2026-12-26
+
+- Expand endometriosis and add CIN 2, eczema, biliary disorders, weed pollen allergy, autism and ADHD. Distinguish country-specific products, overlapping symptoms and emergency escalation.
+- Add multilingual discovery, synthetic cases, source reading records and an open research queue for future sessions.
+
 ## 0.19.0 - 2026-12-22
 
 - Default new single-writer archives to an append-only file ledger with derived JSON search pages. Preserve existing backend choices until verified migration.

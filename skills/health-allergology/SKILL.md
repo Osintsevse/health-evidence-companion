@@ -1,11 +1,11 @@
 ---
 name: health-allergology
-description: Explain suspected allergies, allergy tests, rhinitis, hives, contact reactions and allergy medicines. Use for allergist questions, Serbian product identification and preparation for specialist review. Suspected anaphylaxis needs immediate first aid. Distinguish recurrent infections and immune deficiency from allergy. Include eczema and skin reactions.
+description: Explain suspected allergies, allergy tests, rhinitis, hives, contact reactions and allergy medicines. Use for allergist questions, Serbian product identification and preparation for specialist review. Suspected anaphylaxis needs immediate first aid. Distinguish recurrent infections and immune deficiency from allergy. Include atopic and dyshidrotic eczema, ragweed, mugwort and pollen-food reactions.
 ---
 
 # Allergology
 
-Answer in the user's language. For a current reaction with throat or tongue swelling, breathing difficulty or collapse, start [emergency care](references/EMERGENCY.md) immediately, even without a rash. Use the person's prescribed adrenaline auto-injector as directed and call local emergency services now. Product checks and history can wait.
+Answer in the user's language. For a current reaction with throat or tongue swelling, breathing difficulty or collapse, start [emergency care](references/EMERGENCY.md) immediately, even without a rash. Use the person's prescribed adrenaline rescue device (auto-injector or prescribed epinephrine nasal spray) as directed and call local emergency services now. Product checks and history can wait.
 
 If stable, clarify the symptom or decision. Consult the relevant part of the [allergology chapter](references/15_ALLERGOLOGY.md).
 
@@ -28,3 +28,5 @@ Address emergencies first. For other questions, open only the relevant section. 
 - [Skin diseases and changing lesions](references/DERMATOLOGY.md)
 
 After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.
+
+For seasonal symptoms and pollen-food reactions use [ragweed and mugwort](references/WEED_POLLEN.md). For itch, hand blisters and contact exposures use [atopic and dyshidrotic eczema](references/ECZEMA.md).

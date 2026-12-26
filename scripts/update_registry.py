@@ -28,12 +28,16 @@ def update(root=ROOT):
              'For a technical access failure, record it and use an independently permitted primary source. A rights restriction is not bypassed through another format, mirror or search excerpt. Label a search excerpt as an excerpt, never reconstruct a missing dose by guessing. Recheck contraindications and local applicability for each new medicine/interaction question. Save original concise notes with URL, date and limits; do not redistribute protected full texts.', '',
              'Modules 11-12 cover pharmacology/interactions, 08 covers AI/APIs and 14 covers record design. Modules 15-18 expand allergy, laboratory literacy, vaccination and treatment evidence. Secondary discovery lists are marked and do not support final efficacy classifications. Live clinical accuracy of APIs/models was not tested; reading depth and unavailable databases remain explicit in this register.', '',
              'The clinical navigation extension has additional reading records in knowledge/clinical/source-review.json, distributed as source-review.json in medical skill references. It preserves later section reviews and rights limits without rewriting historical IDs or claiming entire guidelines/textbooks were read. CLINICAL_INDEX.md connects topic, route and evidence scope; a navigation class atlas requires current exact-label retrieval before personal application.', '',
-             '## Entries', '']
+             '## Entries', '',
+             'Each heading has the source ID and title. The next lines give region, review date, URL and reading scope. Look up the same ID in sources.json for intended use. Unless a hold is shown, active use is undetermined. No entry grants permission.', '']
     for s in sources:
-        lines.extend([f"### {s['id']} - {s['title']}", f"- URL: {s['url']}",
-                      f"- Region: {s['region']}", f"- Reading status: {s['retrieval_status']}",
-                      f"- Purpose: {s['use']}", f"- Checked: {s['checked_on']}",
-                      f"- Active-use disposition: {source_use(s, 'medical', policy)['active_use']} (not a permission grant)", ''])
+        status = source_use(s, 'medical', policy)['active_use']
+        lines.extend([f"### {s['id']} - {s['title']}",
+                      f"- {s['region']} | {s['checked_on']} | {s['url']}",
+                      f"- Read: {s['retrieval_status']}"])
+        if status != 'not_determined':
+            lines.append(f"- Restriction: {status}")
+        lines.append('')
     (root / 'knowledge/01_SOURCE_MAP.md').write_text('\n'.join(lines).rstrip() + '\n', encoding='utf-8', newline='\n')
     from source_catalog import update as update_catalog
     update_catalog(root)
