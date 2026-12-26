@@ -22,9 +22,9 @@ Start searching across medical topics with this table of contents. Psychology an
 | [12](12_DRUG_INTERACTIONS.md) | Drug interactions and compatibility |
 | [13](13_MEDICAL_CURRICULUM.md) | Curriculum across medical disciplines |
 | [14](14_PATIENT_RECORD_RULES.md) | Universal private health record rules |
-| [15](15_ALLERGOLOGY.md) | Allergology: testing, rhinitis, hives and emergency distinctions |
-| [16](16_LABORATORY_LITERACY.md) | Laboratory literacy: units, patterns, confirmation and interference |
-| [17](17_VACCINATION.md) | Vaccination: dated Serbia/Russia landmarks and catch-up source rules |
+| [15](15_ALLERGOLOGY.md) | Allergy, respiratory testing, contact reactions, medicines and emergencies |
+| [16](16_LABORATORY_LITERACY.md) | Laboratory literacy, eosinophil counts, confirmation and interference |
+| [17](17_VACCINATION.md) | Historical vaccine records, infection evidence and local schedule checks |
 | [18](18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md) | Treatment evidence, homeopathy and an indication-specific watchlist |
 | [19](19_SYMPTOM_REASONING_AND_SELF_CARE.md) | Symptom differential, safe self-checks, basic self-care and response limits |
 | [20](20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md) | Owner-authorized document import, Drive/local archive, laboratory/visit/medicine history, corrections and charts |
@@ -55,7 +55,7 @@ The curriculum describes intended coverage. This edition has not completed a med
 | [26](26_CLINICAL_ROUTING_AND_SCOPE.md) | Clinical workflow and knowledge routing |
 | [27](27_FOUNDATIONS_AND_LEARNING_INDEX.md) | Foundations cards, curricula, textbook and lecture reading index |
 | [28](28_SPECIALTY_AND_LIFE_STAGE_ROUTING.md) | Pediatrics, reproductive health, dentistry, eyes, skin, lungs and rehabilitation |
-| [29](29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md) | Age/risk prevention, nutrition, longevity evidence, visits and insurance |
+| [29](29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md) | Prevention, lipid risk in younger adults, nutrition, visits and insurance |
 | [30](30_PRIVATE_IMAGES_GENETICS_AND_ACTIVITY.md) | Private images, genetic exports and activity-data boundaries |
 | [31](31_SOURCE_MAINTENANCE.md) | Source inventory and periodic review procedure |
 | [32](32_RISK_COMMUNICATION.md) | Adverse effects, absolute risks and understandable probabilities |

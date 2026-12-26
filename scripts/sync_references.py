@@ -159,6 +159,7 @@ for _skill in LONGEVITY_SKILLS:
     MAP[_skill] = list(dict.fromkeys(MAP[_skill] + LONGEVITY_FILES))
 
 MAP['health-allergology'] = COMMON + [
+    'knowledge/16_LABORATORY_LITERACY.md', 'knowledge/clinical/DRUG_INTERACTIONS.md', 'knowledge/clinical/SYMPTOMS.md', 'knowledge/22_LAB_IDENTITY_AND_FEEDBACK.md', 'knowledge/54_MODELS_STRATEGIES_AND_IRON_MARKERS.md', 'knowledge/55_VOLUME_INFECTION_AND_PREGNANCY.md', 'knowledge/56_BILIRUBIN_AND_PUBERTAL_DEVELOPMENT.md',
     'knowledge/05_ALLERGY_SKIN_EYES.md', 'knowledge/15_ALLERGOLOGY.md',
     'knowledge/44_LABS_BP_ALLERGY_CHILDREN.md', 'knowledge/clinical/EMERGENCY.md',
     'knowledge/clinical/IMMUNE_HEALTH.md', 'knowledge/clinical/VERIFY_EVIDENCE.md',

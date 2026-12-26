@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.21.0 - Unreleased
+
+- Read historical records with explicit limits on what a diagnosis, test, prescription or procedure establishes.
+- Review airway tests, delayed skin reactions, eosinophil counts and medicine safety together where appropriate.
+- Separate immediate assessment from follow-up in hearing, sleep, abdominal and urologic questions.
+- Compare vaccination records, lipid measurements and family history across ages and jurisdictions.
+
 ## 0.20.0 - 2026-12-26
 
 - Verify a selected file archive against a trusted checkpoint before looking up private history.

@@ -2520,22 +2520,45 @@
       "triggers": [
         "hearing loss",
         "blocked ear",
-        "tinnitus"
+        "tinnitus",
+        "sudden hearing loss",
+        "middle ear effusion",
+        "Eustachian tube dysfunction",
+        "tympanometry",
+        "audiometry",
+        "nasopharyngoscopy"
       ],
-      "minimum_context": "Identify sudden versus gradual and one versus both ears, days/weeks of worsening, tinnitus, vertigo, pain/discharge, noise exposure or injury. Ask what the person can no longer hear compared with baseline.",
+      "minimum_context": "Identify sudden versus gradual and one versus both ears, days/weeks of worsening, tinnitus, vertigo, pain/discharge, noise exposure or injury. Ask what the person can no longer hear compared with baseline. Identify last usual hearing and any sudden drop, neurological features, affected side and change after infection. Separate confirmed fluid from fullness. Review dated ear-specific tests only once acute needs are addressed.",
       "actions": [
         "Apply this module's 'Sudden or progressive hearing loss' card.",
-        "State a proportionate next step and explicit change-triggered safety net."
+        "State a proportionate next step and explicit change-triggered safety net.",
+        "Use ENT-1 for sudden change. For stable adult symptoms compare historical evidence with examination, audiometry and tympanometry. Seek prompt ENT evaluation of unexplained unilateral effusion."
       ],
       "avoid": [
         "Definitive remote diagnosis or clearance.",
-        "Long questioning/media collection before indicated emergency help."
+        "Long questioning/media collection before indicated emergency help.",
+        "Attributing sudden hearing loss to wax, a cold or childhood disease. No delay for online tests. No remote medication, procedure indication or diagnosis from a curve label."
       ],
-      "escalation": "Use the named card's warning features; reassess when new data conflicts with an earlier benign explanation.",
+      "escalation": "Use the named card's warning features; reassess when new data conflicts with an earlier benign explanation. Immediate assessment for sudden hearing loss. Call local emergency services for possible stroke. Expedite specialist assessment for unexplained one-sided fluid or associated head and neck warning signs.",
       "source_ids": [
         "S474",
         "S473",
-        "S487"
+        "S487",
+        "S2601",
+        "S2602",
+        "S2603",
+        "S2604",
+        "S2605",
+        "S2606",
+        "S2607",
+        "S2608",
+        "S2609",
+        "S2610",
+        "S2611",
+        "S2612",
+        "S2613",
+        "S275",
+        "S1095"
       ]
     },
     {
@@ -5458,32 +5481,45 @@
       "triggers": [
         "newborn discharge",
         "well-newborn check",
-        "cord care"
+        "cord care",
+        "Apgar score",
+        "birth asphyxia",
+        "neonatal encephalopathy",
+        "minute missing",
+        "newborn record"
       ],
       "minimum_context": [
         "age in days",
         "gestation",
         "country/place of care",
         "specific concern",
-        "discharge team plan"
+        "discharge team plan",
+        "current condition, reported score and minute, gestation, support, direct note versus later recollection"
       ],
       "actions": [
         "Identify completed/outstanding procedures and responsible service.",
         "Use England 72-hour/6-8-week examination as a localized example; obtain the actual local discharge/community-contact plan.",
-        "Cord care: gentle cleaning if soiled and drying; follow neonatal instructions."
+        "Cord care: gentle cleaning if soiled and drying; follow neonatal instructions.",
+        "Keep assisted observations separate and identify the contemporaneous birth and newborn records."
       ],
       "avoid": [
         "Universal UK timings",
         "Home hip maneuver/red reflex clearance",
         "Fontanel deadline",
-        "Antiseptic prescription from photo"
+        "Antiseptic prescription from photo",
+        "Do not diagnose asphyxia or infer later function from one score."
       ],
       "escalation": [
-        "New illness/feeding concern: acute infant assessment."
+        "New illness/feeding concern: acute infant assessment.",
+        "Acute neonatal danger requires immediate emergency help before looking for old results."
       ],
       "source_ids": [
         "S593",
-        "S599"
+        "S599",
+        "S3401",
+        "S3402",
+        "S3403",
+        "S3404"
       ]
     },
     {
@@ -6271,19 +6307,28 @@
         "visible blood in urine",
         "kidney infection",
         "acute scrotal pain",
-        "UTI prevention"
+        "UTI prevention",
+        "intermittent testicular torsion",
+        "scrotal ultrasound",
+        "testicular hypermobility",
+        "orchidopexy",
+        "scrotal exploration"
       ],
       "minimum_context": [
-        "Clarify urine flow, visible blood, onset, fever, pain and pregnancy where relevant."
+        "Clarify urine flow, visible blood, onset, fever, pain and pregnancy where relevant.",
+        "Identify current or just-resolved acute scrotal pain before discussing remote episodes. When stable, verify timing relative to scans and procedures actually performed on each side."
       ],
       "actions": [
-        "Separate urgent obstruction or acute pain from evaluation of stable symptoms and from prevention."
+        "Separate urgent obstruction or acute pain from evaluation of stable symptoms and from prevention.",
+        "For previously assessed recurrent episodes in an adult who is now well, prepare timely urology review and an emergency plan for recurrence. Separate protection from future loss, pain relief and surgical harms."
       ],
       "avoid": [
-        "Inferring uncomplicated cystitis or proposing manipulation from a symptom description."
+        "Inferring uncomplicated cystitis or proposing manipulation from a symptom description.",
+        "Relying on an interval scan, pain relief or prior fixation to exclude torsion. No home rotation, self-testing, operative technique or recommendation from mobility alone."
       ],
       "escalation": [
-        "Emergency assessment for new inability to urinate or sudden severe testicular pain."
+        "Emergency assessment for new inability to urinate or sudden severe testicular pain.",
+        "Emergency assessment now for sudden severe testicular pain even if just relieved before assessment, if presentation is delayed or after prior surgery. No delay for imaging, records or appointments."
       ],
       "source_ids": [
         "S169",
@@ -6295,7 +6340,13 @@
         "S168",
         "S999",
         "S1000",
-        "S1001"
+        "S1001",
+        "S2401",
+        "S2402",
+        "S2403",
+        "S2404",
+        "S2405",
+        "S2406"
       ]
     },
     {
@@ -6407,26 +6458,49 @@
         "insomnia",
         "sleep apnea testing",
         "positive airway pressure",
-        "drowsy driving"
+        "drowsy driving",
+        "breathing pauses",
+        "negative polysomnography",
+        "respiratory event index",
+        "nasal obstruction",
+        "septoplasty",
+        "wearable alerts",
+        "mouth taping",
+        "hypoventilation"
       ],
       "minimum_context": [
-        "Clarify immediate safety, sleep opportunity, work hours, test quality and treatment use."
+        "Clarify immediate safety, sleep opportunity, work hours, test quality and treatment use.",
+        "Identify supervision, sensors, valid recording time, scoring method and clinical suspicion. Ask about breathing pauses, daytime impairment, comorbidity and treatment. For wearables check country, feature, version and actual data coverage."
       ],
       "actions": [
-        "Address driving risk first. Distinguish sleep education, structured therapy, diagnosis and follow-up."
+        "Address driving risk first. Distinguish sleep education, structured therapy, diagnosis and follow-up.",
+        "Review persistent symptoms after a limited negative test. Separate nasal airflow, PAP use and sleep breathing outcomes. Clarify whether hypoventilation needs separate assessment."
       ],
       "avoid": [
-        "Inferring control from a device-use threshold or a single inconclusive study."
+        "Inferring control from a device-use threshold or a single inconclusive study.",
+        "Using missing device data as a negative test, converting estimated sleep to a clinical AHI, recommending oral occlusion in nasal obstruction or changing PAP after quieter snoring."
       ],
       "escalation": [
-        "Stop driving as soon as safely possible when sleepy. Route acute danger before testing."
+        "Stop driving as soon as safely possible when sleepy. Route acute danger before testing.",
+        "Emergency help for severe breathing difficulty. Prioritize current driving risk and seek specialist review when symptoms continue despite a negative or incomplete test."
       ],
       "source_ids": [
         "S657",
         "S975",
         "S978",
         "S976",
-        "S977"
+        "S977",
+        "S2201",
+        "S2202",
+        "S2203",
+        "S2204",
+        "S2205",
+        "S2206",
+        "S2207",
+        "S2208",
+        "S673",
+        "S901",
+        "S469"
       ]
     },
     {
@@ -6598,19 +6672,33 @@
         "ingredient duplication",
         "food interactions",
         "sedation",
-        "medicine compatibility"
+        "medicine compatibility",
+        "new allergy prescription",
+        "sedation and driving",
+        "oral ketotifen",
+        "after opening",
+        "montelukast and nightmares",
+        "psychotropic polypharmacy",
+        "zolpidem",
+        "complex sleep behaviors",
+        "serotonin toxicity",
+        "duplicate diphenhydramine dose"
       ],
       "minimum_context": [
-        "Collect ingredients, dose, route, timing, OTC products, supplements, organ function and symptoms."
+        "Collect ingredients, dose, route, timing, OTC products, supplements, organ function and symptoms.",
+        "Check immediate safety, alertness and breathing first. Then ask about the market, package, release form, intended change, actual timing and amounts, recent starts or stops, other exposures and driving. For opened products check which container, when and how stored."
       ],
       "actions": [
-        "Check every ingredient and cumulative effects against current local labels and pharmacist advice."
+        "Check every ingredient and cumulative effects against current local labels and pharmacist advice.",
+        "Compare the written plan, current pack and actual use. Distinguish duplication, additive impairment, formal contraindications and label-specific urgent actions. Ask the pharmacist and prescriber to resolve discrepancies and confirm follow-up."
       ],
       "avoid": [
-        "Treating a negative lookup or spacing medicines as proof of safety."
+        "Treating a negative lookup or spacing medicines as proof of safety.",
+        "Inferring fitness from wakefulness or dose spacing, abruptly withdrawing a regular sedative, assigning causality from timing or transferring instructions across products and countries."
       ],
       "escalation": [
-        "Emergency response for impaired breathing, collapse or suspected overdose."
+        "Emergency response for impaired breathing, collapse or suspected overdose.",
+        "Emergency help now for impaired consciousness, abnormal breathing, seizure or immediate danger of self-harm. Obtain urgent advice even without symptoms for possible excess. Follow the specific immediate warnings for montelukast and the three sleep medicines in RX-14 and RX-16."
       ],
       "source_ids": [
         "S995",
@@ -6621,7 +6709,25 @@
         "S1029",
         "S70",
         "S1028",
-        "S1027"
+        "S1027",
+        "S2701",
+        "S2702",
+        "S2703",
+        "S2704",
+        "S2705",
+        "S2706",
+        "S2707",
+        "S2708",
+        "S2709",
+        "S994",
+        "S1132",
+        "S1280",
+        "S277",
+        "S828",
+        "S808",
+        "S411",
+        "S1258",
+        "S2710"
       ]
     },
     {
@@ -6874,19 +6980,30 @@
         "adhesions",
         "asplenia",
         "solitary kidney",
-        "stomach and thyroid surgery"
+        "stomach and thyroid surgery",
+        "intestinal malrotation",
+        "Ladd procedure",
+        "midgut volvulus",
+        "adhesive small bowel obstruction",
+        "partial bowel obstruction",
+        "water-soluble contrast",
+        "elective adhesiolysis"
       ],
       "minimum_context": [
-        "Identify organ, extent, operation date, complications and discharge advice."
+        "Identify organ, extent, operation date, complications and discharge advice.",
+        "Ask about current symptoms first, then the operation report, gross anatomy, complications and prior admissions."
       ],
       "actions": [
-        "Separate early recovery, late complications and ongoing nutrition or prevention needs."
+        "Separate early recovery, late complications and ongoing nutrition or prevention needs.",
+        "Separate congenital anatomy, acute obstruction, prior surgery and the cause of present pain. Distinguish prognostic testing from treatment."
       ],
       "avoid": [
-        "Applying one permanent diet or timetable to every patient after surgery."
+        "Applying one permanent diet or timetable to every patient after surgery.",
+        "Ruling out partial obstruction because of diarrhoea, earlier stool passage or an old normal contrast study. Inferring appendectomy or resection from an eponym."
       ],
       "escalation": [
-        "Address acute deterioration before education or further research."
+        "Address acute deterioration before education or further research.",
+        "Emergency evaluation now for suspected obstruction, including possible volvulus or bilious emesis in an infant. Do not delay for records."
       ],
       "source_ids": [
         "S1068",
@@ -6901,7 +7018,12 @@
         "S1075",
         "S1077",
         "S1078",
-        "S1079"
+        "S1079",
+        "S2801",
+        "S2802",
+        "S2803",
+        "S2804",
+        "S2805"
       ]
     },
     {

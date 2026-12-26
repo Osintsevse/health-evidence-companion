@@ -44,6 +44,82 @@ Stop driving as soon as it is safe to pull over. If available, have an alert per
 
 **Recheck.** Search site:cdc.gov/niosh driver fatigue shift work warning signs. Recheck after a NIOSH safety update and before discussing regulated driving duties.
 
+## SLP-5 — Why can AHI, REI and ODI disagree on a sleep study?
+
+For an adult comparing reports, check what was recorded, which events counted and how many hours the denominator covers. A test performed at home may include full polysomnography (PSG). The location alone cannot identify the method. [S2201](https://doi.org/10.1093/sleep/zsae107)
+
+| Reported measure | What to check |
+| --- | --- |
+| Apnea–hypopnea index (AHI) on PSG | Apneas and hypopneas per hour of measured sleep. Check the scoring rule and whether events cluster by sleep stage or position. |
+| Respiratory event index (REI) on a type 3 study | Ask how the service estimated monitoring time and removed artifact or wakefulness. Time awake that remains in the denominator can lower the rate. Without brain-wave recording, some hypopneas associated only with a brief cortical arousal may be missed. |
+| Oxygen desaturation index (ODI) | Check the oxygen drop threshold and time base. Oxygen dips, breathing events and time below a saturation threshold answer different questions. |
+
+**Synthetic example.** The same 24 events give 3 per hour over 8 hours and 4 per hour over 6 hours. Real recordings can also count different events. Never recalculate a clinical AHI using estimated sleep from a watch or infer which report is correct from the larger number. [S2201](https://doi.org/10.1093/sleep/zsae107)
+
+**Recheck.** Compare device channels, signal loss, sleep and position, scoring definitions and raw-data review before interpreting a change over time. See SLP-6 for unresolved symptoms.
+
+## SLP-6 — Breathing pauses after a negative home test or negative polysomnography. When should testing be repeated?
+
+For adults with suspected obstructive sleep apnea (OSA), address unsafe sleepiness first. Avoid driving when sleepy. Ask what others observed, whether sleep was typical, which sensors worked and who reviewed the traces. A questionnaire, oximeter or normal watch score cannot settle the diagnosis. [S978](https://www.nhlbi.nih.gov/health/sleep-apnea/living-with) [S673](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms) [S2201](https://doi.org/10.1093/sleep/zsae107) [S2202](https://pmc.ncbi.nlm.nih.gov/articles/PMC11651843/)
+
+- **Negative, inconclusive or technically poor limited home sleep apnea test (HSAT).** If suspicion remains high, seek clinical review for further testing. US VA/DoD allows another HSAT in appropriate patients or laboratory polysomnography (PSG). This is a strong recommendation for more testing on very low certainty evidence. [S657](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf) Australasian guidance favors attended PSG after such a portable result. Exceptions include no access to PSG or minimal sleep during PSG. [S2201](https://doi.org/10.1093/sleep/zsae107)
+- **More complex evaluation.** Discuss attended PSG up front for suspected hypoventilation, major heart or lung disease, possible respiratory muscle weakness, chronic opioid use, prior stroke or severe insomnia. In severe insomnia a full unattended type 2 recording at home may sometimes help when the laboratory environment prevents sleep. [S2201](https://doi.org/10.1093/sleep/zsae107)
+- **Negative full PSG.** Review study quality, time asleep, body position, sleep stages and other causes of symptoms. If OSA remains the leading explanation, discuss repeating PSG. The Brazilian position statement makes this conditional on clinical judgement. [S2201](https://doi.org/10.1093/sleep/zsae107) [S2202](https://pmc.ncbi.nlm.nih.gov/articles/PMC11651843/)
+
+**Recheck.** Confirm the local service pathway and the actual recording method. A full home PSG and a limited home respiratory study have different capabilities.
+
+## SLP-7 — When does snoring require a separate evaluation for hypoventilation?
+
+Call local emergency services now for severe difficulty breathing, such as gasping or being unable to speak. [S469](https://www.nhs.uk/symptoms/shortness-of-breath/)
+
+For adults with obesity and symptoms of obstructive sleep apnea or nocturnal hypoventilation, Serbia’s 2026 ventilation guide recommends considering obesity hypoventilation syndrome. Clues include morning headaches, low oxygen or leg swelling. Any one feature is nonspecific. [S2203](https://www.zdravlje.gov.rs/extfile/sr/472121/Vodic%20NIV%20mart2026%20v4.pdf)
+
+The clinical question is whether carbon dioxide is elevated while awake and whether another illness or medicine explains it. The guide calls for awake arterial or arterialised capillary blood gas testing when the syndrome is suspected. A watch oxygen curve cannot answer this question. Discuss formal sleep assessment if hypoventilation is suspected. In adults with chronic obstructive pulmonary disease (COPD) and suspected sleep apnea, the same Serbian guide describes polysomnography because symptoms overlap. [S2203](https://www.zdravlje.gov.rs/extfile/sr/472121/Vodic%20NIV%20mart2026%20v4.pdf) [S2201](https://doi.org/10.1093/sleep/zsae107)
+
+**Limits.** These are selected comorbidity pathways. Snoring alone does not establish either syndrome or justify blanket blood gas testing.
+
+**Recheck.** Verify the presenting illness, awake measurements and the current local respiratory pathway. No ventilator settings follow from this section.
+
+## SLP-8 — Can septoplasty help nasal obstruction, and what would it prove about sleep apnea?
+
+First clarify the goal. For adults with troublesome nasal obstruction linked to a deviated septum, the UK NAIROS trial compared septoplasty, with optional turbinate reduction, against nasal steroid and saline sprays. Ask the ear, nose and throat (ENT) specialist which component is structural and which symptoms might persist with coexisting rhinitis. [S2204](https://doi.org/10.3310/MVFR4028) [S2206](https://www.mdpi.com/2076-3425/12/11/1446)
+
+- Of 378 randomized adults, 307 provided the six-month outcome. The surgery group reported better sinonasal health, with an adjusted SNOT-22 difference of −20.0 points (95% CI −23.6 to −16.4, lower is better). The open-label design and missing responses matter for patient-reported benefits. [S2204](https://doi.org/10.3310/MVFR4028)
+- Among respondents who underwent septoplasty from either arm, 7 of 174 reported hospital readmission for bleeding. This denominator differs from the randomized groups. Surgeons selected who also had turbinate reduction, so this comparison cannot isolate its added benefit. [S2204](https://doi.org/10.3310/MVFR4028)
+
+**Limits.** The primary outcome measured symptoms. It cannot demonstrate resolution of sleep apnea or predict benefit for isolated snoring or rhinitis without a comparable structural problem.
+
+**Recheck.** Review the exact procedure and patient goals. For an established apnea diagnosis, inform the perioperative team and see SLP-9. [S978](https://www.nhlbi.nih.gov/health/sleep-apnea/living-with)
+
+## SLP-9 — If snoring improves after nasal surgery, can positive airway pressure be stopped?
+
+In adults with obstructive sleep apnea (OSA), quieter snoring and easier nasal breathing cannot establish control of airway obstruction during sleep. Discuss the perioperative plan with the treating team. Avoid changing prescribed positive airway pressure (PAP) or its settings on the strength of symptoms alone. [S2205](https://e-ceo.org/upload/pdf/ceo-2022-01361.pdf) [S978](https://www.nhlbi.nih.gov/health/sleep-apnea/living-with)
+
+- **Pressure and time on treatment.** If nasal obstruction impedes PAP despite appropriate medical care, the Korean guideline recommends considering an ENT referral. One possible surgical benefit is a lower pressure requirement. Confidence is lower for an increase in hours of PAP use. [S2205](https://e-ceo.org/upload/pdf/ceo-2022-01361.pdf)
+- **Residual apnea.** The Korean panel found a statistically significant average reduction in the apnea–hypopnea index (AHI) but rated confidence low. A separate review found little consistent evidence of clinically sufficient improvement. Only one of 21 studies was randomized, and the 18-study AHI analysis was highly heterogeneous. Procedure, case selection and concurrent PAP vary. [S2205](https://e-ceo.org/upload/pdf/ceo-2022-01361.pdf) [S2206](https://www.mdpi.com/2076-3425/12/11/1446)
+- **After recovery.** Agree on symptom and objective reassessment of nasal airflow and sleep with the clinician. Compare results with baseline and document whether PAP was in use. The Korean reassessment guidance rests on expert opinion and leaves timing to the clinician. [S2205](https://e-ceo.org/upload/pdf/ceo-2022-01361.pdf)
+
+**Recheck.** Distinguish isolated nasal surgery from multilevel treatment. Revisit new comparative studies before advising about any specific operation.
+
+## SLP-10 — What does a missing sleep apnea alert on a watch or ring mean?
+
+For adults without a previous diagnosis, check the exact feature, version, country, activation and valid recording window. Separate missing data, a completed assessment and a nightly oxygen or sleep score. Witnessed pauses, gasping or daytime sleepiness still merit clinical review. Avoid driving when sleepy. [S673](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms) [S978](https://www.nhlbi.nih.gov/health/sleep-apnea/living-with)
+
+- **Apple notifications (US K240929).** The feature checks patterns over 30-day windows. In the manufacturer study, 1,278 of 1,499 participants contributed to the notification analysis. For moderate-to-severe apnea against a home reference test, sensitivity was 66.3% (95% CI 62.2–70.3%) and specificity was 98.5% (95% CI 98.0–99.0%). High specificity cannot exclude missed cases. Neither percentage gives an individual's probability after silence. [S901](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240929.pdf)
+- **Samsung Sleep Apnea Feature v2.0 (US K261011).** An on-demand evaluation requires two valid nights within ten days. The manufacturer studied watch and ring performance against two-night polysomnography in an enriched sample. Comparing those numbers directly with Apple's would mix study populations and reference methods. [S2207](https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261011.pdf)
+
+**Limits.** Both specified indications concern possible moderate-to-severe apnea in previously undiagnosed adults aged 18 or older. Neither establishes a diagnosis, excludes mild disease or monitors treatment. Discuss an alert with a clinician. See SLP-6 for clinical tests.
+
+**Recheck.** Verify current local instructions before transferring any window, age limit or performance estimate to a device.
+
+## SLP-11 — Is mouth taping a safe response to snoring with a blocked nose?
+
+Avoid recommending mouth taping to an adult with impaired nasal breathing. Ask about nasal obstruction and breathing pauses during sleep. With leaks or dry mouth during prescribed positive airway pressure (PAP), discuss mask fit and nasal symptoms with the treatment team. [S2208](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323643) [S673](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms) [S978](https://www.nhlbi.nih.gov/health/sleep-apnea/living-with)
+
+A 2025 systematic review included ten studies of oral closure methods. The reviewers rated all ten as poor quality. Four excluded people with nasal obstruction. Potential asphyxiation with impaired nasal airflow was a safety concern, and the review cannot estimate how often it occurs. Findings in selected participants cannot establish safety when the nose is blocked. [S2208](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323643)
+
+**Recheck.** The search ended in February 2024. Separate newer trials of adjuncts during supervised PAP from unsupervised self-treatment of possible sleep apnea. Check eligibility and actual harms reporting before generalizing.
+
 ## Sources and reading limits
 
 Check the study population, method and endpoint before applying results. The source register lists reading dates and rights.

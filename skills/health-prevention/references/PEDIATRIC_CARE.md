@@ -22,6 +22,20 @@ US CDC describes critical-congenital-heart-defect screening using pulse oximetry
 
 Routine cord care should be simple and localized. NHS bathing advice says to clean around the cord when soiled with urine or stool, using warm water and fresh cotton wool and then gently drying. Do not pull the stump or prescribe antiseptic products from a photo; follow a neonatal team's specific instructions. For redness spreading around the cord, discharge associated with illness or other new concerns, obtain clinical assessment through the acute infant pathway. Bathing does not require daily full immersion, and an adult must supervise continuously; prepare supplies before starting. S599
 
+## NB-1 — Can an Apgar score without a minute settle a question about birth asphyxia?
+
+**If a newborn is currently unwell, obtain urgent neonatal assessment.** Trouble breathing, a seizure or inability to wake calls for emergency help immediately. A previous reassuring score must never delay care. [S3403](https://www.health.qld.gov.au/__data/assets/pdf_file/0014/140162/g-hie.pdf)
+
+Preserve the number, minute if stated, gestational age, document date and whether breathing support was already in progress. A score during assistance has a different context from one during spontaneous breathing. If the minute is missing, leave it unknown. A numeral copied later could be one of several observations. Do not fill in a pair, infer resuscitation or treat an increase as proof of full recovery. [S3401](https://pubmed.ncbi.nlm.nih.gov/26393460/) [S3402](https://pmc.ncbi.nlm.nih.gov/articles/PMC5385027/pdf/)
+
+A lone score cannot establish or exclude an event recalled by a parent. Record the recollection separately. For suspected hypoxic-ischaemic encephalopathy, look for the contemporary delivery and newborn notes, timing and type of support, cord or early blood gas with sample type and time, serial neurologic findings, seizures, alternative explanations and the discharge diagnosis. Oxygen use alone cannot identify a mechanism. Keep the question unresolved when these are missing. Current professional guidance informs what evidence to seek, without retroactively judging earlier care. [S3403](https://www.health.qld.gov.au/__data/assets/pdf_file/0014/140162/g-hie.pdf)
+
+## NB-2 — Can a five-minute Apgar score predict later learning difficulties?
+
+Explain the difference between a group association and a prediction. A Dutch linkage study followed singleton births at 35 to 42 completed weeks. Lower five-minute scores were associated with more use of special education. Even in the lowest score group, most children did not use that service. The endpoint depended on a particular school system. Missing family information and unmeasured differences limit causal conclusions. [S3404](https://pmc.ncbi.nlm.nih.gov/articles/PMC12553574/pdf/)
+
+Do not use a score of unknown timing to apply a five-minute study. Keep present development, hearing, vision and function as separate questions. Use the child's current trajectory and appropriate assessment for a concern. Neither a diagnosis nor a causal explanation for later symptoms follows from the birth score. [S3401](https://pubmed.ncbi.nlm.nih.gov/26393460/) [S3404](https://pmc.ncbi.nlm.nih.gov/articles/PMC12553574/pdf/)
+
 ## Feeding and development before the first birthday
 
 For a newborn feeding question, establish age, milk type, actual preparation method, the family's concern and any neonatal feeding plan. Offer practical support without judging the feeding choice. If the family needs help with breastfeeding, bottle feeding or mixed feeding, identify the local maternity or infant-feeding service and its agreed follow-up. Do not issue a compulsory remote volume schedule or infer adequate intake from feed duration alone. For powdered formula, the preparation safeguards below address hygiene and concentration; they do not assess milk transfer or replace a clinical feeding assessment. S600
