@@ -20,6 +20,31 @@ Require one active writer across hosts, exclusive create, verified destination, 
 4. Validate against the current owner and parent. Create events/<operation_id>.json once. The file is the log entry and transaction bundle. Read back exact bytes and replay before reporting success. Derive the committed import only from a validated, readable event. Reuse an identical operation on retry. Stop on mismatched payloads, unexpected files, forks or missing state. Never edit history to hide a conflict. Retain verified receipts outside the log.
 5. Rebuild and verify the derived index. Report event and index status separately. Keep one writer until sync and independent readback are complete. If interrupted, inspect the operation before retry. A local .writer directory is not a lease. Clear it only after confirming no active writer and reconciling state. Never delete a damaged event to force recovery.
 
+## Checked local lookup
+
+For authorized whole-ledger access use the record-import skill's `scripts/archive_access.py`. Keep the entry and every output private. This requires a verified local filesystem, Python 3.11+ and an independently trusted checkpoint. It does not discover accounts, choose another archive, verify cloud sync or replace the scoped page workflow above.
+
+1. Confirm the owner and current host. Select the archive using the owner's designated location. Compare the binding with the latest independently retained receipt. Never bootstrap trust from the copy being investigated. For an initial setup verify the selected ledger and retain its checkpoint independently.
+2. Use a private JSON entry with `schema` set to `archive-entry-v1`, `record_id`, `root` (absolute local root or `.` for an entry in the root), `config` (relative path to archive-config.json) and `checkpoint` (the complete trusted checkpoint object with base_sha256, head and events). Keep a separate current receipt outside the archive. Refresh the entry after verified saves. A prefix check detects lost known events only up to the pinned receipt.
+3. The configuration uses the same record_id, ledger_format file-ledger-v1 and root-relative authoritative_ledger ending in base.json. An optional destination must be the verified absolute root or `.`. Use forward slashes for relative paths. Optional reader_folder and history_settings point to the reader directory and private JSON settings. Keep existing storage choices and resolve conflicting paths explicitly.
+
+```text
+python -B scripts/archive_access.py --entry ENTRY check
+python -B scripts/archive_access.py --entry ENTRY search
+python -B scripts/archive_access.py --entry ENTRY followups --as-of YYYY-MM-DD
+python -B scripts/archive_access.py --entry ENTRY repair-details
+```
+
+The first three commands are read-only. A failed check requires reconciliation. Do not interpret failure as an empty result. Check prints the verified local head and missing detail IDs. A null list means the reader is unconfigured. Presence does not validate content. For repair require separate permission, exclusive writer access and a backup. Only absent details/ID.md files are created from effective rows. Inspect partial outcomes before retrying. Compare the new audit and sample the reader. Original bytes, existing notes and ledger rows remain untouched.
+
+Search reads a single line on stdin. Reserve `--query` for synthetic inputs to avoid private command history. Inspect returned row IDs, dates, review states and original locators. Multiple terms can match different rows of the same source document. Check match_scope, matched_fields and alias_fields. A match implies neither equivalence nor actual medicine use. For a negative result check the relevant encounter, recommendation, planned_followup, order and use records and their original documents.
+
+Private settings require record_id and base_sha256. Optional keys are:
+
+- `aliases` maps a term to alternate spellings. `document_tags` maps active document IDs to lists of verified specialty or other discovery terms. Keep terms out of public dictionaries. Dates support ISO and DD.MM.YYYY. A private_tag match is navigation evidence only.
+- `reviews` maps active plan IDs to evidence-backed annotations. Supply evidence, optional label, precision, inclusive ISO day start or end, and optional status open, completed, deferred or cancelled. For a reviewed approximate window already due use status due, precision approximate, assessed_on and end without start. Keep the assessment day separate from the due date. Retain free text when timing is unclear. Recheck corrected IDs. A passed window without confirmation does not prove a missed visit. This command never books or schedules reminders.
+- `originals` maps active document IDs to approved root-relative paths. Repair checks the stored SHA-256 before linking a supplied original. Optional `detail_labels` localizes reader headings.
+
 ## Local adapter
 
 Use health-record-import/scripts/file_ledger.py with Python 3.11+. No SQL driver is required for file operations. Pass private values on a trusted host only.

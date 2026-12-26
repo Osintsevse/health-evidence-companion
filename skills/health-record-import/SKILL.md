@@ -9,6 +9,8 @@ Emergencies precede archiving and research. Reply in the user's language. Apply 
 
 ## Choose the operation
 
+Before answering from a file ledger, use its designated entry and the [checked local workflow](references/FILE_LEDGER.md#checked-local-lookup) with [archive_access.py](scripts/archive_access.py) when authorized and available. Verify the live history before asking for another copy of a report. For repeat visits check both recommendations and follow-up fields, then reconcile the source and later encounters. Distinguish due windows, requests, bookings and attendance.
+
 | Request | First action |
 | --- | --- |
 | Design | Explain [blank forms](references/templates/README.md) without requesting documents. |

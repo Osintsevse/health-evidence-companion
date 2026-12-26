@@ -10,6 +10,8 @@ FHIR R4 is a design reference, not the format of this project: DocumentReference
 
 ## Destination, identity and authorization
 
+Use the owner's active entry on the current host. For file-ledger-v1 follow [checked local lookup](FILE_LEDGER.md#checked-local-lookup). A dated export, previous script path or retired database cannot establish absence. Resolve conflicts before requesting duplicate documents.
+
 Resolve the selected existing archive by folder ID and ancestry, not just a similar name. Confirm the correct person's archive using minimum necessary context; one folder is not automatically the right person. Reuse an existing medical-card layout rather than creating a second history. Store actual owner IDs, folder IDs, private links and file handles only in private configuration.
 
 An explicit instruction to save the supplied records in a resolved private destination authorizes that operation within its stated scope; do not repeatedly ask per image. A request to explain a report does not authorize storage. Establish missing destination or identity information before dependent writes, while preparing readable content independently. Never infer permission to share, broaden access, publish a chart, submit a GitHub issue or send documents to a new OCR provider from permission to save on Drive.

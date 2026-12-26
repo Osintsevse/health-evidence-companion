@@ -1221,9 +1221,9 @@
     {
       "section_id": "6890cee497d9f85318e06332",
       "canonical_module": "knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md",
-      "content_sha256": "3ae74fe04b7ae0404b100c20d43bbeadd9a786008bf07317be9d28233f29a890",
+      "content_sha256": "c8cb5e3523e5d894bcd81fca0453f1cc9ea2b8f57c7484e09d50f69bc46c2b2f",
       "kind": "workflow",
-      "assessment": "Verifies owner, destination ancestry and effective access before writes.",
+      "assessment": "Checks owner, current binding and archive identity before retrieval and writes.",
       "remaining": "Saving does not authorize sharing or external OCR."
     },
     {
@@ -1349,9 +1349,9 @@
     {
       "section_id": "76d0e1f4b82985f6a525059a",
       "canonical_module": "knowledge/21_READABLE_ARCHIVE_VIEWS.md",
-      "content_sha256": "f793e3c2e7969cbab68bc0a0532b41f769d29a5684dd843dcabb9f73bbed13da",
+      "content_sha256": "5f3ef0382f88a7aee1da71a818d274bd60fe52cbe9e1260a3adede7d04ab7869",
       "kind": "workflow",
-      "assessment": "Resolves existing names and paths and preserves hashes and old context during migration.",
+      "assessment": "Resolves existing paths and checks active document notes separately from source availability.",
       "remaining": "Unmatched old summaries require review."
     },
     {
@@ -1605,9 +1605,9 @@
     {
       "section_id": "45fb4fb765a887baef7158a8",
       "canonical_module": "knowledge/24_INCREMENTAL_ARCHIVE_SAVES.md",
-      "content_sha256": "b41a0a1966cfefaaeef1eb7fb710cfa6a0842e5b39062ccc3d69fccd748684cc",
+      "content_sha256": "54d3bb8108eec255ffe5e7c2da862ff06392402f140c267b2375de266b0f5fdb",
       "kind": "workflow",
-      "assessment": "Maps requested items to accepted rows before refreshing affected views.",
+      "assessment": "Checks the retained receipt and distinguishes accepted operations from reader refresh.",
       "remaining": "A saved supplement alone cannot prove integration."
     },
     {
@@ -3985,6 +3985,14 @@
       "kind": "workflow",
       "assessment": "Sets append-only operation, correction, retry and verification conditions.",
       "remaining": "A local writer directory cannot provide distributed exclusion."
+    },
+    {
+      "section_id": "bf34d36beb3fc9ac0ec982cd",
+      "canonical_module": "knowledge/FILE_LEDGER.md",
+      "content_sha256": "312c01cf4bc52f78cc2076121de3aae7c6dbe0bf0f3e87cce057eb554847555d",
+      "kind": "workflow",
+      "assessment": "Binds local history queries to verified files and separates search, plan review and reader repair.",
+      "remaining": "A local receipt cannot prove remote freshness, attendance or clinical equivalence."
     },
     {
       "section_id": "037f46e37b9f3121f6ac48ad",

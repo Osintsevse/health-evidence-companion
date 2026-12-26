@@ -11,6 +11,8 @@
 
 ## Map existing paths
 
+For a configured file ledger, [check reader targets](FILE_LEDGER.md#checked-local-lookup) against active documents. Verify local links and known original bytes. A missing note is a reader defect. Check the ledger before reporting a lost document.
+
 Read private configuration case-sensitively. Preserve unknown keys, labels and aliases. Resolve paths under the authorized root. Reject traversal, escaping links and obsolete drive paths. Adapt this example to the existing backend and language.
 
 ```text
