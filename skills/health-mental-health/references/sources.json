@@ -11563,5 +11563,221 @@
     "retrieval_status": "Primary author abstract: 100 pediatric cases, trichoscopy, broken hairs and perifollicular scaling. Article notice CC BY-NC-ND 4.0. No photographs, tables or protocol reproduced.",
     "use": "Selected childhood scalp findings can prompt assessment for infection. Case series findings alone cannot establish specificity, performance for an unselected population or adult applicability.",
     "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S1286",
+    "title": "NIH NINDS, Hydrocephalus",
+    "url": "https://www.ninds.nih.gov/health-information/disorders/hydrocephalus",
+    "region": "United States",
+    "retrieval_status": "Reviewed 2026-05-19. Infant and older-child presentations, NPH, neurological assessment and suspected shunt failure.",
+    "use": "Age-dependent presentations and limits of extrapolating adult patterns.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1287",
+    "title": "Daymont et al. The test characteristics of head circumference measurements for pathology associated with head enlargement, BMC Pediatrics 12, 9",
+    "url": "https://link.springer.com/article/10.1186/1471-2431-12-9",
+    "region": "United States",
+    "retrieval_status": "2012-01-23, DOI 10.1186/1471-2431-12-9. Retrospective cohort. Publisher abstract and rights, open full-text XML methods, results, discussion and declarations.",
+    "use": "Limited sensitivity and positive predictive value of tested percentile rules in primary care.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1288",
+    "title": "WHO Child Growth Standards, Head circumference velocity",
+    "url": "https://www.who.int/tools/child-growth-standards/standards/head-circumference-velocity",
+    "region": "International",
+    "retrieval_status": "Undated WHO indicator page. Interval definitions and age ranges.",
+    "use": "Match increment to starting age and time window.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1289",
+    "title": "NIH Office of Dietary Supplements, Iron, Fact Sheet for Health Professionals",
+    "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+    "region": "United States",
+    "retrieval_status": "Updated 2025-09-04. Dietary supplements, risks of excessive intake and disclaimer.",
+    "use": "US Supplement Facts elemental content, differences between compounds and pediatric overdose risk.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1290",
+    "title": "Babaeva et al. Ultrasonographic Assessment of the Proximal Femoral Ossification Center in Children Under 1 Year",
+    "url": "https://journal.rniito.org/jour/article/view/1626",
+    "region": "Russia",
+    "retrieval_status": "Traumatology and Orthopedics of Russia 2022, 28(1), DOI 10.17816/2311-2905-1626. Methods, results, discussion and conclusion in Russian, English abstract.",
+    "use": "Center visibility varies with age in infants with centered Graf Ia or Ib hips.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1291",
+    "title": "GOV.UK, Newborn and infant physical examination (NIPE) screening programme handbook",
+    "url": "https://www.gov.uk/government/publications/newborn-and-infant-physical-examination-programme-handbook/newborn-and-infant-physical-examination-screening-programme-handbook",
+    "region": "England and Wales",
+    "retrieval_status": "Updated 2025-10-10. Section 14, hip risk factors, examination, ultrasound referral and outcome, immature hips and rescanning.",
+    "use": "Trace the decision following an immature hip screen.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1292",
+    "title": "NHS, Developmental dysplasia of the hip",
+    "url": "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/",
+    "region": "England",
+    "retrieval_status": "Reviewed 2026-03-11. Symptoms, assessment and age-specific imaging.",
+    "use": "Recognize asymmetric movement, apparent leg-length inequality or a limp as reasons for examination.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1293",
+    "title": "CDC HEADS UP, Signs and Symptoms of Concussion",
+    "url": "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+    "region": "United States",
+    "retrieval_status": "2025-09-15. Birth through four years, concussion danger signs, infant and toddler warning signs.",
+    "use": "Post-impact behavior, feeding and emergency signs by age.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1294",
+    "title": "CDC, Safety Guidelines for Pediatric Mild TBI",
+    "url": "https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/pediatric-mtbi.html",
+    "region": "United States",
+    "retrieval_status": "2025-07-28. Assess, counsel and refer. Imaging, warning signs, gradual activity and persistent symptoms.",
+    "use": "Clinician-guided review after suspected mild traumatic brain injury.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1295",
+    "title": "Kersten et al. AAP/NASPGHAN Clinical Practice Guideline for Diagnosis and Management of Faltering Weight",
+    "url": "https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/",
+    "region": "United States",
+    "retrieval_status": "Pediatrics 157(4), published 2026-03-16, DOI 10.1542/peds.2025-075764. Definition, exceptions, measurement and evaluation statements, KAS 2A and 2B.",
+    "use": "Clinical assessment and indication-led testing for faltering weight.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1296",
+    "title": "WHO guideline on the prevention and management of wasting and nutritional oedema in infants and children under 5 years",
+    "url": "https://www.who.int/publications/i/item/9789240082830",
+    "region": "International",
+    "retrieval_status": "2023-12-29, ISBN 9789240082830. Section 1.2.1, A2 and remarks, B1 and B2 summary.",
+    "use": "Referral for recent weight loss in infants under six months already at risk of poor growth and development.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1297",
+    "title": "WHO Child Growth Standards, Weight-for-length/height",
+    "url": "https://www.who.int/tools/child-growth-standards/standards/weight-for-length-height",
+    "region": "International",
+    "retrieval_status": "Undated WHO indicator page. Indicator listing and birth-to-two percentile chart axes.",
+    "use": "Pair weight with measured length at the same encounter.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1298",
+    "title": "WHO Child Growth Standards, Weight velocity",
+    "url": "https://www.who.int/tools/child-growth-standards/standards/weight-velocity",
+    "region": "International",
+    "retrieval_status": "Undated WHO indicator page. Increment definitions by age and interval.",
+    "use": "Weight gain for interval differs from attained size.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1299",
+    "title": "CDC, Newborn Breastfeeding Basics",
+    "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "region": "United States",
+    "retrieval_status": "2024-10-18. Signs of intake and concerns in the first days.",
+    "use": "Distinguish early weight change from ongoing loss or feeding difficulty.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1300",
+    "title": "Bower et al. Hearing Assessment in Infants, Children, and Adolescents. Recommendations Beyond Neonatal Screening",
+    "url": "https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2023-063288/193755/Hearing-Assessment-in-Infants-Children-and",
+    "region": "United States",
+    "retrieval_status": "Pediatrics 152(3), 2023-08-28, DOI 10.1542/peds.2023-063288. Risk after a pass, caregiver concerns, middle ear, methods and recommendations 2-7.",
+    "use": "Pediatric audiology after a concerning result or persistent concern despite screening.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1301",
+    "title": "Joint Committee on Infant Hearing, Newborn Hearing Screening FAQs",
+    "url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Newborn%20Hearing%20Screening%20%282024%29.pdf",
+    "region": "United States",
+    "retrieval_status": "Updated 2024-01-01, companion to the 2019 position statement. Pages 1-2, bilateral results in one session, prematurity and retesting.",
+    "use": "Keep ear and screening session linked.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1302",
+    "title": "Joint Committee on Infant Hearing, Audiology FAQs",
+    "url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Audiology%20%282024%29.pdf",
+    "region": "United States",
+    "retrieval_status": "Updated 2024-01-01, companion to the 2019 position statement. Pages 1-2, risk follow-up, emissions alone and fluid during diagnostic evaluation.",
+    "use": "Maintain referral despite middle ear fluid.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1303",
+    "title": "CDC, Screening for Hearing Loss",
+    "url": "https://www.cdc.gov/hearing-loss-children/screening/index.html",
+    "region": "United States",
+    "retrieval_status": "2024-10-08. Infant follow-up benchmarks and hearing test types.",
+    "use": "Separate screen, diagnostic testing and early intervention.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1304",
+    "title": "NIH NIDCD, Ear Infections in Children",
+    "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+    "region": "United States",
+    "retrieval_status": "Updated 2022-03-16. Middle ear effusion and examination including tympanometry.",
+    "use": "Fluid can persist after acute illness.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1305",
+    "title": "NIH NIDCD, Sudden Deafness",
+    "url": "https://www.nidcd.nih.gov/health/sudden-deafness",
+    "region": "United States",
+    "retrieval_status": "Updated 2018-09-14. Recognition and emergency assessment.",
+    "use": "An abrupt hearing change needs immediate assessment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1306",
+    "title": "Russian Ministry of Health, Order 211n on preventive examinations of minors",
+    "url": "https://minjust.consultant.ru/files/55452",
+    "region": "Russia",
+    "retrieval_status": "2025-04-14, registered 2025-05-22 No. 82300. Effective 2025-09-01 to 2031-09-01 as issued. Registered scan pp. 2, 7, 10-11. Procedure paras 14-16 and its Annex 1 rows 13-16.",
+    "use": "Routine visits, parent questionnaire and conditional referrals in early childhood.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1307",
+    "title": "Russian Ministry of Health, Order 1122n on national vaccination calendars and procedure",
+    "url": "https://minjust.consultant.ru/files/29437",
+    "region": "Russia",
+    "retrieval_status": "2021-12-06, registered 2021-12-20 No. 66435. Read with Order 677n. Registered scan pp. 3-5, 13-15. Annex 1 rows 8-11 and 19. Annex 3 paras 3-5, 7-8 and 12 including risk exceptions.",
+    "use": "Routine programme, pre-vaccination assessment and polio vaccine exceptions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1308",
+    "title": "Russian Ministry of Health, Order 677n amending Order 1122n",
+    "url": "https://minjust.consultant.ru/files/50931",
+    "region": "Russia",
+    "retrieval_status": "2023-12-12, registered 2024-01-30 No. 77040, effective 2024-09-01. Both pages of registered amendment, commencement and items 1-3.",
+    "use": "Sets end date of 1122n and amends COVID-19 provisions, leaving the selected toddler rows unchanged.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1309",
+    "title": "Rospotrebnadzor, Republic of Ingushetia, Tuberculosis immunodiagnostics in children and adolescents",
+    "url": "https://06.rospotrebnadzor.ru/node/11210",
+    "region": "Russia",
+    "retrieval_status": "2026-02-12. Mantoux purpose and frequency, BCG and risk groups.",
+    "use": "Distinguish screening from immunization.",
+    "checked_on": "2026-12-26"
   }
 ]

@@ -10301,3 +10301,195 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Selected childhood scalp findings can prompt assessment for infection. Case series findings alone cannot establish specificity, performance for an unselected population or adult applicability.
 - Checked: 2026-12-22
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1286 - NIH NINDS, Hydrocephalus
+- URL: https://www.ninds.nih.gov/health-information/disorders/hydrocephalus
+- Region: United States
+- Reading status: Reviewed 2026-05-19. Infant and older-child presentations, NPH, neurological assessment and suspected shunt failure.
+- Purpose: Age-dependent presentations and limits of extrapolating adult patterns.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1287 - Daymont et al. The test characteristics of head circumference measurements for pathology associated with head enlargement, BMC Pediatrics 12, 9
+- URL: https://link.springer.com/article/10.1186/1471-2431-12-9
+- Region: United States
+- Reading status: 2012-01-23, DOI 10.1186/1471-2431-12-9. Retrospective cohort. Publisher abstract and rights, open full-text XML methods, results, discussion and declarations.
+- Purpose: Limited sensitivity and positive predictive value of tested percentile rules in primary care.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1288 - WHO Child Growth Standards, Head circumference velocity
+- URL: https://www.who.int/tools/child-growth-standards/standards/head-circumference-velocity
+- Region: International
+- Reading status: Undated WHO indicator page. Interval definitions and age ranges.
+- Purpose: Match increment to starting age and time window.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1289 - NIH Office of Dietary Supplements, Iron, Fact Sheet for Health Professionals
+- URL: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
+- Region: United States
+- Reading status: Updated 2025-09-04. Dietary supplements, risks of excessive intake and disclaimer.
+- Purpose: US Supplement Facts elemental content, differences between compounds and pediatric overdose risk.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1290 - Babaeva et al. Ultrasonographic Assessment of the Proximal Femoral Ossification Center in Children Under 1 Year
+- URL: https://journal.rniito.org/jour/article/view/1626
+- Region: Russia
+- Reading status: Traumatology and Orthopedics of Russia 2022, 28(1), DOI 10.17816/2311-2905-1626. Methods, results, discussion and conclusion in Russian, English abstract.
+- Purpose: Center visibility varies with age in infants with centered Graf Ia or Ib hips.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1291 - GOV.UK, Newborn and infant physical examination (NIPE) screening programme handbook
+- URL: https://www.gov.uk/government/publications/newborn-and-infant-physical-examination-programme-handbook/newborn-and-infant-physical-examination-screening-programme-handbook
+- Region: England and Wales
+- Reading status: Updated 2025-10-10. Section 14, hip risk factors, examination, ultrasound referral and outcome, immature hips and rescanning.
+- Purpose: Trace the decision following an immature hip screen.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1292 - NHS, Developmental dysplasia of the hip
+- URL: https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/
+- Region: England
+- Reading status: Reviewed 2026-03-11. Symptoms, assessment and age-specific imaging.
+- Purpose: Recognize asymmetric movement, apparent leg-length inequality or a limp as reasons for examination.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1293 - CDC HEADS UP, Signs and Symptoms of Concussion
+- URL: https://www.cdc.gov/heads-up/signs-symptoms/index.html
+- Region: United States
+- Reading status: 2025-09-15. Birth through four years, concussion danger signs, infant and toddler warning signs.
+- Purpose: Post-impact behavior, feeding and emergency signs by age.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1294 - CDC, Safety Guidelines for Pediatric Mild TBI
+- URL: https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/pediatric-mtbi.html
+- Region: United States
+- Reading status: 2025-07-28. Assess, counsel and refer. Imaging, warning signs, gradual activity and persistent symptoms.
+- Purpose: Clinician-guided review after suspected mild traumatic brain injury.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1295 - Kersten et al. AAP/NASPGHAN Clinical Practice Guideline for Diagnosis and Management of Faltering Weight
+- URL: https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/
+- Region: United States
+- Reading status: Pediatrics 157(4), published 2026-03-16, DOI 10.1542/peds.2025-075764. Definition, exceptions, measurement and evaluation statements, KAS 2A and 2B.
+- Purpose: Clinical assessment and indication-led testing for faltering weight.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1296 - WHO guideline on the prevention and management of wasting and nutritional oedema in infants and children under 5 years
+- URL: https://www.who.int/publications/i/item/9789240082830
+- Region: International
+- Reading status: 2023-12-29, ISBN 9789240082830. Section 1.2.1, A2 and remarks, B1 and B2 summary.
+- Purpose: Referral for recent weight loss in infants under six months already at risk of poor growth and development.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1297 - WHO Child Growth Standards, Weight-for-length/height
+- URL: https://www.who.int/tools/child-growth-standards/standards/weight-for-length-height
+- Region: International
+- Reading status: Undated WHO indicator page. Indicator listing and birth-to-two percentile chart axes.
+- Purpose: Pair weight with measured length at the same encounter.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1298 - WHO Child Growth Standards, Weight velocity
+- URL: https://www.who.int/tools/child-growth-standards/standards/weight-velocity
+- Region: International
+- Reading status: Undated WHO indicator page. Increment definitions by age and interval.
+- Purpose: Weight gain for interval differs from attained size.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1299 - CDC, Newborn Breastfeeding Basics
+- URL: https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html
+- Region: United States
+- Reading status: 2024-10-18. Signs of intake and concerns in the first days.
+- Purpose: Distinguish early weight change from ongoing loss or feeding difficulty.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1300 - Bower et al. Hearing Assessment in Infants, Children, and Adolescents. Recommendations Beyond Neonatal Screening
+- URL: https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2023-063288/193755/Hearing-Assessment-in-Infants-Children-and
+- Region: United States
+- Reading status: Pediatrics 152(3), 2023-08-28, DOI 10.1542/peds.2023-063288. Risk after a pass, caregiver concerns, middle ear, methods and recommendations 2-7.
+- Purpose: Pediatric audiology after a concerning result or persistent concern despite screening.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1301 - Joint Committee on Infant Hearing, Newborn Hearing Screening FAQs
+- URL: https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Newborn%20Hearing%20Screening%20%282024%29.pdf
+- Region: United States
+- Reading status: Updated 2024-01-01, companion to the 2019 position statement. Pages 1-2, bilateral results in one session, prematurity and retesting.
+- Purpose: Keep ear and screening session linked.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1302 - Joint Committee on Infant Hearing, Audiology FAQs
+- URL: https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Audiology%20%282024%29.pdf
+- Region: United States
+- Reading status: Updated 2024-01-01, companion to the 2019 position statement. Pages 1-2, risk follow-up, emissions alone and fluid during diagnostic evaluation.
+- Purpose: Maintain referral despite middle ear fluid.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1303 - CDC, Screening for Hearing Loss
+- URL: https://www.cdc.gov/hearing-loss-children/screening/index.html
+- Region: United States
+- Reading status: 2024-10-08. Infant follow-up benchmarks and hearing test types.
+- Purpose: Separate screen, diagnostic testing and early intervention.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1304 - NIH NIDCD, Ear Infections in Children
+- URL: https://www.nidcd.nih.gov/health/ear-infections-children
+- Region: United States
+- Reading status: Updated 2022-03-16. Middle ear effusion and examination including tympanometry.
+- Purpose: Fluid can persist after acute illness.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1305 - NIH NIDCD, Sudden Deafness
+- URL: https://www.nidcd.nih.gov/health/sudden-deafness
+- Region: United States
+- Reading status: Updated 2018-09-14. Recognition and emergency assessment.
+- Purpose: An abrupt hearing change needs immediate assessment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1306 - Russian Ministry of Health, Order 211n on preventive examinations of minors
+- URL: https://minjust.consultant.ru/files/55452
+- Region: Russia
+- Reading status: 2025-04-14, registered 2025-05-22 No. 82300. Effective 2025-09-01 to 2031-09-01 as issued. Registered scan pp. 2, 7, 10-11. Procedure paras 14-16 and its Annex 1 rows 13-16.
+- Purpose: Routine visits, parent questionnaire and conditional referrals in early childhood.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1307 - Russian Ministry of Health, Order 1122n on national vaccination calendars and procedure
+- URL: https://minjust.consultant.ru/files/29437
+- Region: Russia
+- Reading status: 2021-12-06, registered 2021-12-20 No. 66435. Read with Order 677n. Registered scan pp. 3-5, 13-15. Annex 1 rows 8-11 and 19. Annex 3 paras 3-5, 7-8 and 12 including risk exceptions.
+- Purpose: Routine programme, pre-vaccination assessment and polio vaccine exceptions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1308 - Russian Ministry of Health, Order 677n amending Order 1122n
+- URL: https://minjust.consultant.ru/files/50931
+- Region: Russia
+- Reading status: 2023-12-12, registered 2024-01-30 No. 77040, effective 2024-09-01. Both pages of registered amendment, commencement and items 1-3.
+- Purpose: Sets end date of 1122n and amends COVID-19 provisions, leaving the selected toddler rows unchanged.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1309 - Rospotrebnadzor, Republic of Ingushetia, Tuberculosis immunodiagnostics in children and adolescents
+- URL: https://06.rospotrebnadzor.ru/node/11210
+- Region: Russia
+- Reading status: 2026-02-12. Mantoux purpose and frequency, BCG and risk groups.
+- Purpose: Distinguish screening from immunization.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)

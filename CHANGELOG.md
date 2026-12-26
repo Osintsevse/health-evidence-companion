@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.0 - 2026-12-26
+
+- Clarify pediatric follow-up for growth, hearing, infant hip reports, head measurements, head injury and supplement exposure. Distinguish Russian preventive examinations from immunization visits.
+- Audit past intake against originals and source-linked history. Add an optional in-memory coverage check for authorized private projections.
+
 ## 0.19.0 - 2026-12-22
 
 - Default new single-writer archives to an append-only file ledger with derived JSON search pages. Preserve existing backend choices until verified migration.
