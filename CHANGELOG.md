@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.0 - 2026-12-26
+
+- Verify a selected file archive against a trusted checkpoint before looking up private history.
+- Find clinicians, dates, specialties and medicine spellings across related rows. Keep tags and aliases private.
+- List follow-up windows separately from visit confirmations. Audit and recreate missing reader notes without replacing existing ones.
+
 ## 0.19.0 - 2026-12-22
 
 - Default new single-writer archives to an append-only file ledger with derived JSON search pages. Preserve existing backend choices until verified migration.
