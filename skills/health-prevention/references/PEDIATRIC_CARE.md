@@ -36,6 +36,10 @@ Explain the difference between a group association and a prediction. A Dutch lin
 
 Do not use a score of unknown timing to apply a five-minute study. Keep present development, hearing, vision and function as separate questions. Use the child's current trajectory and appropriate assessment for a concern. Neither a diagnosis nor a causal explanation for later symptoms follows from the birth score. [S3401](https://pubmed.ncbi.nlm.nih.gov/26393460/) [S3404](https://pmc.ncbi.nlm.nih.gov/articles/PMC12553574/pdf/)
 
+### Newborn hearing follow-up by ear
+
+In the US JCIH pathway a bilateral pass requires both ears to pass in one session. Preserve date, ear, method and result together. Track diagnostic assessment after an unresolved screen even if fluid is present. For term infants the US goals are screening by one month, diagnosis after a non-pass by three months and early intervention when indicated by six months. Start follow-up promptly. Check local programme and preterm timing with the team. S1301 S1302 S1303
+
 ## Feeding and development before the first birthday
 
 For a newborn feeding question, establish age, milk type, actual preparation method, the family's concern and any neonatal feeding plan. Offer practical support without judging the feeding choice. If the family needs help with breastfeeding, bottle feeding or mixed feeding, identify the local maternity or infant-feeding service and its agreed follow-up. Do not issue a compulsory remote volume schedule or infer adequate intake from feed duration alone. For powdered formula, the preparation safeguards below address hygiene and concentration; they do not assess milk transfer or replace a clinical feeding assessment. S600
@@ -117,6 +121,14 @@ Below two, measurements generally use recumbent length; at two, standing height 
 
 Operationally, a useful growth question is: "Were both measurements taken the same way, and what does the clinician see in the trend?" Preserve uncertainty when dates or units conflict. Explain that growth review can involve feeding, symptoms and relevant history; it is not permission to request every possible blood test or a consumer genetic panel. A clinician should choose investigations for a specific question. Where intake, swallowing or growth is concerning, arrange pediatric assessment and suitably qualified dietetic support instead of a remote weight-loss plan.
 
+### Faltering weight and prior undernutrition codes
+
+**First check age and recent loss.** For an infant under six months at risk of poor growth and development, recent weight loss, even by caregiver report, needs immediate hospital assessment. WHO recommends referral and admission in this setting (conditional, low certainty). Ineffective feeding or failure to gain across consecutive measurements warrants prompt clinical and feeding assessment. In the first days of breastfeeding some loss can occur. Follow the newborn team's plan and get immediate advice about ongoing loss or inadequate intake. S1296 S1299
+
+- Match the question to the indicator. Weight-for-age describes attained size. Weight-for-length requires a weight and recumbent length from the same encounter. Never borrow a prior length. Check technique, units, scale and clothing. In US care below two, use weight-for-length for proportionality. Preserve a recorded BMI separately. S580 S1297 S1295
+- Even a child gaining weight can gain slowly. A change in weight-for-age z score differs from a velocity z score. Use a reference matching the starting age and interval or describe only the measured change and elapsed time. S1298 S1295
+- Date the original code, description, basis and follow-up plan. A code and a later weight alone establish neither persistence nor recovery. Ask about feeding, illness, development, family circumstances and examination. US AAP/NASPGHAN guidance discourages routine diagnostic panels initially without indications. Persistent faltering or specific findings can warrant targeted clinician-led testing. Evidence certainty for testing is very low. S01 S1295
+
 ## Feeding from one to four years
 
 At 12-23 months, energy and fat remain important for growth. Offer varied familiar foods with appropriate textures, including sources of protein, iron and calcium. NHS guidance supports full-fat dairy foods up to two and warns that a diet relying exclusively on high-fibre starches can fill an under-two child before sufficient energy is eaten. At 24-59 months, lower-fat dairy foods can be introduced gradually when eating and growth are adequate; this is not permission to impose an adult fat-restriction diet. Milk can form part of the pattern after one, but evaluate it alongside food, breastfeeding if continued, and actual intake. S583
@@ -147,6 +159,14 @@ Speech delay, unclear speech, difficulty following spoken directions or repeated
 
 Vision assessment is also more than looking at a photograph. AAPOS describes referral for misaligned eyes, persistent tearing/discharge or failed photoscreening in the 12-36-month group. Its US professional screening guidance distinguishes ages 36-47 months from 48-59 months and uses age-dependent acuity criteria. Explain that a trained screening service uses appropriate tests; do not reproduce an optotype chart or score home smartphone testing. Country preschool screening ages differ, so verify the local programme. Suspected vision problems deserve assessment even if the next school screen is months away. S589
 
+### Hearing and speech concerns after a passed screen
+
+Sudden apparent hearing loss needs immediate medical assessment, even if wax or fluid is suspected. Rapid worsening or hearing change with pain or discharge needs urgent review. S474 S1305
+
+- With ongoing concerns, ask about responses to speech with and without gesture, everyday comprehension, shared attention and communication across settings. Distinguish examples from an exhaustive word count, slow progress from loss of an acquired skill, and current loss from an undocumented observation. Arrange prompt developmental review for skill loss. S574 S579 S588
+- Otoacoustic emissions sample cochlear response and miss some disorders. For persistent concerns despite a pass, or an abnormal result in either ear, seek pediatric audiology. Avoid repeated screening that delays diagnosis. Hearing, language and developmental assessments can proceed together. S588 S1300
+- Fluid may persist after ear infection and affect hearing. Document side, duration and recurrence. Ear examination and tympanometry assess middle ear status. Fluid alone cannot establish a new acute infection or explain all communication concerns. Recurrent or persistent fluid merits hearing assessment and discussion of ENT review. S557 S1304 S1300
+
 ## Toileting without pressure
 
 Discuss practical abilities, comfort and opportunities to learn rather than imposing a single deadline. The current NHS Best Start guidance encourages practice around 18-30 months and explicitly says caregivers need not wait for readiness signs or the child to request a potty. This differs from older advice that required such signs. Support comfortable sitting, accessible clothing, foot support, routine opportunities and calm responses to accidents. Children with disabilities may need extra support. Daytime learning and nighttime dryness are different; do not punish wet nights. At three or four, ongoing difficulty can justify support without treating the child as at fault. S590
@@ -163,7 +183,7 @@ A routine visit agenda can be short: the main caregiver concern, growth trend, f
 
 ## Vaccination literacy and a blank professional-review planner
 
-Calendar versions and birth cohorts matter. The UKHSA schedule currently inspected is effective 1 July 2026 and updated 24 August 2026. Its publication hub records introduction of MMRV and a new 18 month appointment in 2026, and removal of the discontinued Hib/MenC product from the current table. This illustrates why an old copied calendar cannot simply be rolled forward. Use the current national original, amendments and local service instructions; a recent search date does not prove an older table remains applicable. Serbia/Russia current originals were not independently refreshed for this packet. S604
+Calendar versions and birth cohorts matter. The UKHSA schedule currently inspected is effective 1 July 2026 and updated 24 August 2026. Its publication hub records introduction of MMRV and a new 18 month appointment in 2026, and removal of the discontinued Hib/MenC product from the current table. This illustrates why an old copied calendar cannot simply be rolled forward. Use the current national original, amendments and local service instructions; a recent search date does not prove an older table remains applicable. Check the Serbian programme separately. Selected Russian age points are reviewed below. S604
 
 In the inspected UK example,8/12/16 week visits include the six-in-one antigens for diphtheria, tetanus, pertussis, polio, Hib and hepatitisB, with other vaccines at selected visits. Rotavirus is given orally; MenB, pneumococcal and combined childhood vaccines address different infections. At one year the current table lists pneumococcal, MenB and MMRV. At 18 months, six-in-one and MMRV apply to children born on/after 1 July 2024; older birth cohorts do not have that routine appointment. The 3 years 4 months visit also has cohort-dependent MMRV wording. BCG and extra hepatitisB birth-related protection are selective programmes, not a universal UK birth bundle. Check cohort footnotes and annual influenza guidance rather than infer eligibility from age alone. S604
 
@@ -172,6 +192,14 @@ These names describe antigens and programme purposes, not a prescribing order. S
 True contraindications differ from precautions and from common misconceptions. Severe allergic reaction to a prior dose or component can contraindicate the relevant vaccine; live vaccines require special review with severe immunodeficiency. Rotavirus has specific contraindications including severe combined immunodeficiency and prior intussusception. Moderate/severe acute illness is commonly a precaution; mild illness, antibiotics or ordinary non-vaccine allergy are not automatically reasons to miss vaccination. Prematurity is not itself a blanket contraindication, but some vaccine-specific circumstances differ. A vaccination professional must check the exact product and child context before administration; this is not a chat clearance. S110
 
 A blank planning row can contain: country/programme and version; child's relevant age/birth cohort; antigen(s); product if known; documented date and evidence source; status (documented/unknown/professional review needed); question for service; planned appointment; responsible service; follow-up/result. Leave all personal fields empty in public knowledge. Do not prefill doses from memory. Separate "appointment planned" from "dose administered" and preserve corrections with provenance. If catch-up is needed, ask the service which doses remain valid, which age/interval constraints apply and how the plan will be documented. This original workflow helps a family prepare without becoming an automated eligibility engine.
+
+### Russia, toddler visits and vaccine records
+
+Check the current version when advising. Preventive examinations and vaccinations have separate schedules. Under Order 211n, the 15-month visit includes a pediatrician. At 18 months the pediatrician and a parent questionnaire are routine. The scheduled neurologist assessment depends on risk identified by that screen. At two years the list includes a pediatrician, pediatric dentist, repeat screening and a child psychiatrist for the screened risk group. Separate concerns or an existing specialist plan still need attention. The questionnaire identifies risk without establishing a diagnosis. S1306
+
+Under Order 1122n with amendment 677n, the routine pneumococcal booster is at 15 months. At 18 months the programme includes first boosters against diphtheria, pertussis, tetanus and polio, plus a Hib booster. The first polio booster uses inactivated vaccine. At 20 months there is a second polio booster despite no separate routine examination row. Live vaccine is usual for this booster, with inactivated vaccine for the groups in Annex 3 paragraph 12. Confirm current eligibility, risk group and prior doses with the vaccination service before applying any schedule. S108 S1307 S1308 S1306
+
+For an interrupted series, reconcile each documented antigen and date with actual product and administration records. Separate consent, pre-vaccination assessment, administration and later observation. Do not count repeated stamps or monitoring notes as extra doses. Check ambiguous components with the clinic. An empty cell establishes neither nonvaccination nor eligibility. Keep Mantoux testing separate from vaccines and record placement and reading dates independently. S1307 S1309
 
 ## Privacy, follow-up and limits
 
@@ -219,3 +247,25 @@ Finish by checking whether the caregiver has a concrete next step: a safe textur
 - S606: [CDC Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html). Direct HTML milestone domains, surveillance limitation, concern and selected caregiver-support sections inspected; media and linked instruments not inspected
 - S607: [CDC Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html). Direct HTML milestone domains, surveillance limitation, concern and selected caregiver-support sections inspected; media and linked instruments not inspected
 - S608: [CDC Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html). Direct HTML milestone domains, surveillance limitation, concern and selected caregiver-support sections inspected; media and linked instruments not inspected
+
+### Follow-up evidence reviewed 26 December 2026
+
+- S01: [WHO - ICD](https://www.who.int/standards/classifications/classification-of-diseases/). Purpose and uses of classification.
+- S108: [Rospotrebnadzor - National vaccination calendar publication, 2025-12-23](https://06.rospotrebnadzor.ru/content/kalendar-profilakticheskih-privivok). HTML age rows at 12, 15, 18 and 20 months.
+- S474: [NHS: Hearing loss](https://www.nhs.uk/conditions/hearing-loss/). Urgent assessment for change in hearing.
+- S557: [Outpatient Clinical Care for Pediatric Populations](https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html). Outpatient pediatric care, acute otitis media diagnostic features.
+- S1295: [Kersten et al. AAP/NASPGHAN Clinical Practice Guideline for Diagnosis and Management of Faltering Weight](https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/). Definition, exceptions, measurement and evaluation statements, KAS 2A and 2B.
+- S1296: [WHO guideline on the prevention and management of wasting and nutritional oedema in infants and children under 5 years](https://www.who.int/publications/i/item/9789240082830). Section 1.2.1, A2 and remarks, B1 and B2 summary.
+- S1297: [WHO Child Growth Standards, Weight-for-length/height](https://www.who.int/tools/child-growth-standards/standards/weight-for-length-height). Indicator listing and birth-to-two percentile chart axes.
+- S1298: [WHO Child Growth Standards, Weight velocity](https://www.who.int/tools/child-growth-standards/standards/weight-velocity). Increment definitions by age and interval.
+- S1299: [CDC, Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html). Signs of intake and concerns in the first days.
+- S1300: [Bower et al. Hearing Assessment in Infants, Children, and Adolescents. Recommendations Beyond Neonatal Screening](https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2023-063288/193755/Hearing-Assessment-in-Infants-Children-and). Risk after a pass, caregiver concerns, middle ear, methods and recommendations 2-7.
+- S1301: [Joint Committee on Infant Hearing, Newborn Hearing Screening FAQs](https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Newborn%20Hearing%20Screening%20%282024%29.pdf). Pages 1-2, bilateral results in one session, prematurity and retesting.
+- S1302: [Joint Committee on Infant Hearing, Audiology FAQs](https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Audiology%20%282024%29.pdf). Pages 1-2, risk follow-up, emissions alone and fluid during diagnostic evaluation.
+- S1303: [CDC, Screening for Hearing Loss](https://www.cdc.gov/hearing-loss-children/screening/index.html). Infant follow-up benchmarks and hearing test types.
+- S1304: [NIH NIDCD, Ear Infections in Children](https://www.nidcd.nih.gov/health/ear-infections-children). Middle ear effusion and examination including tympanometry.
+- S1305: [NIH NIDCD, Sudden Deafness](https://www.nidcd.nih.gov/health/sudden-deafness). Recognition and emergency assessment.
+- S1306: [Russian Ministry of Health, Order 211n on preventive examinations of minors](https://minjust.consultant.ru/files/55452). Registered scan pp. 2, 7, 10-11. Procedure paras 14-16 and its Annex 1 rows 13-16.
+- S1307: [Russian Ministry of Health, Order 1122n on national vaccination calendars and procedure](https://minjust.consultant.ru/files/29437). Registered scan pp. 3-5, 13-15. Annex 1 rows 8-11 and 19. Annex 3 paras 3-5, 7-8 and 12 including risk exceptions.
+- S1308: [Russian Ministry of Health, Order 677n amending Order 1122n](https://minjust.consultant.ru/files/50931). Both pages of registered amendment, commencement and items 1-3.
+- S1309: [Rospotrebnadzor, Republic of Ingushetia, Tuberculosis immunodiagnostics in children and adolescents](https://06.rospotrebnadzor.ru/node/11210). Mantoux purpose and frequency, BCG and risk groups.

@@ -15,6 +15,17 @@ spec.loader.exec_module(searcher)
 class RussianMedicalRetrievalTests(unittest.TestCase):
     """Synthetic Russian prompts, without translated queries or diagnostic labels."""
 
+    def test_worsening_asthma_and_medication_context(self):
+        root = Path(__file__).resolve().parents[1] / 'skills' / 'health-explain' / 'references'
+        for query, module, heading in [
+            ('\u0421\u0438\u043c\u043f\u0442\u043e\u043c\u044b \u043f\u0440\u0438\u0441\u0442\u0443\u043f\u0430 \u0430\u0441\u0442\u043c\u044b \u0443\u0441\u0438\u043b\u0438\u0432\u0430\u044e\u0442\u0441\u044f, \u0442\u044f\u0436\u0435\u043b\u043e \u0434\u044b\u0448\u0430\u0442\u044c', 'EMERGENCY.md', 'asthma rescue plan'),
+            ('\u042d\u043e\u0437\u0438\u043d\u043e\u0444\u0438\u043b\u044b \u043f\u043e\u0441\u043b\u0435 \u043d\u043e\u0432\u043e\u0433\u043e \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0430', '16_LABORATORY_LITERACY.md', 'EOS-3'),
+        ]:
+            with self.subTest(query=query):
+                hit = searcher.search(root, query, limit=1)['results'][0]
+                self.assertEqual(Path(hit['canonical_path']).name, module)
+                self.assertIn(heading, hit['heading'])
+
     def check_section(self, skill, query, filename, terms, limit=3):
         root = Path(__file__).resolve().parents[1] / 'skills' / skill / 'references'
         hits = searcher.search(root, query, limit=limit)['results']

@@ -41,10 +41,10 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | [Ageing, function and rehabilitation](AGEING_REHAB.md) | frailty/falls, polypharmacy, urology, hair/nails, massage/devices, rehabilitation | 21 / 10 / 13 |
 | [Endometriosis, fertility and emerging evidence](ENDOMETRIOSIS.md) | pelvic pain, clinical diagnosis, imaging limits, hormonal/surgical choices, fertility, biomarkers | 28 / 9 / 12 |
 | [Learning resources and evidence architecture](ARCHITECTURE.md) | legal textbooks, curricula/CPD, repositories, AI research, decision cards, evaluation design | 25 / 10 / 12 |
-| [Under-five illness, urgent care and procedures](PEDIATRICS.md) | birth/newborn, young-infant fever, jaundice, reflux, croup/wheeze, seizures, dehydration/ORS, ear/urine/limb pain, medicine errors, batteries/magnets, pediatric tests and intervals | 37 / 18 / 18 |
-| [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans, Apgar score, birth asphyxia, neonatal encephalopathy, minute missing, newborn record | 42 / 19 / 22 |
+| [Under-five illness, urgent care and procedures](PEDIATRICS.md) | birth/newborn, young-infant fever, jaundice, reflux, croup/wheeze, seizures, dehydration/ORS, ear/urine/limb pain, medicine errors, batteries/magnets, pediatric tests and intervals, hip ultrasound and ossification, preverbal head injury, elemental iron, overlapping supplements | 45 / 19 / 24 |
+| [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans, Apgar score, birth asphyxia, neonatal encephalopathy, minute missing, newborn record, faltering weight, weight-for-length, hearing after screening, middle ear fluid, Russia preventive examinations | 61 / 19 / 32 |
 | [Fontanelles, sutures, skull shape and head growth](FONTANELS.md) | anterior/posterior fontanel, closure variation, sutures/craniosynostosis, head circumference, bulging/sunken/pulsation, positional flattening/torticollis, vitamin D, brain/suture ultrasound, CT/MRI/referral/surgery | 25 / 11 / 12 |
-| [Cranial ultrasound and ventricular enlargement in young children](PEDIATRIC_NEUROSONOGRAPHY.md) | postnatal cranial ultrasound, repeat ventricular measurements, ventriculomegaly, hydrocephalus, intracranial pressure, papilledema, head-growth follow-up, shunt malfunction despite stable ventricles, pediatric hydrocephalus prognosis, shunt or endoscopic third ventriculostomy, pediatric hydrocephalus treatment evidence, acetazolamide and furosemide, nootropic for enlarged ventricles | 25 / 5 / 8 |
+| [Cranial ultrasound and ventricular enlargement in young children](PEDIATRIC_NEUROSONOGRAPHY.md) | postnatal cranial ultrasound, repeat ventricular measurements, ventriculomegaly, hydrocephalus, intracranial pressure, papilledema, head-growth follow-up, shunt malfunction despite stable ventricles, pediatric hydrocephalus prognosis, shunt or endoscopic third ventriculostomy, pediatric hydrocephalus treatment evidence, acetazolamide and furosemide, nootropic for enlarged ventricles, head circumference velocity, normal pressure hydrocephalus in children, historical neurosurgical opinion | 29 / 5 / 11 |
 | [Adult urology](UROLOGY.md) | urinary retention, visible blood in urine, kidney infection, acute scrotal pain, UTI prevention, intermittent testicular torsion, scrotal ultrasound, testicular hypermobility, orchidopexy, scrotal exploration | 16 / 1 / 16 |
 | [Gynaecology and cervical screening](GYNAECOLOGY.md) | pelvic pain, pregnancy bleeding, endometriosis, postmenopausal bleeding, cervical HPV testing | 7 / 1 / 4 |
 | [Geriatrics and maintaining independence](GERIATRICS.md) | frailty, falls, delirium, medication reconciliation, fracture prevention | 11 / 1 / 6 |
@@ -184,13 +184,15 @@ Original targeted synthesis excluding sources with explicit unverified AI-use re
 - Selected illness and lay-action pathways, not a neonatal hospital protocol or pediatric prescribing engine.
 - Young-infant urgency, medicine labels, test intervals and follow-up need matching age and current local guidance.
 - Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only.
+- Hip screening pathways depend on setting. No sonographic grading, poisoning calculation, home injury clearance or pediatric dose transfer.
 
 ### Well-child care, development and prevention under five
 
 Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed. Birth assessment opinion abstract, registry methods, a Dutch cohort and selected 2026 Queensland diagnostic guidance.
 
 - Original surveillance and planning aids, not a licensed questionnaire, diagnostic milestone score or universal appointment calendar.
-- Dated UK/US programme examples are localized; Serbia/Russia calendars, exact products and individual catch-up remain live verification tasks.
+- UK, US and selected Russian programme examples are jurisdiction-specific. Recheck amendments, Serbian schedules, exact products and catch-up requirements at use.
+- Assessment requires comparable measurements and a clinical review. A dated schedule or screening benchmark does not establish individual eligibility or completion.
 - Historical Apgar readings and one school outcome illustrate record limits. No retrospective HIE grading or individual prediction.
 
 ### Fontanelles, sutures, skull shape and head growth
@@ -208,6 +210,7 @@ Original English synthesis from selected guideline sections, primary measurement
 - Prenatal, preterm neonatal and postoperative evidence stays in its clinical setting. Practice and access depend on the treating service.
 - Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.
 - Synthetic behavior checks and source review support maintainership. No clinical validation.
+- General primary-care screening performance cannot estimate risk during specialist follow-up.
 
 ### Adult urology
 

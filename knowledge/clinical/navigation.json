@@ -619,7 +619,7 @@
         "S486",
         "S487",
         "S488",
-        "S2601",
+        "S1305",
         "S2602",
         "S2603",
         "S2604",
@@ -1133,7 +1133,11 @@
         "ear/urine/limb pain",
         "medicine errors",
         "batteries/magnets",
-        "pediatric tests and intervals"
+        "pediatric tests and intervals",
+        "hip ultrasound and ossification",
+        "preverbal head injury",
+        "elemental iron",
+        "overlapping supplements"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1178,7 +1182,15 @@
         "S630",
         "S631",
         "S632",
-        "S633"
+        "S633",
+        "S1289",
+        "S624",
+        "S277",
+        "S1290",
+        "S1291",
+        "S1292",
+        "S1293",
+        "S1294"
       ],
       "route_ids": [
         "pediatrics-acute.pediatrics-acute-fever",
@@ -1198,7 +1210,8 @@
         "pediatrics-acute.pediatrics-acute-newborn",
         "pediatrics-acute.pediatrics-acute-jaundice",
         "pediatrics-acute.pediatrics-acute-infant-feeds",
-        "pediatrics-acute.pediatrics-acute-norms-tests"
+        "pediatrics-acute.pediatrics-acute-norms-tests",
+        "pediatrics-acute.hip-followup"
       ],
       "evaluation_ids": [
         "pediatrics-acute.pediatrics-acute-eval-fever-number",
@@ -1218,13 +1231,20 @@
         "pediatrics-acute.pediatrics-acute-eval-young-infant",
         "pediatrics-acute.pediatrics-acute-eval-jaundice-age",
         "pediatrics-acute.pediatrics-acute-eval-reflux-water",
-        "pediatrics-acute.pediatrics-acute-eval-lab-method"
+        "pediatrics-acute.pediatrics-acute-eval-lab-method",
+        "child-review.iron-label",
+        "child-review.possible-poison",
+        "child-review.infant-hip",
+        "child-review.limp",
+        "child-review.head-feeding",
+        "child-review.head-return"
       ],
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed.",
       "coverage_limits": [
         "Selected illness and lay-action pathways, not a neonatal hospital protocol or pediatric prescribing engine.",
         "Young-infant urgency, medicine labels, test intervals and follow-up need matching age and current local guidance.",
-        "Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only."
+        "Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only.",
+        "Hip screening pathways depend on setting. No sonographic grading, poisoning calculation, home injury clearance or pediatric dose transfer."
       ],
       "bibliographic_source_ids": [
         "S562",
@@ -1256,7 +1276,12 @@
         "birth asphyxia",
         "neonatal encephalopathy",
         "minute missing",
-        "newborn record"
+        "newborn record",
+        "faltering weight",
+        "weight-for-length",
+        "hearing after screening",
+        "middle ear fluid",
+        "Russia preventive examinations"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1306,7 +1331,26 @@
         "S3401",
         "S3402",
         "S3403",
-        "S3404"
+        "S3404",
+        "S1295",
+        "S1296",
+        "S1297",
+        "S1298",
+        "S1299",
+        "S01",
+        "S1300",
+        "S1301",
+        "S1302",
+        "S1303",
+        "S1304",
+        "S1305",
+        "S474",
+        "S557",
+        "S1306",
+        "S1307",
+        "S1308",
+        "S108",
+        "S1309"
       ],
       "route_ids": [
         "pediatrics-care.care-development",
@@ -1351,12 +1395,23 @@
         "pediatrics-care.care-eval-missed-screen-result",
         "neonatal-minute",
         "neonatal-education",
-        "neonatal-ill"
+        "neonatal-ill",
+        "child-review.paired-size",
+        "child-review.recent-loss",
+        "child-review.velocity",
+        "child-review.screen-session",
+        "child-review.hearing-after-pass",
+        "child-review.sudden-hearing",
+        "child-review.language-sample",
+        "child-review.russia-polio",
+        "child-review.russia-exam",
+        "child-review.vaccine-proof"
       ],
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed. Birth assessment opinion abstract, registry methods, a Dutch cohort and selected 2026 Queensland diagnostic guidance.",
       "coverage_limits": [
         "Original surveillance and planning aids, not a licensed questionnaire, diagnostic milestone score or universal appointment calendar.",
-        "Dated UK/US programme examples are localized; Serbia/Russia calendars, exact products and individual catch-up remain live verification tasks.",
+        "UK, US and selected Russian programme examples are jurisdiction-specific. Recheck amendments, Serbian schedules, exact products and catch-up requirements at use.",
+        "Assessment requires comparable measurements and a clinical review. A dated schedule or screening benchmark does not establish individual eligibility or completion.",
         "Historical Apgar readings and one school outcome illustrate record limits. No retrospective HIE grading or individual prediction."
       ]
     },
@@ -1471,7 +1526,10 @@
         "shunt or endoscopic third ventriculostomy",
         "pediatric hydrocephalus treatment evidence",
         "acetazolamide and furosemide",
-        "nootropic for enlarged ventricles"
+        "nootropic for enlarged ventricles",
+        "head circumference velocity",
+        "normal pressure hydrocephalus in children",
+        "historical neurosurgical opinion"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1504,7 +1562,11 @@
         "S952",
         "S953",
         "S954",
-        "S955"
+        "S955",
+        "S1286",
+        "S1287",
+        "S458",
+        "S1288"
       ],
       "route_ids": [
         "pediatric-neurosonography.compare-reports",
@@ -1521,14 +1583,18 @@
         "pediatric-neurosonography.known-shunt",
         "pediatric-neurosonography.prognosis-by-diagnosis",
         "pediatric-neurosonography.preterm-therapy-boundary",
-        "pediatric-neurosonography.product-label-mismatch"
+        "pediatric-neurosonography.product-label-mismatch",
+        "child-review.growth-record",
+        "child-review.headache",
+        "child-review.followup"
       ],
       "reading_depth": "Original English synthesis from selected guideline sections, primary measurement and outcome reports, formulation-specific labeling and trial registry fields. Actual reading and rights recorded per source.",
       "coverage_limits": [
         "Compare written reports with scope for specialist image review. No image diagnosis, individualized ICP estimate, universal threshold or care interval.",
         "Prenatal, preterm neonatal and postoperative evidence stays in its clinical setting. Practice and access depend on the treating service.",
         "Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.",
-        "Synthetic behavior checks and source review support maintainership. No clinical validation."
+        "Synthetic behavior checks and source review support maintainership. No clinical validation.",
+        "General primary-care screening performance cannot estimate risk during specialist follow-up."
       ]
     },
     {

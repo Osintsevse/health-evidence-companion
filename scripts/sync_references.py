@@ -196,6 +196,13 @@ for _skill in SEARCH_SKILLS:
         'docs/knowledge-search.md', 'knowledge/search-aliases.json',
         'knowledge/source-catalog.json', 'knowledge/clinical/source-use-policy.json']))
 
+# Keep the human-readable bibliography where the skill links to it.
+# Other skills already carry the complete registry and qualified catalog.
+for _skill in MAP:
+    if _skill not in {'health-explain', 'health-mental-health', 'health-medicine-info', 'health-research'}:
+        MAP[_skill] = [src for src in MAP[_skill] if src != 'knowledge/01_SOURCE_MAP.md']
+
+
 def search_map(skill):
     entries = [{'canonical_path': src, 'local_path': destination(src)}
         for src in sorted(set(MAP[skill]))

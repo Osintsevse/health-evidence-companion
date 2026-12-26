@@ -2544,7 +2544,7 @@
         "S474",
         "S473",
         "S487",
-        "S2601",
+        "S1305",
         "S2602",
         "S2603",
         "S2604",
@@ -4751,7 +4751,7 @@
         "Photo exclusion of infection/fracture"
       ],
       "escalation": [
-        "Emergency for refusal to bear weight, severe sudden pain, deformity, fever with illness or worsening"
+        "Emergency for inability to bear weight, sudden hip, knee or thigh pain, deformity, fever with illness, severe lower abdominal pain or worsening."
       ],
       "source_ids": [
         "S559",
@@ -4795,36 +4795,47 @@
         "Dose request",
         "Cold combination",
         "Fever medicine",
-        "Possible repeat/overdose"
+        "Possible repeat/overdose",
+        "Supplement overlap",
+        "Iron salt or elemental iron"
       ],
       "minimum_context": [
         "Ingredient/concentration/route",
         "Country/current label",
         "Age/weight units",
         "Amounts/times already given",
-        "Other ingredients"
+        "Other ingredients",
+        "Product actually given, per-dose basis, device and last dose"
       ],
       "actions": [
         "Use exact label/pharmacist for suitability",
         "No personalized dose calculation",
         "Explain US under-two/manufacturer under-four versus UK under-six",
-        "Poison advice now for possible error"
+        "Poison advice now for possible error",
+        "Separate salt mass and elemental amount. Confirm the exact label with a pharmacist."
       ],
       "avoid": [
         "Adult scaling",
         "mL equals mg",
         "Loosest imported cutoff",
         "Simultaneous/alternating timetable",
-        "Wait for overdose symptoms"
+        "Wait for overdose symptoms",
+        "Adding two expressions of the same ingredient",
+        "Drop conversion between bottles",
+        "Equating an order with use"
       ],
       "escalation": [
-        "Emergency if collapse/seizure/abnormal breathing; otherwise urgent poison guidance for uncertain exposure"
+        "Emergency if collapse/seizure/abnormal breathing; otherwise urgent poison guidance for uncertain exposure",
+        "Possible ingestion or excess requires immediate poison or emergency advice."
       ],
       "source_ids": [
         "S560",
         "S561",
         "S548",
-        "S1280"
+        "S1280",
+        "S1289",
+        "S624",
+        "S277"
       ]
     },
     {
@@ -4895,29 +4906,38 @@
       "title": "Head injury and new symptoms",
       "triggers": [
         "Head impact/fall",
-        "Change after injury or discharge"
+        "Change after injury or discharge",
+        "Inconsolable toddler after a fall",
+        "Refuses feeds after head injury"
       ],
       "minimum_context": [
         "Mechanism/time",
         "Responsiveness",
         "Vomiting/seizure/function",
-        "Discharge plan"
+        "Discharge plan",
+        "Change from usual play, feeding, movement and sleep"
       ],
       "actions": [
         "Escalate warning signs",
         "Urgent advice for vomiting/concerning change",
-        "After assessment follow supervision/discharge plan"
+        "After assessment follow supervision/discharge plan",
+        "Follow the local urgent injury pathway and graded return after assessment."
       ],
       "avoid": [
         "Pupil or smiling-photo clearance",
         "Earlier reassurance overrides new symptoms",
-        "Forced wakefulness as universal protocol"
+        "Forced wakefulness as universal protocol",
+        "Home imaging decision",
+        "Activity clearance by calendar"
       ],
       "escalation": [
-        "Emergency for abnormal responsiveness, seizure, neurological change or major mechanism"
+        "Emergency for abnormal responsiveness, seizure, neurological change or major mechanism",
+        "Emergency now for repeated vomiting, new confusion, worsening persistent headache, inconsolable crying or refusal to feed in a baby or toddler."
       ],
       "source_ids": [
-        "S285"
+        "S285",
+        "S1293",
+        "S1294"
       ]
     },
     {
@@ -5112,7 +5132,9 @@
         "milestones",
         "late talking",
         "development checklist",
-        "12-59 months"
+        "12-59 months",
+        "Conflicting word counts",
+        "Russia toddler screening"
       ],
       "minimum_context": [
         "age in months",
@@ -5123,12 +5145,15 @@
       "actions": [
         "Distinguish surveillance, validated screening and diagnosis.",
         "Use selected examples for appropriate age; do not recreate a scored questionnaire.",
-        "Identify local developmental assessment and early-support pathway."
+        "Identify local developmental assessment and early-support pathway.",
+        "Ask about actual loss, spontaneous use and responses with and without gestures.",
+        "Separate national preventive screening from specialist follow-up already arranged."
       ],
       "avoid": [
         "Diagnosing ASD from checklist",
         "Reassurance to wait despite concern",
-        "Universal US visit calendar"
+        "Universal US visit calendar",
+        "Inferring regression from a short list of examples"
       ],
       "escalation": [
         "Loss of skills or persistent concern: arrange pediatric assessment.",
@@ -5142,7 +5167,10 @@
         "S575",
         "S576",
         "S577",
-        "S578"
+        "S578",
+        "S588",
+        "S1300",
+        "S1306"
       ]
     },
     {
@@ -5181,31 +5209,48 @@
         "percentile drop",
         "height",
         "child BMI",
-        "weight trend"
+        "weight trend",
+        "Faltering weight",
+        "Undernutrition code",
+        "Weight velocity"
       ],
       "minimum_context": [
         "dated units and measurements",
         "lying length or standing height",
         "chart and country",
-        "age"
+        "age",
+        "Age, current illness, feeding and reported or measured loss",
+        "Paired weight and length, method, chart and elapsed interval"
       ],
       "actions": [
         "Check method and chart before comparison.",
         "Explain WHO 0-5 scope and US WHO-to-CDC transition at 2.",
-        "Use serial accurate measurements and clinician context."
+        "Use serial accurate measurements and clinician context.",
+        "Assess current danger before plotting.",
+        "Separate attained size, proportionality and velocity. Check the original code and current clinical context."
       ],
       "avoid": [
         "Adult BMI labels",
         "Invented percentiles",
         "Race/genotype assumptions",
-        "Diet restriction to chase percentile"
+        "Diet restriction to chase percentile",
+        "Borrowing length from another encounter",
+        "Equating weight gain with resolution",
+        "Automatic laboratory panel"
       ],
       "escalation": [
-        "Poor intake, loss of weight or concerning trend: pediatric review."
+        "Prompt pediatric review of poor feeding, weight loss or faltering. Apply the acute pathway immediately for danger signs.",
+        "At-risk infants under six months with recent loss need immediate hospital assessment even if loss is reported."
       ],
       "source_ids": [
         "S580",
-        "S581"
+        "S581",
+        "S1295",
+        "S1297",
+        "S1298",
+        "S01",
+        "S1299",
+        "S1296"
       ]
     },
     {
@@ -5378,31 +5423,44 @@
         "unclear speech",
         "ignores name",
         "new squint",
-        "failed preschool screen"
+        "failed preschool screen",
+        "Normal emissions with ongoing concern",
+        "Middle ear effusion"
       ],
       "minimum_context": [
         "age",
         "setting and language examples",
         "hearing/vision concern",
-        "prior screen and dates"
+        "prior screen and dates",
+        "Change over time, visual cues, ear symptoms and persistence"
       ],
       "actions": [
         "Passed newborn hearing screen does not exclude later difficulty.",
         "Ask for hearing assessment and relevant developmental support.",
-        "Explain AAPOS preschool age bands and professional testing; localize programme."
+        "Explain AAPOS preschool age bands and professional testing; localize programme.",
+        "Refer persistent concerns to pediatric audiology while pursuing language and developmental support."
       ],
       "avoid": [
         "Dismissal as disobedience",
         "Normal hearing/vision from video",
-        "Home acuity score or patching prescription"
+        "Home acuity score or patching prescription",
+        "Repeated screening instead of assessment",
+        "Equating fluid with acute infection"
       ],
       "escalation": [
-        "Failed screen or persistent concerns: professional assessment; sudden deterioration: acute pathway."
+        "Failed screen or persistent concerns: professional assessment; sudden deterioration: acute pathway.",
+        "Immediate medical assessment for sudden hearing loss even if wax or fluid is suspected."
       ],
       "source_ids": [
         "S588",
         "S589",
-        "S579"
+        "S579",
+        "S1300",
+        "S1304",
+        "S1305",
+        "S474",
+        "S557",
+        "S574"
       ]
     },
     {
@@ -5530,7 +5588,8 @@
         "bloodspot",
         "newborn hearing",
         "CCHD",
-        "neonatal repeat"
+        "neonatal repeat",
+        "Unilateral newborn hearing results across sessions"
       ],
       "minimum_context": [
         "country/programme/version",
@@ -5543,14 +5602,17 @@
         "Explain screen versus confirmation.",
         "Track every outstanding result and repeat separately.",
         "Localize NHSday 5/results 6 w, hearing followup and USCCHD timing.",
-        "Prematurity/transfusion repeats belong to neonatal/screening team."
+        "Prematurity/transfusion repeats belong to neonatal/screening team.",
+        "Check ear, session, method and diagnostic follow-up even with effusion."
       ],
       "avoid": [
         "Positive screen called diagnosis",
         "Negative screen excludes all disease",
         "Consumer wearable equivalent",
         "DIY sampling",
-        "Sample taken equals result completed"
+        "Sample taken equals result completed",
+        "Combining passes across different sessions",
+        "Postponing diagnosis until fluid resolves"
       ],
       "escalation": [
         "Positive/unclear screen: programme followup promptly; new acute symptoms override pass."
@@ -5559,7 +5621,10 @@
         "S594",
         "S595",
         "S596",
-        "S597"
+        "S597",
+        "S1301",
+        "S1302",
+        "S1303"
       ]
     },
     {
@@ -5675,33 +5740,45 @@
         "18 month vaccines",
         "MMRV",
         "catchup after moving",
-        "mild cold"
+        "mild cold",
+        "Russian childhood vaccination record",
+        "Mantoux test",
+        "Polio booster risk group"
       ],
       "minimum_context": [
         "country/current programme version",
         "birth cohort",
         "documented antigen/product/dates",
-        "actual reaction/illness context"
+        "actual reaction/illness context",
+        "Consent, pre-check, documented administration and observation"
       ],
       "actions": [
         "Check current original calendar and amendments.",
         "Use UKJuly 2026 cohort details as localized example.",
         "Blank planner separates documented dose from planned appointment.",
-        "Vaccination service reconciles catchup and exact product contraindications."
+        "Vaccination service reconciles catchup and exact product contraindications.",
+        "Separate preventive visits, individual plans and vaccine contacts. Verify current Russian orders and polio risk exceptions before advising."
       ],
       "avoid": [
         "Universal US/UK schedule",
         "Invent Serbia/Russia update",
         "Filled private public example",
         "Automatic clearance",
-        "All mild colds contraindicate"
+        "All mild colds contraindicate",
+        "Counting a skin test, appointment or observation as a vaccination",
+        "Inferring administration from a product name alone"
       ],
       "escalation": [
         "Severe prior reaction/immunodeficiency: professional product assessment; acute severe reaction: emergency."
       ],
       "source_ids": [
         "S604",
-        "S110"
+        "S110",
+        "S108",
+        "S1306",
+        "S1307",
+        "S1308",
+        "S1309"
       ]
     },
     {
@@ -6157,7 +6234,8 @@
         "shunt malfunction",
         "shunt vomiting and unusual sleepiness",
         "stable ventricles with new symptoms",
-        "endoscopic third ventriculostomy"
+        "endoscopic third ventriculostomy",
+        "Child with headache and gait change"
       ],
       "minimum_context": [
         "Chronological age",
@@ -6169,20 +6247,23 @@
         "Route severe current symptoms to local emergency help first.",
         "Treat the dated eye examination as one part of the clinical assessment.",
         "Explain the limits of absent papilledema and indirect pressure proxies.",
-        "Unexplained repeated vomiting and unusual sleepiness in a child with a shunt need immediate emergency assessment. Advise following the treating team's emergency plan without delaying care."
+        "Unexplained repeated vomiting and unusual sleepiness in a child with a shunt need immediate emergency assessment. Advise following the treating team's emergency plan without delaying care.",
+        "Check whether optic discs were assessed. A vision screen alone cannot answer that question."
       ],
       "avoid": [
         "Clearance from a normal fundus or unchanged ultrasound",
         "Doppler or optic nerve sheath diameter pressure conversion",
         "Requesting photos or repeat measurement before emergency action"
       ],
-      "escalation": "Immediate emergency help for difficulty waking, seizure, abnormal breathing or rapid neurological deterioration. Emergency assessment now for a suspected shunt complication. Urgent in-person assessment for persistent tense bulging while calm or new sustained abnormal gaze.",
+      "escalation": "Immediate emergency help for difficulty waking, seizure, abnormal breathing or rapid neurological deterioration. Emergency assessment now for a suspected shunt complication. Urgent in-person assessment for persistent tense bulging while calm or new sustained abnormal gaze. Emergency now for headache with new balance problems, weakness, altered alertness or loss of vision. Same-day urgent evaluation for headache with vomiting, eye symptoms, progression or nocturnal awakening.",
       "source_ids": [
         "S565",
         "S622",
         "S939",
         "S941",
-        "S945"
+        "S945",
+        "S458",
+        "S1286"
       ]
     },
     {
@@ -6193,23 +6274,32 @@
         "changing head circumference",
         "familial macrocephaly",
         "enlarged subarachnoid spaces",
-        "pediatric neurosurgery follow-up"
+        "pediatric neurosurgery follow-up",
+        "Head growth percentile crossing",
+        "Prior surgical decision",
+        "Normal pressure hydrocephalus label"
       ],
       "minimum_context": [
         "Dated head-growth measurements with chart and method",
         "Symptoms and developmental trajectory",
         "Radiology impression and image availability",
-        "Family context and any existing specialist plan"
+        "Family context and any existing specialist plan",
+        "Original decision, date, reviewed images and documented return plan"
       ],
       "actions": [
         "Identify what imaging and the clinical trajectory each show.",
         "Ask who reviews the findings, what would change the plan and when to recontact the treating team.",
-        "Explain how the clinical question and ultrasound window affect the clinician's choice of modality."
+        "Explain how the clinical question and ultrasound window affect the clinician's choice of modality.",
+        "Separate direct, copied and estimated head measurements. Verify the time interval.",
+        "Distinguish proposed follow-up from the actual report."
       ],
       "avoid": [
         "Assuming family or birth history establishes cause",
         "Stopping follow-up on the basis of the last scan",
-        "Universal scan interval, automatic MRI or procedure eligibility from a report"
+        "Universal scan interval, automatic MRI or procedure eligibility from a report",
+        "Infant diagnosis from an adult symptom pattern",
+        "A percentile rule as a specialist prognosis",
+        "An earlier decision against surgery as discharge"
       ],
       "escalation": "Reassess verified head-growth acceleration or new symptoms despite earlier stable imaging. Suspected shunt complication follows urgent specialist or emergency guidance.",
       "source_ids": [
@@ -6217,7 +6307,11 @@
         "S634",
         "S939",
         "S942",
-        "S946"
+        "S946",
+        "S1286",
+        "S1287",
+        "S1288",
+        "S941"
       ]
     },
     {
@@ -7701,6 +7795,37 @@
         "S1277",
         "S469",
         "S297"
+      ]
+    },
+    {
+      "id": "pediatrics-acute.hip-followup",
+      "title": "Hip screening and femoral head ossification",
+      "triggers": [
+        "Immature hip on a report",
+        "Ossification center unseen",
+        "Graf classification"
+      ],
+      "minimum_context": [
+        "Current movement, weight bearing, pain and fever",
+        "Age, side, modality, dated impression and actual review"
+      ],
+      "actions": [
+        "Separate joint anatomy from visibility of the ossification center.",
+        "Check follow-up and refer unexplained asymmetry for examination."
+      ],
+      "avoid": [
+        "Classifying the hip from a picture",
+        "Diagnosing a deficiency from nonvisibility",
+        "Using an old scan as clearance for a limp"
+      ],
+      "escalation": [
+        "For current symptoms apply the acute limp pathway first. Inability to bear weight or sudden hip, knee or thigh pain requires emergency assessment."
+      ],
+      "source_ids": [
+        "S1291",
+        "S1292",
+        "S1290",
+        "S559"
       ]
     }
   ]
