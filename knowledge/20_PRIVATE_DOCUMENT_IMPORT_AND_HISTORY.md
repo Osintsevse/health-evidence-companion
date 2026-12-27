@@ -49,6 +49,26 @@ Use neutral document IDs in generated filenames where practical. Keep the origin
 
 Extracting a doctor's conclusion records what that document says. It does not create a new AI diagnosis or establish the condition's present-day status. An allergy-test result is an observation; an allergy diagnosis or advice is a separate source-linked clinical entry. Do not silently turn sensitization, a positive test or an abnormal flag into an established condition.
 
+## Reconcile a batch against history
+
+For an authorized audit, bind the owner and current snapshot first. Check the scope and completeness of the inbox, earlier intake receipts, original storage and accepted history independently. An empty inbox today cannot establish what arrived previously. If any listing fails or is partial, describe observed items and leave absence claims open. Keep a read-only audit separate from any authorized change.
+
+| Question | Evidence to check and report |
+| --- | --- |
+| What arrived? | Count receipt occurrences per batch. Retain each original name and stable attachment ID, including aliases and same-name collisions. |
+| What was preserved? | Match the intended file ID and destination, then compare independent byte readback with the received digest and size when available. Count stored files and distinct verified contents separately. Report mismatches, unavailable bytes, unmapped receipts and unregistered files. Never clean an inbox from counts alone. |
+| Whose evidence is it? | Check each page or region. Separate mixed documents. Record an identity conflict without attributing the disputed facts. Overlap, adjacency and a matching date cannot resolve it. Minimize access to unrelated material. |
+| What reached history? | For each report and locator check the active, accepted facts after corrections. Distinguish evidence links, supporting views, nonclinical pages, excluded material, pending review and unreadable fields. An index entry or one fact cannot certify a whole page. Trace material summary claims back to sources as well. |
+| Was it transcribed accurately? | Reopen the source. Check field boundaries, units, side, exact negation, uncertainty, copied history and clinician edits to a template. Keep conflicting readings visible. A blank, an explicit negative and a question are distinct. Separate order, collection, analysis and print times. Record a due window apart from a booked visit, attendance and the resulting report. |
+
+For an authorized correction, name the earlier assertion, new evidence and reason. Check for intervening changes before committing. Verify corrected rows and dependent summaries separately. State which pages and fields were reviewed, which remain uncertain and which claims rely only on historical receipts.
+
+### Optional local coverage check
+
+With Python, use the installed health-record-import helper `scripts/source_coverage.py` on private in-memory projections. Use opaque tokens, independent readback digests or `None`, one `Occurrence` per receipt, `Original` per file, `Source` per document location and `Link` per candidate fact. Resolve corrections and join import statuses first. Pass these sequences as `occurrences`, `originals`, `documents` and `links` to `audit_source_coverage(record_id, snapshot_id, ...)`. Set `listings_complete=True` only after checking all four inventories.
+
+Inspect `observed_counts`, `occurrences`, `sources` and `gaps`. Only verified active medical-document links count. Classify remaining sources manually, including valid owner reports. A matching hash establishes byte equality only. This check cannot read files, certify transcription, decide ownership or authorize a write. Keep projections and results outside the public package.
+
 ## Row contract and dates
 
 The machine-readable [table contract](archive_tables.json) defines stable column names. It is a project contract, not a universal EHR schema. A native Sheet uses one tab per table; the same column names can be used in CSV/SQLite/JSON elsewhere. Each fact has a stable `entry_id`, `import_id`, source kind/document/locator, event date and precision, recording timestamp, review status, record status, and explicit uncertainty. Private configuration binds the ledger to one owner; never combine two owners' histories just because test names match.

@@ -100,3 +100,80 @@ Batut's published cervical screening page describes an organized programme for a
 ## Detailed longevity evidence packet
 
 For source-linked mortality/function estimates, adult cessation support and experimental approaches, use health-prevention or health-research, which package module 57 and its detailed references. That 2026-10-18 packet distinguishes trials, cohorts, biomarkers and animal findings; it does not supply a personalized longevity prescription or breakthrough probability.
+## Persistent high LDL cholesterol in young adults
+
+**Start with the decision.** When a young adult has repeated high LDL-C, ask whether the next decision concerns confirmation, a possible inherited disorder, another illness affecting the result or a prevention discussion. A low short-term estimate may coexist with many years of exposure. An age outside a model's range means the estimate is unavailable. It never establishes low risk. [S2301, FAQ 10–11] [S2302, application to lipid management] [S2305, signs and testing]
+
+Check whether the person has already had a cardiovascular event, has known vascular disease or has been told of plaque on imaging. Recover the actual diagnosis. A relative's event belongs in family history. Diabetes, kidney disease, suspected familial hypercholesterolaemia (FH), pregnancy and therapy already in use can change the assessment. Ask the clinician which pathway applies before quoting any percentage. [S2301, FAQ 10–11] [S2302, eligible population] [S2304, pre-analytical considerations] [S2305, testing] [S2306, health conditions] [S2307, secondary causes]
+
+Bring two dated panels if available, the earliest untreated result, current medicines, family event details, blood pressure record and smoking status. Discuss what would change with confirmation, the expected benefit and burden of options over a stated period, and who will review results. A severe result or credible suspicion of FH warrants prompt clinical review even if a repeat is pending. [S2303, recommendations 1–7] [S2304, laboratory alerts] [S2305, testing]
+
+## Repeat lipid panel, fasting and LDL units
+
+Compare the same analyte on like occasions. Keep total cholesterol, HDL-C, non-HDL-C, LDL-C and triglycerides (TG) distinct. Record original units, collection dates, medication and dose at each draw, fasting status, pregnancy when relevant and recent major illness. A lower result during inflammation or after a vascular event can misrepresent the earlier baseline. Recover old reports without pausing therapy for a new baseline. [S2304, pre-analytical considerations] [S2302, required inputs]
+
+**Method check.** Ask whether LDL-C was directly measured or estimated and by which method. A routine nonfasting panel can be useful. The 2024 Polish laboratory guidance suggests a fasting repeat when nonfasting TG exceed 400 mg/dL (about 4.5 mmol/L). At this level, the older Friedewald estimate is unreliable. Other methods have different limits. Follow local laboratory advice and urgent alerts. [S2304, sample preparation] [S2311, data processing]
+
+**Synthetic rounding check.** Converting LDL-C from mg/dL to mmol/L uses a factor of 0.02586. Both 189 and 190 mg/dL round to 4.9 mmol/L at one decimal. Preserve the laboratory precision and the particular guideline's units. A rounded result alone cannot resolve that boundary. TG use a different factor. These factors do not convert lipoprotein mass to particle counts. [S2311, LDL-C and TG unit fields] [S2308, measurement issues]
+
+## Secondary causes of elevated LDL and mixed dyslipidaemia
+
+**Match the question to the pattern.** A rise that began after a medication change calls for the drug name, dose and dates. Review diet, particularly saturated fat, and changes in weight and health. Ask about prescribed steroids and anabolic agents. Different drugs affect different lipid fractions. Keep prescribed treatment unchanged pending review. [S2306, lifestyle and medicines] [S2307, drug effects]
+
+Unexplained high LDL-C raises the question of hypothyroidism. Look for existing TSH and, when indicated, free T4. Protein loss in nephrotic syndrome can raise LDL-C and TG, so ask about urine protein and renal assessment when suspected. Cholestasis calls for a review of liver and biliary findings. With a mixed pattern and raised TG, clarify diabetes control and alcohol exposure. A glucose or HbA1c result can change that discussion. [S2307, secondary causes and screening tests] [S2304, pre-analytical considerations]
+
+A clinician selects investigations from the context. Avoid ordering a broad panel by default. Finding one contributor leaves open coexisting inherited risk. Revisit comparable lipids after any underlying condition has been addressed. [S2305, inherited causes] [S2307, secondary causes]
+
+## Familial hypercholesterolaemia and LDL around 190 mg/dL
+
+A markedly raised **untreated** LDL-C, early coronary disease in close relatives, known FH or tendon xanthomas increase suspicion. Physical signs may be absent. Record which relatives have documented high LDL-C and whether a pathogenic familial variant is known. An isolated lipid result cannot prove a monogenic cause. [S2305, signs and testing] [S2303, FH discussion]
+
+**Different questions at the boundary.** CDC gives LDL-C above 190 mg/dL in an adult as one clinical clue. US VA/DoD recommendation 7 uses LDL-C at or above 190 mg/dL as an independent reason for preventive pharmacotherapy. The AHA FAQ also separates this range from the ordinary risk-based lipid discussion. These are different decisions. Arrange prompt clinical review even when the short-term estimate is low. [S2305, signs] [S2303, recommendation 7] [S2302, lipid management]
+
+Ask about lipid specialist or genetics assessment when the pattern is credible. A causal variant found in an affected relative can guide targeted testing of relatives. Some people with clinical FH lack an identified variant. Distinguish an uninformative test from a result for a known family variant. Confirm local referral and counselling options. [S2305, causes and genetic testing]
+
+## Family history of a first heart attack or stroke
+
+**New symptoms take priority.** Sudden weakness on one side, speech or vision change, loss of balance or a sudden unexplained severe headache warrants an emergency ambulance now, even if it resolves. [S1048, signs and TIA]
+
+For historical events, record relationship, age at onset, event or procedure, documented mechanism and source. A parent's age at first heart attack may differ from their age at death. Use “stroke, type unknown” if evidence stops there. A hemorrhagic stroke involves bleeding. Ischemia can reflect atherosclerosis or, for example, embolism associated with atrial fibrillation. A bleed alone cannot establish premature atherosclerotic cardiovascular disease (ASCVD). Even “ischemic” alone may leave mechanism unresolved. Keep the family history visible and discuss shared risks such as high blood pressure. [S2309, stroke mechanisms and family history]
+
+For early heart disease, US NHLBI examples include diagnosis in a father or brother before 55 or a mother or sister before 65. Use those as examples within that source's scope. Check the applicable definition before coding an enhancer. Do not apply these examples as diagnostic criteria for FH or turn an unexplained death or a relative's stroke into coronary disease. [S2312, risk factors] [S2305, signs]
+
+## Serbia and SCORE2 age limits in Europe
+
+For ordinary HeartScore primary prevention, check age, sex, smoking, representative systolic blood pressure and non-HDL cholesterol. Confirm the tool's required fields. Substituting LDL-C for non-HDL-C changes the input. The endpoint concerns ten-year risk of myocardial infarction, stroke or cardiovascular death. [S2301, FAQ 1–2]
+
+For eligible people without diabetes or manifest vascular disease, the FAQ supports SCORE2 at ages 40–69 and SCORE2-OP at 70–89. At 38, leave this estimate unavailable. Never move the person's age to 40, copy a US result into a European category or treat absence of a score as a reason to defer investigation of markedly raised LDL-C. [S2301, FAQ 2, 10 and 11] [S2304, alerts] [S2305, signs]
+
+**Serbia** belongs to the very-high-risk regional calibration group. This describes the population used to select a model. Individual risk still depends on the person's profile. The Serbian Ministry described SCORE2 use in a preventive campaign in June 2026. A current national treatment threshold or reimbursement rule remains unverified here. [S2301, FAQ 1 and 15] [S2313, campaign report]
+
+A useful question in Serbian is “Da li se SCORE2 koristi u mom slučaju i koji podaci nedostaju?” Ask whether the tool applies and which information is missing.
+
+## US PREVENT and lipid decisions by age and ASCVD risk
+
+US PREVENT concerns adults aged 30–79 without known cardiovascular disease. Check required inputs including blood pressure, total and HDL cholesterol, kidney function (eGFR), BMI, smoking, diabetes and current treatment for blood pressure and lipids. A missing optional urine albumin ratio differs from a missing eGFR. Do not fill gaps with normal values or present a boundary substitution as the person's measured risk. [S2302, eligibility and incomplete data]
+
+**Read the output label.** Total CVD includes heart failure. The lipid question uses PREVENT-ASCVD. These outcomes are estimated separately. Avoid adding percentages, comparing them directly with SCORE2, or deriving treatment benefit by editing inputs. [S2302, outcomes and treatment changes]
+
+The AHA clinician FAQ describes a US lipid discussion for selected adults aged **30–59** without clinical or subclinical atherosclerosis, even with ten-year ASCVD risk below 3%. LDL-C of 160–189 mg/dL or a thirty-year ASCVD estimate of at least 10% can prompt discussion of a statin. The broader calculator age range does not extend this particular rule. At 60, recheck the applicable pathway. At 28, neither ordinary HeartScore nor PREVENT applies. These examples confer no Serbian prescribing rule. [S2302, 2026 lipid guidance and long-term risk] [S2301, FAQ 10]
+
+Extra tests need a defined decision. VA/DoD advises against routine coronary calcium testing at low risk and suggests considering it in intermediate or high risk when it would change management. Lack of an age-appropriate score alone is no indication for a scan. [S2303, recommendations 3–4]
+
+## Lipoprotein(a) testing and repeat Lp(a) measurements
+
+**Check what was measured.** A routine lipid panel usually leaves lipoprotein(a), or Lp(a), unknown. The 2022 EAS consensus supports one measurement in adulthood. The 2025 US VA/DoD suggestion to identify additional risk is weak, with low confidence in evidence about improved prediction. Ask whether a result would change risk assessment or family counselling. [S2310, testing] [S2308, who to test] [S2303, recommendation 5 and discussion]
+
+Preserve the assay and original units. Mass in mg/dL and particle concentration in nmol/L cannot be reliably interconverted with one multiplier because apo(a) size and assays vary. For example, 80 mg/dL and 80 nmol/L have different implications. The EAS discussion places 75–125 nmol/L in an intermediate range, while 80 mg/dL is above its mass-based high-risk boundary. Thresholds are conventions on a risk continuum. At a boundary check the reporting laboratory and current guidance. Avoid subtracting a fixed Lp(a) fraction from LDL-C. [S2308, measurement issues and LDL-C correction]
+
+A low Lp(a) leaves other risks in place. When elevated, discuss modifiable risks such as LDL-C, smoking and blood pressure. Routine repetition is seldom helpful, though acute infection, renal or liver disease can affect interpretation. [S2303, recommendation 5] [S2308, testing] [S2310, other risk factors]
+
+## Home and office blood pressure before risk estimation
+
+**For stable adults**, establish what the systolic reading represents. Use a validated upper-arm monitor with a cuff that fits. Avoid recent exercise, nicotine or caffeine, allow at least five quiet seated minutes, support the back, keep feet flat and rest the bare arm at heart level. Record two readings one to two minutes apart with time and treatment context. [S1053, measurement technique] [S684, device and cuff]
+
+Ask for a clinician-agreed series, for example morning and evening pairs, or 24-hour ambulatory monitoring when needed. Higher office readings can suggest a white-coat effect. Higher readings outside the office may indicate masked hypertension. Check technique and both sets before drawing conclusions. [S638, home and 24-hour monitoring] [S684, diagnosis]
+
+Keep office, home and ambulatory results separate. Verify the measurement setting required by the chosen model. Avoid picking an isolated peak, the most favourable value or an assumed pressure to produce a score. New stroke symptoms require emergency assessment without waiting for a home average. [S2301, FAQ 1] [S2302, required inputs] [S1048, sudden symptoms]
+
+[CDC information](https://www.cdc.gov/high-blood-pressure/measure/index.html) is free. Links imply no endorsement by CDC, ATSDR, HHS or the US Government.

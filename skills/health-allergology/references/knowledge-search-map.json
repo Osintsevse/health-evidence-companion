@@ -15,12 +15,32 @@
       "local_path": "15_ALLERGOLOGY.md"
     },
     {
+      "canonical_path": "knowledge/16_LABORATORY_LITERACY.md",
+      "local_path": "16_LABORATORY_LITERACY.md"
+    },
+    {
       "canonical_path": "knowledge/19_SYMPTOM_REASONING_AND_SELF_CARE.md",
       "local_path": "19_SYMPTOM_REASONING_AND_SELF_CARE.md"
     },
     {
+      "canonical_path": "knowledge/22_LAB_IDENTITY_AND_FEEDBACK.md",
+      "local_path": "22_LAB_IDENTITY_AND_FEEDBACK.md"
+    },
+    {
       "canonical_path": "knowledge/44_LABS_BP_ALLERGY_CHILDREN.md",
       "local_path": "44_LABS_BP_ALLERGY_CHILDREN.md"
+    },
+    {
+      "canonical_path": "knowledge/54_MODELS_STRATEGIES_AND_IRON_MARKERS.md",
+      "local_path": "54_MODELS_STRATEGIES_AND_IRON_MARKERS.md"
+    },
+    {
+      "canonical_path": "knowledge/55_VOLUME_INFECTION_AND_PREGNANCY.md",
+      "local_path": "55_VOLUME_INFECTION_AND_PREGNANCY.md"
+    },
+    {
+      "canonical_path": "knowledge/56_BILIRUBIN_AND_PUBERTAL_DEVELOPMENT.md",
+      "local_path": "56_BILIRUBIN_AND_PUBERTAL_DEVELOPMENT.md"
     },
     {
       "canonical_path": "knowledge/60_DIGESTION_AND_FOOD_TOLERANCE.md",
@@ -33,6 +53,10 @@
     {
       "canonical_path": "knowledge/clinical/DERMATOLOGY.md",
       "local_path": "DERMATOLOGY.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "local_path": "DRUG_INTERACTIONS.md"
     },
     {
       "canonical_path": "knowledge/clinical/EMERGENCY.md",
@@ -49,6 +73,10 @@
     {
       "canonical_path": "knowledge/clinical/LIVING_WITH_CONDITIONS.md",
       "local_path": "LIVING_WITH_CONDITIONS.md"
+    },
+    {
+      "canonical_path": "knowledge/clinical/SYMPTOMS.md",
+      "local_path": "SYMPTOMS.md"
     },
     {
       "canonical_path": "knowledge/clinical/VERIFY_EVIDENCE.md",

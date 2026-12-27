@@ -1,10 +1,18 @@
 # Changelog
 
-## 0.20.0 - 2026-12-26
+## 0.21.0 - Unreleased
+
+- Read historical records with explicit limits on what a diagnosis, test, prescription or procedure establishes.
+- Review airway tests, delayed skin reactions, eosinophil counts and medicine safety together where appropriate.
+- Separate immediate assessment from follow-up in hearing, sleep, abdominal and urologic questions.
+- Compare vaccination records, lipid measurements and family history across ages and jurisdictions.
 
 - Verify a selected file archive against a trusted checkpoint before looking up private history.
 - Find clinicians, dates, specialties and medicine spellings across related rows. Keep tags and aliases private.
 - List follow-up windows separately from visit confirmations. Audit and recreate missing reader notes without replacing existing ones.
+
+- Clarify pediatric follow-up for growth, hearing, infant hip reports, head measurements, head injury and supplement exposure. Distinguish Russian preventive examinations from immunization visits.
+- Audit past intake against originals and source-linked history. Add an optional in-memory coverage check for authorized private projections.
 
 ## 0.19.0 - 2026-12-22
 

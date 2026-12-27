@@ -11563,5 +11563,1202 @@
     "retrieval_status": "Primary author abstract: 100 pediatric cases, trichoscopy, broken hairs and perifollicular scaling. Article notice CC BY-NC-ND 4.0. No photographs, tables or protocol reproduced.",
     "use": "Selected childhood scalp findings can prompt assessment for infection. Case series findings alone cannot establish specificity, performance for an unselected population or adult applicability.",
     "checked_on": "2026-12-22"
+  },
+  {
+    "id": "S2101",
+    "title": "Global Initiative for Asthma — Global Strategy for Asthma Management and Prevention, May 2026",
+    "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
+    "region": "International",
+    "retrieval_status": "Read selected adult passages in chapter 1, printed pp. 28–29 and 32–37, including Boxes 1-2 and 1-4, and severe features in Box 9-4. The full report was not reviewed.",
+    "use": "Adult variability, treatment context, diagnostic limits of provocation, biomarkers, cough and pregnancy exceptions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2102",
+    "title": "Albuquerque et al. — New spirometry recommendations from the Brazilian Thoracic Association, 2024 update",
+    "url": "https://www.scielo.br/j/jbpneu/a/83VrJwhFpKGNVnPgjpgJxvK/?format=html&lang=en&ilang=en",
+    "region": "Brazil",
+    "retrieval_status": "Read English technical sections on repeatability, usable parameters, lower limits, FEV1/FVC and post-bronchodilator variation. No complete grading table, appendices or full corpus review.",
+    "use": "Distinguish test quality, obstruction and valid response measures. Check changes in effort and exhalation time.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2103",
+    "title": "NHLBI — 2020 Focused Updates to the Asthma Management Guidelines, Clinician’s Guide",
+    "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/Asthma%20Clinicians%20Guide%20508_02-03-21.pdf",
+    "region": "United States",
+    "retrieval_status": "Read the federal clinician guide, printed pp. 8–9, FeNO in diagnosis and management. The full evidence report and journal reprint were not used.",
+    "use": "Conditional diagnostic adjunct and limits on inferring control or exacerbation severity. Adult application only here.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2104",
+    "title": "Shin et al. — Anticipating undiagnosed asthma in symptomatic adults with normal pre- and post-bronchodilator spirometry",
+    "url": "https://link.springer.com/article/10.1186/s12890-023-02806-9",
+    "region": "Canada",
+    "retrieval_status": "Read selected full-text sections in the article and PMC PDF (PMC10709915), including Study participants, Outcomes, Study population, Factors associated with asthma, limitations, funding and disclosures. Supplemental data not reviewed.",
+    "use": "Demonstrate residual uncertainty after negative spirometry and why a diagnostic yield cannot be assigned to an individual.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2105",
+    "title": "CDC/NIOSH — Diagnosing Work-related Asthma",
+    "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html",
+    "region": "United States",
+    "retrieval_status": "Read work history, symptom timing, temporary time away, serial peak flow, bronchoprovocation and FeNO sections of the professional overview.",
+    "use": "Distinguish intermittent or delayed workplace effects from a routine asthma diary. Separate trigger suspicion from attribution.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2106",
+    "title": "ALIMS — Alvokast 10 mg film-coated tablets, Serbian patient leaflet 515-01-03134-21-001",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-03134-21-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read warnings and excipients in section 2, duplication in section 3, serious reactions and other sleep effects in section 4, and product identifiers in section 6.",
+    "use": "Montelukast duplication, excipient-specific caution and timely response to changes in mood or behaviour.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2107",
+    "title": "ALIMS — Galitifen 1 mg/5 mL oral syrup, Serbian patient leaflet 515-01-05129-19-001",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-05129-19-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read interactions and driving in section 2, the measuring device in section 3, storage in section 5, ingredients, pack details and approval in section 6.",
+    "use": "Oral ketotifen, post-opening storage, checking the dose unit, driving impairment and concomitant medicine review.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2108",
+    "title": "CDC/NIOSH — Spirometry Quality Assurance. Common Errors and Their Impact on Test Results",
+    "url": "https://www.cdc.gov/niosh/docs/2012-116/pdfs/2012-116.pdf",
+    "region": "United States",
+    "retrieval_status": "Read p. 3 rights statement, pp. 6 and 9 on test quality, and pp. 15–17 on submaximal effort and cough in the first second.",
+    "use": "Explain first-second cough and repeatability as separate quality checks.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2109",
+    "title": "Where to get urgent help for mental health — England",
+    "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+    "region": "England",
+    "retrieval_status": "Read the immediate action section for a life-threatening situation or inability to maintain safety. Local contact numbers and service eligibility are outside scope.",
+    "use": "Emergency escalation when safety cannot be maintained during possible neuropsychiatric reactions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2110",
+    "title": "MHRA — Montelukast, reminder of the risk of neuropsychiatric reactions",
+    "url": "https://www.gov.uk/drug-safety-update/montelukast-reminder-of-the-risk-of-neuropsychiatric-reactions",
+    "region": "United Kingdom",
+    "retrieval_status": "Read advice to professionals, advice to patients and caregivers, the review of warnings and reporting fields.",
+    "use": "Immediate assessment of new or worsening sleep, mood or behaviour changes. Distinguish UK patient and clinician instructions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2201",
+    "title": "Ellender et al. Australasian Sleep Association 2024 guidelines for sleep studies in adults",
+    "url": "https://doi.org/10.1093/sleep/zsae107",
+    "region": "Australia and New Zealand, adults in sleep services",
+    "retrieval_status": "Sleep, October 2024, 47(10), zsae107. Read the consensus scope, tables 1 and 3, attended reporting, Ambulatory/Unattended Diagnostic Sleep Studies (patient evaluation points 3–9) and the type 3 limitations and reporting sections.",
+    "use": "Interpreting AHI, REI and oxygen dips, suitability of portable tests, review of technical quality and next steps when suspicion persists.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2202",
+    "title": "Palombini et al. 2024 Position Statement on the Use of Different Diagnostic Methods for Sleep Disorders in Adults – Brazilian Sleep Association",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11651843/",
+    "region": "Brazil, adults undergoing investigation for suspected sleep disorders",
+    "retrieval_status": "Sleep Sci 17 (2024), e476–e492. Online 2024-12-17. DOI 10.1055/s-0044-1800887. Read the scope and methods, type 3 limitations and recommendations 3.2–3.4 including the note qualifying the repeat polysomnography recommendation.",
+    "use": "Differentiate a limited home test from a full polysomnogram and discuss repeating the latter only when clinical suspicion remains sufficiently high.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2203",
+    "title": "Ministry of Health, Republic of Serbia. National good clinical practice guide on noninvasive mechanical ventilation in acute care and long-term home use",
+    "url": "https://www.zdravlje.gov.rs/extfile/sr/472121/Vodic%20NIV%20mart2026%20v4.pdf",
+    "region": "Serbia, adults with suspected obesity hypoventilation or COPD and suspected obstructive sleep apnea",
+    "retrieval_status": "Belgrade, 2026, edited by Ivan Čekerevac, ISBN 978-86-82424-18-5. Inspected the Serbian title and publication pages, §5.1.1–5.1.2 (p. 38) and the text before recommendation 10.1 (p. 65).",
+    "use": "Separate suspected obesity hypoventilation from uncomplicated nocturnal obstruction. Identify the roles of awake blood gases and formal sleep testing in the two populations.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2204",
+    "title": "Carrie et al. Effectiveness of septoplasty compared to medical management in adults with obstruction associated with a deviated nasal septum: the NAIROS RCT",
+    "url": "https://doi.org/10.3310/MVFR4028",
+    "region": "United Kingdom, adults with symptomatic septal deviation referred to 17 NHS hospitals",
+    "retrieval_status": "NIHR Journals Library, Health Technology Assessment 28(10), March 2024. ISRCTN16168569. Read the report abstract, eligibility, primary analysis and sensitivity analyses, the table 10 discussion of turbinate surgery, table 13 on complications, and discussion of postoperative bleeding. Report PDF https://njl-admin.nihr.ac.uk/document/download/2044903. Registry outcome field checked separately.",
+    "use": "Quantify patient-reported sinonasal benefit at six months and bleeding readmissions using different denominators. Distinguish the randomized comparison from optional turbinate surgery and apnea control.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2205",
+    "title": "Park et al. Clinical Practice Guideline: Clinical Efficacy of Nasal Surgery in the Treatment of Obstructive Sleep Apnea",
+    "url": "https://e-ceo.org/upload/pdf/ceo-2022-01361.pdf",
+    "region": "Republic of Korea, adults with diagnosed obstructive sleep apnea and nasal obstruction",
+    "retrieval_status": "Clin Exp Otorhinolaryngol 16(3), August 2023, pp. 201–216. DOI 10.21053/ceo.2022.01361. Inspected the target population and the statement profiles and supporting discussion on respiratory disturbances, PAP pressure and usage time, and follow-up (statements 6 and 8–10, pp. 209–212).",
+    "use": "Separate effects on nasal symptoms, residual apnea, pressure needs and duration of PAP use. Plan objective reassessment after recovery.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2206",
+    "title": "Schoustra et al. The Role of Isolated Nasal Surgery in Obstructive Sleep Apnea Therapy—A Systematic Review",
+    "url": "https://www.mdpi.com/2076-3425/12/11/1446",
+    "region": "International adult studies of diagnosed apnea. Isolated nasal surgery only",
+    "retrieval_status": "Brain Sciences 12(11), 1446, 2022-10-26. DOI 10.3390/brainsci12111446. Read §§2.1–2.4, 3.1–3.5, 4–5 and disclosures. Search through 2022-06-20. Of 21 studies, only one was randomized. The AHI analysis pooled 18 studies.",
+    "use": "Interpret differences between perceived sleepiness and measured respiratory events after isolated nasal surgery, including heterogeneity and co-treatment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2207",
+    "title": "US Food and Drug Administration. Samsung Sleep Apnea Feature v2.0, 510(k) K261011",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261011.pdf",
+    "region": "United States, on-demand assessment in adults aged 18 or older without a previous sleep apnea diagnosis",
+    "retrieval_status": "Substantial equivalence decision 2026-07-20, K261011. Read FDA decision, Indications for Use on PDF p. 4, manufacturer Clinical Testing table 2 on PDF p. 11 and the scope of planned modifications.",
+    "use": "Distinguish a specified version’s valid-data window and assessment from a continuous alarm. Differentiate study design, populations and reference standards across products.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2208",
+    "title": "Rhee et al. Breaking social media fads and uncovering the safety and efficacy of mouth taping in patients with mouth breathing, sleep disordered breathing, or obstructive sleep apnea: A systematic review",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323643",
+    "region": "International studies on oral occlusion during sleep, adult decision context",
+    "retrieval_status": "PLOS ONE 20(5), e0323643, 2025-05-21. DOI 10.1371/journal.pone.0323643. Read search methods, study characteristics and exclusions, primary outcomes, quality appraisal, risk discussion, conclusion and disclosures. Search ended in February 2024.",
+    "use": "Assess the applicability of mouth-closure studies when nasal airflow is impaired. Distinguish theoretical safety concerns from a measured complication rate.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2301",
+    "title": "European Society of Cardiology — HeartScore FAQ on SCORE2 and SCORE2-OP",
+    "url": "https://www.heartscore.org/en_GB/faq",
+    "region": "Europe including Serbia",
+    "retrieval_status": "Read FAQ 1, 2, 10, 11 and 15 on outcome, variables, Serbia’s regional band, standard population, age and prior disease. No calculator operation or guideline extraction.",
+    "use": "Identify the ordinary European primary prevention tools, clinician population and regional context.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2302",
+    "title": "American Heart Association — PREVENT equations, clinician frequently asked questions",
+    "url": "https://professional.heart.org/-/media/PHD-Files/Guidelines-and-Statements/PREVENT/PREVENT-FAQs-FINAL.pdf",
+    "region": "US",
+    "retrieval_status": "Read the answers on outcomes, comparison to PCE, guideline use, selected adults aged 30–59, high 30-year risk and incomplete or out-of-range data. No personal data entered.",
+    "use": "Check model purpose, population, horizon, missing inputs and distinction between general and lipid-specific prevention questions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2303",
+    "title": "VA/DoD — Clinical Practice Guideline on Lipid Management for Cardiovascular Disease Risk Reduction",
+    "url": "https://www.healthquality.va.gov/guidelines/CD/lipids/Lipids-CPG_2025-Guideline_final_20260106.pdf",
+    "region": "US, VA/DoD",
+    "retrieval_status": "Read scope, recommendations 1–7, selected discussion of prediction models, marker reclassification and uncertainty in Lp(a) assessment. No full evidence or drug review.",
+    "use": "Compare US guidance on severe LDL-C elevation, scope of risk estimates, additional markers and uncertain benefit of broad testing.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2304",
+    "title": "Solnica et al. — 2024 Polish laboratory guidance on testing for lipid metabolism disorders",
+    "url": "https://www.archivesofmedicalscience.com/pdf-186191-109380?filename=109380.pdf",
+    "region": "Poland",
+    "retrieval_status": "Read pre-analytical factors, fasting and retesting recommendations, LDL-C methods and alerts for severe dyslipidaemia. No review of all specialized assays.",
+    "use": "Assess comparability, recent illness, timing and analytical limits in a lipid record.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2305",
+    "title": "CDC — About Familial Hypercholesterolemia",
+    "url": "https://www.cdc.gov/heart-disease-family-history/about/about-familial-hypercholesterolemia.html",
+    "region": "US",
+    "retrieval_status": "Read signs, LDL-C and family clues, exam limitations, inherited causes, testing and implications for relatives.",
+    "use": "Explain suspicion versus confirmation of familial hypercholesterolaemia and clinical genetics referral.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2306",
+    "title": "NHLBI — Blood Cholesterol, Causes and Risk Factors",
+    "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/causes",
+    "region": "US",
+    "retrieval_status": "Read lifestyle, genes, health conditions and medicines influencing the lipid profile.",
+    "use": "Ask about plausible contributors and timing before ascribing a laboratory pattern to one cause.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2307",
+    "title": "Won et al. for KSoLA — 2024 KSoLA Consensus on Secondary Dyslipidemia",
+    "url": "https://e-jla.org/pdf/10.12997/jla.2024.13.3.215",
+    "region": "South Korea",
+    "retrieval_status": "Read sections on hypothyroidism, nephrotic syndrome, selected tests for secondary causes, diabetes and medications including anabolic steroids.",
+    "use": "Distinguish plausible secondary contributors to LDL-C or mixed lipid changes and clarify which existing results may be informative.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2308",
+    "title": "Kronenberg et al. — European Atherosclerosis Society consensus on lipoprotein(a), atherosclerotic disease and aortic stenosis",
+    "url": "https://eas-society.org/wp-content/uploads/2024/01/ehac361.pdf",
+    "region": "Europe",
+    "retrieval_status": "Read Lp(a) testing and measurement sections, including repeat testing, isoform and assay issues, units, interim thresholds and LDL-C correction.",
+    "use": "Explain a first adult measurement and preserve assay-specific Lp(a) interpretation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2309",
+    "title": "NHLBI — Stroke, Causes and Risk Factors",
+    "url": "https://www.nhlbi.nih.gov/health/stroke/causes",
+    "region": "US",
+    "retrieval_status": "Read ischemic and hemorrhagic mechanisms, embolism, atrial fibrillation, shared risk factors and family history.",
+    "use": "Clarify family reports of stroke, uncertain mechanisms and common prevention factors.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2310",
+    "title": "CDC — About Lipoprotein (a)",
+    "url": "https://www.cdc.gov/heart-disease-family-history/about/about-lipoprotein-a.html",
+    "region": "US",
+    "retrieval_status": "Read overview, personal and family risk context, testing separately from routine cholesterol tests and look at other risk factors.",
+    "use": "Check whether Lp(a) was actually measured and differentiate its implications from LDL-C.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2311",
+    "title": "CDC NCHS — NHANES, LDL cholesterol and triglycerides, TRIGLY_L",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TRIGLY_L.htm",
+    "region": "US",
+    "retrieval_status": "Read data processing and editing, unit factors, fasting methods and differences in LDL-C estimation at elevated triglycerides.",
+    "use": "Check unit arithmetic and explain the limits of older LDL-C calculations.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2312",
+    "title": "NHLBI — Heart-Healthy Living, Understand Your Risk for Heart Disease",
+    "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/risks",
+    "region": "US",
+    "retrieval_status": "Read family risk examples and modifiable versus fixed risks.",
+    "use": "Explain why the relative and age at diagnosis matter in a family account of early heart disease.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2313",
+    "title": "Ministry of Health of the Republic of Serbia — notice about preventive cardiovascular assessment in the Caravan of Health campaign",
+    "url": "https://www.zdravlje.gov.rs/vest/479659",
+    "region": "Serbia",
+    "retrieval_status": "Direct ministry HTML checked for issuer, date, event context, use of SCORE2 in a Serbian campaign and licensing footer. Web search led to the notice, direct HTTPS verified the primary page.",
+    "use": "Confirm a public example of local SCORE2 use in 2026.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2401",
+    "title": "Queensland Health and Royal Flying Doctor Service (Queensland Section), Primary Clinical Care Manual, testicular and scrotal pain",
+    "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0022/1447051/PCCM_full.pdf",
+    "region": "Australia, Queensland",
+    "retrieval_status": "12th edition, 2025. Update log through 2026-07-21 checked. Read pp. 210–211, adult/child section on presentation and immediate assessment. No relevant amendment identified at https://www.health.qld.gov.au/__data/assets/pdf_file/0027/1459440/PCCM_updates.pdf",
+    "use": "Urgency, episodic pain after spontaneous untwisting, limitations of individual signs and urine findings.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2402",
+    "title": "Frimley Health NHS Foundation Trust, Testicular Torsion",
+    "url": "https://guidelines.fhft.nhs.uk/Urology-Surgical-Testicular_Torsion",
+    "region": "England, UK",
+    "retrieval_status": "Version 1, issued 2024-05-22, review due 2027-04-16. Read opening guidance, previous episodes, imaging limitations, alternate diagnosis and Treatment, including Scrotal Exploration.",
+    "use": "Distinguish emergency surgical assessment from adjunct tests. Clarify what an operation note can establish.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2403",
+    "title": "Western Australia Department of Health, Penile, scrotal and testicular abnormalities Referral Access Criteria",
+    "url": "https://www.scgh.health.wa.gov.au/sitecore/content/Corporate/Articles/N_R/Referral-Access-Criteria/Penile-Scrotal-and-Testicular-abnormalities",
+    "region": "Australia, Western Australia",
+    "retrieval_status": "Last reviewed 2025-05-18. Read adult urology scope, emergency indications, outpatient referral criteria and indicative category 2.",
+    "use": "Separate suspected acute torsion from subsequent specialist assessment of a history of recurrent episodes with complete relief.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2404",
+    "title": "CDC, STI Treatment Guidelines, Epididymitis",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+    "region": "US",
+    "retrieval_status": "2021 guidance, page reviewed 2021-07-22. Read Diagnostic Considerations, sudden unilateral pain, clinical uncertainty, ultrasound and partial torsion.",
+    "use": "Explain why possible infection or a scan compatible with epididymitis may still require emergency surgical review.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2405",
+    "title": "Hegarty PK et al., Bilateral orchidopexy for intermittent testicular torsion, BJUI Compass",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557262/",
+    "region": "Ireland",
+    "retrieval_status": "2024-09-20, doi 10.1002/bco2.439. Read introduction, methods, results including Table 1, discussion and limitations. Prospective consecutive elective cohort, 2015–2023.",
+    "use": "Clinical pattern, imaging between episodes, joint and testicular mobility, pain and organ outcomes, wound infections.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2406",
+    "title": "van Welie M et al., Recurrent testicular torsion post orchidopexy, a systematic review, ANZ Journal of Surgery",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9543734/",
+    "region": "International reports",
+    "retrieval_status": "2022-03-07, doi 10.1111/ans.17592. Read abstract, review definition, October 2021 search, results and discussion. 14 case reports and 12 case series involving 46 patients.",
+    "use": "Reported torsion after an earlier operation, including years later. Keep acute suspicion open on either side.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2501",
+    "title": "Uter et al. — European Society of Contact Dermatitis guideline for diagnostic patch testing, 2026 update",
+    "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/218881859/European-society-of-contact-dermatitis-guideline-for-diagnostic-patch-testingrecommendations-on-best-practice-update-2.pdf",
+    "region": "Europe",
+    "retrieval_status": "Read selected original author material in sections 2.1–2.2, 3.2, 4.4–4.5, 7.1–7.5, 8.1 and 9.2.4–9.2.5 on mechanism, readings, relevance, occupational materials, uncertainty and immunosuppression. No complete testing manual or appendices reviewed.",
+    "use": "Match patch findings to the test protocol, clinical exposure and time course. Identify pitfalls of metal reactions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2502",
+    "title": "SmartPractice Denmark ApS — T.R.U.E. TEST prescribing information, DailyMed display",
+    "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2f082b68-dc74-418a-9e6f-b3c285b41d44&type=display",
+    "region": "US",
+    "retrieval_status": "Read sections 2.3–2.4 on timing and evaluation, 5.1 for immediate reactions and 11 on specific nickel and cobalt salts. Compared §§2.3–2.4 in the FDA-hosted label.",
+    "use": "Bounded example of a commercial test's reading schedule, doubtful or irritant categories and interference.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2503",
+    "title": "Russian Society of Dermatovenereologists and Cosmetologists — contact dermatitis",
+    "url": "https://www.rodv.ru/upload/iblock/4c6/u3x1d0422rgf0899blxpie4zdicfsuob.pdf",
+    "region": "Russia",
+    "retrieval_status": "Read pp. 8–9, 15–18 and appendix G1 (transliterated) on exposures, clinical overlap, patch tests, suspected fungal infection and interpretation of local symbols.",
+    "use": "Distinguish an irritant, doubtful or untested finding from a delayed positive result, using the matching legend.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2504",
+    "title": "Russian Society of Dermatovenereologists and Cosmetologists — eczema, Russian Ministry of Health registry",
+    "url": "https://apicr.minzdrav.gov.ru/api.ashx?id=246_3&op=GetClinrecPdf",
+    "region": "Russia",
+    "retrieval_status": "Read title, developer and sections 1.4–1.6 on classification, microbial eczema, vesicular and adjacent forms. Cross-checked the society list of registry entries.",
+    "use": "Explain the breadth of a historical diagnostic term and keep it separate from documented microbiology.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2505",
+    "title": "Russian Society of Dermatovenereologists and Cosmetologists — dermatophytosis",
+    "url": "https://www.rodv.ru/upload/iblock/dcf/ojrvvjj5kplowmrd1qjq1moe292o44cj.pdf",
+    "region": "Russia",
+    "retrieval_status": "Read clinical patterns of hand and foot disease, pp. 26–28, and microscopy of skin and nail samples, p. 32. Checked society listing and document scope.",
+    "use": "Include unilateral palmar scale, interdigital or vesicular foot disease and the role of laboratory assessment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2506",
+    "title": "EuroGuiDerm — Guideline on Atopic Eczema",
+    "url": "https://www.guidelines.edf.one/files/euroguiderm-guideline-on-atopic-eczema.pdf",
+    "region": "Europe",
+    "retrieval_status": "Read sections 4.1–4.2, clinician consensus and discussion on colonisation, overlap with a flare, use of swabs and urgency of disseminated herpes simplex.",
+    "use": "Separate colonisation from clinical infection and flag possible eczema herpeticum.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2507",
+    "title": "Kim et al. — 2020 Korean consensus guidelines for diagnosis and treatment of chronic hand eczema",
+    "url": "https://pc.anndermatol.org/DOIx.php?id=10.5021%2Fad.2021.33.4.351",
+    "region": "South Korea",
+    "retrieval_status": "Read classification and definitions, history and examination including feet, microbiological and patch testing, and differential diagnosis.",
+    "use": "Separate vesicular morphology from underlying causes. Consider overlapping or reactive patterns and site-specific examination.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2508",
+    "title": "Health and Safety Executive — Choosing the right gloves to protect skin",
+    "url": "https://www.hse.gov.uk/mvr/topics/gloves.htm",
+    "region": "Great Britain",
+    "retrieval_status": "Read wet work, selecting protection for particular substances, supplier information, sweat and glove considerations.",
+    "use": "Discuss contact reduction, work-related irritants and the limits of one glove material.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2509",
+    "title": "MHRA — Adrenaline auto-injectors, guidance and resources for safe use",
+    "url": "https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-aais-new-guidance-and-resources-for-safe-use",
+    "region": "UK",
+    "retrieval_status": "Read patient and carer advice on signs of anaphylaxis, immediate action, positioning and emergency assistance. The earlier 2021 item identifies this as its replacement.",
+    "use": "Route sudden airway or circulatory symptoms safely before discussing patch testing.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2510",
+    "title": "NHS — Herpes simplex eye infections",
+    "url": "https://www.nhs.uk/conditions/herpes-simplex-eye-infections/",
+    "region": "England",
+    "retrieval_status": "Read urgent and immediate help sections concerning painful or red eye, visual change and photophobia.",
+    "use": "Recognize eye symptoms requiring urgent or emergency care when infection is suspected.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2602",
+    "title": "Region Stockholm, Viss, Plötslig idiopatisk hörselnedsättning",
+    "url": "https://viss.nu/kunskapsstod/vardprogram/plotslig-idiopatisk-horselnedsattning",
+    "region": "Sweden, Stockholm",
+    "retrieval_status": "Updated October 2023. Read scope, Vårdnivå och remissrutiner, referral information and Utredning, including exceptions to the outpatient route.",
+    "use": "Keep isolated sudden loss separate from neurological emergencies. Do not postpone referral for an audiogram. Flag acute loss in the only hearing ear.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2603",
+    "title": "Schilder et al., Eustachian tube dysfunction, international consensus on definitions and diagnosis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/",
+    "region": "International expert panel, Amsterdam",
+    "retrieval_status": "Published online 2015-09-07, doi 10.1111/coa.12475. Read remit, definitions, subtypes, clinical history, examination, differential diagnoses, research needs and funding disclosure.",
+    "use": "Adult pressure symptoms, dilatory, pressure-triggered and patulous patterns, limits of manoeuvres and chronicity. Distinguish effusion from a proposed mechanism.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2604",
+    "title": "Smith ME et al., Eustachian tube dysfunction, diagnostic accuracy study and proposed diagnostic pathway",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0206946",
+    "region": "England, Cambridge",
+    "retrieval_status": "Published 2018-11-08, doi 10.1371/journal.pone.0206946. Read abstract, selection and exclusion criteria, panel diagnosis, 116-participant results, discussion of intermittency and repeat testing, and funding.",
+    "use": "Symptoms and questionnaires have limited diagnostic specificity. Intermittent problems may need assessment at a different time.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2605",
+    "title": "Yorkshire Auditory Implant Service, Types of Hearing Loss",
+    "url": "https://yais.nhs.uk/types-of-hearing-loss-bchd/",
+    "region": "England, UK",
+    "retrieval_status": "Live NHS service page checked 2026-12-26, publication date unavailable. Read hearing threshold comparisons for conductive, sensorineural and mixed patterns. No linked videos or device materials used.",
+    "use": "Explain air and bone threshold patterns in plain language.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2606",
+    "title": "British Society of Audiology, Pure-tone air-conduction and bone-conduction threshold audiometry with and without masking",
+    "url": "https://www.thebsa.org.uk/wp-content/uploads/2023/10/OD104-32-Recommended-Procedure-Pure-Tone-Audiometry-August-2018-FINAL-1.pdf",
+    "region": "UK",
+    "retrieval_status": "OD104-32, August 2018. Review due 2023. Still listed under BSA Current Guidance on 2026-12-26. Read sections 7 and 8.1–8.2 on ear specificity, cross-hearing and masking. Current listing checked at https://www.thebsa.org.uk/guidance-and-resources/current-guidance/?resource=recommended-procedures",
+    "use": "Identify when a bone threshold may represent the better cochlea and ask for ear-specific masked information.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2607",
+    "title": "British Society of Audiology, Tympanometry and Acoustic Reflex Thresholds",
+    "url": "https://www.thebsa.org.uk/wp-content/uploads/2026/11/BSA-Recommended-Procedure-Tympanometry-and-ART-Nov-2026-minor-revision.pdf",
+    "region": "UK",
+    "retrieval_status": "February 2024, minor amendments through November 2026. Read scope, section 8 on prior tubes and section 11.1 for 226 Hz tympanometry, including 11.1.2–11.1.4 and reporting cautions. Checked the current BSA listing.",
+    "use": "Integrate peak, pressure, admittance, ear-canal volume and examination. Explain ambiguity of a flat trace or negative pressure.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2608",
+    "title": "Kim, Eustachian Tube Dysfunction in Hearing Loss, Biomedicines",
+    "url": "https://www.mdpi.com/2227-9059/13/11/2686",
+    "region": "International literature",
+    "retrieval_status": "Published 2025-10-31, doi 10.3390/biomedicines13112686. Read scope and section 4.3 on conventional testing, specifically nomenclature for tympanometric curves.",
+    "use": "Translate commonly encountered type B and C wording into descriptions for discussion with audiology.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2609",
+    "title": "Region Stockholm, Viss, Sekretorisk mediaotit (SOM), otosalpingit",
+    "url": "https://viss.nu/kunskapsstod/vardprogram/sekretorisk-mediaotit-som-otosalpingit",
+    "region": "Sweden, Stockholm",
+    "retrieval_status": "Updated January 2026. Read adult referral details, examination, investigations and differential diagnoses, including suspected sudden loss and nasopharyngeal disease.",
+    "use": "Verify effusion by ear examination and discuss nasopharyngoscopy when unilateral fluid remains unexplained.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2610",
+    "title": "Regionala cancercentrum i samverkan, Standardiserat vårdförlopp huvud- och halscancer",
+    "url": "https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/",
+    "region": "Sweden, national referral pathway",
+    "retrieval_status": "Correction log through 2026-05-04. Coding appendix updated 2026-12-03. Read adult Misstanke, Filterfunktion, Välgrundad misstanke and referral time definitions.",
+    "use": "Distinguish urgent referral for unexplained unilateral effusion and other warning features from diagnosis after ENT assessment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2611",
+    "title": "Rohde M et al., Systematic review of nasopharyngeal malignancy assessment in adults with isolated serous otitis media",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35099596/",
+    "region": "Denmark-led review of selected adult studies",
+    "retrieval_status": "July 2022 issue, doi 10.1007/s00405-022-07279-w. Read indexed PubMed abstract only. Purpose, methods, six eligible biopsy studies, endoscopy findings and absence of eligible imaging studies.",
+    "use": "Interpret study denominators, uncertainty after normal endoscopy and limits of evidence for routine blind biopsy or imaging.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2612",
+    "title": "National Cancer Institute, Nasopharyngeal Cancer Treatment, adult patient information",
+    "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/nasopharyngeal-treatment-pdq",
+    "region": "US",
+    "retrieval_status": "Updated 2025-05-12. Read signs and symptoms, diagnostic evaluation including nasopharyngoscopy with biopsy, and permissions section.",
+    "use": "Explain why symptoms or a suspicious lesion can change specialist investigation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2613",
+    "title": "Reijers et al., Childhood otitis media and speech-in-noise testing at ages 9 and 13, Generation R",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734186/",
+    "region": "Netherlands, Rotterdam",
+    "retrieval_status": "Published 2025-01-15, doi 10.1002/lio2.70077. Read abstract, sections 2.1–2.5 on cohort selection, hearing and symptom definitions, discussion and section 5 limitations.",
+    "use": "Show how the diagnosis, age and measured outcome constrain inference from an early ear history.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2701",
+    "title": "Medicines and Medical Devices Agency of Serbia (ALIMS). Medicines for human use, national open data catalogue",
+    "url": "https://data.gov.rs/sr/datasets/lekovi-za-upotrebu-u-khumanoj-meditsini/",
+    "region": "Serbia, register navigation only",
+    "retrieval_status": "Serbian open data portal, ALIMS dataset 643f9fc2cfdc050fd6c4b7cb. Portal showed 2026-10-20 as latest resource change. Read publisher, licence, scope, timestamps and human medicines register resource listing. Direct API lookup was unavailable.",
+    "use": "Locate the Serbian register for product verification and distinguish it from current product instructions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2702",
+    "title": "US Food and Drug Administration. Some Medicines and Driving Don’t Mix",
+    "url": "https://www.fda.gov/consumers/consumer-updates/some-medicines-and-driving-dont-mix",
+    "region": "United States, drivers and machinery users",
+    "retrieval_status": "FDA Consumer Update, revision date not visible in retrieved article. Read the opening safety advice, medicine classes, sleeping medicines, allergy medicines and prevention of impaired driving.",
+    "use": "Explain why perceived alertness can miss impairment, including with some antihistamines, and check alcohol and sleep products.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2703",
+    "title": "ANSM. ZADITEN 1 mg/5 mL oral solution, product information and leaflet",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60067562/extrait",
+    "region": "France, oral ketotifen for allergic rhinoconjunctivitis, adult scope",
+    "retrieval_status": "ANSM, CIS 60067562, professional and patient information updated 2025-12-31. Read product identity, SmPC §§1–3, 4.1, selected passages of 4.2–4.5 and 4.7–4.9, 6.3–6.5, and patient leaflet §§2, 4–6 on combinations, driving and storage.",
+    "use": "Identify a French oral ketotifen solution. Distinguish listed contraindications from additive effects and shelf life from a specified time after opening.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2704",
+    "title": "ANSM. ZALERG 0.25 mg/mL eye drops, multidose solution, product information and leaflet",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64382274/extrait",
+    "region": "France, multidose ophthalmic ketotifen",
+    "retrieval_status": "ANSM, CIS 64382274, professional and patient information updated 2024-03-19. Read product identity, SmPC §§6.3–6.5 and leaflet §§5–6 for the multidose bottle.",
+    "use": "Identify the first-opening period and the printed expiry for the specific 5 mL multidose eye drops.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2705",
+    "title": "ANSM. MONOKETO 0.25 mg/mL eye drops, single-dose containers, product information and leaflet",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67015785/extrait",
+    "region": "France, single-dose ophthalmic ketotifen",
+    "retrieval_status": "ANSM, CIS 67015785, professional and patient information updated 2023-12-07. Read identity, SmPC §§1–2, the handling passage in 4.2, interaction warning in 4.5, §§6.3–6.5 and leaflet §5.",
+    "use": "Distinguish opening the sachet from opening one single-dose unit. Keep the temperature, original carton and printed expiry conditions together.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2706",
+    "title": "ANSM. SINGULAIR 10 mg film-coated tablet, product information and leaflet",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69863646/extrait",
+    "region": "France, montelukast film-coated tablet for people aged 15 years and older",
+    "retrieval_status": "ANSM, CIS 69863646, professional and patient information updated 2026-01-05. Read product identity, SmPC §§4.1–4.2, acute asthma and neuropsychiatric warnings in 4.4, driving in 4.7 and leaflet §§1–2 and 4.",
+    "use": "Check the indication and age for this strength, distinguish maintenance from rescue, and resolve the professional instruction and patient wording on new neuropsychiatric symptoms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2707",
+    "title": "Sanofi-aventis US. AMBIEN CR, zolpidem tartrate extended-release tablets, US prescribing information",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021774s021s025s028lbl.pdf",
+    "region": "United States, adult extended-release product and selected label-reported oral interaction studies",
+    "retrieval_status": "Sanofi-aventis US, revised 2022-02, FDA reference 4942373. Read FDA-hosted prescribing information §§4, 5.1–5.2, 7.1, 12.3 and 17 on driving, complex sleep behaviors and selected interaction studies. Cross-checked the same revision on DailyMed, listing updated 2025-04-15, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=404c858c-89ac-4c9d-8a96-8702a28e6e76.",
+    "use": "Compare next-day risk with unusual activities during partial sleep. Distinguish measured zolpidem exposure from observed performance in separate interaction studies.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2708",
+    "title": "US Food and Drug Administration. Certain Prescription Insomnia Medicines, boxed warning on serious injuries from complex sleep behaviors",
+    "url": "https://www.fda.gov/safety/medical-product-safety-information/certain-prescription-insomnia-medicines-new-boxed-warning-due-risk-serious-injuries-caused",
+    "region": "United States, adults using the three named sleep medicines",
+    "retrieval_status": "FDA safety alert posted 2019-04-30. Read the issue, named products, adult indication, patient action and professional prescribing restriction.",
+    "use": "Respond immediately to complex sleep behaviors on zolpidem, zaleplon or eszopiclone.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2709",
+    "title": "US Food and Drug Administration. FDA warns about several safety issues with opioid pain medicines and requires label changes",
+    "url": "https://www.fda.gov/media/96472/download",
+    "region": "United States, opioid pain medicines with serotonergic agents",
+    "retrieval_status": "FDA Drug Safety Communication, 2016-03-22, document 96472. Read the serotonin syndrome sections of the announcement and patient and professional advice, examined the medicine lists and the exclusions in the serotonin syndrome data summary.",
+    "use": "Recognize concerning symptoms after an opioid is added to a serotonergic medicine and interpret the limits of selected event counts.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2710",
+    "title": "US Food and Drug Administration. FDA warns about serious problems with high doses of the allergy medicine diphenhydramine (Benadryl)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl",
+    "region": "United States, possible excess diphenhydramine",
+    "retrieval_status": "FDA Drug Safety Communication, 2020-09-24. Read overdose warning, advice to check all nonprescription product labels, emergency signs and combination products.",
+    "use": "Check for duplicate diphenhydramine in different US products. Recognize severe toxicity and seek immediate care.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2801",
+    "title": "National Institute of Diabetes and Digestive and Kidney Diseases — Malrotation",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/malrotation",
+    "region": "United States, all ages",
+    "retrieval_status": "NIDDK public information, reviewed August 2019. Read definition, timing, complications, age-specific symptoms, diagnosis and possible surgical steps.",
+    "use": "Distinguish developmental anatomy from volvulus and from the operation performed.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2802",
+    "title": "ten Broek et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO), 2017 WSES update",
+    "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+    "region": "International, emergency surgical services",
+    "retrieval_status": "World Journal of Emergency Surgery 13, 24, 19 June 2018, doi:10.1186/s13017-018-0185-2. Read Approach to the patient with ASBO, history, examination, laboratory tests, plain radiographs, water-soluble contrast, CT, special situations and initial management.",
+    "use": "Early passage of stool, incomplete obstruction, imaging limits and circumstances requiring immediate surgical assessment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2803",
+    "title": "Yang et al. Identification and treatment of intestinal malrotation with midgut volvulus in childhood, a multicenter retrospective study",
+    "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2024.1390856/full",
+    "region": "China, paediatric surgical services",
+    "retrieval_status": "Frontiers in Pediatrics, 2024, doi:10.3389/fped.2024.1390856. Read methods, presenting signs, results for early reoperation, discussion of vomiting and limitations.",
+    "use": "Different causes of early reoperation after repair, including recurrent twisting and adhesive obstruction.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2804",
+    "title": "Gowell et al. Water-soluble contrast agents in adhesional small bowel obstruction, meta-analysis and PRECIS-2 assessment of trials",
+    "url": "https://academic.oup.com/bjsopen/article/9/3/zraf049/8127693",
+    "region": "International, adult surgical admissions",
+    "retrieval_status": "BJS Open 9(3), 2025, zraf049, doi:10.1093/bjsopen/zraf049. Read publisher PDF https://academic.oup.com/bjsopen/article-pdf/9/3/zraf049/63133847/zraf049.pdf pages 1–3 including abstract, design, trial selection and bias. Searches updated July 2024.",
+    "use": "Distinguish predicting resolution from reducing the need for operation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2805",
+    "title": "van den Beukel et al. Elective adhesiolysis for chronic abdominal pain reduces long-term risk of adhesive small bowel obstruction",
+    "url": "https://link.springer.com/article/10.1186/s13017-023-00477-9",
+    "region": "Netherlands, tertiary referral centre",
+    "retrieval_status": "World Journal of Emergency Surgery, 2023, doi:10.1186/s13017-023-00477-9. Read abstract, referral setting, eligibility, treatment selection, outcomes and complications via https://wjes.biomedcentral.com/articles/10.1186/s13017-023-00477-9.",
+    "use": "Separate readmissions from persistent pain and harms in decisions about elective adhesiolysis.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2901",
+    "title": "Weedon et al. — Use of SNP chips to detect rare pathogenic variants, retrospective population-based diagnostic evaluation",
+    "url": "https://www.bmj.com/content/372/bmj.n214.full.pdf",
+    "region": "UK",
+    "retrieval_status": "Read introduction on clustering, UK Biobank study design, Table 1, frequency-stratified results, limitations, policy implications and disclosures in the publisher PDF. Checked the licence correction separately.",
+    "use": "Explain the drop in rare-call agreement with exome sequencing despite high specificity and good performance at common sites.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2902",
+    "title": "Mizrahi-Man et al. — Novel genotyping algorithms for rare variants, retrospective evaluation of UK Biobank Axiom array data",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0277680",
+    "region": "UK",
+    "retrieval_status": "Read performance definitions, rare-call reanalysis around Figure 4 and Table 1, non-responsive probes, sequencing quality sensitivity analysis, discussion, funding and competing interests.",
+    "use": "Contrast pre- and post-filtering mean per-site positive predictive values. A shift to no-call changes the denominator. A poorly responsive probe can miss a real signal.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2903",
+    "title": "NCBI ClinVar — Representation of classifications in ClinVar",
+    "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/clinsig/",
+    "region": "International",
+    "retrieval_status": "Read overview of VCV and RCV aggregation, precedence of submitted classifications, germline and somatic differences and the classification terminology history.",
+    "use": "Check the condition-specific assertion and submission history behind an aggregate label. Expert review can take precedence over dissenting submissions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2904",
+    "title": "Genome Reference Consortium — Human Genome Overview, pseudoautosomal regions",
+    "url": "https://www.ncbi.nlm.nih.gov/grc/human",
+    "region": "International",
+    "retrieval_status": "Compared X and Y pseudoautosomal region tables for both assemblies and checked the associated release headings.",
+    "use": "Verify PAR1 and PAR2 boundaries against the declared assembly and chromosome before reasoning about ploidy.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2905",
+    "title": "Chang and Vattikuti — PLINK 2.0 data management, X chromosome PAR and haploid call conventions",
+    "url": "https://www.cog-genomics.org/plink/2.0/data",
+    "region": "International",
+    "retrieval_status": "Read the notes on invalid haploid calls, X chromosome pseudo-autosomal representation, export conventions, strand inconsistencies and ambiguous reference assignment.",
+    "use": "Identify a PAR import mismatch as one cause of an apparent haploid error. Verify strand orientation and preserve discrepancies pending review.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2906",
+    "title": "NHGRI — Karyotype, Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary/Karyotype",
+    "region": "US",
+    "retrieval_status": "Read the definition concerning chromosome complement, number and structure.",
+    "use": "Distinguish the question answered by a karyotype assessment from the interpretation of one marker.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2907",
+    "title": "NHGRI — Direct-to-Consumer Genetic Testing FAQ for Healthcare Professionals",
+    "url": "https://www.genome.gov/For-Health-Professionals/Provider-Genomics-Education-Resources/Healthcare-Provider-Direct-to-Consumer-Genetic-Testing-FAQ",
+    "region": "US",
+    "retrieval_status": "Read the limitations, clinic-based genetic testing, genetics referral, pharmacogenomics resources, raw data, third-party interpretation and privacy sections.",
+    "use": "Use clinical confirmation for potentially actionable third-party findings. Distinguish assessment driven by symptoms or family history from checking one reported site. Keep identifiable genotype data private.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2908",
+    "title": "MedlinePlus Genetics — What are the different types of genetic tests?",
+    "url": "https://medlineplus.gov/genetics/understanding/testing/types/",
+    "region": "US",
+    "retrieval_status": "Read the clinical question, targeted variant testing, panel, chromosomal and biochemical test descriptions.",
+    "use": "Ask which changes each test can measure. Contrast locus confirmation with investigating an unexplained phenotype and with chromosome or enzyme studies.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2909",
+    "title": "FDA — Table of Pharmacogenetic Associations, scope and evidence limits",
+    "url": "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations",
+    "region": "US",
+    "retrieval_status": "Read the introductory evidence limits, therapeutic management scope, prescribing information guidance and revision history.",
+    "use": "Separate pharmacokinetic evidence from clinical outcomes, prescribing recommendations and the decision to test.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2910",
+    "title": "FDA — 510(k) decision summary K221885, Personal Genome Service Pharmacogenetic Reports",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K221885.pdf",
+    "region": "US",
+    "retrieval_status": "Read the FDA decision record and decision summary, special conditions for use on pages 3–4, including the separate groups of warnings and limits on interpretive information.",
+    "use": "Illustrate why confirmation requirements depend on the exact report and the interpretability of the result, even within one product. Report information alone cannot select treatment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2911",
+    "title": "Silva et al. — Brazilian Society of Nephrology consensus recommendations for Fabry disease, diagnostic confirmation",
+    "url": "https://www.scielo.br/j/jbn/a/DdR6QyxDmXK9XfnCtKNLBVP/?lang=en",
+    "region": "Brazil",
+    "retrieval_status": "Read definition, rationale, consensus methods, diagnostic confirmation, interpretation challenges, family screening and disclosures.",
+    "use": "Explain why a low screening enzyme result requires verification and normal enzyme or biomarker levels can miss disease. Relate molecular classification to clinical context.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S2912",
+    "title": "Duro et al. — Diagnosis of Fabry disease using alpha-galactosidase A activity or lysoGb3 in blood, retrospective cohort",
+    "url": "https://www.mdpi.com/1422-0067/25/10/5158",
+    "region": "Italy",
+    "retrieval_status": "Read cohort selection and aggregate results in section 2, Tables 1–3, selected discussion and conclusion, funding and disclosures.",
+    "use": "Show why normal blood enzyme activity can occur among women in a clinically selected genetic cohort. Use the biomarker result only qualitatively.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3201",
+    "title": "CDC — Measles vaccine recommendations",
+    "url": "https://www.cdc.gov/measles/hcp/vaccine-considerations/",
+    "region": "United States",
+    "retrieval_status": "CDC provider page, updated 10 December 2026. Read presumptive evidence, adult risk contexts and post-exposure prophylaxis.",
+    "use": "US evidence categories and time-sensitive referral.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3202",
+    "title": "CDC — Varicella vaccine recommendations",
+    "url": "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/",
+    "region": "United States",
+    "retrieval_status": "CDC provider page, 15 July 2024. Read evidence of immunity, verification of history, post-exposure vaccination and contraindications.",
+    "use": "Clinician verification, serology limitations and prompt referral.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3203",
+    "title": "CDC — Clinical testing guidance for tuberculosis, tuberculin skin test",
+    "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html",
+    "region": "United States",
+    "retrieval_status": "CDC clinical guidance, 31 January 2025. Read BCG, boosting, prior positives, interpretation of induration, risk stratification and next steps.",
+    "use": "Distinguish Mantoux readings from administration of vaccine and diagnosis of TB disease.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3204",
+    "title": "CDC — Clinical testing guidance for tuberculosis, interferon gamma release assay",
+    "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html",
+    "region": "United States",
+    "retrieval_status": "CDC clinical guidance, 9 May 2024. Read test advantages and timing, indications, prior positive results, qualitative categories, false negatives and next steps.",
+    "use": "Explain the BCG distinction, window after exposure and limits of a negative test.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3205",
+    "title": "CDC — Immunizations, immigrant and refugee health",
+    "url": "https://www.cdc.gov/immigrant-refugee-health/hcp/domestic-guidance/immunizations.html",
+    "region": "United States, refugee domestic screening",
+    "retrieval_status": "CDC domestic screening guidance, 10 December 2026. Read evaluating vaccination records, foreign-language names, documentation, age and intervals.",
+    "use": "Use original dates, intervals, products and components during record reconciliation.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3206",
+    "title": "Microgen — ADS-M reduced-antigen diphtheria and tetanus toxoids",
+    "url": "https://microgen.ru/catalog/anatoksiny-toksiny/anatoksin-difteriyno-stolbnyachnyy-ochishchennyy-adsorbirovannyy-s-umenshennym-soderzhaniem-antigeno/",
+    "region": "Russian Federation",
+    "retrieval_status": "Online manufacturer catalogue, undated page as retrieved. Read displayed product title, active components and indications.",
+    "use": "Russian product terminology, two toxoids.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3207",
+    "title": "Microgen — AKDS adsorbed pertussis, diphtheria and tetanus vaccine",
+    "url": "https://microgen.ru/catalog/vaktsiny/vaktsina-koklyushno-difteriyno-stolbnyachnaya-adsorbirovannaya/",
+    "region": "Russian Federation",
+    "retrieval_status": "Online manufacturer catalogue, undated page as retrieved. Read displayed product title, composition and indications.",
+    "use": "Russian product terminology including the pertussis component.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3208",
+    "title": "CDC — Measles, what to do if you get sick or exposed",
+    "url": "https://www.cdc.gov/measles/if-sick-exposed/",
+    "region": "United States",
+    "retrieval_status": "CDC public guidance, 9 December 2026. Read suspected illness, emergency warning signs, advance notice and action after exposure.",
+    "use": "Avoid exposing others or delaying emergency care.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3301",
+    "title": "CDC — Laboratory testing in domestic refugee guidance, eosinophilia",
+    "url": "https://www.cdc.gov/immigrant-refugee-health/hcp/domestic-guidance/laboratory-testing.html",
+    "region": "United States, domestic refugee screening",
+    "retrieval_status": "Page reviewed 7 December 2026, content updated 30 January 2025. Read Eosinophilia in the differential count discussion.",
+    "use": "Absolute count versus percentage and calculation from the same blood count.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3302",
+    "title": "Schwartz and Fulkerson — An approach to the evaluation of persistent hypereosinophilia in pediatric patients",
+    "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2018.01944/full",
+    "region": "Paediatrics, US authors",
+    "retrieval_status": "Frontiers in Immunology, 2018, doi:10.3389/fimmu.2018.01944. Read definitions, age effects, atopy, history, factors suppressing counts, examination and indications for investigation.",
+    "use": "Age-specific ranges, prior measurements and modifiers of temporal patterns.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3303",
+    "title": "Caminati et al. Managing patients with hypereosinophilic syndrome, a statement from SIAAIC",
+    "url": "https://www.mdpi.com/2073-4409/13/14/1180",
+    "region": "Italian Society of Allergy, Asthma and Clinical Immunology",
+    "retrieval_status": "Cells 13(14), 1180, 2024, doi:10.3390/cells13141180. Read definition of eosinophilia, evolution of the persistence interval, distinction from syndrome, timing by clinical status and severe visceral involvement.",
+    "use": "Interpret repeat absolute counts, tissue disease and the role of symptoms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3304",
+    "title": "French guidelines for the etiological workup of eosinophilia and the management of hypereosinophilic syndromes",
+    "url": "https://link.springer.com/article/10.1186/s13023-023-02696-4",
+    "region": "France, specialty guidance",
+    "retrieval_status": "Orphanet Journal of Rare Diseases, 2023, doi:10.1186/s13023-023-02696-4. Read definitions, first-line assessment, drug chronology, atopy, parasites, emergency and organ-threatening situations.",
+    "use": "Action by symptoms and associated findings. Avoid severity inference from count alone.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3401",
+    "title": "Committee Opinion No. 644: The Apgar Score",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26393460/",
+    "region": "United States",
+    "retrieval_status": "ACOG Committee Opinion 644, October 2015. Indexed abstract text on scope and resuscitation context reviewed. Direct full publication not assessed",
+    "use": "Interpretation limits of a reported score",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3402",
+    "title": "Jeganathan et al. — Factors associated with recovery from 1 minute Apgar score <4 in live, singleton, term births",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385027/pdf/",
+    "region": "Malaysia",
+    "retrieval_status": "BMC Pregnancy and Childbirth 2017, 17:110. PDF abstract and methods on recording, sampling and the study endpoint reviewed",
+    "use": "Different observation times and selected registry population",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3403",
+    "title": "Queensland Clinical Guidelines — Hypoxic ischaemic encephalopathy (HIE)",
+    "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/140162/g-hie.pdf",
+    "region": "Australia",
+    "retrieval_status": "Queensland Health MN26.11-V13-R31, November 2026. Selected pp. 2 and 9–12, diagnostic considerations, differential and investigations. Development history and search dates checked in the accompanying supplement at https://www.health.qld.gov.au/__data/assets/pdf_file/0022/140188/s-hie.pdf",
+    "use": "Clinical context and urgency of professional evaluation",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3404",
+    "title": "Anema et al. — The 5-min Apgar score and primary school performance: a Dutch nationwide cohort study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553574/pdf/",
+    "region": "Netherlands",
+    "retrieval_status": "European Journal of Pediatrics 2025, 184:714. PDF abstract, population and outcome definitions, linked records, discussion and limitations read",
+    "use": "Educational outcomes as population associations with uncertainty",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3601",
+    "title": "Lucius et al. — Ultrasound of the Gallbladder: an update on measurements, reference values, variants and frequent pathologies",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12193774/pdf/",
+    "region": "International",
+    "retrieval_status": "Life 2025, 15:941. PDF methods, eligibility and anatomic variation discussion around Figure 17 reviewed",
+    "use": "Keep a gallbladder shape descriptor separate from obstruction or symptom causation",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3602",
+    "title": "NIDDK — Symptoms & Causes of Gallstones",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes",
+    "region": "United States",
+    "retrieval_status": "Reviewed November 2017. Symptoms, silent stones, urgent features and mimics read",
+    "use": "Escalation for upper abdominal symptoms and biliary complications",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3603",
+    "title": "NIDDK — Diagnosis of Gallstones",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/diagnosis",
+    "region": "United States",
+    "retrieval_status": "Reviewed November 2017. Laboratory and imaging paragraphs read",
+    "use": "Purpose and limitations of tests for suspected stones",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3604",
+    "title": "NIDDK — Diagnosis of Irritable Bowel Syndrome",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/diagnosis",
+    "region": "United States",
+    "retrieval_status": "Reviewed November 2017. History, examination, family history, warning signs and differential testing read",
+    "use": "Persistent symptoms and features warranting reconsideration",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3605",
+    "title": "Rome Foundation — Rome V: A Global Framework for Disorders of Gut–Brain Interaction",
+    "url": "https://theromefoundation.org/rome-v-a-global-framework-for-disorders-of-gut-brain-interaction/",
+    "region": "International",
+    "retrieval_status": "Rome V public overview accessed December 2026. Public release summary on edition differences, clinical versus research use and IBS terminology",
+    "use": "Check edition and intended setting of a prior label",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3606",
+    "title": "CDC — About C. diff",
+    "url": "https://www.cdc.gov/c-diff/about/index.html",
+    "region": "United States",
+    "retrieval_status": "13 May 2026. Symptoms, complications, risks and when to seek care read",
+    "use": "New diarrhea during or after an antibiotic",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S3607",
+    "title": "CDC — Clinical Testing and Diagnosis for C. diff Infection",
+    "url": "https://www.cdc.gov/c-diff/hcp/diagnosis-testing/index.html",
+    "region": "United States",
+    "retrieval_status": "6 March 2024. Molecular assays, toxin testing and sample handling sections read",
+    "use": "Limits of detection and test interpretation",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1286",
+    "title": "NIH NINDS, Hydrocephalus",
+    "url": "https://www.ninds.nih.gov/health-information/disorders/hydrocephalus",
+    "region": "United States",
+    "retrieval_status": "Reviewed 2026-05-19. Infant and older-child presentations, NPH, neurological assessment and suspected shunt failure.",
+    "use": "Age-dependent presentations and limits of extrapolating adult patterns.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1287",
+    "title": "Daymont et al. The test characteristics of head circumference measurements for pathology associated with head enlargement, BMC Pediatrics 12, 9",
+    "url": "https://link.springer.com/article/10.1186/1471-2431-12-9",
+    "region": "United States",
+    "retrieval_status": "2012-01-23, DOI 10.1186/1471-2431-12-9. Retrospective cohort. Publisher abstract and rights, open full-text XML methods, results, discussion and declarations.",
+    "use": "Limited sensitivity and positive predictive value of tested percentile rules in primary care.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1288",
+    "title": "WHO Child Growth Standards, Head circumference velocity",
+    "url": "https://www.who.int/tools/child-growth-standards/standards/head-circumference-velocity",
+    "region": "International",
+    "retrieval_status": "Undated WHO indicator page. Interval definitions and age ranges.",
+    "use": "Match increment to starting age and time window.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1289",
+    "title": "NIH Office of Dietary Supplements, Iron, Fact Sheet for Health Professionals",
+    "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+    "region": "United States",
+    "retrieval_status": "Updated 2025-09-04. Dietary supplements, risks of excessive intake and disclaimer.",
+    "use": "US Supplement Facts elemental content, differences between compounds and pediatric overdose risk.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1290",
+    "title": "Babaeva et al. Ultrasonographic Assessment of the Proximal Femoral Ossification Center in Children Under 1 Year",
+    "url": "https://journal.rniito.org/jour/article/view/1626",
+    "region": "Russia",
+    "retrieval_status": "Traumatology and Orthopedics of Russia 2022, 28(1), DOI 10.17816/2311-2905-1626. Methods, results, discussion and conclusion in Russian, English abstract.",
+    "use": "Center visibility varies with age in infants with centered Graf Ia or Ib hips.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1291",
+    "title": "GOV.UK, Newborn and infant physical examination (NIPE) screening programme handbook",
+    "url": "https://www.gov.uk/government/publications/newborn-and-infant-physical-examination-programme-handbook/newborn-and-infant-physical-examination-screening-programme-handbook",
+    "region": "England and Wales",
+    "retrieval_status": "Updated 2025-10-10. Section 14, hip risk factors, examination, ultrasound referral and outcome, immature hips and rescanning.",
+    "use": "Trace the decision following an immature hip screen.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1292",
+    "title": "NHS, Developmental dysplasia of the hip",
+    "url": "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/",
+    "region": "England",
+    "retrieval_status": "Reviewed 2026-03-11. Symptoms, assessment and age-specific imaging.",
+    "use": "Recognize asymmetric movement, apparent leg-length inequality or a limp as reasons for examination.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1293",
+    "title": "CDC HEADS UP, Signs and Symptoms of Concussion",
+    "url": "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+    "region": "United States",
+    "retrieval_status": "2025-09-15. Birth through four years, concussion danger signs, infant and toddler warning signs.",
+    "use": "Post-impact behavior, feeding and emergency signs by age.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1294",
+    "title": "CDC, Safety Guidelines for Pediatric Mild TBI",
+    "url": "https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/pediatric-mtbi.html",
+    "region": "United States",
+    "retrieval_status": "2025-07-28. Assess, counsel and refer. Imaging, warning signs, gradual activity and persistent symptoms.",
+    "use": "Clinician-guided review after suspected mild traumatic brain injury.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1295",
+    "title": "Kersten et al. AAP/NASPGHAN Clinical Practice Guideline for Diagnosis and Management of Faltering Weight",
+    "url": "https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/",
+    "region": "United States",
+    "retrieval_status": "Pediatrics 157(4), published 2026-03-16, DOI 10.1542/peds.2025-075764. Definition, exceptions, measurement and evaluation statements, KAS 2A and 2B.",
+    "use": "Clinical assessment and indication-led testing for faltering weight.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1296",
+    "title": "WHO guideline on the prevention and management of wasting and nutritional oedema in infants and children under 5 years",
+    "url": "https://www.who.int/publications/i/item/9789240082830",
+    "region": "International",
+    "retrieval_status": "2023-12-29, ISBN 9789240082830. Section 1.2.1, A2 and remarks, B1 and B2 summary.",
+    "use": "Referral for recent weight loss in infants under six months already at risk of poor growth and development.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1297",
+    "title": "WHO Child Growth Standards, Weight-for-length/height",
+    "url": "https://www.who.int/tools/child-growth-standards/standards/weight-for-length-height",
+    "region": "International",
+    "retrieval_status": "Undated WHO indicator page. Indicator listing and birth-to-two percentile chart axes.",
+    "use": "Pair weight with measured length at the same encounter.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1298",
+    "title": "WHO Child Growth Standards, Weight velocity",
+    "url": "https://www.who.int/tools/child-growth-standards/standards/weight-velocity",
+    "region": "International",
+    "retrieval_status": "Undated WHO indicator page. Increment definitions by age and interval.",
+    "use": "Weight gain for interval differs from attained size.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1299",
+    "title": "CDC, Newborn Breastfeeding Basics",
+    "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "region": "United States",
+    "retrieval_status": "2024-10-18. Signs of intake and concerns in the first days.",
+    "use": "Distinguish early weight change from ongoing loss or feeding difficulty.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1300",
+    "title": "Bower et al. Hearing Assessment in Infants, Children, and Adolescents. Recommendations Beyond Neonatal Screening",
+    "url": "https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2023-063288/193755/Hearing-Assessment-in-Infants-Children-and",
+    "region": "United States",
+    "retrieval_status": "Pediatrics 152(3), 2023-08-28, DOI 10.1542/peds.2023-063288. Risk after a pass, caregiver concerns, middle ear, methods and recommendations 2-7.",
+    "use": "Pediatric audiology after a concerning result or persistent concern despite screening.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1301",
+    "title": "Joint Committee on Infant Hearing, Newborn Hearing Screening FAQs",
+    "url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Newborn%20Hearing%20Screening%20%282024%29.pdf",
+    "region": "United States",
+    "retrieval_status": "Updated 2024-01-01, companion to the 2019 position statement. Pages 1-2, bilateral results in one session, prematurity and retesting.",
+    "use": "Keep ear and screening session linked.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1302",
+    "title": "Joint Committee on Infant Hearing, Audiology FAQs",
+    "url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Audiology%20%282024%29.pdf",
+    "region": "United States",
+    "retrieval_status": "Updated 2024-01-01, companion to the 2019 position statement. Pages 1-2, risk follow-up, emissions alone and fluid during diagnostic evaluation.",
+    "use": "Maintain referral despite middle ear fluid.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1303",
+    "title": "CDC, Screening for Hearing Loss",
+    "url": "https://www.cdc.gov/hearing-loss-children/screening/index.html",
+    "region": "United States",
+    "retrieval_status": "2024-10-08. Infant follow-up benchmarks and hearing test types.",
+    "use": "Separate screen, diagnostic testing and early intervention.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1304",
+    "title": "NIH NIDCD, Ear Infections in Children",
+    "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+    "region": "United States",
+    "retrieval_status": "Updated 2022-03-16. Middle ear effusion and examination including tympanometry.",
+    "use": "Fluid can persist after acute illness.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1305",
+    "title": "NIH NIDCD, Sudden Deafness",
+    "url": "https://www.nidcd.nih.gov/health/sudden-deafness",
+    "region": "United States",
+    "retrieval_status": "Updated 2018-09-14. Recognition and emergency assessment.",
+    "use": "An abrupt hearing change needs immediate assessment.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1306",
+    "title": "Russian Ministry of Health, Order 211n on preventive examinations of minors",
+    "url": "https://minjust.consultant.ru/files/55452",
+    "region": "Russia",
+    "retrieval_status": "2025-04-14, registered 2025-05-22 No. 82300. Effective 2025-09-01 to 2031-09-01 as issued. Registered scan pp. 2, 7, 10-11. Procedure paras 14-16 and its Annex 1 rows 13-16.",
+    "use": "Routine visits, parent questionnaire and conditional referrals in early childhood.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1307",
+    "title": "Russian Ministry of Health, Order 1122n on national vaccination calendars and procedure",
+    "url": "https://minjust.consultant.ru/files/29437",
+    "region": "Russia",
+    "retrieval_status": "2021-12-06, registered 2021-12-20 No. 66435. Read with Order 677n. Registered scan pp. 3-5, 13-15. Annex 1 rows 8-11 and 19. Annex 3 paras 3-5, 7-8 and 12 including risk exceptions.",
+    "use": "Routine programme, pre-vaccination assessment and polio vaccine exceptions.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1308",
+    "title": "Russian Ministry of Health, Order 677n amending Order 1122n",
+    "url": "https://minjust.consultant.ru/files/50931",
+    "region": "Russia",
+    "retrieval_status": "2023-12-12, registered 2024-01-30 No. 77040, effective 2024-09-01. Both pages of registered amendment, commencement and items 1-3.",
+    "use": "Sets end date of 1122n and amends COVID-19 provisions, leaving the selected toddler rows unchanged.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1309",
+    "title": "Rospotrebnadzor, Republic of Ingushetia, Tuberculosis immunodiagnostics in children and adolescents",
+    "url": "https://06.rospotrebnadzor.ru/node/11210",
+    "region": "Russia",
+    "retrieval_status": "2026-02-12. Mantoux purpose and frequency, BCG and risk groups.",
+    "use": "Distinguish screening from immunization.",
+    "checked_on": "2026-12-26"
   }
 ]

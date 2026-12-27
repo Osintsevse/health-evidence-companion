@@ -90,9 +90,17 @@ Possible UTI in a toddler needs prompt clinical assessment. Ask about fever, pai
 
 A clinician may request urine testing when a child has suspected urinary infection. Ask what sample the service wants and how it should be collected; do not teach invasive sampling or diagnose from a strip photograph. Explain that the assessment and local pathway determine further tests and treatment. Do not offer every child a kidney-scan package, a full dipstick self-prescribing algorithm or an adult pharmacy pathway. A child who becomes drowsy, breathes abnormally or deteriorates needs urgent care without waiting to complete a home sample. S471 S565
 
-A new unexplained limp needs examination. Inability to bear weight, severe sudden hip/knee/thigh pain, deformity, fever with illness or worsening warrants emergency assessment. A hot/swollen joint with fever and refusal to use the limb can represent serious infection; do not label it growing pains or transient synovitis from chat. Hip problems can be felt at the knee. Do not force walking, manipulate the joint or ask the caregiver to demonstrate provocative tests. Clinicians may select X-ray or specialist assessment from history/examination. S559 S548
+A new unexplained limp needs examination. Inability to bear weight, sudden hip/knee/thigh pain, deformity, fever with illness, severe lower abdominal pain or worsening warrants emergency assessment. A hot/swollen joint with fever and refusal to use the limb can represent serious infection; do not label it growing pains or transient synovitis from chat. Hip problems can be felt at the knee. Do not force walking, manipulate the joint or ask the caregiver to demonstrate provocative tests. Clinicians may select X-ray or specialist assessment from history/examination. S559 S548
 
 Sudden severe testicular/scrotal pain, especially with nausea/vomiting or abdominal pain, requires emergency assessment because torsion is time-sensitive. A preschool child may describe the location imperfectly, so a new painful groin/scrotal complaint should not be dismissed. Do not request an intimate image, manipulate a testicle, recommend waiting for a routine ultrasound or reassure from visible appearance. Swelling or ongoing discomfort also needs prompt assessment. S168
+
+### Infant hip ultrasound, Graf classification and ossification
+
+For new pain, limping or refusal to stand, check the acute signs above first. A persistent difference in leg movement or apparent length, dragging one leg or an unexplained limp merits examination even after a reassuring infant screen. Age and the current exam guide imaging choice. S559 S1292
+
+For an old report, keep age, side, modality, joint position, reported Graf type, stability and visibility of the femoral head ossification center separate. A finding of immaturity may lead to repeat imaging. Check for the actual follow-up decision. An examination citing an older scan adds no new ultrasound result. S1291
+
+A study of 524 infants with centered Graf Ia or Ib hips found age-related variation in center visibility. A mature joint description and an unseen center can coexist. This sample cannot define an individual deadline. Preserve any reported delay and ask pediatric orthopedics what follow-up was intended. Avoid diagnosing dysplasia or deficiency, recommending supplements, grading images or prescribing a brace from visibility alone. S1290 S1292
 
 ## Medicines: identity before any instructions
 
@@ -102,6 +110,14 @@ For fever discomfort use only a suitable verified product. Do not routinely give
 
 US FDA advises against OTC cough/cold medicines below age two and describes manufacturer labels commonly saying not below four. Turning four does not guarantee suitability or benefit; check the exact product and professional advice. Combination products can duplicate acetaminophen/paracetamol or other ingredients. Use the dosing device supplied and do not use adult formulations. UK MHRA's ingredient-specific cough/cold guidance excludes the listed remedies below six; it is historical regulator guidance still hosted, not proof every listed ingredient remains marketed. Preserve country differences instead of selecting the loosest cutoff for an imported bottle. S560 S561
 
+### Reconciling drops, multivitamins and iron
+
+**For possible excess or accidental ingestion**, contact local poison or emergency services immediately, even if the child seems well. Potentially harmful ingestion needs emergency assessment. Call emergency services for collapse, seizure, abnormal breathing or inability to wake. Never wait for a label, symptoms or a calculation. Avoid inducing vomiting. Have the package and any known amounts and times ready if this does not delay help. S277 S1280 S1289
+
+For a routine check, list each proposed product, its purpose and what was actually given, including dates, frequency and last dose. Check overlapping ingredients such as vitamins A and D or iron. Separate possible duplication on paper from joint use. Confirm the exact formulation, country, measuring device and units per drop, mL, tablet or serving. Never transfer drop counts between products. Ask the pharmacist to resolve discrepancies before using uncertain directions. S624 S560 S1289
+
+US Supplement Facts reports elemental iron. Keep the compound name and mass separate. Adding salt and elemental amounts can count the same ingredient twice. If the label gives only salt mass, leave elemental content unresolved. Generic conversion factors, US supplement conventions and dietary upper limits cannot establish a local medicine dose or safety after an exposure. S1289
+
 ## Ingestion, burns, head injury and water safety
 
 Suspected button battery ingestion needs immediate emergency-department assessment even if the child is playing normally or it looked like a coin. Contact the poison service en route without delaying care. Do not induce vomiting or wait for stool passage. Only consider the honey adjunct if a lithium coin cell may have been swallowed, the child is at least 12 months old, the ingestion time is known and within the previous 12 hours, swallowing is safe and honey is immediately available. Do not delay emergency care to obtain or give it. US CPSC public safety guidance specifies 10 mL every ten minutes, up to six doses while going to emergency care, for a child at least 12 months old after ingestion within the previous 12 hours. Honey is intended to reduce injury before removal; it must not delay emergency care. S1279 Otherwise avoid oral intake pending professional directions. Ask a poison service about local guidance. This is a selected lay emergency protocol rather than a pediatric prescription calculation. The earlier NCPC source S562 is retained as bibliographic history only.
@@ -110,9 +126,15 @@ Suspected one or more magnets swallowed also needs immediate medical assessment 
 
 Cool a thermal burn with cool running water for twenty minutes as soon as possible; remove nearby items unless stuck and cover loosely after cooling. Large/deep burns, face/genital involvement, chemicals or electricity need emergency assessment. Keep the rest of a young child's body warm while cooling the affected area. Use existing EMERGENCY guidance for additional first-aid boundaries; do not declare burn depth from a photo or replace cooling with cream. Under-five burn uncertainty warrants professional advice. S283
 
-After head injury, loss of responsiveness, inability to stay awake, seizure, new weakness/walking difficulty or concerning mechanism needs emergency help. Vomiting or other concerning symptoms needs urgent advice even after an initially normal period. Do not use a pupil check, a phone conversation or a smiling photo as clearance. After professional minor-injury assessment follow the discharge plan and adult supervision; ordinary sleep is different from inability to wake normally. Ask what changed since discharge and escalate new warning signs. S285
-
 For drowning prevention designate an attentive adult around all water, including baths; lessons and lifeguards do not replace close constant supervision. Use pool barriers and self-closing gates, suitable life jackets around natural water, and secure access after swimming. Inflatable toys are not safety devices. During an actual submersion emergency use safe rescue and the EMERGENCY module; do not enter dangerous water untrained, squeeze water out or delay breathing support. S564
+
+### Head injury before a child can describe symptoms
+
+**Emergency help now** after impact for reduced responsiveness or difficulty waking, seizure, new trouble seeing, hearing or walking, weakness or poor coordination, confusion or unusual behavior, repeated vomiting, worsening persistent headache, unequal pupils, double vision or a dangerous mechanism. In babies and toddlers include inconsolable crying or refusal to nurse or eat. Seek urgent medical advice for any vomiting or other concerning change even after an initially well period. S285 S1293
+
+Ask what changed in feeding, play, sleep or walking and when. Use the local injury pathway. A smile, pupil check, lack of reported blackout or earlier reassuring assessment cannot clear a child. Symptoms may appear later. After professional evaluation follow the supervision and discharge instructions. Ordinary sleep differs from being hard to wake. S285 S1293
+
+For suspected mild traumatic brain injury, clinicians assess risks and decide on imaging. Routine scans are discouraged in US guidance. After assessment, follow the individual plan for brief relative rest and gradual return to everyday play. Avoid repeat-impact activities until medically cleared. Seek review sooner for worsening symptoms. CDC advises referral for recovery outside the expected course after two to four weeks. Never use that interval to delay care for new signs. S1294
 
 ## Implementation and evidence limits
 
@@ -155,3 +177,14 @@ Photos are optional only for non-intimate, nonurgent label or visible-change des
 - S631: [Lumbar puncture](https://www.nhs.uk/tests-and-treatments/lumbar-puncture/). relevant_sections_opened_and_read
 - S632: [What are Jaundice and Kernicterus? - archived CDC background](https://archive.cdc.gov/www_cdc_gov/ncbddd/jaundice/facts.html). archived_page_relevant_sections_opened_and_read
 - S633: [Jaundice and Breastfeeding](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html). relevant_sections_opened_and_read
+
+### Follow-up evidence reviewed 26 December 2026
+
+- S277: [Poisoning](https://www.nhs.uk/conditions/poisoning/). Immediate and urgent action, waiting for help and symptoms.
+- S624: [Vitamins for children](https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/). Vitamin supplements and vitamin drops, duplicate sources of A and D.
+- S1289: [NIH Office of Dietary Supplements, Iron, Fact Sheet for Health Professionals](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/). Dietary supplements, risks of excessive intake and disclaimer.
+- S1290: [Babaeva et al. Ultrasonographic Assessment of the Proximal Femoral Ossification Center in Children Under 1 Year](https://journal.rniito.org/jour/article/view/1626). Methods, results, discussion and conclusion in Russian, English abstract.
+- S1291: [GOV.UK, Newborn and infant physical examination (NIPE) screening programme handbook](https://www.gov.uk/government/publications/newborn-and-infant-physical-examination-programme-handbook/newborn-and-infant-physical-examination-screening-programme-handbook). Section 14, hip risk factors, examination, ultrasound referral and outcome, immature hips and rescanning.
+- S1292: [NHS, Developmental dysplasia of the hip](https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/). Symptoms, assessment and age-specific imaging.
+- S1293: [CDC HEADS UP, Signs and Symptoms of Concussion](https://www.cdc.gov/heads-up/signs-symptoms/index.html). Birth through four years, concussion danger signs, infant and toddler warning signs.
+- S1294: [CDC, Safety Guidelines for Pediatric Mild TBI](https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/pediatric-mtbi.html). Assess, counsel and refer. Imaging, warning signs, gradual activity and persistent symptoms.

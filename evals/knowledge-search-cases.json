@@ -42,7 +42,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -67,7 +67,7 @@
           "heading": "Contents",
           "line": 5,
           "line_end": 34,
-          "text_sha256": "4e12053a6885ed1b24ce66495c716f7c9d127f31f8f80c2b0ea53e6c2311bce8",
+          "text_sha256": "8ffbf472e89bba427bba50e7c52b91abd1a79f0dfd2424ab0e35301edc6f28f2",
           "relevance": 3,
           "justification": "The contents table maps the bundled medical modules.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -92,7 +92,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -117,7 +117,7 @@
           "heading": "Contents",
           "line": 5,
           "line_end": 34,
-          "text_sha256": "4e12053a6885ed1b24ce66495c716f7c9d127f31f8f80c2b0ea53e6c2311bce8",
+          "text_sha256": "8ffbf472e89bba427bba50e7c52b91abd1a79f0dfd2424ab0e35301edc6f28f2",
           "relevance": 3,
           "justification": "The contents table names modules and purposes.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -142,7 +142,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -192,7 +192,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -242,7 +242,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [

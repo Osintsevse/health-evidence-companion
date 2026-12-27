@@ -1221,7 +1221,7 @@
         "ventriculomegaly"
       ],
       "serbian_latin": [
-        "proširenje moždanih komora",
+        "pro\u0161irenje mo\u017edanih komora",
         "ventrikulomegalija"
       ],
       "russian": [
@@ -1240,7 +1240,7 @@
         "intracranial hypertension"
       ],
       "serbian_latin": [
-        "povišen intrakranijalni pritisak",
+        "povi\u0161en intrakranijalni pritisak",
         "intrakranijalna hipertenzija"
       ],
       "russian": [
@@ -1249,6 +1249,480 @@
         "\u043f\u043e\u0432\u044b\u0448\u0435\u043d\u043d\u043e\u0435 \u0432\u0447\u0434"
       ],
       "limits": "Discovery only. The reported terms do not establish a measured pressure or diagnosis."
+    },
+    {
+      "domain": "adult-sleep",
+      "english": [
+        "respiratory event index"
+      ],
+      "serbian_latin": [
+        "indeks respiratornih doga\u0111aja"
+      ],
+      "russian": [
+        "\u0438\u043d\u0434\u0435\u043a\u0441 \u0440\u0435\u0441\u043f\u0438\u0440\u0430\u0442\u043e\u0440\u043d\u044b\u0445 \u0441\u043e\u0431\u044b\u0442\u0438\u0439"
+      ],
+      "id": "sleep.respiratory-event-index",
+      "limits": "Check recording channels and monitoring time. Keep REI separate from AHI."
+    },
+    {
+      "domain": "adult-sleep",
+      "english": [
+        "oxygen desaturation index"
+      ],
+      "serbian_latin": [
+        "indeks desaturacije"
+      ],
+      "russian": [
+        "\u0438\u043d\u0434\u0435\u043a\u0441 \u0434\u0435\u0441\u0430\u0442\u0443\u0440\u0430\u0446\u0438\u0439"
+      ],
+      "id": "sleep.desaturation-index",
+      "limits": "Check the drop threshold and time base. Separate desaturation count from oxygen level and time below a threshold."
+    },
+    {
+      "domain": "adult-sleep",
+      "english": [
+        "polysomnography"
+      ],
+      "serbian_latin": [
+        "polisomnografija"
+      ],
+      "russian": [
+        "\u043f\u043e\u043b\u0438\u0441\u043e\u043c\u043d\u043e\u0433\u0440\u0430\u0444\u0438\u044f"
+      ],
+      "id": "sleep.polysomnography",
+      "limits": "Check sleep staging, recorded signals and whether the study was attended. A home location alone cannot establish study type."
+    },
+    {
+      "domain": "adult-sleep",
+      "english": [
+        "septoplasty"
+      ],
+      "serbian_latin": [
+        "septoplastika"
+      ],
+      "russian": [
+        "\u0441\u0435\u043f\u0442\u043e\u043f\u043b\u0430\u0441\u0442\u0438\u043a\u0430"
+      ],
+      "id": "sleep.septoplasty",
+      "limits": "Distinguish correction of a septal deviation from turbinate reduction or multilevel sleep surgery."
+    },
+    {
+      "domain": "adult-urology",
+      "english": [
+        "intermittent testicular torsion"
+      ],
+      "serbian_latin": [
+        "intermitentna torzija testisa"
+      ],
+      "russian": [
+        "\u0438\u043d\u0442\u0435\u0440\u043c\u0438\u0442\u0442\u0438\u0440\u0443\u044e\u0449\u0438\u0439 \u043f\u0435\u0440\u0435\u043a\u0440\u0443\u0442 \u044f\u0438\u0447\u043a\u0430"
+      ],
+      "id": "urology.intermittent-torsion",
+      "limits": "Keep a clinically suspected episodic pattern distinct from an operatively confirmed twist."
+    },
+    {
+      "domain": "adult-urology",
+      "english": [
+        "orchidopexy"
+      ],
+      "serbian_latin": [
+        "orhidopeksija"
+      ],
+      "russian": [
+        "\u043e\u0440\u0445\u0438\u043f\u0435\u043a\u0441\u0438\u044f"
+      ],
+      "id": "urology.orchidopexy",
+      "limits": "Verify indication, side and whether fixation was actually performed."
+    },
+    {
+      "domain": "adult-urology",
+      "english": [
+        "scrotal exploration"
+      ],
+      "serbian_latin": [
+        "eksploracija skrotuma"
+      ],
+      "russian": [
+        "\u0440\u0435\u0432\u0438\u0437\u0438\u044f \u043c\u043e\u0448\u043e\u043d\u043a\u0438"
+      ],
+      "id": "urology.exploration",
+      "limits": "An operative evaluation may or may not include fixation."
+    },
+    {
+      "domain": "symptoms",
+      "english": [
+        "tympanometry"
+      ],
+      "serbian_latin": [
+        "timpanometrija"
+      ],
+      "russian": [
+        "\u0442\u0438\u043c\u043f\u0430\u043d\u043e\u043c\u0435\u0442\u0440\u0438\u044f"
+      ],
+      "id": "adult-ent.tympanometry",
+      "limits": "Middle ear mechanics require clinical interpretation. A curve alone cannot quantify hearing or diagnose the cause."
+    },
+    {
+      "domain": "symptoms",
+      "english": [
+        "pure-tone audiometry"
+      ],
+      "serbian_latin": [
+        "tonalna audiometrija"
+      ],
+      "russian": [
+        "\u0442\u043e\u043d\u0430\u043b\u044c\u043d\u0430\u044f \u0430\u0443\u0434\u0438\u043e\u043c\u0435\u0442\u0440\u0438\u044f"
+      ],
+      "id": "adult-ent.audiometry",
+      "limits": "Check air and bone thresholds at matching frequencies and whether they are ear-specific."
+    },
+    {
+      "domain": "symptoms",
+      "english": [
+        "middle ear effusion"
+      ],
+      "serbian_latin": [
+        "izliv u srednjem uhu"
+      ],
+      "russian": [
+        "\u0432\u044b\u043f\u043e\u0442 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u0443\u0445\u0435"
+      ],
+      "id": "adult-ent.effusion",
+      "limits": "Distinguish documented fluid from fullness, active infection and a suspected mechanism."
+    },
+    {
+      "domain": "symptoms",
+      "english": [
+        "autophony"
+      ],
+      "serbian_latin": [
+        "autofonija"
+      ],
+      "russian": [
+        "\u0430\u0443\u0442\u043e\u0444\u043e\u043d\u0438\u044f"
+      ],
+      "id": "adult-ent.autophony",
+      "limits": "A symptom with multiple explanations. Confirm related examination findings before assigning a subtype."
+    },
+    {
+      "domain": "expanded-interactions",
+      "english": [
+        "shelf life after first opening"
+      ],
+      "serbian_latin": [
+        "rok upotrebe nakon prvog otvaranja"
+      ],
+      "russian": [
+        "\u0441\u0440\u043e\u043a \u0433\u043e\u0434\u043d\u043e\u0441\u0442\u0438 \u043f\u043e\u0441\u043b\u0435 \u043f\u0435\u0440\u0432\u043e\u0433\u043e \u0432\u0441\u043a\u0440\u044b\u0442\u0438\u044f"
+      ],
+      "id": "rx.in-use-period",
+      "limits": "Check the actual container, remaining sealed units, storage and printed expiry. Distinguish first opening from the manufacturing date."
+    },
+    {
+      "domain": "expanded-interactions",
+      "english": [
+        "oral ketotifen"
+      ],
+      "serbian_latin": [
+        "ketotifen za oralnu upotrebu"
+      ],
+      "russian": [
+        "\u043a\u0435\u0442\u043e\u0442\u0438\u0444\u0435\u043d \u0434\u043b\u044f \u043f\u0440\u0438\u0451\u043c\u0430 \u0432\u043d\u0443\u0442\u0440\u044c"
+      ],
+      "id": "rx.oral-ketotifen",
+      "limits": "Route matters. The ingredient alone cannot identify strength, country, package or indication."
+    },
+    {
+      "domain": "expanded-interactions",
+      "english": [
+        "montelukast"
+      ],
+      "serbian_latin": [
+        "montelukast"
+      ],
+      "russian": [
+        "\u043c\u043e\u043d\u0442\u0435\u043b\u0443\u043a\u0430\u0441\u0442"
+      ],
+      "id": "rx.montelukast",
+      "limits": "Confirm formulation and market. A symptom after exposure requires safety assessment without assuming the cause."
+    },
+    {
+      "domain": "expanded-interactions",
+      "english": [
+        "psychotropic polypharmacy"
+      ],
+      "serbian_latin": [
+        "istovremena primena vi\u0161e psihotropnih lekova"
+      ],
+      "russian": [
+        "\u043e\u0434\u043d\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0439 \u043f\u0440\u0438\u0451\u043c \u043d\u0435\u0441\u043a\u043e\u043b\u044c\u043a\u0438\u0445 \u043f\u0441\u0438\u0445\u043e\u0442\u0440\u043e\u043f\u043d\u044b\u0445 \u043f\u0440\u0435\u043f\u0430\u0440\u0430\u0442\u043e\u0432"
+      ],
+      "id": "rx.polypharmacy",
+      "limits": "Check actual use, changes and treatment goals. A count cannot establish appropriateness or toxicity."
+    },
+    {
+      "domain": "expanded-interactions",
+      "english": [
+        "complex sleep behaviors"
+      ],
+      "serbian_latin": [
+        "slo\u017eena pona\u0161anja tokom spavanja"
+      ],
+      "russian": [
+        "\u0441\u043b\u043e\u0436\u043d\u043e\u0435 \u043f\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435 \u0432\u043e \u0441\u043d\u0435"
+      ],
+      "id": "rx.sleep-behaviors",
+      "limits": "Distinguish activity while incompletely awake from morning sleepiness. Check for a named medicine warning."
+    },
+    {
+      "domain": "expanded-interactions",
+      "english": [
+        "serotonin syndrome"
+      ],
+      "serbian_latin": [
+        "serotoninski sindrom"
+      ],
+      "russian": [
+        "\u0441\u0435\u0440\u043e\u0442\u043e\u043d\u0438\u043d\u043e\u0432\u044b\u0439 \u0441\u0438\u043d\u0434\u0440\u043e\u043c"
+      ],
+      "id": "rx.serotonin-toxicity",
+      "limits": "Use for urgent assessment of possible toxicity. A keyword, symptom or drug name cannot establish the diagnosis."
+    },
+    {
+      "domain": "expanded-surgery",
+      "english": [
+        "intestinal malrotation",
+        "gut malrotation"
+      ],
+      "serbian_latin": [
+        "malrotacija creva"
+      ],
+      "russian": [
+        "\u043c\u0430\u043b\u044c\u0440\u043e\u0442\u0430\u0446\u0438\u044f \u043a\u0438\u0448\u0435\u0447\u043d\u0438\u043a\u0430",
+        "\u043d\u0435\u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u043d\u044b\u0439 \u043f\u043e\u0432\u043e\u0440\u043e\u0442 \u043a\u0438\u0448\u0435\u0447\u043d\u0438\u043a\u0430",
+        "\u043d\u0430\u0440\u0443\u0448\u0435\u043d\u0438\u0435 \u043f\u043e\u0432\u043e\u0440\u043e\u0442\u0430 \u043a\u0438\u0448\u0435\u0447\u043d\u0438\u043a\u0430"
+      ],
+      "id": "surgery.malrotation",
+      "limits": "Developmental anomaly. Do not assume volvulus or a specific repair."
+    },
+    {
+      "domain": "expanded-surgery",
+      "english": [
+        "ladd procedure",
+        "ladd surgery"
+      ],
+      "serbian_latin": [
+        "ladova operacija"
+      ],
+      "russian": [
+        "\u043e\u043f\u0435\u0440\u0430\u0446\u0438\u044f \u043b\u0435\u0434\u0434\u0430",
+        "\u043e\u043f\u0435\u0440\u0430\u0446\u0438\u044f \u043b\u044d\u0434\u0434\u0430"
+      ],
+      "id": "surgery.ladd-operation",
+      "limits": "Procedure name only. Distinguish from a diagnostic eponym."
+    },
+    {
+      "domain": "expanded-surgery",
+      "english": [
+        "midgut volvulus"
+      ],
+      "serbian_latin": [
+        "volvulus srednjeg creva"
+      ],
+      "russian": [
+        "\u0437\u0430\u0432\u043e\u0440\u043e\u0442 \u0441\u0440\u0435\u0434\u043d\u0435\u0439 \u043a\u0438\u0448\u043a\u0438",
+        "\u0437\u0430\u0432\u043e\u0440\u043e\u0442 \u043a\u0438\u0448\u043a\u0438"
+      ],
+      "id": "surgery.volvulus",
+      "limits": "Urgent clinical possibility. Keep separate from malrotation."
+    },
+    {
+      "domain": "expanded-surgery",
+      "english": [
+        "adhesive small bowel obstruction",
+        "adhesional small bowel obstruction",
+        "asbo"
+      ],
+      "serbian_latin": [
+        "adhezivna opstrukcija tankog creva"
+      ],
+      "russian": [
+        "\u0441\u043f\u0430\u0435\u0447\u043d\u0430\u044f \u043a\u0438\u0448\u0435\u0447\u043d\u0430\u044f \u043d\u0435\u043f\u0440\u043e\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c",
+        "\u0441\u043f\u0430\u0435\u0447\u043d\u0430\u044f \u043d\u0435\u043f\u0440\u043e\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c"
+      ],
+      "id": "surgery.adhesive-obstruction",
+      "limits": "Do not infer from prior surgery alone."
+    },
+    {
+      "domain": "expanded-surgery",
+      "english": [
+        "partial bowel obstruction",
+        "incomplete bowel obstruction"
+      ],
+      "serbian_latin": [
+        "delimi\u010dna opstrukcija creva"
+      ],
+      "russian": [
+        "\u0447\u0430\u0441\u0442\u0438\u0447\u043d\u0430\u044f \u043a\u0438\u0448\u0435\u0447\u043d\u0430\u044f \u043d\u0435\u043f\u0440\u043e\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c",
+        "\u043d\u0435\u043f\u043e\u043b\u043d\u0430\u044f \u043a\u0438\u0448\u0435\u0447\u043d\u0430\u044f \u043d\u0435\u043f\u0440\u043e\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c",
+        "\u0447\u0430\u0441\u0442\u0438\u0447\u043d\u0430\u044f \u043d\u0435\u043f\u0440\u043e\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c"
+      ],
+      "id": "surgery.partial",
+      "limits": "Stool passage alone cannot exclude obstruction."
+    },
+    {
+      "domain": "expanded-surgery",
+      "english": [
+        "abdominal adhesions",
+        "adhesions"
+      ],
+      "serbian_latin": [
+        "trbu\u0161ne priraslice"
+      ],
+      "russian": [
+        "\u0441\u043f\u0430\u0439\u043a\u0438 \u0432 \u0436\u0438\u0432\u043e\u0442\u0435",
+        "\u0441\u043f\u0430\u0439\u043a\u0438 \u043a\u0438\u0448\u0435\u0447\u043d\u0438\u043a\u0430",
+        "\u0441\u043f\u0430\u0435\u0447\u043d\u0430\u044f \u0431\u043e\u043b\u0435\u0437\u043d\u044c",
+        "\u0441\u043f\u0430\u0439\u043a\u0438 \u043f\u043e\u0441\u043b\u0435 \u043e\u043f\u0435\u0440\u0430\u0446\u0438\u0438"
+      ],
+      "id": "surgery.bands",
+      "limits": "Do not treat as proof of obstruction."
+    },
+    {
+      "domain": "expanded-surgery",
+      "english": [
+        "elective adhesiolysis",
+        "adhesiolysis"
+      ],
+      "serbian_latin": [
+        "adhezioliza"
+      ],
+      "russian": [
+        "\u0440\u0430\u0441\u0441\u0435\u0447\u0435\u043d\u0438\u0435 \u0441\u043f\u0430\u0435\u043a",
+        "\u0440\u0430\u0437\u0434\u0435\u043b\u0435\u043d\u0438\u0435 \u0441\u043f\u0430\u0435\u043a",
+        "\u0430\u0434\u0433\u0435\u0437\u0438\u043e\u043b\u0438\u0437\u0438\u0441"
+      ],
+      "id": "surgery.elective",
+      "limits": "Surgical release. Keep elective review separate from emergency surgery."
+    },
+    {
+      "domain": "pediatrics-care",
+      "english": [
+        "Apgar score",
+        "Apgar"
+      ],
+      "serbian_latin": [
+        "Apgar skor",
+        "Apgar ocena"
+      ],
+      "russian": [
+        "\u0448\u043a\u0430\u043b\u0430 \u0410\u043f\u0433\u0430\u0440",
+        "\u043e\u0446\u0435\u043d\u043a\u0430 \u0410\u043f\u0433\u0430\u0440",
+        "\u0431\u0430\u043b\u043b\u044b \u043f\u043e \u0410\u043f\u0433\u0430\u0440",
+        "\u0430\u043f\u0433\u0430\u0440",
+        "\u0430\u043f\u0433\u0430\u0440\u0430"
+      ],
+      "id": "neonatal.apgar",
+      "limits": "Retain each time point and support context."
+    },
+    {
+      "domain": "pediatrics-care",
+      "english": [
+        "hypoxic ischaemic encephalopathy",
+        "hypoxic ischemic encephalopathy",
+        "hie"
+      ],
+      "serbian_latin": [
+        "hipoksi\u010dno ishemijska encefalopatija"
+      ],
+      "russian": [
+        "\u0433\u0438\u043f\u043e\u043a\u0441\u0438\u0447\u0435\u0441\u043a\u0438 \u0438\u0448\u0435\u043c\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u044d\u043d\u0446\u0435\u0444\u0430\u043b\u043e\u043f\u0430\u0442\u0438\u044f",
+        "\u0433\u0438\u044d"
+      ],
+      "id": "neonatal.hie",
+      "limits": "Keep neonatal cause distinct from nonspecific historical labels."
+    },
+    {
+      "id": "pediatrics.hip_ossification",
+      "domain": "pediatrics",
+      "english": [
+        "femoral head ossification center",
+        "hip ossification"
+      ],
+      "serbian_latin": [
+        "jezgro osifikacije glave butne kosti",
+        "osifikacija glave femura"
+      ],
+      "russian": [
+        "\u044f\u0434\u0440\u043e \u043e\u043a\u043e\u0441\u0442\u0435\u043d\u0435\u043d\u0438\u044f \u0433\u043e\u043b\u043e\u0432\u043a\u0438 \u0431\u0435\u0434\u0440\u0435\u043d\u043d\u043e\u0439 \u043a\u043e\u0441\u0442\u0438",
+        "\u044f\u0434\u0440\u0430 \u043e\u043a\u043e\u0441\u0442\u0435\u043d\u0435\u043d\u0438\u044f \u0442\u0430\u0437\u043e\u0431\u0435\u0434\u0440\u0435\u043d\u043d\u044b\u0445 \u0441\u0443\u0441\u0442\u0430\u0432\u043e\u0432"
+      ],
+      "limits": "Visibility is separate from joint stability, Graf class and diagnosis."
+    },
+    {
+      "id": "pediatrics.faltering_weight",
+      "domain": "pediatrics",
+      "english": [
+        "faltering weight",
+        "weight faltering"
+      ],
+      "serbian_latin": [
+        "slabo napredovanje u te\u017eini",
+        "nedovoljno dobijanje na te\u017eini"
+      ],
+      "russian": [
+        "\u043d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u0430\u044f \u043f\u0440\u0438\u0431\u0430\u0432\u043a\u0430 \u043c\u0430\u0441\u0441\u044b \u0442\u0435\u043b\u0430",
+        "\u043f\u043b\u043e\u0445\u0430\u044f \u043f\u0440\u0438\u0431\u0430\u0432\u043a\u0430 \u0432\u0435\u0441\u0430"
+      ],
+      "limits": "Discovery for pediatric growth concerns only. Establish measurements and current condition first."
+    },
+    {
+      "id": "pediatrics.hearing_screen",
+      "domain": "pediatrics",
+      "english": [
+        "newborn hearing screening",
+        "hearing screen"
+      ],
+      "serbian_latin": [
+        "skrining sluha novoro\u0111en\u010dadi",
+        "provera sluha kod deteta"
+      ],
+      "russian": [
+        "\u0430\u0443\u0434\u0438\u043e\u0441\u043a\u0440\u0438\u043d\u0438\u043d\u0433 \u043d\u043e\u0432\u043e\u0440\u043e\u0436\u0434\u0451\u043d\u043d\u044b\u0445",
+        "\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u0441\u043b\u0443\u0445\u0430 \u0443 \u0440\u0435\u0431\u0451\u043d\u043a\u0430"
+      ],
+      "limits": "A screening outcome does not establish current hearing or a diagnosis."
+    },
+    {
+      "id": "pediatrics.elemental_iron",
+      "domain": "pediatrics",
+      "english": [
+        "elemental iron"
+      ],
+      "serbian_latin": [
+        "elementarno gvo\u017e\u0111e"
+      ],
+      "russian": [
+        "\u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u0440\u043d\u043e\u0435 \u0436\u0435\u043b\u0435\u0437\u043e"
+      ],
+      "limits": "The salt and elemental amount are distinct label fields. Do not infer a conversion."
+    },
+    {
+      "id": "pediatrics.head_injury",
+      "domain": "pediatrics",
+      "english": [
+        "head injury in children",
+        "pediatric head injury"
+      ],
+      "serbian_latin": [
+        "povreda glave kod deteta",
+        "dete je udarilo glavu"
+      ],
+      "russian": [
+        "\u0442\u0440\u0430\u0432\u043c\u0430 \u0433\u043e\u043b\u043e\u0432\u044b \u0443 \u0440\u0435\u0431\u0451\u043d\u043a\u0430",
+        "\u0440\u0435\u0431\u0451\u043d\u043e\u043a \u0443\u0434\u0430\u0440\u0438\u043b\u0441\u044f \u0433\u043e\u043b\u043e\u0432\u043e\u0439"
+      ],
+      "limits": "Discovery only. An impact alone does not establish or exclude brain injury."
     }
   ]
 }

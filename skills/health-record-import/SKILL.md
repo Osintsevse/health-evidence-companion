@@ -15,6 +15,7 @@ Before answering from a file ledger, use its designated entry and the [checked l
 | --- | --- |
 | Design | Explain [blank forms](references/templates/README.md) without requesting documents. |
 | Import or update | Check Destination, identity and authorization, then follow the write checks below. Use only supplied or explicitly selected private sources and destinations. |
+| Audit previous imports | Read Reconcile a batch against history in module 20. Verify transfers, attribution, accepted links and individual fields separately. Work read-only until a correction or save is authorized. |
 | History or charts | Check archive settings, then Charts and historical questions. Read module 20, Read history without SQL, for JSON and SQLite projections. Verify committed rows and relevant originals. Cite private IDs and pages or rows. Never infer current use from old orders or rely on imagined memory. |
 | Status, correction or recovery | Check the operation in module 24 before any retry. |
 

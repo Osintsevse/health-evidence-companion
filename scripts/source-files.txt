@@ -359,18 +359,24 @@ scripts/validate.py
 skills/health-allergology/SKILL.md
 skills/health-allergology/agents/openai.yaml
 skills/health-allergology/references/00_KNOWLEDGE_POLICY.md
-skills/health-allergology/references/01_SOURCE_MAP.md
 skills/health-allergology/references/05_ALLERGY_SKIN_EYES.md
 skills/health-allergology/references/15_ALLERGOLOGY.md
+skills/health-allergology/references/16_LABORATORY_LITERACY.md
 skills/health-allergology/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
+skills/health-allergology/references/22_LAB_IDENTITY_AND_FEEDBACK.md
 skills/health-allergology/references/44_LABS_BP_ALLERGY_CHILDREN.md
+skills/health-allergology/references/54_MODELS_STRATEGIES_AND_IRON_MARKERS.md
+skills/health-allergology/references/55_VOLUME_INFECTION_AND_PREGNANCY.md
+skills/health-allergology/references/56_BILIRUBIN_AND_PUBERTAL_DEVELOPMENT.md
 skills/health-allergology/references/60_DIGESTION_AND_FOOD_TOLERANCE.md
 skills/health-allergology/references/AFTER_SURGERY.md
 skills/health-allergology/references/DERMATOLOGY.md
+skills/health-allergology/references/DRUG_INTERACTIONS.md
 skills/health-allergology/references/EMERGENCY.md
 skills/health-allergology/references/IMMUNE_HEALTH.md
 skills/health-allergology/references/JOURNAL_APPRAISAL.md
 skills/health-allergology/references/LIVING_WITH_CONDITIONS.md
+skills/health-allergology/references/SYMPTOMS.md
 skills/health-allergology/references/VERIFY_EVIDENCE.md
 skills/health-allergology/references/knowledge-search-map.json
 skills/health-allergology/references/knowledge-search.md
@@ -385,7 +391,6 @@ skills/health-allergology/scripts/knowledge_search.py
 skills/health-care-navigation/SKILL.md
 skills/health-care-navigation/agents/openai.yaml
 skills/health-care-navigation/references/00_KNOWLEDGE_POLICY.md
-skills/health-care-navigation/references/01_SOURCE_MAP.md
 skills/health-care-navigation/references/15_ALLERGOLOGY.md
 skills/health-care-navigation/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
 skills/health-care-navigation/references/26_CLINICAL_ROUTING_AND_SCOPE.md
@@ -484,7 +489,6 @@ skills/health-care-navigation/scripts/knowledge_search.py
 skills/health-contribute/SKILL.md
 skills/health-contribute/agents/openai.yaml
 skills/health-contribute/references/00_KNOWLEDGE_POLICY.md
-skills/health-contribute/references/01_SOURCE_MAP.md
 skills/health-contribute/references/15_ALLERGOLOGY.md
 skills/health-contribute/references/18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md
 skills/health-contribute/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
@@ -770,7 +774,6 @@ skills/health-explain/scripts/knowledge_search.py
 skills/health-family-care/SKILL.md
 skills/health-family-care/agents/openai.yaml
 skills/health-family-care/references/00_KNOWLEDGE_POLICY.md
-skills/health-family-care/references/01_SOURCE_MAP.md
 skills/health-family-care/references/15_ALLERGOLOGY.md
 skills/health-family-care/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
 skills/health-family-care/references/24_INCREMENTAL_ARCHIVE_SAVES.md
@@ -878,7 +881,6 @@ skills/health-feedback/references/release-check.md
 skills/health-first-aid/SKILL.md
 skills/health-first-aid/agents/openai.yaml
 skills/health-first-aid/references/00_KNOWLEDGE_POLICY.md
-skills/health-first-aid/references/01_SOURCE_MAP.md
 skills/health-first-aid/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
 skills/health-first-aid/references/26_CLINICAL_ROUTING_AND_SCOPE.md
 skills/health-first-aid/references/32_RISK_COMMUNICATION.md
@@ -952,7 +954,6 @@ skills/health-first-aid/scripts/knowledge_search.py
 skills/health-history-intake/SKILL.md
 skills/health-history-intake/agents/openai.yaml
 skills/health-history-intake/references/00_KNOWLEDGE_POLICY.md
-skills/health-history-intake/references/01_SOURCE_MAP.md
 skills/health-history-intake/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
 skills/health-history-intake/references/26_CLINICAL_ROUTING_AND_SCOPE.md
 skills/health-history-intake/references/32_RISK_COMMUNICATION.md
@@ -1250,7 +1251,6 @@ skills/health-mental-health/scripts/knowledge_search.py
 skills/health-nutrition/SKILL.md
 skills/health-nutrition/agents/openai.yaml
 skills/health-nutrition/references/00_KNOWLEDGE_POLICY.md
-skills/health-nutrition/references/01_SOURCE_MAP.md
 skills/health-nutrition/references/15_ALLERGOLOGY.md
 skills/health-nutrition/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
 skills/health-nutrition/references/26_CLINICAL_ROUTING_AND_SCOPE.md
@@ -1361,7 +1361,6 @@ skills/health-nutrition/scripts/knowledge_search.py
 skills/health-prevention/SKILL.md
 skills/health-prevention/agents/openai.yaml
 skills/health-prevention/references/00_KNOWLEDGE_POLICY.md
-skills/health-prevention/references/01_SOURCE_MAP.md
 skills/health-prevention/references/15_ALLERGOLOGY.md
 skills/health-prevention/references/17_VACCINATION.md
 skills/health-prevention/references/18_TREATMENT_EVIDENCE_AND_HOMEOPATHY.md
@@ -1483,7 +1482,6 @@ skills/health-prevention/scripts/knowledge_search.py
 skills/health-record-design/SKILL.md
 skills/health-record-design/agents/openai.yaml
 skills/health-record-design/references/00_KNOWLEDGE_POLICY.md
-skills/health-record-design/references/01_SOURCE_MAP.md
 skills/health-record-design/references/14_PATIENT_RECORD_RULES.md
 skills/health-record-design/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
 skills/health-record-design/references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md
@@ -1591,7 +1589,6 @@ skills/health-record-import/assets/lab_dashboard_ui.mjs
 skills/health-record-import/assets/medication_chart.css
 skills/health-record-import/assets/medication_chart_ui.mjs
 skills/health-record-import/references/00_KNOWLEDGE_POLICY.md
-skills/health-record-import/references/01_SOURCE_MAP.md
 skills/health-record-import/references/14_PATIENT_RECORD_RULES.md
 skills/health-record-import/references/19_SYMPTOM_REASONING_AND_SELF_CARE.md
 skills/health-record-import/references/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md
@@ -1715,6 +1712,7 @@ skills/health-record-import/scripts/plan_archive_sync.py
 skills/health-record-import/scripts/portable_facts.py
 skills/health-record-import/scripts/psychology_records.py
 skills/health-record-import/scripts/record_feedback.py
+skills/health-record-import/scripts/source_coverage.py
 skills/health-record-import/scripts/sqlite_snapshot.py
 skills/health-research/SKILL.md
 skills/health-research/agents/openai.yaml
@@ -2299,6 +2297,7 @@ tests/test_release.py
 tests/test_release_check.py
 tests/test_snapshot_safety.py
 tests/test_source_citations.py
+tests/test_source_coverage.py
 tests/test_source_policy.py
 tests/test_source_review.py
 tests/test_unified_catalog.py

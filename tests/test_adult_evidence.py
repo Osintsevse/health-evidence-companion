@@ -24,6 +24,7 @@ class AdultEvidenceTests(unittest.TestCase):
                   if t['id'].startswith('adult-')]
         reviews = load('knowledge/clinical/source-review.json')['records']
         cases = {c['id']: c for c in load('evals/medical-expansion/cases.json')['cases']}
+        reviewed = {c['source_id'] for c in reviews}
         selected = {c['source_id'] for c in reviews if c['local_key'].startswith('adult-2026-12-')}
         self.assertEqual(len(topics), 8)
         seen = set()
@@ -37,16 +38,30 @@ class AdultEvidenceTests(unittest.TestCase):
                 case = 'adult-' + qid
                 self.assertNotIn(case, seen)
                 seen.add(case)
-                fixtures.add(case)
-                self.assertIn('**Limits.**', section)
-                self.assertIn('**Recheck.**', section)
+                # The newer packet can have multiple focused cases per section.
+                if (qid.startswith('uro-') and int(qid[4:]) >= 7
+                        or qid.startswith('slp-') and int(qid[4:]) >= 5):
+                    related = [key for key in topic['evaluation_ids'] if key.startswith(case + '-')]
+                    self.assertTrue(related, qid)
+                    fixtures.update(related)
+                else:
+                    fixtures.add(case)
+                    self.assertIn('**Limits.**', section)
+                    self.assertIn('**Recheck.**', section)
+                    related = []
                 links = re.findall(r'\[(S\d+)\]\((https://[^)]+)\)', section)
                 self.assertTrue(links, qid)
                 for sid, url in links:
                     self.assertEqual(url, registry[sid]['url'], qid)
-                    self.assertIn(sid, selected)
+                    self.assertIn(sid, reviewed if related else selected)
                     ids.add(sid)
-                self.assertEqual(set(cases[case]['source_ids']), {sid for sid, _ in links})
+                linked_ids = {sid for sid, _ in links}
+                if related:
+                    for key in related:
+                        self.assertTrue(cases[key]['source_ids'], key)
+                        self.assertLessEqual(set(cases[key]['source_ids']), linked_ids, key)
+                else:
+                    self.assertEqual(set(cases[case]['source_ids']), linked_ids)
             self.assertEqual(set(topic['source_ids']), ids)
             self.assertEqual(set(topic['evaluation_ids']), fixtures)
             for skill in topic['skills']:
