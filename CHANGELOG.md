@@ -4,11 +4,14 @@
 
 - Audit trial populations, follow-up and treatment uncertainty across reproductive care, eczema, pollen allergy, gallbladder disorders and neurodevelopment. Add decision-specific test cases and accessible examination planning.
 - Keep the full reading records in the linked JSON registry and use a compact source index. Validate ZIP members against one snapshot of the allowlist.
+- Expand endometriosis and add CIN 2, eczema, biliary disorders, weed pollen allergy, autism and ADHD. Distinguish country-specific products, overlapping symptoms and emergency escalation.
+- Add multilingual discovery, synthetic cases, source reading records and an open research queue for future sessions.
 
 ## 0.20.0 - 2026-12-26
 
-- Expand endometriosis and add CIN 2, eczema, biliary disorders, weed pollen allergy, autism and ADHD. Distinguish country-specific products, overlapping symptoms and emergency escalation.
-- Add multilingual discovery, synthetic cases, source reading records and an open research queue for future sessions.
+- Verify a selected file archive against a trusted checkpoint before looking up private history.
+- Find clinicians, dates, specialties and medicine spellings across related rows. Keep tags and aliases private.
+- List follow-up windows separately from visit confirmations. Audit and recreate missing reader notes without replacing existing ones.
 
 ## 0.19.0 - 2026-12-22
 
