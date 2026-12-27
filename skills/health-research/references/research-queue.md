@@ -13,7 +13,7 @@ When asked to use spare time or tokens for this project, check the actual time a
 
 ## Priority 1 — findings that could change decisions
 
-All items start open. Consult the activity log for later status changes. Each row is a separate task.
+Consult the activity log before selecting an item. The original questions below are retained for traceability. The log identifies the remaining work.
 
 | ID | Starting point | Next question and definition of done |
 | --- | --- | --- |
@@ -50,3 +50,29 @@ All items start open. Consult the activity log for later status changes. Each ro
 ## Activity log
 
 - 2026-12-26 · Queue opened alongside the candidate clinical expansion. Items above remain open for follow-up. The underlying chapters and reading records contain the evidence already assessed. Update this log in the canonical checkout and regenerate the two installed copies.
+
+### 2026-12-26 · Second pass, candidate 0.20.1
+
+Completed targeted assessments are in the six clinical chapters. The following are maintenance triggers and evidence gaps. Do not repeat a completed search without a new lead. Consult the chapter, source-review.json and the exact ID before continuing.
+
+| ID | Result and next trigger |
+| --- | --- |
+| GYN-1 | Reviewed S737 pp. 42, 44, 126–127 with S378, S1326 and S1334. Separated six-month quality of life from twelve-month pain. Await author clarification on two inconsistencies. |
+| GYN-2 | COGENS S1462–S1463 adds independent follow-up. Verify the sign in Table 6 before quoting the disputed interval. HaPPI DOI 10.1016/j.jpsychores.2026.113071 remains a rights pointer only. |
+| GYN-3 | S1478–S1479 cannot isolate endometriosis risk by neurodevelopmental diagnosis. Seek separately coded outcomes with access adjustment. |
+| CIN-1 | S1453–S1460 compare two US device and assay pairs and follow-up studies. Recheck full replacement inserts and program eligibility when updated. |
+| CIN-2 | S1480–S1482 support preparation and consent. Seek comparative outcomes for colposcopy specifically. |
+| DER-1 | S1461 addresses infection, not drug-specific histologic recurrence. Seek post-treatment cohorts by agent. DOI 10.1111/jdv.14593 is a rights pointer only. |
+| DER-2 | S1464 p. 130 and S1465–S1466 support descriptive retention. Reopen for a dated treatment-by-subtype interaction estimate. |
+| DER-3 | Compared missingness models and infection definitions. Retrieve CASCADE sensitivity results beyond the S1467 analysis plan, including tipping points. |
+| DER-4 | Verified the rendered Russian Ministry headers for [265_3](https://cr.minzdrav.gov.ru/view-cr/265_3) and [246_3](https://cr.minzdrav.gov.ru/view-cr/246_3). Both show 2024 approval and review due by 2026 for adults and children. Check supersession and reuse rights before clinical use. GRLS landing page alone cannot support prescribing. |
+| POL-1 | Rechecked S1391 and S1452 against ALIMS on 26 December. Pack locators only. Local restart instructions require usable authorized evidence. |
+| POL-2 | S1468–S1470 separate mixed weed and grass exposure from other allergens. No isolated randomized skin effect confirmed. Reopen for extract-specific controlled evidence. |
+| POL-3 | S1448–S1451 reconcile all three ragweed trials, primary analysis and imputation. NCT05318157 and NCT03649139 had no posted results on inspection. Seek independent Artemisia interaction replication and off-treatment follow-up. |
+| BIL-1 | S1369 section 9 supports timing and the revised role of observation. Full authorized primary criteria still needed. |
+| BIL-2 | S1372 and S1447 separate pediatric comparisons from early uncontrolled outcomes. A ClinicalTrials.gov condition search for biliary dyskinesia found no relevant pediatric randomized comparison with observation. Seek durable functional outcomes. |
+| BIL-3 | Audited S1373 Table 1, comparator and threshold. S1446 adds selection and pathology. No verified cohort crosswalk for S1374 from abstract alone. Obtain authorized study lists before pooling. |
+| DEV-1 | S1471–S1475 and S1422 separate timing and outcomes. Seek daily function and losses during pregnancy. Verify the ADHD-only interval in S1474 Table 2 before use. |
+| DEV-2 | S1477 is an unreviewed preprint. Recheck publication status and multi-cycle replication. |
+| DEV-3 | S1483–S1484 separate adult open-label symptoms from dispensing. Controlled comparative function and tolerability remain open. |
+| QA-1 to QA-3 | Added 47 fixtures and eight passage-level links. Repeat independent response review, release integration and installed-version checks on the final candidate. Do not infer clinical validation. |

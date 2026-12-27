@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.1 - 2026-12-26
+
+- Audit trial populations, follow-up and treatment uncertainty across reproductive care, eczema, pollen allergy, gallbladder disorders and neurodevelopment. Add decision-specific test cases and accessible examination planning.
+- Keep the full reading records in the linked JSON registry and use a compact source index. Validate ZIP members against one snapshot of the allowlist.
+
 ## 0.20.0 - 2026-12-26
 
 - Expand endometriosis and add CIN 2, eczema, biliary disorders, weed pollen allergy, autism and ADHD. Distinguish country-specific products, overlapping symptoms and emergency escalation.

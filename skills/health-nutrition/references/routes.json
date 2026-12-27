@@ -9573,6 +9573,520 @@
         "S1436",
         "S1423"
       ]
+    },
+    {
+      "id": "biliary.edition",
+      "title": "Biliary episode duration and observation",
+      "triggers": [
+        "Pain lasting 25 minutes",
+        "New versus old criteria"
+      ],
+      "minimum_context": [
+        "Current danger and attack pattern",
+        "Edition and testing conditions"
+      ],
+      "actions": [
+        "Distinguish supportive observation and prior scan criteria"
+      ],
+      "avoid": [
+        "Waiting for a cutoff or diagnosing by duration alone"
+      ],
+      "escalation": [
+        "Emergency assessment for severe attacks before evidence discussion"
+      ],
+      "source_ids": [
+        "S1369",
+        "S1365"
+      ]
+    },
+    {
+      "id": "biliary.selection",
+      "title": "Surgical comparisons and early follow-up",
+      "triggers": [
+        "HIDA above 80 percent",
+        "Observation versus surgery"
+      ],
+      "minimum_context": [
+        "Age, symptoms and gallstones",
+        "Denominator, actual comparator and follow-up"
+      ],
+      "actions": [
+        "Compare selection, measured outcome and duration",
+        "Identify uncontrolled studies"
+      ],
+      "avoid": [
+        "Interpreting descriptive response as causal benefit"
+      ],
+      "escalation": [
+        "Emergency assessment for severe attacks before evidence discussion"
+      ],
+      "source_ids": [
+        "S1446",
+        "S1447",
+        "S1373",
+        "S1374",
+        "S1372",
+        "S1365"
+      ]
+    },
+    {
+      "id": "weed-pollen.denominators",
+      "title": "Ragweed tablet evidence and registry interpretation",
+      "triggers": [
+        "Ragweed diary gaps",
+        "Exposure versus assignment",
+        "Serbian pack identification"
+      ],
+      "minimum_context": [
+        "Country and pack",
+        "Trial arm, age and observation period"
+      ],
+      "actions": [
+        "Match denominators to questions",
+        "Distinguish peak relief and durable effects"
+      ],
+      "avoid": [
+        "Transferring US use to Serbia or missing diaries to a failure count"
+      ],
+      "escalation": [
+        "Suspected anaphylaxis requires emergency treatment before research"
+      ],
+      "source_ids": [
+        "S1448",
+        "S1451",
+        "S1449",
+        "S1450",
+        "S1387",
+        "S1388",
+        "S333"
+      ]
+    },
+    {
+      "id": "cervical-precancer.home_devices",
+      "title": "Home collection devices after excision",
+      "triggers": [
+        "Teal Wand",
+        "Onclarity",
+        "home test after LEEP"
+      ],
+      "minimum_context": [
+        "Reason for testing and highest pathology",
+        "Exact device-assay pair, setting and label revision",
+        "Collection barrier, bleeding, pregnancy, immune status and next visit"
+      ],
+      "actions": [
+        "Distinguish clearance for collection from validation in surveillance",
+        "Prefer clinician sampling for surveillance and discuss eligible alternatives",
+        "Track report and follow-up with the service"
+      ],
+      "avoid": [
+        "Overriding colposcopy with a home result",
+        "Swapping devices or reading absence of evaluation as universal prohibition"
+      ],
+      "escalation": [
+        "Abnormal bleeding needs diagnostic assessment",
+        "Do not miss an indicated follow-up visit"
+      ],
+      "source_ids": [
+        "S1453",
+        "S1454",
+        "S1455",
+        "S1456",
+        "S1457",
+        "S1458",
+        "S1317"
+      ]
+    },
+    {
+      "id": "cervical-precancer.post_treatment_sampling",
+      "title": "Following an invalid home sample or glandular history",
+      "triggers": [
+        "Unreturned HPV kit",
+        "Self-sampling after conization",
+        "Past adenocarcinoma in situ"
+      ],
+      "minimum_context": [
+        "Histology including glandular disease",
+        "Collection, transport and result validity",
+        "Current symptoms and access"
+      ],
+      "actions": [
+        "Confirm result receipt and arrange valid sampling",
+        "Assess the actual study population and verification bias"
+      ],
+      "avoid": [
+        "Treating missing as negative",
+        "Inferring complete sensitivity from few events"
+      ],
+      "escalation": [
+        "Specialist review for glandular history",
+        "Diagnostic assessment for abnormal bleeding"
+      ],
+      "source_ids": [
+        "S1459",
+        "S1460",
+        "S1317"
+      ]
+    },
+    {
+      "id": "cervical-precancer.eczema_exposure",
+      "title": "Atopic dermatitis, systemic treatment and HPV",
+      "triggers": [
+        "Eczema drug and cervical precancer",
+        "HPV study odds ratio"
+      ],
+      "minimum_context": [
+        "Underlying immune condition and actual agent",
+        "Duration, concurrent treatments and biopsy history"
+      ],
+      "actions": [
+        "Separate infection, persistence and recurrent histology",
+        "Compare applicable screening guidance with existing surveillance"
+      ],
+      "avoid": [
+        "Applying an association to one medicine",
+        "Stopping therapy or imposing an HIV schedule automatically"
+      ],
+      "escalation": [
+        "Review treatment and surveillance with both teams before changing care"
+      ],
+      "source_ids": [
+        "S1461",
+        "S1318",
+        "S1319"
+      ]
+    },
+    {
+      "id": "endometriosis.extension_windows",
+      "title": "Linzagolix selection and post-treatment windows",
+      "triggers": [
+        "EDELWEISS discrepancies",
+        "Off-treatment safety percentage"
+      ],
+      "minimum_context": [
+        "Trial stage, treatment history and group",
+        "Measure, denominator, threshold and window"
+      ],
+      "actions": [
+        "Match parent and extension populations",
+        "Compare registry counts with regulator and publication",
+        "Keep adverse event ascertainment separate"
+      ],
+      "avoid": [
+        "Claiming a correction without evidence",
+        "Assuming follow-up duration equals adverse-event window"
+      ],
+      "escalation": [
+        "No individual safety assurance or treatment change from trial percentages"
+      ],
+      "source_ids": [
+        "S378",
+        "S737",
+        "S1326",
+        "S1334"
+      ]
+    },
+    {
+      "id": "endometriosis.perioperative_therapy",
+      "title": "Function and pain after perioperative CBT",
+      "triggers": [
+        "COGENS",
+        "CBT after surgery",
+        "Longer-term HaPPI evidence"
+      ],
+      "minimum_context": [
+        "Intervention, comparator and surgery",
+        "Priority outcome and timing"
+      ],
+      "actions": [
+        "Separate quality-of-life domains from pain intensity",
+        "Consider treatment contact and dropout",
+        "Explain transfer limits"
+      ],
+      "avoid": [
+        "Equating improvement with pain elimination",
+        "Substituting a different trial for follow-up"
+      ],
+      "escalation": [
+        "Review new or worsening symptoms independently of psychological care"
+      ],
+      "source_ids": [
+        "S1462",
+        "S1463",
+        "S1330"
+      ]
+    },
+    {
+      "id": "eczema.vesicular_recurrence",
+      "title": "Vesicular hand eczema after stopping delgocitinib",
+      "triggers": [
+        "Response lost after cream",
+        "DELTA 3 pompholyx subgroup",
+        "No change at twelve weeks"
+      ],
+      "minimum_context": [
+        "Age, site, country and exact product",
+        "Any improvement, strict response or relapse",
+        "New pain, warmth, blisters and systemic features"
+      ],
+      "actions": [
+        "Separate label review from research outcomes",
+        "Identify selected responders and open retreatment",
+        "Check whether a subtype interaction was actually demonstrated"
+      ],
+      "avoid": [
+        "Restarting from a median",
+        "Predicting a stronger vesicular response",
+        "Extending to soles"
+      ],
+      "escalation": [
+        "Urgent review for painful, warm, rapidly worsening eczema or fever",
+        "Prescriber review for inadequate improvement"
+      ],
+      "source_ids": [
+        "S1464",
+        "S1465",
+        "S1466",
+        "S1343",
+        "S1112"
+      ]
+    },
+    {
+      "id": "eczema.prevention_methods",
+      "title": "Infant eczema prevention, missing outcomes and infection measures",
+      "triggers": [
+        "Emollient prevention trials disagree",
+        "Infection numbers after moisturizer",
+        "Imputed chart diagnoses"
+      ],
+      "minimum_context": [
+        "Healthy skin versus established eczema",
+        "Enrollment risk and assessment window",
+        "Event count, participants with events and missing diagnoses"
+      ],
+      "actions": [
+        "Match outcome definition and time",
+        "Distinguish model summaries from observations",
+        "Check the planned versus reported sensitivity analyses"
+      ],
+      "avoid": [
+        "Pooling unmatched proportions",
+        "Inferring effect modification from subgroup significance",
+        "Withdrawing treatment from a child with eczema based on prevention results"
+      ],
+      "escalation": [
+        "Urgent review for rapidly changing, painful or weeping eczema"
+      ],
+      "source_ids": [
+        "S1353",
+        "S1354",
+        "S1467",
+        "S1112"
+      ]
+    },
+    {
+      "id": "eczema.weed_immunotherapy",
+      "title": "Allergen immunotherapy, skin outcomes and weed pollen",
+      "triggers": [
+        "Ragweed tablet for eczema",
+        "Grass and mugwort injections",
+        "House dust mite injection trial"
+      ],
+      "minimum_context": [
+        "Immediate reaction or future planning",
+        "Exact allergen, route and indication",
+        "Population, comparator and skin outcome"
+      ],
+      "actions": [
+        "Separate pollen respiratory outcomes and cutaneous outcomes",
+        "Identify mixed extracts and self-selected controls",
+        "Keep aggregate sensitivity checks separate from author claims"
+      ],
+      "avoid": [
+        "Promising skin clearance from respiratory response",
+        "Equating the mixed injection study with the blinded study",
+        "Inferring efficacy across allergen products"
+      ],
+      "escalation": [
+        "Immediate prescribed adrenaline and emergency services for suspected anaphylaxis"
+      ],
+      "source_ids": [
+        "S1468",
+        "S1469",
+        "S1470",
+        "S1387",
+        "S1390",
+        "S333"
+      ]
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes",
+      "title": "ADHD medication in pregnancy, exposure windows and maternal needs",
+      "triggers": [
+        "Pregnancy on a stimulant",
+        "Guanfacine before conception",
+        "Developmental safety"
+      ],
+      "minimum_context": [
+        "Exact formulation and country",
+        "Timing and actual exposure",
+        "Function during previous changes"
+      ],
+      "actions": [
+        "Compare outcomes separately",
+        "Coordinate prescriber and pregnancy review",
+        "Distinguish crude and adjusted estimates"
+      ],
+      "avoid": [
+        "Personal risk from crude frequencies",
+        "Abrupt guanfacine withdrawal",
+        "Class-wide reassurance"
+      ],
+      "escalation": [
+        "Prompt prescriber review for guanfacine exposure",
+        "Emergency help for severe pelvic pain or immediate danger"
+      ],
+      "source_ids": [
+        "S1471",
+        "S1472",
+        "S1473",
+        "S1474",
+        "S1475",
+        "S1422",
+        "S368",
+        "S1407"
+      ]
+    },
+    {
+      "id": "neurodevelopment.cycle_tracking",
+      "title": "Menstrual changes in attention, emotional symptoms and PMDD",
+      "triggers": [
+        "Possible PMDD with ADHD",
+        "Cyclic change in focus",
+        "Premenstrual dose request"
+      ],
+      "minimum_context": [
+        "Immediate safety",
+        "Timing of impairment and relief",
+        "Medication exposure, pain, sleep and hormonal treatment"
+      ],
+      "actions": [
+        "Offer prospective recording if feasible",
+        "Separate emotional and attention trajectories",
+        "Discuss individual pattern with clinician"
+      ],
+      "avoid": [
+        "Assuming a fixed peak",
+        "Preprint-driven dose changes",
+        "Waiting through a crisis"
+      ],
+      "escalation": [
+        "Emergency help for imminent self-harm",
+        "Prompt review for severe impairment"
+      ],
+      "source_ids": [
+        "S1476",
+        "S1477",
+        "S1407"
+      ]
+    },
+    {
+      "id": "neurodevelopment.pelvic_ascertainment",
+      "title": "Pelvic pain and interpretation of autism cohorts",
+      "triggers": [
+        "Autistic person with pelvic pain",
+        "Reported prevalence of endometriosis"
+      ],
+      "minimum_context": [
+        "Current pain and pregnancy possibility",
+        "Symptom versus previous diagnosis",
+        "Study population and ascertainment"
+      ],
+      "actions": [
+        "Screen for urgent causes",
+        "Review pelvic symptoms independently",
+        "Identify composite and within-autism comparisons"
+      ],
+      "avoid": [
+        "Inferring endometriosis from painful periods",
+        "Extrapolating to ADHD",
+        "Attributing pain to sensory factors alone"
+      ],
+      "escalation": [
+        "Emergency care for severe or worsening pain, faintness or heavy bleeding",
+        "Urgent assessment if pregnancy possible"
+      ],
+      "source_ids": [
+        "S368",
+        "S1478",
+        "S1479"
+      ]
+    },
+    {
+      "id": "neurodevelopment.cervical_access",
+      "title": "Sensory access and consent during cervical appointments",
+      "triggers": [
+        "Distress during cervical screening",
+        "Unable to speak during pelvic examination"
+      ],
+      "minimum_context": [
+        "Purpose and follow-up obligations",
+        "Preferred communication mode",
+        "Consent and distress cues"
+      ],
+      "actions": [
+        "Agree on pauses and stop signals",
+        "Offer preparation and individualized adjustments",
+        "Arrange concrete follow-up if incomplete"
+      ],
+      "avoid": [
+        "Assuming incapacity",
+        "Treating silence as consent",
+        "Claiming trial efficacy from service examples"
+      ],
+      "escalation": [
+        "Stop for unclear willingness or distress and review consent",
+        "Promptly reconnect unresolved abnormal results with the responsible service"
+      ],
+      "source_ids": [
+        "S1480",
+        "S1481",
+        "S1482",
+        "S1417"
+      ]
+    },
+    {
+      "id": "neurodevelopment.adult_combined",
+      "title": "Adult ADHD with autism, intervention goals and limits of dispensing data",
+      "triggers": [
+        "Autistic adult considering ADHD treatment",
+        "Medication collection dropped",
+        "Difficult appointments"
+      ],
+      "minimum_context": [
+        "Functional goals and support preferences",
+        "Current adverse effects and safety",
+        "Dispensing versus actual use"
+      ],
+      "actions": [
+        "Review benefit and harms independently",
+        "Offer chosen reminders and consent-based support",
+        "Differentiate trials from dispensing records"
+      ],
+      "avoid": [
+        "Using a registry to rank medicines",
+        "Inferring causation from a recorded event",
+        "Imposing family involvement"
+      ],
+      "escalation": [
+        "Emergency response for current self-harm or imminent danger"
+      ],
+      "source_ids": [
+        "S1483",
+        "S1484",
+        "S1417",
+        "S1407"
+      ]
     }
   ]
 }

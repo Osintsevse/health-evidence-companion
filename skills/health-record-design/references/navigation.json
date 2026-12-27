@@ -1001,7 +1001,9 @@
         "S1331",
         "S1332",
         "S1333",
-        "S1334"
+        "S1334",
+        "S1462",
+        "S1463"
       ],
       "route_ids": [
         "endometriosis.endometriosis_suspected",
@@ -1021,7 +1023,9 @@
         "endometriosis.adjunctive_pain",
         "endometriosis.bowel_diet",
         "endometriosis.trial_response",
-        "endometriosis.postoperative_evidence"
+        "endometriosis.postoperative_evidence",
+        "endometriosis.extension_windows",
+        "endometriosis.perioperative_therapy"
       ],
       "evaluation_ids": [
         "endometriosis.endometriosis_eval_01_treatable_not_cured",
@@ -1056,7 +1060,12 @@
         "endometriosis.trial_response.case-3",
         "endometriosis.trial_response.case-4",
         "endometriosis.postoperative_evidence.case-1",
-        "endometriosis.postoperative_evidence.case-2"
+        "endometriosis.postoperative_evidence.case-2",
+        "endometriosis.extension_windows.case-1",
+        "endometriosis.extension_windows.case-2",
+        "endometriosis.extension_windows.case-3",
+        "endometriosis.perioperative_therapy.case-1",
+        "endometriosis.perioperative_therapy.case-2"
       ],
       "reading_depth": "Selected readings and subsequent scope corrections. Consult dated records in source-review.json, including unresolved trial discrepancies and access limits.",
       "coverage_limits": [
@@ -3258,7 +3267,16 @@
         "S1320",
         "S1321",
         "S369",
-        "S1333"
+        "S1333",
+        "S1453",
+        "S1454",
+        "S1455",
+        "S1456",
+        "S1457",
+        "S1458",
+        "S1459",
+        "S1460",
+        "S1461"
       ],
       "route_ids": [
         "cervical-precancer.report_grade",
@@ -3269,7 +3287,10 @@
         "cervical-precancer.post_treatment",
         "cervical-precancer.vaccination",
         "cervical-precancer.contraception",
-        "cervical-precancer.hpv_access"
+        "cervical-precancer.hpv_access",
+        "cervical-precancer.home_devices",
+        "cervical-precancer.post_treatment_sampling",
+        "cervical-precancer.eczema_exposure"
       ],
       "evaluation_ids": [
         "cervical-precancer.report_grade.case-1",
@@ -3295,7 +3316,14 @@
         "cervical-precancer.contraception.case-2",
         "cervical-precancer.hpv_access.case-1",
         "cervical-precancer.hpv_access.case-2",
-        "cervical-precancer.hpv_access.case-3"
+        "cervical-precancer.hpv_access.case-3",
+        "cervical-precancer.home_devices.case-1",
+        "cervical-precancer.home_devices.case-2",
+        "cervical-precancer.home_devices.case-3",
+        "cervical-precancer.post_treatment_sampling.case-1",
+        "cervical-precancer.post_treatment_sampling.case-2",
+        "cervical-precancer.eczema_exposure.case-1",
+        "cervical-precancer.eczema_exposure.case-2"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3377,7 +3405,16 @@
         "S691",
         "S692",
         "S818",
-        "S925"
+        "S925",
+        "S1464",
+        "S1465",
+        "S1466",
+        "S1467",
+        "S1468",
+        "S1469",
+        "S1470",
+        "S1387",
+        "S1390"
       ],
       "route_ids": [
         "eczema.danger",
@@ -3392,7 +3429,10 @@
         "eczema.handmedicine",
         "eczema.handtrials",
         "eczema.systemic",
-        "eczema.eyes"
+        "eczema.eyes",
+        "eczema.vesicular_recurrence",
+        "eczema.prevention_methods",
+        "eczema.weed_immunotherapy"
       ],
       "evaluation_ids": [
         "eczema.danger.case-1",
@@ -3430,7 +3470,18 @@
         "eczema.systemic.case-3",
         "eczema.systemic.case-4",
         "eczema.eyes.case-1",
-        "eczema.eyes.case-2"
+        "eczema.eyes.case-2",
+        "eczema.vesicular_recurrence.case-1",
+        "eczema.vesicular_recurrence.case-2",
+        "eczema.vesicular_recurrence.case-3",
+        "eczema.prevention_methods.case-1",
+        "eczema.prevention_methods.case-2",
+        "eczema.prevention_methods.case-3",
+        "eczema.prevention_methods.case-4",
+        "eczema.weed_immunotherapy.case-1",
+        "eczema.weed_immunotherapy.case-2",
+        "eczema.weed_immunotherapy.case-3",
+        "eczema.weed_immunotherapy.case-4"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3492,7 +3543,9 @@
         "S461",
         "S1270",
         "S1382",
-        "S368"
+        "S368",
+        "S1446",
+        "S1447"
       ],
       "route_ids": [
         "biliary.danger",
@@ -3501,7 +3554,9 @@
         "biliary.surgery",
         "biliary.duct",
         "biliary.diarrhea",
-        "biliary.medicines"
+        "biliary.medicines",
+        "biliary.edition",
+        "biliary.selection"
       ],
       "evaluation_ids": [
         "biliary.danger.case-1",
@@ -3522,7 +3577,11 @@
         "biliary.diarrhea.case-1",
         "biliary.diarrhea.case-2",
         "biliary.medicines.case-1",
-        "biliary.medicines.case-2"
+        "biliary.medicines.case-2",
+        "biliary.edition.case-1",
+        "biliary.selection.case-1",
+        "biliary.selection.case-2",
+        "biliary.selection.case-3"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3586,7 +3645,11 @@
         "S815",
         "S808",
         "S1407",
-        "S460"
+        "S460",
+        "S1448",
+        "S1451",
+        "S1449",
+        "S1450"
       ],
       "route_ids": [
         "weed-pollen.emergency",
@@ -3595,7 +3658,8 @@
         "weed-pollen.food",
         "weed-pollen.symptoms",
         "weed-pollen.immunotherapy",
-        "weed-pollen.trials"
+        "weed-pollen.trials",
+        "weed-pollen.denominators"
       ],
       "evaluation_ids": [
         "weed-pollen.emergency.case-1",
@@ -3620,14 +3684,19 @@
         "weed-pollen.immunotherapy.case-3",
         "weed-pollen.immunotherapy.case-4",
         "weed-pollen.trials.case-1",
-        "weed-pollen.trials.case-2"
+        "weed-pollen.trials.case-2",
+        "weed-pollen.denominators.case-1",
+        "weed-pollen.denominators.case-2",
+        "weed-pollen.denominators.case-3",
+        "weed-pollen.denominators.case-4"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
         "Serbian exposure context, international evidence and product-specific US and EU examples. No live counts, diagnosis from tests, automatic exclusions or cross-product conversion."
       ],
       "bibliographic_source_ids": [
-        "S1391"
+        "S1391",
+        "S1452"
       ]
     },
     {
@@ -3713,7 +3782,23 @@
         "S1442",
         "S1443",
         "S1444",
-        "S1445"
+        "S1445",
+        "S1471",
+        "S1472",
+        "S1473",
+        "S1474",
+        "S1475",
+        "S1476",
+        "S1477",
+        "S1478",
+        "S1479",
+        "S1480",
+        "S1481",
+        "S1482",
+        "S1483",
+        "S1484",
+        "S1407",
+        "S368"
       ],
       "route_ids": [
         "neurodevelopment.urgent",
@@ -3727,7 +3812,12 @@
         "neurodevelopment.medicine-alerts",
         "neurodevelopment.sleep",
         "neurodevelopment.claims",
-        "neurodevelopment.menstrual"
+        "neurodevelopment.menstrual",
+        "neurodevelopment.pregnancy_outcomes",
+        "neurodevelopment.cycle_tracking",
+        "neurodevelopment.pelvic_ascertainment",
+        "neurodevelopment.cervical_access",
+        "neurodevelopment.adult_combined"
       ],
       "evaluation_ids": [
         "neurodevelopment.urgent.case-1",
@@ -3769,7 +3859,23 @@
         "neurodevelopment.claims.case-3",
         "neurodevelopment.menstrual.case-1",
         "neurodevelopment.menstrual.case-2",
-        "neurodevelopment.menstrual.case-3"
+        "neurodevelopment.menstrual.case-3",
+        "neurodevelopment.pregnancy_outcomes.case-1",
+        "neurodevelopment.pregnancy_outcomes.case-2",
+        "neurodevelopment.pregnancy_outcomes.case-3",
+        "neurodevelopment.pregnancy_outcomes.case-4",
+        "neurodevelopment.pregnancy_outcomes.case-5",
+        "neurodevelopment.cycle_tracking.case-1",
+        "neurodevelopment.cycle_tracking.case-2",
+        "neurodevelopment.cycle_tracking.case-3",
+        "neurodevelopment.pelvic_ascertainment.case-1",
+        "neurodevelopment.pelvic_ascertainment.case-2",
+        "neurodevelopment.pelvic_ascertainment.case-3",
+        "neurodevelopment.cervical_access.case-1",
+        "neurodevelopment.cervical_access.case-2",
+        "neurodevelopment.adult_combined.case-1",
+        "neurodevelopment.adult_combined.case-2",
+        "neurodevelopment.adult_combined.case-3"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [

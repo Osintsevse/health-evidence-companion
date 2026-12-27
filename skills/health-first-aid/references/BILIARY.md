@@ -81,3 +81,19 @@ For combined hormonal **contraception**, the 2024 US criteria distinguish curren
 Recheck with current local emergency services, specialty guidance, the actual imaging report and medicine label. Distinguish research samples from clinical criteria. See source-review.json for edition, inspected sections, disclosures and limitations. No licensed criteria, questionnaire or surgical algorithm is supplied.
 
 Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). CDC materials are available free from the agency. Reference implies no endorsement by CDC, ATSDR, HHS or the US government.
+
+## Can a short attack still matter under Rome V?
+
+For adults, the 2026 review uses an interval from 20 minutes to several hours for typical biliary pain. Sudden episodic pain high in the middle or right side that settles at a sustained intensity and interrupts activity or leads to assessment carries more information than duration alone. This describes a pattern after evaluation. Never wait for a time cutoff in a severe attack. Persistence under observation is supportive. Neither a short episode nor a scan percentage settles the diagnosis. This reading comes from the authors' explanation of the revision, not an independently verified full set of official criteria. [S1369, S1365]
+
+## What does a high ejection fraction surgical study actually compare?
+
+In Camacho's retrospective adult series, 730 of 1,997 scans with a reported fraction reached at least 80%. Only 57 people with such scans underwent removal at the center. Of these, 53 reported improvement at a median follow-up of 17 days. Gallstones were present on pathology in 38.6%. This makes it difficult to isolate the role of emptying. The remaining patients cannot be counted as treatment failures or as symptom-free controls. Recheck whether the outcome is initial improvement, complete relief, or ability to function months later. [S1446]
+
+An audit of Quach's review found 360 entries classified as improved among 416 operative observations across 14 rows (our simple sum of Table 1). Row counts cannot establish unique patients across publications. One row reports a threshold above 75% despite an eligibility target of at least 80%. Only one study supplies a nonsurgical group, with 18 operated and 50 managed without surgery. The paper's pooled ratio of 3.72 cannot be presented as a comparative benefit over observation across 14 controlled studies. Avoid calculating a number needed to treat or combining the raw counts with a second review whose study overlap remains unverified. [S1373, S1374]
+
+## Children with persistent pain or a high scan result
+
+For pediatric dyskinesia, the Simon review describes a nonrandomized comparison of 35 children who underwent surgery and 20 who did not. Complete pain relief was reported in about 54% and 55%, respectively. Treatment selection can mask or exaggerate differences. Similar proportions cannot establish equivalent effects. The review narrative and table describe follow-up differently. Keep this comparison separate from high-fraction studies. [S1372]
+
+For a fraction above 80%, Bosley and colleagues reported 18 operated patients aged 18 or younger at two centers. One lacked follow-up. Roughly 82% of those assessed reported complete or near-complete relief at an early visit, with median follow-up of 24 days. This uncontrolled series cannot establish durable benefit, especially for a child whose main problem is daily discomfort with constipation. Discuss the child's actual symptom pattern, alternative causes, school participation and reassessment plan with pediatric gastroenterology. [S1447, S1372]

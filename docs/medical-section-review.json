@@ -4629,7 +4629,7 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "e2515fb4d44ca4612fcb1a17ee259d28bc769ad78185674ca6ae5127bfdf5214",
+      "content_sha256": "03980db4b398e4633099196c9237b0049ab0e9f33a4c8e35d27cd3aa7f96a7b9",
       "kind": "navigation",
       "assessment": "Maps topics, evidence records, routes and scenarios after adding the specialty chapters.",
       "remaining": "Counts indicate navigation coverage only. The target sources and populations still need review."
@@ -9189,7 +9189,7 @@
     {
       "section_id": "c2c59c3c6b7a973da6fc5cec",
       "canonical_module": "knowledge/clinical/BILIARY.md",
-      "content_sha256": "31a99a2b31ec724db67040009f0ea11e26e325e18bbafe1607b4e7f79a63ca60",
+      "content_sha256": "0640420015c8ce2cf32c54ee4d1db21e269f51bc8a4d43329f5ff5e16a952b2d",
       "kind": "workflow",
       "assessment": "Prepares questions on attack pattern, imaging, laboratory data and treatment goals.",
       "remaining": "Original reports and specialist assessment are still needed."
@@ -9597,7 +9597,7 @@
     {
       "section_id": "bada0787268e868d6bbb430d",
       "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
-      "content_sha256": "70521614784702c472d095c011463ddb8414901454835a0665da18a79445dbf4",
+      "content_sha256": "9ca87f0bed707797b01c544fc807e556e4d0dc42b69d43d7c33f386e43afeeb1",
       "kind": "clinical",
       "assessment": "Checks the scope of folinic acid approval and addresses unsafe treatment claims.",
       "remaining": "A rare disease indication cannot be extended to autism generally."
@@ -9685,10 +9685,162 @@
     {
       "section_id": "80c2b4c929ea0badf6ac30a7",
       "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
-      "content_sha256": "ff0b5bfeddbd7da7ec02a9210a657b2edd9b51caff9e067ea360c112c0973df3",
+      "content_sha256": "eff031889997fdab914bf5215c6667e3c8e5a600970fbcaec200b482eb7b0cd9",
       "kind": "method",
       "assessment": "Limits an Artemisia annua liquid trial to its species, preparation and setting.",
       "remaining": "A single season does not establish cross-species interchangeability."
+    },
+    {
+      "section_id": "5f44d28758b36af2bf2a4550",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "5aa60fbec6ea69225a1f248cead5daee24ab6fd5dc0061e9a9c879774d77dd49",
+      "kind": "clinical",
+      "assessment": "Interprets timing and supportive observation through a Rome V review.",
+      "remaining": "Episode duration cannot rule out emergency disease. Primary criteria rights remain unresolved."
+    },
+    {
+      "section_id": "0771df7261ec5e8842b499e3",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "435bda796690bfb50fb2c7478143f5d0ee13ce0f6d1643f8b24fb1720dc27fd6",
+      "kind": "clinical",
+      "assessment": "Audits the high-fraction comparator and operative subset against the selection process.",
+      "remaining": "Raw sums may overlap. Long-term nonsurgical comparisons are sparse."
+    },
+    {
+      "section_id": "57297abdd47c4f73b447e5d1",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "bae087c1898e3acf73e8f6d2f750c11a6162c09bd70f8d633c72fcc8bd8fe4b5",
+      "kind": "clinical",
+      "assessment": "Separates observational pediatric pain comparisons from early relief in selected adolescents.",
+      "remaining": "Age-specific prospective functional outcomes are missing."
+    },
+    {
+      "section_id": "e53a75d9f9abf38f2b23500b",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "376666e5a8df2362646ac351be7ca2f0ef972baad5f0d1a9e65d0352217201bf",
+      "kind": "clinical",
+      "assessment": "Checks device and assay pairings against the purpose of surveillance.",
+      "remaining": "US screening clearances cannot establish eligibility after excision."
+    },
+    {
+      "section_id": "0cad71884b1c0d1917b8a657",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "1c3d8145e921a52bb3ca6dfc4de086c526dfb9a5a1c0f954d307206a5f2ed5b8",
+      "kind": "clinical",
+      "assessment": "Interprets the effect of sample adequacy and return rates after cervical treatment.",
+      "remaining": "Test failure and attrition limit reassurance after a negative result."
+    },
+    {
+      "section_id": "00f29f80e5262ce147db5c82",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "3991b729824b7937d11db186ececfde1fdaa0d75f495428f7b2e5b4eadf75ccd",
+      "kind": "clinical",
+      "assessment": "Separates diagnosis, drug exposure, infection and recurrence after treatment.",
+      "remaining": "No automatic assignment to an immunosuppressed surveillance pathway."
+    },
+    {
+      "section_id": "a20dd179137f5dfb98270b7c",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "ad51c01ee931189d99f7ba7d3c3e38c429ecbde4e2d9d94d4b4c649ce4bb70e0",
+      "kind": "clinical",
+      "assessment": "Differentiates nonresponse, loss of response and retreatment in hand eczema.",
+      "remaining": "Open extension and selected responders cannot establish subgroup superiority."
+    },
+    {
+      "section_id": "121bfd85905d1323f9d93680",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "936d7e00ad798927d2a69a2150c69cd1b2dbcae1bbcb520b8d82bfb919122613",
+      "kind": "clinical",
+      "assessment": "Checks trial-specific denominators, missing data assumptions and infections in prevention studies.",
+      "remaining": "Endpoints and ascertainment differ across infant cohorts."
+    },
+    {
+      "section_id": "66b1f055b7f1fc8dd06fc200",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "1a8dcbf28c0e8a90f0966589e9c7c59af0653672d23f9189b8ff19a6d45ebaa6",
+      "kind": "clinical",
+      "assessment": "Distinguishes direct skin outcomes from pollen respiratory endpoints and mite trials.",
+      "remaining": "No isolated weed pollen effect established by a mixed exposure study."
+    },
+    {
+      "section_id": "72ffc9ff35bd1ca22b439317",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "2577dabef0f106b877d7f778ccbac94c08a04e5b0f2b7423bcc81666394c17b1",
+      "kind": "clinical",
+      "assessment": "Checks trial denominators, extension and follow-up windows against regulator and registry data.",
+      "remaining": "Reporting discrepancies remain unresolved pending correction."
+    },
+    {
+      "section_id": "69652a9a5ff188151d9e9fe7",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "cf08841ae54a809b91ece5aeced34e6ddda7f40f2cfcb7957b6bafabde40bf8d",
+      "kind": "clinical",
+      "assessment": "Separates surgical adjunct outcomes and duration from a telehealth trial.",
+      "remaining": "No extrapolation across pain endpoints, delivery formats or follow-up periods."
+    },
+    {
+      "section_id": "a09458b3af972046c6c96f80",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "3c9a37961df396c28b72cb89aad63bc0a8f6dec42d4bd28e2bf04fe131aec21d",
+      "kind": "clinical",
+      "assessment": "Distinguishes maternal and child outcomes across exposure windows and products.",
+      "remaining": "Residual confounding, dispensing versus use and individual function limit transfer."
+    },
+    {
+      "section_id": "ea04cb966385780ec93fb25f",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "c265907a3fda055b3a4115089d3220e545e62c0cd9c706fee72cc46d5e84c222",
+      "kind": "clinical",
+      "assessment": "Contrasts retrospective premenstrual reports with prospective symptom diaries.",
+      "remaining": "Preprint evidence and short tracking cannot establish dosing changes."
+    },
+    {
+      "section_id": "8712222ac96e64f7328e5469",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "59a1d73b4a208b1cd0b55732ae8cd292a50f41d86feb5b59e6f474873b065ab6",
+      "kind": "clinical",
+      "assessment": "Separates diagnosis clusters and selected survey samples from endometriosis-specific evidence.",
+      "remaining": "No population risk estimate or causal inference."
+    },
+    {
+      "section_id": "2ff6d770e46c47d7b01c0ab0",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "948636f974a3186730ffa7db84f4631941c6d59c73ebc8995e4661e474196e9d",
+      "kind": "clinical",
+      "assessment": "Connects sensory preferences, communication and ongoing consent to visit planning.",
+      "remaining": "Personal preferences and local procedures require direct confirmation."
+    },
+    {
+      "section_id": "d0fbc0801a84130496c5fdf9",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "2ebe4e905cfd63fb2c19f2f74227e129b2f082232b9cfd4e8517ff41f2e705d6",
+      "kind": "clinical",
+      "assessment": "Separates short-term tolerability and registry dispensing in adults with both diagnoses.",
+      "remaining": "Small uncontrolled trials and dispensing data cannot establish comparative efficacy."
+    },
+    {
+      "section_id": "86a32a936919d80183244b59",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "5be1dd4e42d89d1d439047ba2154461199443afa099e76a4350c7fd4620ffeaa",
+      "kind": "clinical",
+      "assessment": "Reconciles safety denominators with the actual exposure and tests sensitivity to missing diary data.",
+      "remaining": "No individual benefit or rare-event exclusion."
+    },
+    {
+      "section_id": "d0f427634ee6d73936e82e4a",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "f8d881151429ca7a967aad9fbb707aa383e94e5a1421632e071cb9a838b4f7fd",
+      "kind": "clinical",
+      "assessment": "Matches efficacy analysis arms to two adult registry records.",
+      "remaining": "Peak-season data cannot determine effects after discontinuation."
+    },
+    {
+      "section_id": "9429c1b7a87a0d252fd28c4f",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "82b95a9bc77b1f8b156c0115bc8501d4110e256c488600e7bc64e35197c13da1",
+      "kind": "clinical",
+      "assessment": "Separates pack-specific lookup from prescribing and market availability.",
+      "remaining": "Local label instructions are outside the permitted scope here."
     }
   ]
 }

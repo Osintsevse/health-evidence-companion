@@ -12868,5 +12868,356 @@
     "retrieval_status": "Read PDF pp. 1–5, including abstract findings, recruitment and sample characteristics, plus article licence.",
     "use": "Qualitative accounts of period pain, sensory overload and disruption to daily activities.",
     "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1446",
+    "title": "Camacho et al. — Hyperkinetic biliary dyskinesia and outcomes after cholecystectomy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281832/",
+    "region": "US",
+    "retrieval_status": "Selected full text including selection, chart endpoints, results, limitations and disclosure. Publisher PDF licence checked.",
+    "use": "Scan, operation and early follow-up denominators.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1447",
+    "title": "Bosley et al. — Biliary hyperkinesia in adolescents",
+    "url": "https://tgh.amegroups.org/article/view/6378/html",
+    "region": "US",
+    "retrieval_status": "Read methods, results, follow-up, limitations, conflicts and open access statement.",
+    "use": "Early symptoms after surgery in adolescents.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1448",
+    "title": "Merck MK-3641-008 pediatric ragweed tablet trial NCT02478398",
+    "url": "https://clinicaltrials.gov/study/NCT02478398",
+    "region": "International trial registry",
+    "retrieval_status": "Read sponsor, flow and primary outcome via API v2 studies/NCT02478398. Checked eligibility and adverse event population.",
+    "use": "Match peak-season denominators and observed endpoints to the US label.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1449",
+    "title": "ALK adult ragweed tablet trial NCT00783198",
+    "url": "https://clinicaltrials.gov/study/NCT00783198",
+    "region": "International trial registry",
+    "retrieval_status": "Read sponsor, flow and primary outcome via API v2 studies/NCT00783198. Checked multiple arms and efficacy exclusions.",
+    "use": "Match peak-season denominators and observed endpoints to the US label.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1450",
+    "title": "ALK adult ragweed tablet trial NCT00770315",
+    "url": "https://clinicaltrials.gov/study/NCT00770315",
+    "region": "International trial registry",
+    "retrieval_status": "Read sponsor, flow and primary outcome via API v2 studies/NCT00770315. Checked multiple arms and efficacy exclusions.",
+    "use": "Match peak-season denominators and observed endpoints to the US label.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1451",
+    "title": "FDA CBER — Statistical review of RAGWITEK in children",
+    "url": "https://www.fda.gov/media/147811/download",
+    "region": "US",
+    "retrieval_status": "Read selected methods, primary results and multiple imputation, discontinuations, adverse event Table 5 and narrative.",
+    "use": "Distinguish analysis sets, sensitivity to missing scores and common versus serious harms.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1452",
+    "title": "ALIMS — Ragwizax 9 x 10 product record",
+    "url": "https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=496452",
+    "region": "Serbia",
+    "retrieval_status": "Bibliographic pointer only. Checked pack-specific locator, linked document identifier and reuse terms.",
+    "use": "Locate the exact pack.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1453",
+    "title": "FDA — Teal Wand, De Novo decision summary",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240045.pdf",
+    "region": "United States",
+    "retrieval_status": "Read intended use, special conditions, compatible assay and clinical study analysis around Table 3. Decision date verified in FDA De Novo record.",
+    "use": "Prescription vaginal collection, paired results, invalid self-samples and relative sensitivity in enriched cohort.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1454",
+    "title": "FDA — Roche cobas HPV on 5800/6800/8800, labeling",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190028S009C.pdf",
+    "region": "United States",
+    "retrieval_status": "Read intended use, limitations including management after ablative or excisional therapy and pregnancy.",
+    "use": "Distinguish indications for the assay from a separate home collection device.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1455",
+    "title": "FDA — Roche cobas HPV, PMA supplement P190028S021",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P190028S021",
+    "region": "United States",
+    "retrieval_status": "Read approval order statement on specimen type, setting, routine screening and clinical history.",
+    "use": "Setting specified by this assay record compared with the separate collection device order.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1456",
+    "title": "FDA — Onclarity Self-Collection Kit, 510(k) decision summary",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K260184.pdf",
+    "region": "United States",
+    "retrieval_status": "Read special conditions, specimen type, COR and Viper LT configurations, clinical enrollment and exclusions, transport timing. Verified decision date on FDA record.",
+    "use": "Identify home collection device and assay pair, specimen handling and limits of study population.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1457",
+    "title": "FDA — BD Onclarity HPV Assay, PMA supplement P160037S024",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160037S024",
+    "region": "United States",
+    "retrieval_status": "Read decision and approval order statement for collection settings and processing.",
+    "use": "Scope of regulatory change for vaginal specimens.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1458",
+    "title": "FDA — BD Onclarity HPV Assay, labeling",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160037S017C.pdf",
+    "region": "United States",
+    "retrieval_status": "Read intended use and limitations including prior ablation or excision and pregnancy.",
+    "use": "Identify the evidence boundary of the earlier assay labeling.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1459",
+    "title": "Ostensson et al. — Self-sampling for high-risk human papillomavirus as a follow-up alternative after treatment of high-grade cervical intraepithelial neoplasia",
+    "url": "https://www.spandidos-publications.com/10.3892/ol.2021.12501?text=fulltext",
+    "region": "Sweden",
+    "retrieval_status": "Read selected full text on enrollment and care-site collection, comparative samples, second-visit selection, biopsy results, limitations, materials, funding and conflicts.",
+    "use": "Post-conization surveillance, squamous versus glandular recurrences and verification bias.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1460",
+    "title": "Viviano et al. — HPV self-sampling in the follow-up of women after treatment of cervical intra-epithelial neoplasia",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8683961/",
+    "region": "Switzerland",
+    "retrieval_status": "Read selected full-text trial description, agreement, nonattendance, section 3.5 on invalid samples, discussion, funding and disclosures.",
+    "use": "Feasibility and invalid home results at two visits after LLETZ.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1461",
+    "title": "Morgan et al. — Atopic dermatitis is associated with cervical high risk human papillomavirus infection",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26360236/",
+    "region": "Study population in indexed abstract",
+    "retrieval_status": "Read PubMed abstract only, study selection, index HPV results, counts and adjusted association.",
+    "use": "Separate direction of case-control sampling from the probability of HPV among people with dermatitis.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1462",
+    "title": "Boersen et al. — Improving health-related quality of life in patients with endometriosis-related chronic pain, the COGENS trial",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094018/",
+    "region": "Netherlands",
+    "retrieval_status": "Read trial design and intervention, outcomes and model, participant flow, selected Table 6 comparisons at T2, limitations, funding and disclosures.",
+    "use": "Perioperative CBT and function compared with usual surgical care, including the distinction from pain relief.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1463",
+    "title": "ClinicalTrials.gov — COGENS, NCT04448366",
+    "url": "https://clinicaltrials.gov/study/NCT04448366",
+    "region": "Netherlands",
+    "retrieval_status": "Read API /api/v2/studies/NCT04448366 protocol enrollment, study dates, primary measures and time frames.",
+    "use": "Check trial identity and planned quality-of-life outcomes against the report.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1464",
+    "title": "European Medicines Agency, CHMP — Anzupgo assessment report",
+    "url": "https://www.ema.europa.eu/en/documents/assessment-report/anzupgo-epar-public-assessment-report_en.pdf",
+    "region": "EU",
+    "retrieval_status": "Read title, review and discussion of subgroups and study 1403, printed pp. 129–130, including time to loss and maintenance by main subtype.",
+    "use": "Distinguish pooled subgroup signals from effect modification and an open extension from randomized withdrawal.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1465",
+    "title": "LEO Pharma — DELTA 1 protocol with statistical plan, LP0133-1401",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT04871711/Prot_SAP_000.pdf",
+    "region": "Multinational",
+    "retrieval_status": "Checked registry version and selected protocol text on main and additional diagnoses, Panel 10, sections 14.3.3–5 around PDF p. 106. Searched subtype and subgroup.",
+    "use": "Baseline assessments by main subtype in a pivotal hand eczema trial.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1466",
+    "title": "LEO Pharma — DELTA 2 protocol with statistical plan, LP0133-1402",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT04872101/Prot_SAP_000.pdf",
+    "region": "Multinational",
+    "retrieval_status": "Checked registry and selected protocol text on classification including Panel 10 and baseline summaries in section 14.3.3 around PDF p. 102. Searched subtype and subgroup.",
+    "use": "Distinguish planned subtype description from interaction testing.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1467",
+    "title": "CASCADE — Statistical analysis plan, Lapidus and team",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/67/NCT03409367/SAP_001.pdf",
+    "region": "US",
+    "retrieval_status": "Read cover, primary estimation and missing outcome procedures, sections on sensitivity and safety analyses, especially pp. 22–23.",
+    "use": "Identify planned complete-case, imputation, extreme-case and tipping-point checks.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1468",
+    "title": "Czarnecka-Operacz and Silny — Specific immunotherapy in atopic dermatitis, four-year treatment in different age and airborne allergy type subgroups",
+    "url": "https://hrcak.srce.hr/file/131597",
+    "region": "Poland",
+    "retrieval_status": "Read selected original report, open design, Methods including composition and self-selection on pp. 231–232, clinical comparison at 12 through 48 months and subgroup counts in the results. Checked PubMed metadata.",
+    "use": "Mixed grass and mugwort injections in a very small nonrandomized subgroup. Distinguish the separate blinded project.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1469",
+    "title": "Silny and Czarnecka-Operacz — Specific immunotherapy for atopic dermatitis, double-blind placebo-controlled study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17405298/",
+    "region": "Poland",
+    "retrieval_status": "Indexed abstract only. Checked authors, objective, duration, population and allergens in Europe PMC record MED 17405298.",
+    "use": "Separate the blinded mite or grass study from the open comparison including mugwort.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1470",
+    "title": "Bogacz-Piaszczyńska and Bożek — The effectiveness of allergen immunotherapy in adult patients with atopic dermatitis allergic to house dust mites",
+    "url": "https://www.mdpi.com/1648-9144/59/1/15",
+    "region": "Poland",
+    "retrieval_status": "Read study design, eligibility, participant flow, section 2.10, Results including IsGA responder counts, safety, limitations, funding, conflicts and article licence.",
+    "use": "One-year outcome in a selected mite-sensitized sample. Independently computed two-sided Fisher exact p from the reported 13 responders and 7 others versus 4 and 10, conditioning on margins and summing probabilities no greater than observed.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1471",
+    "title": "US FDA — Ritalin, methylphenidate hydrochloride tablets",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/010187s094lbl.pdf",
+    "region": "US",
+    "retrieval_status": "Read selected prescribing information, section 8.1 risk summary and clinical considerations.",
+    "use": "US label interpretation versus specific cardiac findings.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1472",
+    "title": "Huybrechts et al. — Association between methylphenidate and amphetamine use in pregnancy and risk of congenital malformations",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29238795/",
+    "region": "US and Nordic countries",
+    "retrieval_status": "Indexed abstract only, design, first-trimester exposure, US and pooled results.",
+    "use": "Absolute crude frequencies versus adjusted cardiac risks.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1473",
+    "title": "Cohen et al. — Placental complications associated with psychostimulant use in pregnancy",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29112657/",
+    "region": "US",
+    "retrieval_status": "Indexed abstract only, methods and results including the continuation comparison.",
+    "use": "Separate preterm birth beyond the 20-week exposure decision from early exposure comparisons.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1474",
+    "title": "Bang Madsen et al. — In utero exposure to methylphenidate, amphetamines and atomoxetine and offspring neurodevelopmental disorders",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12339372/",
+    "region": "Sweden",
+    "retrieval_status": "Read licence and selected published full text at https://www.diva-portal.org/smash/get/diva2%3A2005794/FULLTEXT01.pdf including methods, results, Tables 2 and 3, funding and competing interests.",
+    "use": "Overall neurodevelopmental outcome by exposure and substance, with separate stratification by exposure onset.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1475",
+    "title": "Xu et al. — Psychostimulant continuation and postpartum mental health in pregnant people with ADHD",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41511017/",
+    "region": "US",
+    "retrieval_status": "Indexed abstract only, methods, exposure and adjusted outcomes.",
+    "use": "Postpartum mental health admissions and limits of claims-based endpoints.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1476",
+    "title": "NHS — Premenstrual dysphoric disorder",
+    "url": "https://www.nhs.uk/conditions/pmdd-premenstrual-dysphoric-disorder/",
+    "region": "England",
+    "retrieval_status": "Read symptom timing, mental health crisis advice and diary for assessment.",
+    "use": "Tracking over two or more cycles if feasible.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1477",
+    "title": "Eisenlohr-Moul et al. — Menstrual cycle exacerbation of ADHD symptoms in adults",
+    "url": "https://www.medrxiv.org/content/medrxiv/early/2026/11/11/2026.11.09.26367690.full.pdf",
+    "region": "US research group",
+    "retrieval_status": "Read selected full text on eligibility, phase coding, missingness, analytic subsets, individual trajectories, PMDD comparison, medication moderation, limitations and disclosures.",
+    "use": "Compare group-level effects and individual cyclicity signals.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1478",
+    "title": "O’Nions et al. — Diagnosis of common health conditions among autistic adults in the UK",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306212/",
+    "region": "UK",
+    "retrieval_status": "Read selected full text on UK matched cohort, gynecological code groups, female-only analysis, incidence by intellectual disability status and disclosures.",
+    "use": "Interpret grouped gynecological diagnosis outcomes.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1479",
+    "title": "Casanova et al. — A cohort study comparing women with autism spectrum disorder with and without generalized joint hypermobility",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867488/",
+    "region": "Online English-speaking sample",
+    "retrieval_status": "Read selected methods on inclusion and online recruitment, Table 3 and discussion of reported conditions, support and conflict statement.",
+    "use": "Distinguish reported endometriosis from dysmenorrhea and recognize the within-autism comparator.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1480",
+    "title": "Public Health England — Population screening, reducing inequalities for people with a learning disability, autism or both",
+    "url": "https://www.gov.uk/government/publications/population-screening-supporting-people-with-learning-disabilities/population-screening-reducing-inequalities-for-people-with-a-learning-disability-autism-or-both",
+    "region": "England",
+    "retrieval_status": "Read selected sections on accessible communication, prior visits, sensory adjustments and service barriers.",
+    "use": "Prepare access adjustments for autistic people.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1481",
+    "title": "NHS Cervical Screening Programme — Good practice guidance for sample takers",
+    "url": "https://www.gov.uk/government/publications/nhs-cervical-screening-programme-good-practice-guidance-for-sample-takers/nhs-cervical-screening-programme-good-practice-guidance-for-sample-takers",
+    "region": "England",
+    "retrieval_status": "Read selected sections on self-testing follow-up and section 15.1 including consent, distress and preparation.",
+    "use": "Stop and revisit willingness and practical arrangements.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1482",
+    "title": "NHS Midlands and Lancashire — Implementing new ways of working to improve cancer screening for people with learning disabilities",
+    "url": "https://www.midlandsandlancashirecsu.nhs.uk/case-studies/implementing-new-ways-of-working-to-improve-cancer-screening-for-people-with-learning-disabilities/",
+    "region": "England",
+    "retrieval_status": "Read two-year program context and pilot descriptions.",
+    "use": "Pre-appointment contact and visual orientation as practical examples.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1483",
+    "title": "Massachusetts General Hospital — Methylphenidate ER liquid formulation in adults with ASD and ADHD",
+    "url": "https://clinicaltrials.gov/study/NCT02096952",
+    "region": "US",
+    "retrieval_status": "Read structured results at https://clinicaltrials.gov/api/v2/studies/NCT02096952 including sponsor, eligibility, design, participant flow, outcome denominators and adverse events.",
+    "use": "Adult single-group response and adverse event reporting.",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1484",
+    "title": "Johansson et al. — Medications for ADHD in individuals with or without coexisting autism spectrum disorder",
+    "url": "https://jneurodevdisorders.biomedcentral.com/track/pdf/10.1186/s11689-020-09352-z",
+    "region": "Sweden",
+    "retrieval_status": "Read selected register methods, analysis definitions, adult Table 2 comparisons, funding and conflicts.",
+    "use": "Separate dispensing patterns from tolerability and effectiveness.",
+    "checked_on": "2026-12-26"
   }
 ]

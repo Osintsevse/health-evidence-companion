@@ -12374,6 +12374,286 @@
       "focus_start": 101,
       "focus_end": 162,
       "review_sha256": "eda04ba36b4cc609404e86f2820b6ad2076101fd691446831a731aacec5d5d29"
+    },
+    {
+      "claim_id": "biliary.surgical-selection",
+      "topic_ids": [
+        "biliary"
+      ],
+      "module": "BILIARY.md",
+      "heading": "What does a high ejection fraction surgical study actually compare?",
+      "passage_sha256": "5a81da56b3aa47381f48c3f8dce15b873408bac3c1b16be011045f952c88b4a2",
+      "applicability": "Single-center adult experience including patients with stones.",
+      "sources": [
+        {
+          "source_id": "medical:S1446",
+          "relation": "supports",
+          "version": "Cureus 2024, 16, e63237. DOI 10.7759/cureus.63237",
+          "location": "Results, HIDA scan selection and postoperative outcomes",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Retrospective, mixed stone status, no comparison group. No direct study funding reported. Authors disclose other grants and travel support.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281832/",
+          "catalog_sha256": "59bb8689088b1f4e454e51597dbe311adbfb409deadcef7e88b1f17d6acdabff",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281832/",
+          "verified_location": "Results, HIDA scan selection and postoperative outcomes",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 107,
+          "focus_end": 238
+        }
+      ],
+      "section_sha256": "435bda796690bfb50fb2c7478143f5d0ee13ce0f6d1643f8b24fb1720dc27fd6",
+      "focus_start": 107,
+      "focus_end": 238,
+      "review_sha256": "1b38c826f7ec7c93daaf4c6c1a539e04dc244c8d6ef23115932efabc54479730"
+    },
+    {
+      "claim_id": "biliary.adolescent-followup",
+      "topic_ids": [
+        "biliary"
+      ],
+      "module": "BILIARY.md",
+      "heading": "Children with persistent pain or a high scan result",
+      "passage_sha256": "3d9bad11004dd069ce97771278d2cdb3fdc2b50a9322bb1627b4a0ff60366862",
+      "applicability": "Two centers and early postoperative visits only.",
+      "sources": [
+        {
+          "source_id": "medical:S1447",
+          "relation": "supports",
+          "version": "Transl Gastroenterol Hepatol, DOI 10.21037/tgh-20-258",
+          "location": "Results and discussion of follow-up limitations",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Small retrospective series. No control. No funding declared. Unpaid guest editor disclosed.",
+          "url": "https://tgh.amegroups.org/article/view/6378/html",
+          "catalog_sha256": "09d3796e64b17feaae0b180d030a937a9ea4d50f5445ed2a45973c22f7c3d058",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://tgh.amegroups.org/article/view/6378/html",
+          "verified_location": "Results and discussion of follow-up limitations",
+          "terms_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "focus_start": 113,
+          "focus_end": 259
+        }
+      ],
+      "section_sha256": "bae087c1898e3acf73e8f6d2f750c11a6162c09bd70f8d633c72fcc8bd8fe4b5",
+      "focus_start": 113,
+      "focus_end": 259,
+      "review_sha256": "99a50e72239883e04da99af2bcd5ec5f047477d3040594ab9991a1ea7fc39d94"
+    },
+    {
+      "claim_id": "weed-pollen.safety-group",
+      "topic_ids": [
+        "weed-pollen"
+      ],
+      "module": "WEED_POLLEN.md",
+      "heading": "Ragweed trial enrollment, missing diaries and safety",
+      "passage_sha256": "16e275aa32811ee37703f83e62a3af01513d45b481bde9d6ea24c46caa35ef00",
+      "applicability": "Actual exposure differs from treatment assignment in one child.",
+      "sources": [
+        {
+          "source_id": "medical:S1448",
+          "relation": "supports",
+          "version": "ClinicalTrials.gov results updated 2019-09-06",
+          "location": "Adverse Events, description and groups EG000 and EG001",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Industry submission. Same trial as in label. No proof of benefit after stopping.",
+          "url": "https://clinicaltrials.gov/study/NCT02478398",
+          "catalog_sha256": "529fd22c0155b4887786bbe746aa5104358cef90db0a8013431cfea6bba50768",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://clinicaltrials.gov/study/NCT02478398",
+          "verified_location": "Adverse Events, description and groups EG000 and EG001",
+          "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 878,
+          "focus_end": 1020
+        }
+      ],
+      "section_sha256": "5be1dd4e42d89d1d439047ba2154461199443afa099e76a4350c7fd4620ffeaa",
+      "focus_start": 878,
+      "focus_end": 1020,
+      "review_sha256": "e7953fb17719fbcc3d911fafa772e303717f9bd2764ee0bb1004aaf587a525f0"
+    },
+    {
+      "claim_id": "weed-pollen.missing-diaries",
+      "topic_ids": [
+        "weed-pollen"
+      ],
+      "module": "WEED_POLLEN.md",
+      "heading": "Ragweed trial enrollment, missing diaries and safety",
+      "passage_sha256": "16e275aa32811ee37703f83e62a3af01513d45b481bde9d6ea24c46caa35ef00",
+      "applicability": "Sensitivity to one missing data model for peak scores in a US product review.",
+      "sources": [
+        {
+          "source_id": "medical:S1451",
+          "relation": "supports",
+          "version": "STN 125478/293, 2021 regulatory review",
+          "location": "Table 2 and multiple imputation sensitivity analysis following it",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Narrative and Table 5 differ on as-treated counts. Use the registry explanation with the table. No individual prediction.",
+          "url": "https://www.fda.gov/media/147811/download",
+          "catalog_sha256": "45ddbf79fdca27ea55010bf89341c2a048b7bc329139ab21d245e647fc78d1f0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.fda.gov/media/147811/download",
+          "verified_location": "Table 2 and multiple imputation sensitivity analysis following it",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 581,
+          "focus_end": 706
+        }
+      ],
+      "section_sha256": "5be1dd4e42d89d1d439047ba2154461199443afa099e76a4350c7fd4620ffeaa",
+      "focus_start": 581,
+      "focus_end": 706,
+      "review_sha256": "08b291ca496fc7dba922c19a034c5de8ada7a8d6ab2618ac3785416228f0abbb"
+    },
+    {
+      "claim_id": "endometriosis.extension-entry",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Linzagolix follow-up, inconsistent percentages and the safety window",
+      "passage_sha256": "a8faef635204f874d69eaa3912ab496f0bc902d48f52acb1cd1cc7f23d12134a",
+      "applicability": "Enrollment in the extension is distinct from treatment completion in the parent trial.",
+      "sources": [
+        {
+          "source_id": "medical:S1326",
+          "relation": "supports",
+          "version": "Results first posted 2024-04-30. Last update posted 2025-04-02. API data processed 2026-12-22T10:00:05.",
+          "location": "Enrollment and participant flow for NCT04335591",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Sponsor-entered data. Endpoint analysis and participant-flow completion use different fields.",
+          "url": "https://clinicaltrials.gov/study/NCT04335591?tab=results",
+          "catalog_sha256": "5831bad966ed920a2547ea6fab067682fd26bfe1e626ae5e9a90433d93da1cc6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://clinicaltrials.gov/study/NCT04335591?tab=results",
+          "verified_location": "Enrollment and participant flow for NCT04335591",
+          "terms_url": "https://clinicaltrials.gov/terms-conditions",
+          "focus_start": 203,
+          "focus_end": 248
+        }
+      ],
+      "section_sha256": "2577dabef0f106b877d7f778ccbac94c08a04e5b0f2b7423bcc81666394c17b1",
+      "focus_start": 203,
+      "focus_end": 248,
+      "review_sha256": "4baf59c673f7fd304ca1213e477130393b94dcd27dd6eea50830b4ec25c606fe"
+    },
+    {
+      "claim_id": "cervical-precancer.home-device",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Can a US home HPV kit replace a visit after LEEP?",
+      "passage_sha256": "311af9701eb81b6a8259b73db447c052e5d4281f723d997052e1aea7a8aa64f3",
+      "applicability": "US device and vaginal sampling only. Does not establish suitability after treatment.",
+      "sources": [
+        {
+          "source_id": "medical:S1453",
+          "relation": "supports",
+          "version": "DEN240045 granted 9 May 2025",
+          "location": "De Novo decision summary page 1, indications for use and special conditions",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Device review. No post-excision performance guarantee or commercial availability inferred.",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240045.pdf",
+          "catalog_sha256": "2f787d0ca1995906ccecfe05c1ec6c65b35f8c43bff871af0a5ef8daabd6dd56",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240045.pdf",
+          "verified_location": "De Novo decision summary page 1, indications for use and special conditions",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 17,
+          "focus_end": 99
+        }
+      ],
+      "section_sha256": "376666e5a8df2362646ac351be7ca2f0ef972baad5f0d1a9e65d0352217201bf",
+      "focus_start": 17,
+      "focus_end": 99,
+      "review_sha256": "681a041fae6fec46d8b9185f074027e7ed9d80a82fbadbfdafe7d0f818b0931f"
+    },
+    {
+      "claim_id": "eczema.vesicular-retention",
+      "topic_ids": [
+        "eczema"
+      ],
+      "module": "ECZEMA.md",
+      "heading": "Pompholyx after delgocitinib, withdrawal and retreatment",
+      "passage_sha256": "2aa0f13f62b3229e1fced0390a61a847356bfc07f2d0e35d940420be6d5a8b8e",
+      "applicability": "Selected responders after active treatment, descriptive follow-up.",
+      "sources": [
+        {
+          "source_id": "medical:S1464",
+          "relation": "supports",
+          "version": "25 July 2024, EMA/372390/2024, EMEA/H/C/006109/0000",
+          "location": "Printed p. 130, study 1403, responder retention by main subtype",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Adult LEO Pharma program. Main subtype may coexist with other subtypes. No reliable interaction estimate or precision for vesicular maintenance in the passages read. Use the current label for treatment.",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/anzupgo-epar-public-assessment-report_en.pdf",
+          "catalog_sha256": "def74684fdfaf9512ed6fff0d977461c3fed2ac64cfa1a4e9215c95f157f70ae",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.ema.europa.eu/en/documents/assessment-report/anzupgo-epar-public-assessment-report_en.pdf",
+          "verified_location": "Printed p. 130, study 1403, responder retention by main subtype",
+          "terms_url": "https://www.ema.europa.eu/en/about-us/about-website/legal-notice",
+          "focus_start": 268,
+          "focus_end": 395
+        }
+      ],
+      "section_sha256": "ad51c01ee931189d99f7ba7d3c3e38c429ecbde4e2d9d94d4b4c649ce4bb70e0",
+      "focus_start": 268,
+      "focus_end": 395,
+      "review_sha256": "b04f071411a0ec8f2b0e286e0ef2ceadb7f84177f8968f8cb053f84fa11829fe"
+    },
+    {
+      "claim_id": "neurodevelopment.combined-adult-study",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Adult autism with ADHD, support and treatment evidence",
+      "passage_sha256": "d89f11ebd4343a0df24f8b59bf59704d1485d5595f128cde24c88289e7e6d80c",
+      "applicability": "Uncontrolled six-week study in adults with both diagnoses.",
+      "sources": [
+        {
+          "source_id": "medical:S1483",
+          "relation": "supports",
+          "version": "NCT02096952, updated 1 July 2024, checked 26 December 2026",
+          "location": "Participant flow, primary outcome and adverse events, NCT02096952",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Sponsor-submitted record, no control, selected adults aged 18–40, short follow-up and one noncompletion due to an adverse event. Causality and handling of incomplete outcome data unresolved.",
+          "url": "https://clinicaltrials.gov/study/NCT02096952",
+          "catalog_sha256": "bd474b6d1ec196b177fe6cdb0044e9769f0fba85e42708bcfec9422d5218ee02",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://clinicaltrials.gov/study/NCT02096952",
+          "verified_location": "Participant flow, primary outcome and adverse events, NCT02096952",
+          "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 114,
+          "focus_end": 316
+        }
+      ],
+      "section_sha256": "2ebe4e905cfd63fb2c19f2f74227e129b2f082232b9cfd4e8517ff41f2e705d6",
+      "focus_start": 114,
+      "focus_end": 316,
+      "review_sha256": "8d2ae08d313ad5f3f7669f403e65e69ebab8fddc90bd278a3696e746d7e2d5fa"
     }
   ]
 }

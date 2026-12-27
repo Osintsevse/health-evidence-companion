@@ -93,3 +93,19 @@ A Chinese double-blind trial tested a liquid *Artemisia annua* preparation in ad
 Peak mean symptom plus rescue scores were 1.46 versus 1.88 (22.3% lower). The adjusted advantage was 0.371 points (95% CI 0.289–0.453), distinct from subtracting raw means. Oral tingling occurred in 37.7% versus 25.0% in the safety groups of 448 versus 224. The reported interaction with sensitization status merits study, but the smaller polysensitized subset and retrospective registration limit use for selection. [S1389, S1390]
 
 The registry first appeared in 2019 after completion in 2017. It lists an industry collaborator alongside the hospital sponsor. This record cannot confirm prospective specification. No effect estimate here ranks extracts across countries, authorizes starting a course or establishes prevention of asthma or food allergy. [S1389, S1390, S1387]
+
+## Ragweed trial enrollment, missing diaries and safety
+
+A trial can have several correct denominators. The US pediatric tablet results refer to one trial (MK-3641-008). Registry screening allowed age four if the child would be at least five at randomization. This is no basis for treating a four-year-old. For suspected serious reactions, start emergency care before reviewing trial results. [S1448, S1388, S333]
+
+1. **Assignment and exposure.** In active and placebo order, 513 and 512 started, 512 and 510 received treatment, and 461 and 491 completed. The primary peak outcome required relevant diary data. It used 460 and 487 participants. This leaves 52 and 23 treated participants outside that comparison, calculated by subtraction. Completion and availability of a peak diary entry answer different questions. [S1448]
+2. **Effect and missing data.** On the combined 0–38 scale, the observed-data model estimated an active minus placebo difference of −2.73 points (95% CI −3.45 to −2.00). When missing scores in both groups were imputed using the placebo distribution, the difference became −2.31 (−3.04 to −1.58). The direction persisted under this assumption. Reasons for missing entries and the individual importance of a score change remain uncertain. [S1448, S1451]
+3. **Safety.** One participant assigned to placebo received active treatment for one day. The registry explains the switch to 513 and 509 by actual exposure. FDA Table 5 agrees, despite a conflicting group count in the review narrative. Treatment stopped because of adverse events in 20/513 versus 5/509, about three additional stops per 100 exposed in this trial. Serious events of any cause occurred in 7/513 versus 9/509. Small numbers cannot exclude rare harms. Do not interpret all events as caused by treatment. [S1448, S1451]
+
+## Do adult trials prove lasting benefit after stopping?
+
+The adult registration records help interpret the US label. Trial 1 enrolled 565 across three arms and Trial 2 enrolled 784 across four. Restrict the comparison to the labeled strength and its own placebo arm. Peak combined scores were available for 159/187 versus 164/188 in the first trial and 152/194 versus 169/198 in the second. The first registry also notes five exclusions from efficacy analysis at one site for good clinical practice concerns. These denominators cannot be used to infer who benefited after discontinuation. A sustained effect requires follow-up in subsequent seasons off treatment with exposure and rescue use recorded. [S1449, S1450, S1387]
+
+## Checking a Serbian ragweed prescription
+
+Ask for the exact local product, pack and current leaflet. The Serbian search links separate authorization records for the 3 × 10 and 9 × 10 packs. Use the corresponding national locator for verification. These references are bibliographic pointers only [S1391, S1452]. Do not derive eligibility, restart timing, reimbursement or current stock from either record. Recheck with the local prescriber before applying US trial or label information. [S1388]

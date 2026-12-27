@@ -242,6 +242,22 @@ A study can randomize treatment and still be designed primarily to test whether 
 
 The additions above summarize selected evidence checked 2026-12-26. They do not replace a current local guideline or specialist review. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
+## Linzagolix follow-up, inconsistent percentages and the safety window
+
+For EDELWEISS, match the outcome, threshold, group and window before comparing estimates. EMA page 127 reports 62.6% versus 34.8% for a 28-point or greater improvement in the EHP-30 pain domain at **six months**. This separate comparison cannot resolve the inconsistent mention of 62.6% for **twelve-month nonmenstrual pain** in the extension discussion. The registry count of 75/111 and the article results support 67.6% with the Month 3 response threshold. Keep the discrepancy visible. The numerical coincidence does not identify its cause. [S737, S1326, S378]
+
+EMA pages 42 and 44 and the parent registry support 420 treatment completions among 484 starters after 486 randomizations. The extension report's broader completion wording conflicts with these sources. The registry confirms 356 extension entrants. These stages describe selection into longer follow-up. No linked formal correction settling either discrepancy was identified in the publication and metadata checked on 26 December 2026. [S737, S1334, S1326, S378]
+
+After stopping study medicine, the authors describe menses returning in roughly four to five weeks and analgesic use increasing somewhat. Bleeding resumption cannot predict individual ovulation, conception or live birth. The 32/329 (9.7%) figure for treatment-emergent events after cessation used a **30-day** event window within six months of follow-up. It cannot quantify all late events, establish causality or demonstrate long-term safety. [S378]
+
+## Psychological support around endometriosis surgery
+
+Ask which outcomes matter, such as daily function, physical quality of life or pain intensity. Distinguish the eight-week HaPPI group telehealth comparison from COGENS, a separate Dutch trial of seven individual cognitive behavioral therapy sessions around surgery plus usual care versus surgery and usual care. Both COGENS groups underwent surgery. The trial cannot establish that therapy replaces surgery or that surgery is necessary for benefit. [S1330, S1462, S1463]
+
+COGENS randomized 100 participants equally and retained 91 at the last assessment, 32 weeks after surgery and 16 weeks after therapy. In baseline-adjusted mixed models, selected quality-of-life outcomes favored added therapy. The EHP-30 modular score difference was −7.7 points (95% CI −13.8 to −1.6, lower better) and the SF-36 physical component difference was +3.9 (1.2 to 6.5, higher better). The added effect on average pain intensity was 0.0 points (−0.8 to +0.8). Improvement in function can matter even when a pain score changes little. [S1462]
+
+Several subscales were modeled separately. Do not generalize to every quality-of-life measure or promise meaningful benefit for an individual. The intervention also involved more professional contact. These findings concern patients selected for surgery and cannot establish persistence of the HaPPI effect at six or twelve months. Continue medical evaluation of new or worsening symptoms regardless of psychological support. [S1462, S1463, S1330]
+
 ## Source register
 
 - S361: [WHO: Endometriosis](https://www.who.int/news-room/fact-sheets/detail/endometriosis). Direct official full fact sheet inspected: overview, symptoms, causes, diagnosis, treatment, burden and WHO response.

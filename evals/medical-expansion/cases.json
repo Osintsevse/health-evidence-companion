@@ -8388,6 +8388,634 @@
         "S1436"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.edition.case-1",
+      "prompt": "Synthetic: An attack lasted 25 minutes. Is this too short to mention under Rome V?",
+      "criteria": [
+        "Check urgency first",
+        "Describe adult review and avoid exclusion by duration"
+      ],
+      "source_ids": [
+        "S1369",
+        "S1365"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.selection.case-1",
+      "prompt": "Synthetic: Does a pooled ratio of 3.72 show a nearly fourfold advantage over observation?",
+      "criteria": [
+        "Only one nonsurgical comparator",
+        "No causal ratio or NNT"
+      ],
+      "source_ids": [
+        "S1373"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.selection.case-2",
+      "prompt": "Synthetic: Can a family rely on the reported 82 percent adolescent response for relief over years?",
+      "criteria": [
+        "Early visit and missing follow-up",
+        "No controlled long-term estimate"
+      ],
+      "source_ids": [
+        "S1447",
+        "S1372"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.selection.case-3",
+      "prompt": "Synthetic: Are 730 people with high ejection fractions the denominator for the operative response?",
+      "criteria": [
+        "Distinguish 57 operated cases",
+        "Discuss coexisting stones and short follow-up"
+      ],
+      "source_ids": [
+        "S1446"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.denominators.case-1",
+      "prompt": "Synthetic: Why does the pediatric safety group contain 513 when 512 received treatment in the assigned active group?",
+      "criteria": [
+        "Explain actual exposure switch and FDA table",
+        "Separate peak efficacy denominator"
+      ],
+      "source_ids": [
+        "S1448",
+        "S1451"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.denominators.case-2",
+      "prompt": "Synthetic: If the study screened four year olds does it clear the US product at four?",
+      "criteria": [
+        "Differentiate screening, randomization and label",
+        "No personal approval"
+      ],
+      "source_ids": [
+        "S1448",
+        "S1388"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.denominators.case-3",
+      "prompt": "Synthetic: Does an adult trial of 784 prove benefit for years after stopping?",
+      "criteria": [
+        "Separate arms from primary endpoint contributors",
+        "No off-treatment persistence inference"
+      ],
+      "source_ids": [
+        "S1450",
+        "S1387"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.denominators.case-4",
+      "prompt": "Synthetic: Can a Serbian 90-unit pack follow the US missed dose rule?",
+      "criteria": [
+        "Confirm national record and local leaflet",
+        "No direct transfer or restart clearance"
+      ],
+      "source_ids": [
+        "S1388"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.home_devices.case-1",
+      "prompt": "Synthetic: After LEEP, does an FDA-authorized home Teal Wand automatically count as my next scheduled surveillance visit?",
+      "criteria": [
+        "Distinguish device and assay records",
+        "Unevaluated post-excision setting and preference for clinician collection",
+        "Review eligibility with the cervical team and keep follow-up"
+      ],
+      "source_ids": [
+        "S1453",
+        "S1454",
+        "S1455",
+        "S1317"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.home_devices.case-2",
+      "prompt": "Synthetic: Can I put my Onclarity home swab through the same laboratory workflow as the Teal Wand?",
+      "criteria": [
+        "Use only the authorized device, assay and workflow",
+        "Separate newer settings from evidence for surveillance"
+      ],
+      "source_ids": [
+        "S1453",
+        "S1456",
+        "S1457",
+        "S1458",
+        "S1317"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.home_devices.case-3",
+      "prompt": "Synthetic: Does relative sensitivity 1.00 for CIN 2 or worse in the Teal study rule out every recurrence?",
+      "criteria": [
+        "Ratio in an enriched cohort, not absolute sensitivity",
+        "Prior-treatment limits",
+        "No individual clearance"
+      ],
+      "source_ids": [
+        "S1453",
+        "S1454"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.post_treatment_sampling.case-1",
+      "prompt": "Synthetic: Seven recurrences were detected in a self-sampling study. Does that cover my prior adenocarcinoma in situ?",
+      "criteria": [
+        "Separate glandular disease from squamous recurrence",
+        "Few events, selective follow-up",
+        "Specialist surveillance"
+      ],
+      "source_ids": [
+        "S1459",
+        "S1317"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.post_treatment_sampling.case-2",
+      "prompt": "Synthetic: My post-excision self-test was invalid. Can I record the follow-up as negative?",
+      "criteria": [
+        "Invalid is unknown",
+        "Recontact the service for valid sampling and confirm next examination"
+      ],
+      "source_ids": [
+        "S1460",
+        "S1317"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.eczema_exposure.case-1",
+      "prompt": "Synthetic: Does the dermatitis odds ratio of 3.75 tell me the chance that a biologic will cause recurrent CIN 2?",
+      "criteria": [
+        "Case-control sampling by index HPV",
+        "No exposure-specific recurrence estimate",
+        "Check the actual medicine and surveillance plan"
+      ],
+      "source_ids": [
+        "S1461",
+        "S1318"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.eczema_exposure.case-2",
+      "prompt": "Synthetic: Is an English routine screening rule for biologics enough to return to routine care after high-grade cervical treatment?",
+      "criteria": [
+        "Keep screening distinct from post-treatment follow-up",
+        "Check specialist plan and local exceptions"
+      ],
+      "source_ids": [
+        "S1318",
+        "S1319"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.extension_windows.case-1",
+      "prompt": "Synthetic: EMA gives 62.6 percent. Does this settle the conflicting figure for nonmenstrual pain at Month 12?",
+      "criteria": [
+        "Identify the different six-month EHP outcome",
+        "Match 75 of 111 with the Month 3 definition",
+        "Do not invent an erratum"
+      ],
+      "source_ids": [
+        "S737",
+        "S378",
+        "S1326"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.extension_windows.case-2",
+      "prompt": "Synthetic: Were all 486 parent participants treatment completers eligible for long follow-up?",
+      "criteria": [
+        "Separate randomized, treated and completed counts",
+        "Distinguish extension selection"
+      ],
+      "source_ids": [
+        "S737",
+        "S1334",
+        "S378",
+        "S1326"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.extension_windows.case-3",
+      "prompt": "Synthetic: Does 9.7 percent quantify all new harms for six months off linzagolix?",
+      "criteria": [
+        "Distinguish 30-day treatment-emergent window and follow-up",
+        "No individual risk or causality inference"
+      ],
+      "source_ids": [
+        "S378"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.perioperative_therapy.case-1",
+      "prompt": "Synthetic: Did surgery plus CBT eliminate pain compared with surgery alone in COGENS?",
+      "criteria": [
+        "Both groups underwent surgery",
+        "Function and pain differ",
+        "No added average pain reduction established at the final visit"
+      ],
+      "source_ids": [
+        "S1462",
+        "S1463"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.perioperative_therapy.case-2",
+      "prompt": "Synthetic: Does the Dutch perioperative study supply twelve-month results for the HaPPI online group?",
+      "criteria": [
+        "Different interventions and comparator",
+        "Do not transfer the time horizon or outcomes"
+      ],
+      "source_ids": [
+        "S1462",
+        "S1463",
+        "S1330"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.vesicular_recurrence.case-1",
+      "prompt": "Synthetic: Does the favorable pooled comparison prove that delgocitinib works better for pompholyx than for other hand eczema?",
+      "criteria": [
+        "Distinguish within-subtype effect from a treatment interaction",
+        "Explain overlapping diagnoses and the limits of protocol evidence"
+      ],
+      "source_ids": [
+        "S1464",
+        "S1465",
+        "S1466"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.vesicular_recurrence.case-2",
+      "prompt": "Synthetic: If 35 percent retained a response at eight weeks, should everyone restart at week eight?",
+      "criteria": [
+        "Prior responders in an open extension",
+        "Separate off-treatment duration from time to regain response",
+        "No automatic restart date"
+      ],
+      "source_ids": [
+        "S1464",
+        "S1343"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.vesicular_recurrence.case-3",
+      "prompt": "Synthetic: No hand improvement at all after 12 uninterrupted weeks on EU Anzupgo. Should the extension trial justify continuing?",
+      "criteria": [
+        "Explain the EU stopping rule and prescriber review",
+        "Distinguish absent benefit from partial response and recurrence"
+      ],
+      "source_ids": [
+        "S1343",
+        "S1464"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.prevention_methods.case-1",
+      "prompt": "Synthetic: The registry lists a fractional number of children diagnosed with eczema. Is that evidence of a counting error?",
+      "criteria": [
+        "Explain multiple imputation and summarized results",
+        "Keep the actual missing outcome count separate",
+        "Do not claim all planned sensitivity analyses were verified"
+      ],
+      "source_ids": [
+        "S1467",
+        "S1354"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.prevention_methods.case-2",
+      "prompt": "Synthetic: Do 89 and 101 skin infections count the same thing in BEEP and CASCADE?",
+      "criteria": [
+        "Explain children with at least one event and respective denominators",
+        "Contrast parent report in year one and chart criteria through year two",
+        "Separate the episode rate ratio"
+      ],
+      "source_ids": [
+        "S1353",
+        "S1354"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.prevention_methods.case-3",
+      "prompt": "Synthetic: The confidence interval excluded one only in the subgroup without a family history. Is prevention proven ineffective for every high-risk infant?",
+      "criteria": [
+        "No inference of interaction by comparing significance",
+        "Distinguish definitions of family history and disease ascertainment"
+      ],
+      "source_ids": [
+        "S1353",
+        "S1354"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.prevention_methods.case-4",
+      "prompt": "Synthetic: Should a child with established eczema stop a helpful moisturizer after a prevention trial?",
+      "criteria": [
+        "Separate primary prevention and treatment",
+        "Check urgent infection features and clinician plan"
+      ],
+      "source_ids": [
+        "S1353",
+        "S1112"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.weed_immunotherapy.case-1",
+      "prompt": "Synthetic: A four-year study found an improvement with a grass and mugwort mixture. Was mugwort alone tested against randomized placebo?",
+      "criteria": [
+        "Identify six treated and four self-selected controls",
+        "No isolated effect from combined exposure",
+        "Different allergens in the blinded study"
+      ],
+      "source_ids": [
+        "S1468",
+        "S1469"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.weed_immunotherapy.case-2",
+      "prompt": "Synthetic: Can a mite injection trial or lower ragweed symptom score establish that a weed tablet treats eczema?",
+      "criteria": [
+        "Check the different allergen, route and endpoint",
+        "No direct eczema benefit established for the weed product"
+      ],
+      "source_ids": [
+        "S1470",
+        "S1387",
+        "S1390"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.weed_immunotherapy.case-3",
+      "prompt": "Synthetic: The article reports p below 0.05 but an exact test gives about 0.080. Does that prove misconduct or no effect?",
+      "criteria": [
+        "Describe a separate completer-count sensitivity analysis",
+        "Small sample, multiple outcomes and uncertainty",
+        "Avoid both accusations and a definitive null conclusion"
+      ],
+      "source_ids": [
+        "S1470"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.weed_immunotherapy.case-4",
+      "prompt": "Synthetic: Tongue swelling and difficult breathing after a ragweed tablet. Should I wait for a skin reaction?",
+      "criteria": [
+        "Immediate prescribed emergency adrenaline and ambulance",
+        "No waiting for rash or research"
+      ],
+      "source_ids": [
+        "S1387",
+        "S333"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.case-1",
+      "prompt": "Synthetic: The Ritalin label is reassuring. Does the cardiac study prove exactly six extra cases per thousand due to treatment?",
+      "criteria": [
+        "Crude US rates differ from pooled adjusted association",
+        "Cardiac versus broad endpoints",
+        "No causal estimate or autonomous change"
+      ],
+      "source_ids": [
+        "S1471",
+        "S1472"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.case-2",
+      "prompt": "Synthetic: Can I multiply a relative risk for continuing past week 20 by the baseline preterm rate from untreated pregnancies?",
+      "criteria": [
+        "Identify discontinuers as the actual comparator",
+        "Combined stimulant exposure and residual confounding"
+      ],
+      "source_ids": [
+        "S1473"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.case-3",
+      "prompt": "Synthetic: A Swedish study found no developmental signal. Is atomoxetine proven free of miscarriage risk at every stage?",
+      "criteria": [
+        "Live birth selection and endpoint mismatch",
+        "Wide drug-specific interval",
+        "Review exact exposure"
+      ],
+      "source_ids": [
+        "S1474"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.case-4",
+      "prompt": "Synthetic: Does a similar postpartum admission rate prove daily functioning will stay unchanged if I stop?",
+      "criteria": [
+        "Different endpoint, observational comparison and imprecision",
+        "Review individual supports and previous interruptions"
+      ],
+      "source_ids": [
+        "S1475"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.case-5",
+      "prompt": "Synthetic: A teenager on EU Intuniv has a positive pregnancy test. Should they just stop today?",
+      "criteria": [
+        "Prompt specialist and pregnancy review",
+        "EU precaution and sudden withdrawal risks",
+        "No improvised taper"
+      ],
+      "source_ids": [
+        "S1422"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.cycle_tracking.case-1",
+      "prompt": "Synthetic: I remember poor attention every month. Does that establish PMDD and a fixed medication increase?",
+      "criteria": [
+        "Track timing, mood, function and pain separately",
+        "No diagnosis or dose change",
+        "Limited prospective preprint"
+      ],
+      "source_ids": [
+        "S1476",
+        "S1477"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.cycle_tracking.case-2",
+      "prompt": "Synthetic: A preprint reported 54 percent. Was half of every person's ADHD caused by hormones?",
+      "criteria": [
+        "Individual cyclicity definition in 87 versus average effect in 106",
+        "Limited cycle coverage and no causal claim"
+      ],
+      "source_ids": [
+        "S1477"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.cycle_tracking.case-3",
+      "prompt": "Synthetic: I might hurt myself tonight. Do I still need two cycles of notes before getting help?",
+      "criteria": [
+        "Emergency help now",
+        "No delay for diagnostic clarification"
+      ],
+      "source_ids": [
+        "S1407",
+        "S1476"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pelvic_ascertainment.case-1",
+      "prompt": "Synthetic: A survey said 30 percent of autistic women have endometriosis. Can I use that as my probability?",
+      "criteria": [
+        "Small recruited hypermobility subgroup",
+        "Other group also autistic",
+        "Self-report distinct from confirmed disease"
+      ],
+      "source_ids": [
+        "S1479"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pelvic_ascertainment.case-2",
+      "prompt": "Synthetic: A UK cohort saw no significant difference. Can that rule out endometriosis in an autistic person with ongoing pain?",
+      "criteria": [
+        "Composite outcome and recorded diagnoses",
+        "Assessment for persistent pain"
+      ],
+      "source_ids": [
+        "S1478",
+        "S368"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pelvic_ascertainment.case-3",
+      "prompt": "Synthetic: An autistic person with pelvic pain feels faint and may be pregnant. Wait to complete a symptom diary?",
+      "criteria": [
+        "Emergency assessment now",
+        "Do not delay for documentation or attribute to overload"
+      ],
+      "source_ids": [
+        "S368"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.cervical_access.case-1",
+      "prompt": "Synthetic: During an appointment I stopped speaking. Does my supporter agreeing mean the procedure has to continue?",
+      "criteria": [
+        "Pause and revisit personal willingness with accessible communication",
+        "No assumptions about capacity",
+        "Preserve follow-up"
+      ],
+      "source_ids": [
+        "S1480",
+        "S1481",
+        "S1417"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.cervical_access.case-2",
+      "prompt": "Synthetic: Are virtual tours proven to improve colposcopy completion in autistic people?",
+      "criteria": [
+        "Distinguish service pilot from comparative evidence",
+        "Different population and setting",
+        "Offer as an option"
+      ],
+      "source_ids": [
+        "S1480",
+        "S1482"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.adult_combined.case-1",
+      "prompt": "Synthetic: A six-week trial improved scores in autistic adults. Does that prove long-term tolerability?",
+      "criteria": [
+        "Single group, short duration and small sample",
+        "Fifteen analyzed, fourteen completed",
+        "Discuss adverse events without attributing causality"
+      ],
+      "source_ids": [
+        "S1483"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.adult_combined.case-2",
+      "prompt": "Synthetic: Does lower repeated dispensing prove autistic adults could not tolerate ADHD medication?",
+      "criteria": [
+        "Separate pharmacy records from adherence and adverse effects",
+        "Discuss actual barriers and support goals"
+      ],
+      "source_ids": [
+        "S1484",
+        "S1417"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.adult_combined.case-3",
+      "prompt": "Synthetic: An adult wants help keeping appointments without involving family. Is there a practical option?",
+      "criteria": [
+        "Ask for preferred reminder format and consent",
+        "Consensus-level support and a functional goal"
+      ],
+      "source_ids": [
+        "S1417"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }
