@@ -41,10 +41,10 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | [Ageing, function and rehabilitation](AGEING_REHAB.md) | frailty/falls, polypharmacy, urology, hair/nails, massage/devices, rehabilitation | 21 / 10 / 13 |
 | [Endometriosis, fertility and emerging evidence](ENDOMETRIOSIS.md) | pelvic pain, clinical diagnosis, imaging limits, hormonal/surgical choices, fertility, biomarkers, endometrioma, chocolate cyst, deep endometriosis, adenomyosis, adenomyomectomy, endometrioma in pregnancy, ovarian reserve, AMH after cystectomy, endometriosis MRI, rectosigmoid endometriosis, ureteral endometriosis, incidental endometriosis, CA-125, ovarian cancer concern, EDELWEISS, linzagolix, relugolix, SPIRIT, PRE-EMPT, ESPriT1, endometriosis CBT, HaPPI, EndoFOD, endometriosis bloating | 42 / 20 / 38 |
 | [Learning resources and evidence architecture](ARCHITECTURE.md) | legal textbooks, curricula/CPD, repositories, AI research, decision cards, evaluation design | 25 / 10 / 12 |
-| [Under-five illness, urgent care and procedures](PEDIATRICS.md) | birth/newborn, young-infant fever, jaundice, reflux, croup/wheeze, seizures, dehydration/ORS, ear/urine/limb pain, medicine errors, batteries/magnets, pediatric tests and intervals, hip ultrasound and ossification, preverbal head injury, elemental iron, overlapping supplements, Direct bilirubin in early infancy, Possible nutritional rickets, Umbilical swelling in children | 48 / 20 / 27 |
-| [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans, Apgar score, birth asphyxia, neonatal encephalopathy, minute missing, newborn record, faltering weight, weight-for-length, hearing after screening, middle ear fluid, Russia preventive examinations, Haemoglobin and ferritin under five, Middle ear fluid and words, Incidental patent foramen ovale in children | 65 / 20 / 35 |
+| [Under-five illness, urgent care and procedures](PEDIATRICS.md) | birth/newborn, young-infant fever, jaundice, reflux, croup/wheeze, seizures, dehydration/ORS, ear/urine/limb pain, medicine errors, batteries/magnets, pediatric tests and intervals, hip ultrasound and ossification, preverbal head injury, elemental iron, overlapping supplements, Direct bilirubin in early infancy, Possible nutritional rickets, Umbilical swelling in children, Urine bag specimens and mixed growth, Fever medicines across caregivers | 50 / 20 / 29 |
+| [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans, Apgar score, birth asphyxia, neonatal encephalopathy, minute missing, newborn record, faltering weight, weight-for-length, hearing after screening, middle ear fluid, Russia preventive examinations, Haemoglobin and ferritin under five, Middle ear fluid and words, Incidental patent foramen ovale in children, White pupil and eye alignment, Recurrent ear infections versus persistent fluid, Window falls and furniture tip-overs | 68 / 20 / 38 |
 | [Fontanelles, sutures, skull shape and head growth](FONTANELS.md) | anterior/posterior fontanel, closure variation, sutures/craniosynostosis, head circumference, bulging/sunken/pulsation, positional flattening/torticollis, vitamin D, brain/suture ultrasound, CT/MRI/referral/surgery | 25 / 11 / 12 |
-| [Cranial ultrasound and ventricular enlargement in young children](PEDIATRIC_NEUROSONOGRAPHY.md) | postnatal cranial ultrasound, repeat ventricular measurements, ventriculomegaly, hydrocephalus, intracranial pressure, papilledema, head-growth follow-up, shunt malfunction despite stable ventricles, pediatric hydrocephalus prognosis, shunt or endoscopic third ventriculostomy, pediatric hydrocephalus treatment evidence, acetazolamide and furosemide, nootropic for enlarged ventricles, head circumference velocity, normal pressure hydrocephalus in children, historical neurosurgical opinion, MRI preparation versus completion | 31 / 5 / 12 |
+| [Cranial ultrasound and ventricular enlargement in young children](PEDIATRIC_NEUROSONOGRAPHY.md) | postnatal cranial ultrasound, repeat ventricular measurements, ventriculomegaly, hydrocephalus, intracranial pressure, papilledema, head-growth follow-up, shunt malfunction despite stable ventricles, pediatric hydrocephalus prognosis, shunt or endoscopic third ventriculostomy, pediatric hydrocephalus treatment evidence, acetazolamide and furosemide, nootropic for enlarged ventricles, head circumference velocity, normal pressure hydrocephalus in children, historical neurosurgical opinion, MRI preparation versus completion, Rapid MRI and ventricular monitoring | 32 / 5 / 13 |
 | [Adult urology](UROLOGY.md) | urinary retention, visible blood in urine, kidney infection, acute scrotal pain, UTI prevention, intermittent testicular torsion, scrotal ultrasound, testicular hypermobility, orchidopexy, scrotal exploration | 16 / 1 / 16 |
 | [Gynaecology and cervical screening](GYNAECOLOGY.md) | pelvic pain, pregnancy bleeding, endometriosis, postmenopausal bleeding, cervical HPV testing | 7 / 1 / 4 |
 | [Geriatrics and maintaining independence](GERIATRICS.md) | frailty, falls, delirium, medication reconciliation, fracture prevention | 11 / 1 / 6 |
@@ -196,6 +196,8 @@ Original targeted synthesis excluding sources with explicit unverified AI-use re
 - Direct bilirubin in early infancy: selected evidence only, confirm local practice.
 - Possible nutritional rickets: selected evidence only, confirm local practice.
 - Umbilical swelling in children: selected evidence only, confirm local practice.
+- Urine bag specimens and mixed growth: selected evidence, no individual clearance.
+- Fever medicines across caregivers: selected evidence, no individual clearance.
 
 ### Well-child care, development and prevention under five
 
@@ -208,6 +210,9 @@ Original targeted synthesis excluding sources with explicit unverified AI-use re
 - Haemoglobin and ferritin under five: selected evidence only, confirm local practice.
 - Middle ear fluid and words: selected evidence only, confirm local practice.
 - Incidental patent foramen ovale in children: selected evidence only, confirm local practice.
+- White pupil and eye alignment: selected evidence, no individual clearance.
+- Recurrent ear infections versus persistent fluid: selected evidence, no individual clearance.
+- Window falls and furniture tip-overs: selected evidence, no individual clearance.
 
 ### Fontanelles, sutures, skull shape and head growth
 
@@ -226,6 +231,7 @@ Original English synthesis from selected guideline sections, primary measurement
 - Synthetic behavior checks and source review support maintainership. No clinical validation.
 - General primary-care screening performance cannot estimate risk during specialist follow-up.
 - MRI preparation versus completion: selected evidence only, confirm local practice.
+- Rapid MRI and ventricular monitoring: selected evidence, no individual clearance.
 
 ### Adult urology
 

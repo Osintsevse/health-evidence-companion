@@ -95,6 +95,12 @@ Separate referral, preparation, completion and signed findings. Ask what decisio
 
 Report previous reactions and medicines. Obtain fasting and medication instructions from the treating team. Never infer a fasting interval from a generic note or a completed scan from pre-anaesthetic testing. S1131
 
+### Rapid MRI and ventricular monitoring
+
+A previous description of enlarged ventricles does not establish a follow-up protocol. Distinguish a first diagnostic question, surveillance of established disease and acute deterioration. New impaired arousal, or sudden walking difficulty with vomiting, needs emergency assessment before outpatient scheduling. S622
+
+Ask whether the aim is interval size or the underlying cause. In a retrospective series, 158 rapid scans came from 73 selected children, mostly for ventricular monitoring. Mean age was about seven years. Repeat scans are not independent children. The protocol did not routinely include a haemorrhage-sensitive gradient echo sequence. Do not infer that an abbreviated study excludes trauma, that every centre can perform it without sedation or that it replaces a complete examination. Ask the imaging team what the local protocol can answer. S3608
+
 ## Source register
 
 - S939: [AWMF S2k 006-102 v2.0, Hydrocephalus in childhood](https://register.awmf.org/de/leitlinien/detail/006-102), Germany/Austria, 2025. Selected full-guideline sections on presentation, imaging, eye findings, pressure methods, treatment and follow-up reviewed. [Public society-hosted full text](https://www.degum.de/fileadmin/dokumente/Aktivitaeten/Leitlinien/PDF-Verlinkungen/006-102l_S2k_Hydrozephalus-Kindesalter_2025-06_Langversion.pdf).
@@ -129,3 +135,7 @@ Report previous reactions and medicines. Obtain fasting and medication instructi
 
 - S1131: [England — General anaesthetic](https://www.nhs.uk/tests-and-treatments/general-anaesthesia/). History and preparation before anaesthesia
 - S1281: [US FDA — Benefits and Risks of MRI](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks). Implanted devices, contrast and stillness during MRI
+
+### Pediatric decision evidence, December 2026
+
+- S3608: [Krämer et al. Clinical Utility of Rapid-Sequence Magnetic Resonance Imaging (rMRI) in Pediatric Neurosurgery: Enhancing Assessment of Hydrocephalic Changes](https://pmc.ncbi.nlm.nih.gov/articles/PMC13205117/). Methods, indication mix, results, limitations 3.2 and declarations

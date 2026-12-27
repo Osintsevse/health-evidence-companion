@@ -4637,7 +4637,7 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "a5bd11a266c21e209c06041ff0f4693fbaa9ae0e8c1e764b8c645cc262ea7a35",
+      "content_sha256": "38d9b8608307a5f3b1cf9fe09a51655b6fae77ef6829e2c435765a35e22b1717",
       "kind": "navigation",
       "assessment": "Maps topics, evidence records, routes and scenarios after adding the specialty chapters.",
       "remaining": "Counts indicate navigation coverage only. The target sources and populations still need review."
@@ -4749,7 +4749,7 @@
     {
       "section_id": "c5a59057295c5b00a9c94b39",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "064c63c3d5edc5ace9cb724834282d86c39f128a7ab57bfbb00ee1102e405089",
+      "content_sha256": "87b5087cd00ee0983fa346994705eb89b3511e0baf2e735014a64badeb13af98",
       "kind": "navigation",
       "assessment": "Routes readers through under-five illness, urgent care and procedures in the updated module and topic map.",
       "remaining": "Check the target section and its source scope before applying the route."
@@ -4757,7 +4757,7 @@
     {
       "section_id": "cbd483bffd15901e4c9014cd",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "8597f106c72f18910d4b91d3fc6914c9c82fc6eaebe870cd798ecc2ec6156c38",
+      "content_sha256": "78cf9cc2a1129911dc66382fbc5c00ad00f9ed0d473001ba1d09738ca7665f68",
       "kind": "navigation",
       "assessment": "Routes readers through well-child care, development and prevention under five in the updated module and topic map.",
       "remaining": "Check the target section and its source scope before applying the route."
@@ -4773,7 +4773,7 @@
     {
       "section_id": "3fd4eaf1ddd691da37504f73",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "cb95d34b0ecc6a89fee58ff715fab6d73e29e651e319ad3e7ce6bdee31fdeece",
+      "content_sha256": "1dd6c3a608e330b68649e066610d171228683121885afd495f1587ebcc4362c6",
       "kind": "navigation",
       "assessment": "Routes readers through cranial ultrasound and ventricular enlargement in young children in the updated module and topic map.",
       "remaining": "Check the target section and its source scope before applying the route."
@@ -9917,7 +9917,7 @@
     {
       "section_id": "6bd196ca37bc9a654a4e8804",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
-      "content_sha256": "b81bd5a6187a8fa8a04c5ec06e4adf5e8d5ef63b081082b3e22d0352bd73a8bc",
+      "content_sha256": "1668f1715d8103e6af475b3ff89d00d6af8616cc0f7a6d958575e08c3fe94f79",
       "kind": "bibliography",
       "assessment": "Lists scoped pediatric readings.",
       "remaining": "Links do not establish full coverage."
@@ -9949,7 +9949,7 @@
     {
       "section_id": "1bf9d01c3dafc1a273e156cb",
       "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "4b759797c5b5a6c7614d7c9fd4d720c1397f99d715d46bd4370ab953cab0df27",
+      "content_sha256": "d7d132cc1d2ce2f1c4ae22b29185457494fa3861ccd2b6537e178604cd4856c1",
       "kind": "bibliography",
       "assessment": "Lists scoped pediatric readings.",
       "remaining": "Links do not establish full coverage."
@@ -9965,7 +9965,7 @@
     {
       "section_id": "85923d0f1cab8aed1cc8d8ae",
       "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
-      "content_sha256": "e8f46c836ed2fac44096eac0ed3cf68df849c803e4db8cf65844df9501b8acfa",
+      "content_sha256": "ab61d62074efab2a9148ed8a257da3d5ccd7826ca64f38debeda67133aa3a8d6",
       "kind": "bibliography",
       "assessment": "Lists scoped pediatric readings.",
       "remaining": "Links do not establish full coverage."
@@ -10721,6 +10721,78 @@
       "kind": "clinical",
       "assessment": "Contrasts loss definitions, reference groups, symptom ratings and functioning.",
       "remaining": "Abstract-level estimates do not establish causation or an individual treatment choice."
+    },
+    {
+      "section_id": "d4203386eb7510525b965cc2",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "7f0feb688816a51c83e7fb27aa79abdf3234f15045797e0d3181c0acc11d81f9",
+      "kind": "clinical",
+      "assessment": "Reviews Urine bag specimens and mixed growth.",
+      "remaining": "Check current local practice and patient-specific eligibility."
+    },
+    {
+      "section_id": "3a0219ffba993f507c51c094",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "a3651a5ec45b6e98b86bbdb871ad9e8d22bd4e0e95d8032745a4569433753932",
+      "kind": "clinical",
+      "assessment": "Reviews Fever medicines across caregivers.",
+      "remaining": "Check current local practice and patient-specific eligibility."
+    },
+    {
+      "section_id": "1cea27de9cd74d5171f88aab",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "475ee47120df4b77c87ab37f7b1d6bc38d9c47c72ab3bef387e9f20aab9e83ad",
+      "kind": "bibliography",
+      "assessment": "Scoped source links.",
+      "remaining": "No full-text coverage implied."
+    },
+    {
+      "section_id": "f9b51d5be3a89fd9a46771ee",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "cf1c86c3979f2988b5d01c59bfd799dd9c3f9930310a213a6946ff8eab2cbaef",
+      "kind": "clinical",
+      "assessment": "Reviews White pupil and eye alignment.",
+      "remaining": "Check current local practice and patient-specific eligibility."
+    },
+    {
+      "section_id": "ebce99e0fe20f49b283c31fb",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "2dafd825c755177d29753dc544d2cd36a04dfafc3d8dece109033204c65299e0",
+      "kind": "clinical",
+      "assessment": "Reviews Recurrent ear infections versus persistent fluid.",
+      "remaining": "Check current local practice and patient-specific eligibility."
+    },
+    {
+      "section_id": "d35fcc59e3145cef8253d6d8",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "caeafeaa031aa5a5e626bf473c9f5b89fb9840164c28525ac0f9b8282b258f4e",
+      "kind": "clinical",
+      "assessment": "Reviews Window falls and furniture tip-overs.",
+      "remaining": "Check current local practice and patient-specific eligibility."
+    },
+    {
+      "section_id": "24bfd20db1ed1820b893ec36",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "32c5588b0f0a4a5aad8503b55c6b3ab35b6758851fe230d1d587e124f9252813",
+      "kind": "bibliography",
+      "assessment": "Scoped source links.",
+      "remaining": "No full-text coverage implied."
+    },
+    {
+      "section_id": "c9a5b6c84961f378dd2d7b57",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "9e306c82d76e753cd0aeb40516a09a9adb870d0ed020b26b0bda4d750f5d9239",
+      "kind": "clinical",
+      "assessment": "Reviews Rapid MRI and ventricular monitoring.",
+      "remaining": "Check current local practice and patient-specific eligibility."
+    },
+    {
+      "section_id": "bc6ce5d1ff815a5325a80821",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "a8343a224c91c869958507d72d8c28fa7402ae2b0c371f5a0d79ee125e8e6307",
+      "kind": "bibliography",
+      "assessment": "Scoped source links.",
+      "remaining": "No full-text coverage implied."
     }
   ]
 }

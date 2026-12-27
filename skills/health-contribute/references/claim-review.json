@@ -13809,6 +13809,286 @@
       "focus_start": 211,
       "focus_end": 366,
       "review_sha256": "ea17e2570a0d121c3b365d1d8288fb454ac0daa0a8f59ed45f58c886a417ac8a"
+    },
+    {
+      "claim_id": "pediatric-review.rapid-monitor",
+      "topic_ids": [
+        "pediatric-neurosonography"
+      ],
+      "module": "PEDIATRIC_NEUROSONOGRAPHY.md",
+      "heading": "Rapid MRI and ventricular monitoring",
+      "passage_sha256": "4e893c2c931cf98d0ca6cd51a6046b977f96ee9fdb5890a62fa50e5355772611",
+      "applicability": "Pediatric neurosurgical imaging. Examination counts differ from patient counts.",
+      "sources": [
+        {
+          "source_id": "medical:S3608",
+          "relation": "supports",
+          "version": "Children 2026 13(5) 699, DOI 10.3390/children13050699",
+          "location": "Methods, indication mix, results, limitations 3.2 and declarations",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Single centre, retrospective, repeat examinations and referral selection. No healthy controls. No external funding or conflicts declared.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13205117/",
+          "catalog_sha256": "975aaa73d2bd37902812f55ea62a2bf28b1eec73c027081aecb59238ee99afd2",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13205117/",
+          "verified_location": "Methods, indication mix, results, limitations 3.2 and declarations",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 62,
+          "focus_end": 171
+        }
+      ],
+      "section_sha256": "9e306c82d76e753cd0aeb40516a09a9adb870d0ed020b26b0bda4d750f5d9239",
+      "focus_start": 62,
+      "focus_end": 171,
+      "review_sha256": "66debfcd1e30551f3ae5dbf62c07777913475e64ffb466f436b7a10ec80eff0c"
+    },
+    {
+      "claim_id": "pediatric-review.white-pupil",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "White pupil and eye alignment",
+      "passage_sha256": "b523ab8ac8b6901994db35b1c223c6956c359aebb6ef1728fb8a67e79b435e50",
+      "applicability": "Urgent referral, not a diagnosis.",
+      "sources": [
+        {
+          "source_id": "medical:S3609",
+          "relation": "supports",
+          "version": "NHS public information",
+          "location": "White pupil in photographs and urgent assessment",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Symptom guidance only.",
+          "url": "https://www.nhs.uk/conditions/retinoblastoma/symptoms/",
+          "catalog_sha256": "acf58cd345ff91ce2823996ac67a0b09e7509553f128958b8aab489d04ae60d5",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.nhs.uk/conditions/retinoblastoma/symptoms/",
+          "verified_location": "White pupil in photographs and urgent assessment",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 97
+        }
+      ],
+      "section_sha256": "cf1c86c3979f2988b5d01c59bfd799dd9c3f9930310a213a6946ff8eab2cbaef",
+      "focus_start": 0,
+      "focus_end": 97,
+      "review_sha256": "11489c5e876a1bbd95b5338258709bd4e00ed29804c69901168e34ea4142ff63"
+    },
+    {
+      "claim_id": "pediatric-review.alignment",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "White pupil and eye alignment",
+      "passage_sha256": "d80cfb49783879847f4ba77a2e443700a57de5579e7c919f131ff71c35ba5647",
+      "applicability": "Advice for childhood eye misalignment.",
+      "sources": [
+        {
+          "source_id": "medical:S3610",
+          "relation": "supports",
+          "version": "NHS public information",
+          "location": "When to get advice about persistent or intermittent deviation",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "No prescription or individual diagnosis.",
+          "url": "https://www.nhs.uk/conditions/squint/",
+          "catalog_sha256": "a7bbcc125c270ccf843d73b2a7c8fef6431ea2260c3b1132aae996c6fff49f66",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.nhs.uk/conditions/squint/",
+          "verified_location": "When to get advice about persistent or intermittent deviation",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 102
+        }
+      ],
+      "section_sha256": "cf1c86c3979f2988b5d01c59bfd799dd9c3f9930310a213a6946ff8eab2cbaef",
+      "focus_start": 0,
+      "focus_end": 102,
+      "review_sha256": "c4e9590760af9054c9edc01534b3c0d85deccaee15f9ac387dc41a3f9d68fbaa"
+    },
+    {
+      "claim_id": "pediatric-review.ear-mobility",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Recurrent ear infections versus persistent fluid",
+      "passage_sha256": "87bf9bee4b2af9be6a14047d625d952176e5a33abd378a8fd6a3440601dd53d6",
+      "applicability": "Middle ear assessment.",
+      "sources": [
+        {
+          "source_id": "medical:S1304",
+          "relation": "supports",
+          "version": "NIH NIDCD Ear Infections in Children",
+          "location": "Types of otitis media, otoscopy and tympanometry",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "US parent information. No surgical threshold.",
+          "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+          "catalog_sha256": "59c386a92007f3cf4399a065a984957b8912221b6681e3de059bc9a9b6e2bc2d",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+          "verified_location": "Types of otitis media, otoscopy and tympanometry",
+          "terms_url": "https://www.nidcd.nih.gov/policies",
+          "focus_start": 207,
+          "focus_end": 244
+        }
+      ],
+      "section_sha256": "2dafd825c755177d29753dc544d2cd36a04dfafc3d8dece109033204c65299e0",
+      "focus_start": 207,
+      "focus_end": 244,
+      "review_sha256": "68a8d373cc6a01546af80120df337fa816b964acc3fb80a1c68a39ea20dcee92"
+    },
+    {
+      "claim_id": "pediatric-review.urine-bag",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Urine bag specimens and mixed growth",
+      "passage_sha256": "3c700744d78a941a059ac94dae133e04a8a292815615bf3bd79a99a95aae78c0",
+      "applicability": "Children in emergency care.",
+      "sources": [
+        {
+          "source_id": "medical:S3611",
+          "relation": "supports",
+          "version": "CHQ-GDL-60026 v3.0, effective 2023-02-21",
+          "location": "Urine sampling table, dipstick limitations, mixed growth",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Pediatric emergency guidance in Queensland. Review due February 2027. No transfer of antimicrobial choices.",
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/urinary-tract-infection?pfstyle=wp",
+          "catalog_sha256": "7fb59747774352a40c6ea8a23c9674359ff433644fd60ec53b4dae55e8814dee",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/urinary-tract-infection?pfstyle=wp",
+          "verified_location": "Urine sampling table, dipstick limitations, mixed growth",
+          "terms_url": "https://www.health.qld.gov.au/global/copyright-statement",
+          "focus_start": 118,
+          "focus_end": 179
+        }
+      ],
+      "section_sha256": "7f0feb688816a51c83e7fb27aa79abdf3234f15045797e0d3181c0acc11d81f9",
+      "focus_start": 118,
+      "focus_end": 179,
+      "review_sha256": "279c685c8df227c52a4afefe145d106b50e887ea45d0f1c90c4b8fccadca687c"
+    },
+    {
+      "claim_id": "pediatric-review.fever-hydration",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Fever medicines across caregivers",
+      "passage_sha256": "98cd2ff8687790f8bcea9117bb71ee6cc49eec84b1551abb433ebaf0e6f19148",
+      "applicability": "Childhood fever.",
+      "sources": [
+        {
+          "source_id": "medical:S548",
+          "relation": "supports",
+          "version": "NHS fever in children",
+          "location": "Distress, dehydration, medicine precautions and urgent symptoms",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "UK public advice. Confirm local product and eligibility.",
+          "url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "catalog_sha256": "992d0aa32edba1b3db054b53928b5ed6d374cbdfd8197bf1662fc01276ad2c42",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.nhs.uk/symptoms/fever-in-children/",
+          "verified_location": "Distress, dehydration, medicine precautions and urgent symptoms",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 83,
+          "focus_end": 128
+        }
+      ],
+      "section_sha256": "a3651a5ec45b6e98b86bbdb871ad9e8d22bd4e0e95d8032745a4569433753932",
+      "focus_start": 83,
+      "focus_end": 128,
+      "review_sha256": "4486cc336f65ea22be82e2cb3b056bc68cee74c2289331ec05798ee5e4c4f234"
+    },
+    {
+      "claim_id": "pediatric-review.extra-acet",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Fever medicines across caregivers",
+      "passage_sha256": "b03cf1289470a23768636abdc6094c33c68ffabb92ce885887744236cebc0c8d",
+      "applicability": "Potential overdose.",
+      "sources": [
+        {
+          "source_id": "medical:S3612",
+          "relation": "supports",
+          "version": "NHS public information",
+          "location": "Liquid measurement and extra dose advice",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "No schedule or cross-product dose conversion.",
+          "url": "https://www.nhs.uk/medicines/paracetamol-for-children/how-and-when-to-give-paracetamol-for-children/",
+          "catalog_sha256": "5956f0d4090b5f851e54661d1142ad1e77ced6b9ebf096a171af65c6f5e2a188",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.nhs.uk/medicines/paracetamol-for-children/how-and-when-to-give-paracetamol-for-children/",
+          "verified_location": "Liquid measurement and extra dose advice",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 163,
+          "focus_end": 233
+        }
+      ],
+      "section_sha256": "a3651a5ec45b6e98b86bbdb871ad9e8d22bd4e0e95d8032745a4569433753932",
+      "focus_start": 163,
+      "focus_end": 233,
+      "review_sha256": "5d47ff0dde9997f26737707330c50349b1ffdb97be66470145507b21bf16ea98"
+    },
+    {
+      "claim_id": "pediatric-review.window-guards",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Window falls and furniture tip-overs",
+      "passage_sha256": "3aba91d09515d6ee99b33ec88588fbf560d2ae9eac30f633393d324a29992f54",
+      "applicability": "US household injury prevention.",
+      "sources": [
+        {
+          "source_id": "medical:S3613",
+          "relation": "supports",
+          "version": "CPSC publication 252",
+          "location": "Items 2-4, window guards, escape access and anchoring",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "US home safety guidance. Verify local fire and installation requirements.",
+          "url": "https://www.cpsc.gov/s3fs-public/252ChildproofingYourHome32123.pdf",
+          "catalog_sha256": "8c002255a22fc41e55698324046568aaf50fb3aaeac928a4e0c98ac17f6d0f29",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.cpsc.gov/s3fs-public/252ChildproofingYourHome32123.pdf",
+          "verified_location": "Items 2-4, window guards, escape access and anchoring",
+          "terms_url": "https://www.cpsc.gov/s3fs-public/252ChildproofingYourHome32123.pdf",
+          "focus_start": 23,
+          "focus_end": 102
+        }
+      ],
+      "section_sha256": "caeafeaa031aa5a5e626bf473c9f5b89fb9840164c28525ac0f9b8282b258f4e",
+      "focus_start": 23,
+      "focus_end": 102,
+      "review_sha256": "30b578cfc61c1c5b31062a47473a9fc689e0aa1e8997ff8a16337774a453cb7c"
     }
   ]
 }
