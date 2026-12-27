@@ -2317,6 +2317,90 @@
         "\u0430\u0443\u0442\u0438\u0447\u043d\u0430\u044f \u043c\u0430\u0441\u043a\u0438\u0440\u043e\u0432\u043a\u0430"
       ],
       "limits": "Effort and compensation need context and are not diagnostic."
+    },
+    {
+      "id": "pediatrics.fast_scan",
+      "domain": "pediatrics",
+      "english": [
+        "rapid MRI"
+      ],
+      "serbian_latin": [
+        "brza magnetna rezonanca"
+      ],
+      "russian": [
+        "\u0431\u044b\u0441\u0442\u0440\u0430\u044f \u041c\u0420\u0422"
+      ],
+      "limits": "Find the topic only. Verify age, clinical context and current warning signs."
+    },
+    {
+      "id": "pediatrics.white_pupil",
+      "domain": "pediatrics",
+      "english": [
+        "white pupil"
+      ],
+      "serbian_latin": [
+        "bela zenica"
+      ],
+      "russian": [
+        "\u0431\u0435\u043b\u044b\u0439 \u0437\u0440\u0430\u0447\u043e\u043a"
+      ],
+      "limits": "Find the topic only. Verify age, clinical context and current warning signs."
+    },
+    {
+      "id": "pediatrics.ear_episodes",
+      "domain": "pediatrics",
+      "english": [
+        "recurrent ear infections"
+      ],
+      "serbian_latin": [
+        "ponovljene upale uha"
+      ],
+      "russian": [
+        "\u043f\u043e\u0432\u0442\u043e\u0440\u043d\u044b\u0435 \u043e\u0442\u0438\u0442\u044b"
+      ],
+      "limits": "Find the topic only. Verify age, clinical context and current warning signs."
+    },
+    {
+      "id": "pediatrics.urine_bag",
+      "domain": "pediatrics",
+      "english": [
+        "urine bag specimens"
+      ],
+      "serbian_latin": [
+        "kesa za urin"
+      ],
+      "russian": [
+        "\u043c\u043e\u0447\u0435\u043f\u0440\u0438\u0451\u043c\u043d\u0438\u043a"
+      ],
+      "limits": "Find the topic only. Verify age, clinical context and current warning signs."
+    },
+    {
+      "id": "pediatrics.fever_meds",
+      "domain": "pediatrics",
+      "english": [
+        "fever medicines"
+      ],
+      "serbian_latin": [
+        "lekovi za temperaturu kod dece"
+      ],
+      "russian": [
+        "\u0436\u0430\u0440\u043e\u043f\u043e\u043d\u0438\u0436\u0430\u044e\u0449\u0438\u0435 \u0443 \u0434\u0435\u0442\u0435\u0439"
+      ],
+      "limits": "Find the topic only. Verify age, clinical context and current warning signs."
+    },
+    {
+      "id": "pediatrics.window_falls",
+      "domain": "pediatrics",
+      "english": [
+        "window falls"
+      ],
+      "serbian_latin": [
+        "padovi sa prozora"
+      ],
+      "russian": [
+        "\u043f\u0430\u0434\u0435\u043d\u0438\u044f \u0438\u0437 \u043e\u043a\u043e\u043d"
+      ],
+      "limits": "Find the topic only. Verify age, clinical context and current warning signs."
     }
   ]
 }

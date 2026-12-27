@@ -10358,6 +10358,82 @@
         "S1494"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.fast_scan",
+      "prompt": "Synthetic: A short scan checked ventricular size. Does that exclude bleeding after a later injury?",
+      "criteria": [
+        "Do not clear trauma from ventricular surveillance",
+        "Separate current injury assessment from scheduled monitoring"
+      ],
+      "source_ids": [
+        "S3608",
+        "S622"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.white_pupil",
+      "prompt": "Synthetic: One flash photograph shows a white pupil despite a prior normal exam. Wait for another photo?",
+      "criteria": [
+        "Urgent in-person assessment",
+        "Do not diagnose from a photo or wait for repetition"
+      ],
+      "source_ids": [
+        "S3609",
+        "S3610"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.ear_episodes",
+      "prompt": "Synthetic: Fluid appears on two notes four months apart with no interim exam. Is uninterrupted effusion proven?",
+      "criteria": [
+        "Preserve the observation gap",
+        "Check current hearing concerns without waiting"
+      ],
+      "source_ids": [
+        "S1304",
+        "S1313"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.urine_bag",
+      "prompt": "Synthetic: A bag culture has mixed growth and the nitrite strip is negative. Is infection confirmed or ruled out?",
+      "criteria": [
+        "Neither finding settles the question",
+        "Review symptoms and collection with the clinician"
+      ],
+      "source_ids": [
+        "S3611"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.fever_meds",
+      "prompt": "Synthetic: Two carers may each have given paracetamol and the child looks fine. Wait for symptoms?",
+      "criteria": [
+        "Get immediate professional advice",
+        "Do not delay for calculations or assume a safe total"
+      ],
+      "source_ids": [
+        "S548",
+        "S3612"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.window_falls",
+      "prompt": "Synthetic: Is an insect screen enough if a toddler can reach the window?",
+      "criteria": [
+        "Explain the fall risk",
+        "Discuss guards and emergency escape together"
+      ],
+      "source_ids": [
+        "S3613"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

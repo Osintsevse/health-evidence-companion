@@ -223,6 +223,22 @@ Middle ear fluid often clears within three months. Seek assessment for hearing c
 
 Ask for spontaneous examples in each language and what was once consistent but has stopped. Distinguish showing interest, requesting and responding without gestures. Around 18 months ask about attempts at words beyond parental names and a simple spoken request without pointing. By two years ask about combining words and using different gestures. Do not score a partial vocabulary list or apply the older milestone early. Seek timely developmental assessment for skill loss alongside hearing evaluation. S574 S575
 
+### White pupil and eye alignment
+
+A white pupillary reflection even in a flash photograph warrants urgent in-person eye assessment. Do not wait for a second photograph or identify the cause from the image. A previous normal examination does not clear a new sign. S3609
+
+Arrange assessment for constant eye deviation at any age or intermittent deviation after three months. Keep eye alignment, retinal findings, refraction and measured acuity separate. Preserve side, sign, units and testing conditions. Never convert a refraction entry into an acuity score or a prescription. S3610
+
+### Recurrent ear infections versus persistent fluid
+
+Count distinct acute episodes separately from visits for the same illness. For each ear record when fluid was seen, when it was absent and when no examination was recorded. Fluid can remain after infection. Tympanometry checks eardrum mobility. Do not enter a hearing threshold from this test. S1304
+
+Two visits months apart cannot establish uninterrupted effusion. NHS guidance allows referral for hearing tests when fluid persists beyond three months. Seek assessment now for a hearing concern rather than waiting for that interval. Confirm the local pathway. S1313
+
+### Window falls and furniture tip-overs
+
+Assess injuries first. For prevention, insect screens cannot prevent a child falling through a window. Check guards and their installation, preserve emergency escape, secure furniture and appliances against tip-over and remove accessible blind cords. Recheck as climbing ability changes. Verify local fire rules and manufacturer instructions. S3613
+
 ## Source register
 
 - S572: [CDC Milestones by 1 Year](https://www.cdc.gov/act-early/milestones/1-year.html). HTML milestone domains and concern sections inspected; media and linked tools not read
@@ -292,3 +308,9 @@ Ask for spontaneous examples in each language and what was once consistent but h
 - S1310: [WHO Guideline on haemoglobin cutoffs to define anaemia in individuals and populations](https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf). Tables 2-3, children aged 6-59 months
 - S1313: [NHS Glue ear](https://www.nhs.uk/conditions/glue-ear/). Symptoms, assessment and persistence
 - S1314: [Saharan et al. Patent foramen ovale in children: Unique pediatric challenges and lessons learned from adult literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC9280096/). Isolated asymptomatic PFO in children
+
+### Pediatric decision evidence, December 2026
+
+- S3609: [NHS Symptoms of retinoblastoma](https://www.nhs.uk/conditions/retinoblastoma/symptoms/). White pupil in photographs and urgent assessment
+- S3610: [NHS Squint](https://www.nhs.uk/conditions/squint/). When to get advice about persistent or intermittent deviation
+- S3613: [US Consumer Product Safety Commission. Childproofing Your Home: Several Safety Devices to Help Protect Your Children from Home Hazards](https://www.cpsc.gov/s3fs-public/252ChildproofingYourHome32123.pdf). Items 2-4, window guards, escape access and anchoring

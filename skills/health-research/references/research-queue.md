@@ -91,3 +91,9 @@ Completed targeted assessments are in the six clinical chapters. The following a
 
 - DEV-1. S1489-S1491 add miscarriage and daily function. Compare the Norwegian ADHD-only sample with the Danish common reference, separating odds and risk. Verify gestational exposure time matching in a permitted full report and seek larger prospective data on function. The Swedish ADHD outcome belongs with S1474, not guanfacine.
 - CIN-2. S1492-S1494 distinguish autistic screening experience, colposcopy attendance and return after treatment. Check privacy and availability of rescheduling. Seek autism-specific comparative outcomes including procedure completion, consent, distress and result delivery.
+
+### 2026-12-27 · PED-DEC-6 · Scoped pediatric follow-up complete
+
+- S3608 Methods, Results and section 3.2 distinguish repeated ventricular monitoring from injury exclusion. S3609 urgent white reflex and S3610 age-specific alignment assessment complement S1304 tympanometry and S1313 hearing concerns. S3611 collection and dipstick sections cover unreliable urine results. S548 and S3612 address hydration and duplicated medication. S3613 items 2-4 address window safety.
+- Six synthetic retrieval checks reached the intended heading in the checkout and family skill. Adult fever and unresolved newborn screening retained separate results. Clinical coverage, label validation and package build passed locally. No clinical validation.
+- Remaining work: compare age-stratified abbreviated imaging protocols with full diagnostic sequences in independent prospective cohorts. Check for a successor to CHQ-GDL-60026 v3.0 in February 2027 before extending the Australian pathway.
