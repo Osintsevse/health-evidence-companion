@@ -14,6 +14,18 @@ import knowledge_search
 
 
 class ClinicalCoverageTests(unittest.TestCase):
+    def test_umbilical_red_flags_and_incidental_echo_routes_stay_distinct(self):
+        data = json.loads((ROOT / 'knowledge/clinical/routes.json').read_text(encoding='utf-8'))
+        routes = {row['id']: row for row in data['routes']}
+        urgent = ' '.join(routes['pediatrics-acute.umbilical']['escalation']).lower()
+        for sign in ('persistent severe abdominal pain', 'nausea', 'vomiting', 'keep feeds down',
+                     'increased swelling with skin colour change', 'pass stool', 'pass gas'):
+            self.assertIn(sign, urgent)
+        self.assertIn('any one', urgent)
+        echo = ' '.join(routes['pediatrics-care.incidental-pfo']['escalation']).lower()
+        self.assertNotIn('hernia', echo)
+        self.assertIn('respiratory distress', echo)
+
     def test_baseline_clinical_followup_links_to_exact_evidence(self):
         def load(path):
             return json.loads((ROOT / path).read_text(encoding='utf-8'))

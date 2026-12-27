@@ -5042,7 +5042,8 @@
         "Do not infer resolution from an omitted finding."
       ],
       "escalation": [
-        "Emergency jaundice with poor feeding/response, abnormal breathing/temperature or first24h"
+        "Emergency jaundice with poor feeding/response, abnormal breathing/temperature or first24h",
+        "At the US routine 2-4 week visit, direct or conjugated bilirubin at least 1 mg/dL requires urgent pediatric gastroenterology contact. Never delay assessment of current danger signs."
       ],
       "source_ids": [
         "S566",
@@ -7866,13 +7867,13 @@
         "Age, current symptoms, exact report and specialist plan"
       ],
       "actions": [
-        "Distinguish a stable umbilical bulge from new pain or vomiting."
+        "Check for each emergency sign first. Ask about change in swelling, skin colour, pain, feeding, nausea, vomiting, stool and gas."
       ],
       "avoid": [
         "Do not infer resolution from an omitted finding."
       ],
       "escalation": [
-        "Emergency care for severe pain, vomiting with umbilical hernia or acute respiratory distress."
+        "Seek emergency care immediately for ANY one of these with an umbilical hernia: persistent severe abdominal pain, nausea, vomiting, inability to keep feeds down, increased swelling with skin colour change, inability to pass stool or inability to pass gas. Do not wait for multiple signs."
       ],
       "source_ids": [
         "S1312"
@@ -7891,10 +7892,10 @@
         "Verify isolated incidental anatomy and the cardiology plan."
       ],
       "avoid": [
-        "Do not infer resolution from an omitted finding."
+        "Do not apply isolated PFO advice to an atrial septal defect or other cardiac disease."
       ],
       "escalation": [
-        "Emergency care for severe pain, vomiting with umbilical hernia or acute respiratory distress."
+        "Acute respiratory distress or sudden blue or grey lips require emergency care. Route current symptoms through emergency assessment without attributing them to an incidental finding."
       ],
       "source_ids": [
         "S1314"
