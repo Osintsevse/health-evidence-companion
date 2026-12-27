@@ -260,6 +260,38 @@ Keep the EHP-30 core and modular outcomes separate. The COGENS authors describe 
 
 Several subscales were modeled separately. Do not generalize to every quality-of-life measure or promise meaningful benefit for an individual. The intervention also involved more professional contact. These findings concern patients selected for surgery and cannot establish persistence of the HaPPI effect at six or twelve months. Continue medical evaluation of new or worsening symptoms regardless of psychological support. [S1462, S1463, S1330]
 
+## Endometrioma recurrence on ultrasound and repeat surgery
+
+Start with what changed since the postoperative scan. Ask about pain, function, the appearance and trajectory of the cyst, prior operations on each ovary and the timing of pregnancy plans. A Korean centre followed 756 selected patients with stage III or IV disease for at least five years. All had an initially clear postoperative scan. Over a median 85.5 months, 211/756 met the imaging definition of recurrence and 63/756 underwent another operation. The corresponding five-year Kaplan–Meier estimates were 15.5% and 2.9%. The imaging rule even allowed two smaller cyst diameters to add up to 20 mm. This research definition supplies no surgical threshold. S1520
+
+Ask what a second operation would accomplish now. Weigh pain relief or access to follicles against the potential loss of ovarian reserve, especially after bilateral or repeat procedures. A recurrence alone cannot establish a live-birth advantage from surgery before assisted reproduction. A changing or atypical mass needs its own specialist assessment. S363 S1324 S1520
+
+## Why the comparison group matters after conservative surgery
+
+PRE-EMPT compared two active contraceptive strategies. A separate review asked whether suppression begun within six weeks of ovary-sparing surgery reduced clinical or imaging recurrence compared with placebo or observation. Across 14 studies with 1,766 participants, the pooled risk ratio was 0.41 (95% CI 0.26–0.65). The randomized subset gave 0.44 (0.30–0.66, 11 trials, 1,302 participants). For endometrioma specifically, six studies with 927 participants gave a much less precise 0.49 (0.16–1.46, I² 85%). The overall estimate cannot predict an individual cyst recurrence, a repeat operation or a live birth. S379 S1525
+
+For someone deferring pregnancy, discuss prevention goals, tolerability and a review plan. For someone trying to conceive now, clarify the proposed benefit and time cost before assuming suppression improves fertility. The Korean cohort counted treatment time accrued before recurrence. An early recurrence itself curtails that time, so the observed association with shorter use cannot define a mandatory minimum duration. S363 S1520 S1525
+
+## Adenomyosis and pretreatment before frozen embryo transfer
+
+Ask whether the proposed delay is meant to relieve symptoms, improve clinical pregnancy rates or increase live births. In a Tehran trial of ultrasound-diagnosed adenomyosis, 140 participants were randomized equally to hormonal endometrial preparation alone or with prior GnRH agonist treatment. After nine cancellations and one participant who did not proceed, live births numbered 13/65 and 14/65 respectively. These are analyzed groups. The study planned its sample around clinical pregnancy and cannot establish equivalent live-birth outcomes. S1521
+
+The trial concerned first or second frozen transfers in patients aged 30–45 with a normal uterine cavity. Severe endometriosis and recurrent implantation failure were excluded. Ask the fertility team how well those conditions match the proposed use, what evidence addresses the patient's actual outcome and what a delay would cost. Avoid extending the result to every transfer protocol or to isolated extrauterine endometriosis. S367 S1521
+
+## What would count as success after hysterectomy?
+
+Agree on separate targets for uterine bleeding, pain during activity, daily function and medication use. In Swedish records for 1,074 patients with endometriosis undergoing total hysterectomy for benign disease, the odds ratio for prescribed analgesic use in the three years after versus the three years before surgery was 1.0 (95% CI 0.8–1.2). This compares time periods within the endometriosis group. Prescriptions cannot identify the pain source, actual consumption or an individual's symptom change. S1524
+
+Discuss irreversible loss of the ability to carry a pregnancy, management of visible extrauterine disease, the separate decision about ovarian conservation and a plan if pain persists. The registry comparison establishes neither a guarantee of cure nor futility, and cannot decide whether to remove ovaries. S363 S1524
+
+## Do studies of ADHD and autism estimate the same person's endometriosis risk?
+
+A genetic analysis used European-ancestry summary data for endometriosis (21,779 cases among 470,866 participants) and ADHD (38,691 among 225,534). The estimated genetic correlation of 0.21 describes shared genetic variation across traits. It gives no percentage chance of disease and does not identify who has both diagnoses. S1522
+
+A Japanese claims study asked a different question across generations. By age three, autism codes were recorded for 102/3,496 firstborn children of mothers with endometriosis and 720/26,524 without maternal endometriosis. The adjusted odds ratio was 1.04 (95% CI 0.84–1.29). Later recognition falls outside that window. These data cannot estimate endometriosis incidence in autistic adults. S1523
+
+For a person seeking help with cyclical pelvic pain, document timing, interference with activities and barriers to examination. Offer a written symptom history and agree how to pause the visit. Investigate the symptoms on their own merits. A same-person risk estimate would need separately identified endometriosis, comparable follow-up and attention to differences in referral and diagnostic access. S363 S1417 S1440 S1478 S1479 S1522 S1523
+
 ## Source register
 
 - S361: [WHO: Endometriosis](https://www.who.int/news-room/fact-sheets/detail/endometriosis). Direct official full fact sheet inspected: overview, symptoms, causes, diagnosis, treatment, burden and WHO response.

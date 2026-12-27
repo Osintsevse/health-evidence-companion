@@ -12949,3 +12949,227 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Distinguish reachability, return after treatment and the population assigned to reminders.
 - Checked: 2026-12-27
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1520 - Choi et al. — Recurrence, Reoperation, Pregnancy Rates, and Risk Factors for Recurrence after Ovarian Endometrioma Surgery: Long-Term Follow-Up of 756 Women
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9971436/
+- Region: South Korea
+- Reading status: Read selected published full text via PMC / Europe PMC, 2023. Methods on surgical selection, ultrasound definitions and postoperative medication. Results, Table 1 and Figures 2–4. DOI 10.3349/ymj.2022.0278.
+- Purpose: Compare recurrent imaging findings with reoperation over long follow-up.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1521 - Eslami Moayed et al. — Pregnancy outcomes in women with adenomyosis, undergoing artificial endometrial preparation with and without gonadotropin-releasing hormone agonist pretreatment in frozen embryo transfer cycles: An RCT
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10407916/
+- Region: Iran
+- Reading status: Read selected published full text via PMC / Europe PMC, 2023. Methods on eligibility, outcomes and sample size. Figure 1 and Table 2. DOI 10.18502/ijrm.v21i6.13635.
+- Purpose: Assess applicability of adenomyosis pretreatment before frozen transfer.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1522 - Li et al. — Deciphering the shared genetic architecture between female reproductive disorders and psychiatric disorders
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12910984/
+- Region: European-ancestry datasets
+- Reading status: Read selected published full text via PMC / Europe PMC, 2026. Data sources, Table 1 and Figure 2 with linkage disequilibrium score regression results. DOI 10.1186/s13048-026-01970-w.
+- Purpose: Separate ADHD genetic correlation from clinical co-occurrence.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1523 - Furukawa et al. — Association of maternal endometriosis with autism spectrum disorder in offspring: a retrospective cohort study
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12866551/
+- Region: Japan
+- Reading status: Read selected published full text via PMC / Europe PMC, 2025. Methods on eligibility, claims outcome and age window. Results and Table 2. DOI 10.1186/s12884-025-08454-7.
+- Purpose: Distinguish maternal exposure and child outcomes from adult comorbidity.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1524 - Brunes et al. — Impact of hysterectomy on analgesic, psychoactive and neuroactive drug use in women with endometriosis: nationwide cohort study
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7984057/
+- Region: Sweden
+- Reading status: Read selected published full text via PMC / Europe PMC, 2021. Methods on registry measures, Figure 1, Table 2, limitations and disclosures. DOI 10.1111/1471-0528.16469.
+- Purpose: Distinguish before and after prescription records from symptom outcomes.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1525 - Zakhari et al. — Endometriosis recurrence following post-operative hormonal suppression: a systematic review and meta-analysis
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7781224/
+- Region: International evidence synthesis
+- Reading status: Read selected published full text via PMC / Europe PMC, 2021. Search methods, Figure 2, subgroup and sensitivity analyses, risk of bias and disclosures. DOI 10.1093/humupd/dmaa033.
+- Purpose: Compare suppression with observation or placebo and examine phenotype uncertainty.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1560 - Eichenfield LF et al. Infections in Dupilumab Clinical Trials in Atopic Dermatitis: A Comprehensive Pooled Analysis (2019). doi 10.1007/s40257-019-00445-7
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/
+- Region: Multinational
+- Reading status: Read abstract Methods and Results, plain language summary and funding disclosures.
+- Purpose: Separate serious infections, oral herpes and combined clinically important herpesvirus outcomes in adults.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1561 - Kennoki, Nohata and Nakamori. Impaired Human Papillomavirus (HPV) Clearance in a Patient on Upadacitinib for Atopic Dermatitis: A Case of Refractory Genital Warts Resolved After Drug Withdrawal (2025). doi 10.7759/cureus.97974
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12743636/
+- Region: Japan
+- Reading status: Read abstract, case presentation, Figure 1 caption and discussion including cointerventions and clinical course after withdrawal.
+- Purpose: Separate wart response on local therapy from cervical endpoints and consider confounding.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1562 - Hansen A, Brans R and Sonsmann F. Allergic contact dermatitis to rubber accelerators in protective gloves: Problems, challenges, and solutions for occupational skin protection (2021). doi 10.5414/ALX02265E
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8561832/
+- Region: Germany
+- Reading status: Read vulcanization discussion, patch test selection by Table 2 and protective glove alternatives by Table 3 including nursing tasks.
+- Purpose: Identify residual accelerator exposure and protect workers during investigation.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1563 - Punchihewa, Palmer and Nixon. Allergic contact dermatitis to Compositae: an Australian case series (2022). doi 10.1111/cod.14162
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9542089/
+- Region: Australia
+- Reading status: Read abstract, Table 1 and discussion of relevance and sources of plant contact in referrals from 2011 to 2020.
+- Purpose: Distinguish patch test positivity from relevant dermatitis and identify personal products as an exposure.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1564 - Pezzolo et al. Efficacy and Safety of Delgocitinib and Its Impact on Patient’s Perspective for Moderate-to-severe Chronic Hand Eczema in Adults: A 16-week Real-world Prospective Multicentre Study (2026). doi 10.2340/actadv.v106.adv-2026-0765
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13642238/
+- Region: Italy
+- Reading status: Read primary objective and statistical analysis, efficacy results around Table II, subtype results by Figure 2, maintenance analysis among responders by week 12 and conflicts of interest.
+- Purpose: Compare observed visit denominators, clearance and relative improvement in vesicular disease.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1540 - Hull et al. (2019) — Development and Validation of the Camouflaging Autistic Traits Questionnaire (CAT-Q) (doi:10.1007/s10803-018-3792-6)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6394586/
+- Region: International online sample
+- Reading status: Read abstract and Results, Table 1 and Exploratory Analyses, and summary of invariance testing.
+- Purpose: Camouflaging dimensions across self-report groups.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1541 - Cook, Hull & Mandy (2024) — Improving Diagnostic Procedures in Autism for Girls and Women: A Narrative Review (doi:10.2147/ndt.s372723)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10926859/
+- Region: UK, narrative review
+- Reading status: Read camouflaging discussion and concluding diagnostic recommendations, especially recommendations 7–9.
+- Purpose: Costs of compensation, variation across contexts and coexisting mental health presentations.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1542 - Bougoure et al. (2026) — Measuring autistic burnout: A psychometric validation of the AASPIRE Autistic Burnout Measure in autistic adults (doi:10.1177/13623613251355255)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12717295/
+- Region: International online sample, predominantly Australia
+- Reading status: Read recruitment and Figure 1, follow-up burnout question, ROC analyses and Figure 3, Discussion on depression and limitations.
+- Purpose: Discrimination against self-classification, uncertain responses and overlap with depression.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1543 - MacLennan, O'Brien & Tavassoli (2022) — In Our Own Words: The Complex Sensory Experiences of Autistic Adults (doi:10.1007/s10803-021-05186-3)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9213348/
+- Region: UK-led online study
+- Reading status: Read abstract, thematic results on control, tolerance and management, especially Adaptations.
+- Purpose: Sensory diversity, environmental choices and practical adjustment discussions.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1544 - Romualdez, Walker & Remington (2021) — Autistic adults’ experiences of diagnostic disclosure in the workplace: Decision-making and factors associated with outcomes (doi:10.1177/23969415211022955)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9620671/
+- Region: UK
+- Reading status: Read Methods, participants, Results, Figure 1 and accounts of varied disclosure outcomes.
+- Purpose: Consent, selectivity and trade-offs when discussing workplace support.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1545 - Halmøy et al. (2022) — Dialectical behavioral therapy-based group treatment versus treatment as usual for adults with attention-deficit hyperactivity disorder: a multicenter randomized controlled trial (doi:10.1186/s12888-022-04356-6)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9706966/
+- Region: Norway
+- Reading status: Read abstract Results, Methods on assessment timing, participant flow Figure 1 and Discussion of BRIEF-A, DERS and uncontrolled follow-up.
+- Purpose: Different comparative outcomes for executive functioning and emotion regulation at 14 weeks.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1546 - Kuehner & Nayman (2021) — Premenstrual Exacerbations of Mood Disorders: Findings and Knowledge Gaps (doi:10.1007/s11920-021-01286-0)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8502143/
+- Region: International review
+- Reading status: Read Diagnostic Issues, differentiation of PMDD and PME of mood disorders and conclusions.
+- Purpose: Symptom-specific prospective comparison and lack of a standard PME change threshold.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1547 - Frey et al. (2022) — A DSM-5-based tool to monitor concurrent mood and premenstrual symptoms: the McMaster Premenstrual and Mood Symptom Scale (MAC-PMSS) (doi:10.1186/s12905-022-01678-1)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8969316/
+- Region: Canada
+- Reading status: Read abstract Methods and Results, prospective two-month charting, mood correlations and Discussion.
+- Purpose: Rationale for monitoring baseline mood symptoms alongside menstrual changes.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1548 - Young et al. (2020) — Females with ADHD: An expert consensus statement taking a lifespan approach providing guidance for the identification and treatment of attention-deficit/hyperactivity disorder in girls and women (doi:10.1186/s12888-020-02707-9)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7422602/
+- Region: UK expert consensus
+- Reading status: Reviewed diagnostic assessment excerpts and Table 3 on multiple settings, impairment and norms.
+- Purpose: Contextual assessment of persistent ADHD features in girls and women.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1585 - Bergqvist et al. Predictors for regression and progression of actively surveilled cervical intraepithelial neoplasia grade 2 (2025), doi 10.1111/aogs.15032
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11919748/
+- Region: Finland
+- Reading status: Read eligibility, outcome definitions, results and progression risk table.
+- Purpose: Interpret lesion extent, referral cytology and selection for CIN2 surveillance.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1586 - Frayle et al. Predictive biomarkers for regression in women undergoing active surveillance for CIN2, Italian multicenter cohort, doi 10.1002/ijc.70104
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12670340/
+- Region: Italy
+- Reading status: Read the structured study summary and reported eligibility and odds estimates via Europe PMC.
+- Purpose: Distinguish regression odds from personal probabilities or proof of clearance.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1587 - Clarke et al. Recommendations for Use of p16/Ki67 Dual Stain for Management of Individuals Testing Positive for Human Papillomavirus (2024), doi 10.1097/LGT.0000000000000802
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11331430/
+- Region: United States
+- Reading status: Read dual stain recommendations for follow-up after abnormal screening, colposcopy and treatment, including exceptions.
+- Purpose: Identify high-risk exceptions before using negative dual stain in HPV-positive follow-up.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1580 - EMA. Pseudoephedrine-containing medicinal products, EU referral on PRES and RCVS (2024)
+- URL: https://www.ema.europa.eu/en/medicines/human/referrals/pseudoephedrine-containing-medicinal-products
+- Region: European Union
+- Reading status: Read patient and professional safety instructions and restrictions.
+- Purpose: Recognize emergency neurological symptoms during decongestant use and identify contraindications.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1584 - Penagos et al. Duration of Allergen Immunotherapy for Long-Term Efficacy in Allergic Rhinoconjunctivitis (2018), doi 10.1007/s40521-018-0176-2
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6132438/
+- Region: International
+- Reading status: Read the review of the Naclerio ragweed withdrawal trial and discussion on nasal challenge and clinical outcomes.
+- Purpose: Distinguish response to challenge from symptoms after stopping injections.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1581 - FDA. Welchol (colesevelam hydrochloride), US prescribing information (2021), section 7.1
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/022362s029%2C021176s049lbl.pdf
+- Region: United States
+- Reading status: Read indication and drug interaction table, oral contraceptives and clinical pharmacology.
+- Purpose: Check interaction timing for the named oral contraceptives.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1582 - Reference Values for Gallbladder Ejection Fraction in a Healthy Indian Cohort Using Fatty Meal Hepatobiliary Scintigraphy (2025), doi 10.4103/ijnm.ijnm_24_25
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12503180/
+- Region: India
+- Reading status: Read meal composition, protocol, percentile definition and results.
+- Purpose: Distinguish a local reference limit from a treatment threshold.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1583 - Chu and McGrath. Is abnormal gallbladder ejection fraction hokum? Retrospective chart review (2021), doi 10.4103/wjnm.wjnm_117_20
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8488886/
+- Region: United States
+- Reading status: Read methods and postoperative results by scan category, including missing assessments.
+- Purpose: Compare documented follow-up with headline rates.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)

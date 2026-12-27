@@ -1,6 +1,6 @@
 {
   "name": "health-evidence-companion",
-  "version": "0.22.0",
+  "version": "0.23.0",
   "description": "Evidence-based medical and adult psychological education with separate private-record workflows.",
   "author": {
     "name": "Osintsevse",
@@ -55,7 +55,7 @@
       },
       "onboardingSkill": "./skills/health-explain/SKILL.md",
       "publication": {
-        "release_notes": "Version 0.22.0 expands reproductive health, eczema, weed pollen allergy, biliary disorders, autism and ADHD."
+        "release_notes": "Version 0.23.0 adds cross-specialty evidence, medicine safety checks and smaller searchable reference catalogs."
       }
     }
   }

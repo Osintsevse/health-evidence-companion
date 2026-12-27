@@ -3996,7 +3996,8 @@
         "Compare the precise jurisdiction-specific label and distinguish authorization, reimbursement and stock.",
         "Identify US Myfembree nonhormonal contraception wording versus EU Ryeqo first-month and subsequent-use wording; do not blend them. S373 S374",
         "Explain duration limits, bone monitoring, pregnancy and interaction issues at a category level; defer personal changes to the treating clinician.",
-        "State that the reviewed Yselty overview supports the endometriosis add-back indication but is not a complete SmPC check. S375"
+        "State that the reviewed Yselty overview supports the endometriosis add-back indication but is not a complete SmPC check. S375",
+        "Consult the biliary chapter for jaundice or concurrent oral contraception and colesevelam."
       ],
       "avoid": [
         "Self-directed conversion between products, depot formulations or add-back regimens",
@@ -4013,7 +4014,8 @@
         "S374",
         "S372",
         "S375",
-        "S371"
+        "S371",
+        "S1581"
       ]
     },
     {
@@ -4034,7 +4036,9 @@
         "Explain relevant organ complications, reserve effects and the possibility of persistent pain; specialist expertise matters. S366",
         "Clarify that hysterectomy and ovary removal are separate decisions and neither guarantees removal of all pain contributors. S363",
         "Discuss postoperative options and reassess overlapping pain causes; use PRE-EMPT without claiming one hormone universally prevents recurrence. S379",
-        "Flag the NICE/ESHRE difference about the objective of preoperative GnRH treatment instead of issuing a universal medication rule."
+        "Flag the NICE/ESHRE difference about the objective of preoperative GnRH treatment instead of issuing a universal medication rule.",
+        "Compare scan recurrence with reoperation and pain separately",
+        "Separate analgesic dispensing from symptom relief"
       ],
       "avoid": [
         "Guaranteeing cure from complete excision or hysterectomy",
@@ -4050,7 +4054,11 @@
         "S366",
         "S363",
         "S379",
-        "S387"
+        "S387",
+        "S1324",
+        "S1520",
+        "S1525",
+        "S1524"
       ]
     },
     {
@@ -4071,7 +4079,8 @@
         "Explain that pain-directed ovarian suppression does not improve pregnancy rates while attempting conception. S363",
         "Present selected mild-disease surgical evidence with its narrow population and continuing-pregnancy outcome. S380",
         "Avoid routine endometrioma surgery solely to improve ART live birth; discuss ovarian harm, pain and follicle-access exceptions with specialists.",
-        "Discuss fertility preservation as an option with uncertain eventual benefit, rather than a universal requirement or guarantee."
+        "Discuss fertility preservation as an option with uncertain eventual benefit, rather than a universal requirement or guarantee.",
+        "Count live births against randomization and account for cancellations"
       ],
       "avoid": [
         "Predicting infertility from stage or a diagnosis alone",
@@ -4084,7 +4093,9 @@
         "Urgent organ/symptom pathway takes priority if red flags emerge."
       ],
       "source_ids": [
-        "S363"
+        "S363",
+        "S367",
+        "S1521"
       ]
     },
     {
@@ -4140,7 +4151,8 @@
         "For EPiC1, explain the single-arm feasibility design, small sample and neuropathy; no DIY use or cure claim. S381",
         "For AMY109, report the small phase 1 study and subsequent in-house development discontinuation; do not invent its cause. S382 S383",
         "For proposed saliva testing, keep current independent validation/applicability unresolved; do not quote restricted-report metrics. Distinguish local innovation access from universal endorsement. S361 S385",
-        "State access limitations and request a full protocol/regulatory source before making a stronger claim."
+        "State access limitations and request a full protocol/regulatory source before making a stronger claim.",
+        "Distinguish genetic correlation from same-person diagnoses and offspring outcomes"
       ],
       "avoid": [
         "Equating a biomarker association or machine-learning score with a diagnosis",
@@ -4159,7 +4171,14 @@
         "S385",
         "S386",
         "S644",
-        "S681"
+        "S681",
+        "S363",
+        "S1478",
+        "S1479",
+        "S1522",
+        "S1523",
+        "S1417",
+        "S1440"
       ]
     },
     {
@@ -8210,7 +8229,8 @@
       "actions": [
         "Identify US age and pregnancy-goal differences, adequate visibility and canal constraints. G01 G03",
         "Explain that US testing varies by age and test strategy. Review follow-up milestones and escalation. G02",
-        "Distinguish England programme requirements for lesion size, review and follow-up. G05"
+        "Distinguish England programme requirements for lesion size, review and follow-up. G05",
+        "Preserve HPV16 and high-grade exceptions despite negative dual stain"
       ],
       "avoid": [
         "Treating a missing canal result as negative",
@@ -8224,7 +8244,8 @@
         "S1501",
         "S1502",
         "S1503",
-        "S1505"
+        "S1505",
+        "S1587"
       ]
     },
     {
@@ -8240,7 +8261,8 @@
       ],
       "actions": [
         "Separate pooled two-year lesion changes from later registry cancer outcomes. G07 G08",
-        "Explain differing denominators, definitions, initial selection and subsequent treatment. G07 G08"
+        "Explain differing denominators, definitions, initial selection and subsequent treatment. G07 G08",
+        "Check prior treatment exclusions and separate regression from HPV clearance"
       ],
       "avoid": [
         "Interpreting the pooled progression rate as invasive cancer",
@@ -8252,7 +8274,9 @@
       "source_ids": [
         "S1507",
         "S1508",
-        "S1501"
+        "S1501",
+        "S1586",
+        "S1587"
       ]
     },
     {
@@ -8465,7 +8489,8 @@
       "actions": [
         "Suspect eczema herpeticum with abruptly appearing painful groups of similar blisters or erosions on eczema, even without fever.",
         "Arrange emergency evaluation now and flag periocular disease for ophthalmology.",
-        "Oral sores and widespread blistering after a new drug can signal a severe drug reaction."
+        "Oral sores and widespread blistering after a new drug can signal a severe drug reaction.",
+        "Prioritize spreading painful sores even without fever"
       ],
       "avoid": [
         "Do not delay for photos, swabs or response to antibiotics.",
@@ -8482,7 +8507,8 @@
         "S1112",
         "S1117",
         "S478",
-        "S488"
+        "S488",
+        "S1560"
       ]
     },
     {
@@ -8778,7 +8804,9 @@
       "actions": [
         "Separate cumulative irritation, delayed contact allergy and an immediate reaction to latex protein.",
         "Reduce avoidable exposure with occupational health while maintaining protective equipment and hygiene.",
-        "Discuss dermatologist-led patch tests and relevant workplace exposures for persistent disease."
+        "Discuss dermatologist-led patch tests and relevant workplace exposures for persistent disease.",
+        "Check accelerators even in latex-free gloves",
+        "Separate airborne symptoms from delayed plant contact"
       ],
       "avoid": [
         "No deliberate re-exposure or DIY patch tests.",
@@ -8794,7 +8822,10 @@
         "S1348",
         "S1349",
         "S1124",
-        "S177"
+        "S177",
+        "S1562",
+        "S1468",
+        "S1563"
       ]
     },
     {
@@ -8887,7 +8918,8 @@
       "actions": [
         "Distinguish atopic disease from chronic hand eczema of mixed causes.",
         "Review medicine-specific precautions and monitoring, including tuberculosis and hepatitis screening for oral upadacitinib.",
-        "Include combined hormonal contraception, major surgery and immobility in clot risk review."
+        "Include combined hormonal contraception, major surgery and immobility in clot risk review.",
+        "Review the systemic agent and cervical plan separately from wart treatment"
       ],
       "avoid": [
         "Do not rank across trials or apply systemic JAK estimates directly to a cream.",
@@ -8909,7 +8941,10 @@
         "S1361",
         "S1362",
         "S522",
-        "S1270"
+        "S1270",
+        "S1318",
+        "S1461",
+        "S1561"
       ]
     },
     {
@@ -9043,7 +9078,8 @@
       "actions": [
         "Identify potential interference and measurement limits",
         "Separate a reference range from treatment prediction",
-        "Check edition before interpreting GBEF"
+        "Check edition before interpreting GBEF",
+        "Match meal or infusion and timing to the reporting laboratory"
       ],
       "avoid": [
         "Declaring a nonvisualized gallbladder has zero ejection",
@@ -9058,7 +9094,8 @@
         "S3603",
         "S1369",
         "S1370",
-        "S1382"
+        "S1382",
+        "S1582"
       ]
     },
     {
@@ -9182,7 +9219,10 @@
       "actions": [
         "Distinguish prevention or dissolution from treatment of unexplained pain",
         "Check the local label",
-        "Review method-specific eligibility with a clinician"
+        "Review method-specific eligibility with a clinician",
+        "Escalate jaundice and check the specific product warning",
+        "Check oral contraception and exact bile acid binder timing",
+        "Check suspected biliary emergencies before drug timing."
       ],
       "avoid": [
         "Importing a foreign dosing schedule",
@@ -9199,7 +9239,10 @@
         "S1378",
         "S1379",
         "S369",
-        "S1073"
+        "S1073",
+        "S373",
+        "S1581",
+        "S1085"
       ]
     },
     {
@@ -9254,7 +9297,8 @@
       "actions": [
         "Check monitoring station and taxon",
         "Map timing, travel and medicine use",
-        "Consider overlapping triggers and asthma assessment"
+        "Consider overlapping triggers and asthma assessment",
+        "Separate delayed plant contact dermatitis from immediate seasonal symptoms."
       ],
       "avoid": [
         "Inferring personal exposure from a regional forecast",
@@ -9270,7 +9314,9 @@
         "S1392",
         "S1400",
         "S21",
-        "S297"
+        "S297",
+        "S1563",
+        "S1338"
       ]
     },
     {
@@ -9360,7 +9406,10 @@
       "actions": [
         "Compare nasal steroid and oral H1 options",
         "Distinguish decongestant rebound and steroid onset",
-        "Review impairment and escalation needs"
+        "Review impairment and escalation needs",
+        "Emergency care for sudden severe headache during pseudoephedrine use",
+        "Follow the asthma rescue plan before checking systemic beta agonist interactions",
+        "Check additive sedation without abrupt guanfacine withdrawal"
       ],
       "avoid": [
         "Applying a limit to the wrong class",
@@ -9381,7 +9430,11 @@
         "S1398",
         "S1405",
         "S1406",
-        "S1407"
+        "S1407",
+        "S1580",
+        "S1436",
+        "S297",
+        "S1422"
       ]
     },
     {
@@ -9401,7 +9454,8 @@
       "actions": [
         "Link symptoms to relevant sensitization",
         "Review specific contraindications, supervised first dose, trained rescue and interruptions",
-        "Separate initiating from established treatment"
+        "Separate initiating from established treatment",
+        "Check beta blockers before treatment while preserving emergency epinephrine use"
       ],
       "avoid": [
         "Treating acute symptoms with immunotherapy",
@@ -9438,7 +9492,8 @@
       "actions": [
         "Explain composite score and uncertainty",
         "Separate safety and efficacy populations",
-        "Cross-check chronology"
+        "Cross-check chronology",
+        "Separate off-treatment challenge from seasonal response"
       ],
       "avoid": [
         "Cross-product rankings from separate trials",
@@ -9455,7 +9510,10 @@
         "S333",
         "S1486",
         "S1487",
-        "S1488"
+        "S1488",
+        "S1584",
+        "S1449",
+        "S1450"
       ]
     },
     {
@@ -9587,7 +9645,8 @@
       "actions": [
         "Explore the cost of coping across settings and seek an adult assessment when indicated",
         "Distinguish positive and negative predictive values from an individual probability",
-        "Review depression and anxiety and the timing of attention changes"
+        "Review depression and anxiety and the timing of attention changes",
+        "Ask about compensatory effort and recovery across settings"
       ],
       "avoid": [
         "Confirming or excluding a condition from online scores or masking",
@@ -9607,7 +9666,10 @@
         "S1425",
         "S1439",
         "S1440",
-        "S1423"
+        "S1423",
+        "S1540",
+        "S1541",
+        "S1548"
       ]
     },
     {
@@ -9661,7 +9723,9 @@
         "Check pain, constipation, feeding, sleep, seizures, medication effects and bullying",
         "Identify what happens before and after distress",
         "Offer accessible communication and environmental support linked to the person's goals",
-        "When discussing an intervention, distinguish measured performance from participation in ordinary life"
+        "When discussing an intervention, distinguish measured performance from participation in ordinary life",
+        "Assess loss of function and depression alongside possible burnout",
+        "Treat abrupt new speech change as an emergency"
       ],
       "avoid": [
         "Assuming deliberate misconduct",
@@ -9680,7 +9744,11 @@
         "S1423",
         "S1424",
         "S1048",
-        "S1440"
+        "S1440",
+        "S1542",
+        "S804",
+        "S1407",
+        "S793"
       ]
     },
     {
@@ -9698,7 +9766,8 @@
         "Discuss behavioral parent training and classroom support in US preschool care",
         "Discuss combined care and accommodations in older learners and practical supports and CBT for adults",
         "Verify age and formulation against local authorization",
-        "Compare active treatment groups on specified outcomes"
+        "Compare active treatment groups on specified outcomes",
+        "Agree on sensory adjustments without requiring disclosure"
       ],
       "avoid": [
         "Transferring national age thresholds or product rules",
@@ -9716,7 +9785,9 @@
         "S1413",
         "S1416",
         "S1417",
-        "S1434"
+        "S1434",
+        "S1543",
+        "S1544"
       ]
     },
     {
@@ -9774,7 +9845,8 @@
         "Check immediate risk before comparing labels",
         "Verify current local product and discuss urgent adverse effects or interacting medicines with the clinician",
         "Distinguish suicidal ideation from suicide attempts and separate the evidence populations",
-        "Check for possible liver injury on atomoxetine even when there is a history of eczema or biliary symptoms"
+        "Check for possible liver injury on atomoxetine even when there is a history of eczema or biliary symptoms",
+        "Check the weed pollen chapter for seasonal combinations and preserve asthma rescue care."
       ],
       "avoid": [
         "Cross-trial ranking from pooled counts",
@@ -9790,7 +9862,10 @@
         "S1423",
         "S1435",
         "S1436",
-        "S415"
+        "S415",
+        "S1422",
+        "S1580",
+        "S297"
       ]
     },
     {
@@ -9941,7 +10016,8 @@
       ],
       "actions": [
         "Compare selection, measured outcome and duration",
-        "Identify uncontrolled studies"
+        "Identify uncontrolled studies",
+        "Count documented follow-up within each scan group"
       ],
       "avoid": [
         "Interpreting descriptive response as causal benefit"
@@ -9955,7 +10031,8 @@
         "S1373",
         "S1374",
         "S1372",
-        "S1365"
+        "S1365",
+        "S1583"
       ]
     },
     {
@@ -10070,7 +10147,9 @@
       ],
       "actions": [
         "Separate infection, persistence and recurrent histology",
-        "Compare applicable screening guidance with existing surveillance"
+        "Compare applicable screening guidance with existing surveillance",
+        "Check immune exclusions before using observational estimates",
+        "Do not infer CIN2 recurrence from infection composites or wart case reports."
       ],
       "avoid": [
         "Applying an association to one medicine",
@@ -10082,7 +10161,11 @@
       "source_ids": [
         "S1461",
         "S1318",
-        "S1319"
+        "S1319",
+        "S1585",
+        "S1502",
+        "S1560",
+        "S1561"
       ]
     },
     {
@@ -10161,7 +10244,8 @@
       "actions": [
         "Separate label review from research outcomes",
         "Identify selected responders and open retreatment",
-        "Check whether a subtype interaction was actually demonstrated"
+        "Check whether a subtype interaction was actually demonstrated",
+        "Check denominators at each visit and who maintained full treatment"
       ],
       "avoid": [
         "Restarting from a median",
@@ -10177,7 +10261,8 @@
         "S1465",
         "S1466",
         "S1343",
-        "S1112"
+        "S1112",
+        "S1564"
       ]
     },
     {
@@ -10311,7 +10396,8 @@
       "actions": [
         "Offer prospective recording if feasible",
         "Separate emotional and attention trajectories",
-        "Discuss individual pattern with clinician"
+        "Discuss individual pattern with clinician",
+        "Track mood between periods and changes in functioning throughout each cycle"
       ],
       "avoid": [
         "Assuming a fixed peak",
@@ -10325,7 +10411,10 @@
       "source_ids": [
         "S1476",
         "S1477",
-        "S1407"
+        "S1407",
+        "S1546",
+        "S1547",
+        "S1443"
       ]
     },
     {
@@ -10343,7 +10432,8 @@
       "actions": [
         "Screen for urgent causes",
         "Review pelvic symptoms independently",
-        "Identify composite and within-autism comparisons"
+        "Identify composite and within-autism comparisons",
+        "Separate genetic correlation and intergenerational studies from same-person prevalence."
       ],
       "avoid": [
         "Inferring endometriosis from painful periods",
@@ -10357,7 +10447,9 @@
       "source_ids": [
         "S368",
         "S1478",
-        "S1479"
+        "S1479",
+        "S1522",
+        "S1523"
       ]
     },
     {
@@ -10413,7 +10505,8 @@
       "actions": [
         "Review benefit and harms independently",
         "Offer chosen reminders and consent-based support",
-        "Differentiate trials from dispensing records"
+        "Differentiate trials from dispensing records",
+        "Separate emotional regulation from executive outcomes"
       ],
       "avoid": [
         "Using a registry to rank medicines",
@@ -10428,7 +10521,8 @@
         "S1484",
         "S1417",
         "S1407",
-        "S1485"
+        "S1485",
+        "S1545"
       ]
     }
   ]

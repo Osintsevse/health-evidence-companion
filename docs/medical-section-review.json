@@ -4637,7 +4637,7 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "a5bd11a266c21e209c06041ff0f4693fbaa9ae0e8c1e764b8c645cc262ea7a35",
+      "content_sha256": "0fda4f1df424f5a85d779f3bc64f1a5d95271289842f2800350586982cfd7d1b",
       "kind": "navigation",
       "assessment": "Maps topics, evidence records, routes and scenarios after adding the specialty chapters.",
       "remaining": "Counts indicate navigation coverage only. The target sources and populations still need review."
@@ -10721,6 +10721,174 @@
       "kind": "clinical",
       "assessment": "Contrasts loss definitions, reference groups, symptom ratings and functioning.",
       "remaining": "Abstract-level estimates do not establish causation or an individual treatment choice."
+    },
+    {
+      "section_id": "7445305882ab5be3469708c8",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "70d6fd9a67c7b9dae9bdcd85b607958169f00832e997314bf6a75871592bf152",
+      "kind": "clinical",
+      "assessment": "Imaging recurrence and repeat surgery.",
+      "remaining": "No operative trigger or live birth benefit follows from the scan alone."
+    },
+    {
+      "section_id": "b79480d19f0404ab110a36ce",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "1262db30d572ce30f33fbdffdc7d4d8280b6bedd58a4f72fd61c60e04156aec0",
+      "kind": "clinical",
+      "assessment": "Comparators for postoperative suppression.",
+      "remaining": "The endometrioma subgroup remains imprecise."
+    },
+    {
+      "section_id": "c8613daf17f0d685e56beeca",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "4a459f5e3fee9cd509fe96cd2c24986fa31296a59f086212eb0a410e861a46b5",
+      "kind": "clinical",
+      "assessment": "Pregnancy and live birth after transfer.",
+      "remaining": "Exclusions and cancellations restrict generalization."
+    },
+    {
+      "section_id": "1295a96fc14c4740c5287529",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "13d93010a7e072a89ae4516ccb14eb20c5c3edfa4b62579eee95391f29d6062e",
+      "kind": "clinical",
+      "assessment": "Symptoms versus dispensed analgesics.",
+      "remaining": "Individual pain response remains unknown."
+    },
+    {
+      "section_id": "3868501bd1b5bf02ae4ccdb6",
+      "canonical_module": "knowledge/clinical/ENDOMETRIOSIS.md",
+      "content_sha256": "1dfb1e9b7bad198c18f51177983ab129f8b762d63df121fc5b991b850d64db50",
+      "kind": "clinical",
+      "assessment": "Genetic and cross-generation associations.",
+      "remaining": "Neither design estimates prevalence in an individual with both conditions."
+    },
+    {
+      "section_id": "cad45070c113d32c000b9ced",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "0566712f13859a25390a5314f7510ec6691be7f6b3b3fe02d6e9915db063507f",
+      "kind": "clinical",
+      "assessment": "Lesion size and surveillance selection.",
+      "remaining": "Immunosuppressed patients were excluded."
+    },
+    {
+      "section_id": "ca7490742195c29144085bb9",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "854da5db574415fc947c191f7b550243872e42a8478a5f78fa3594719db9dde0",
+      "kind": "clinical",
+      "assessment": "Sample type and triage exceptions.",
+      "remaining": "Biomarker associations cannot replace follow-up."
+    },
+    {
+      "section_id": "a51b06ca50c32157be1c73e7",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "cc5993c43aecd761783db078acdcbe5d793e9a5e9a7f96e17b3f2ed87ce48123",
+      "kind": "clinical",
+      "assessment": "Acute warning signs and pooled trial outcomes.",
+      "remaining": "Combined herpes outcomes cannot predict individual risk."
+    },
+    {
+      "section_id": "1356a5dc8d8c1467e328df09",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "1af1e9d78e1aa7ebee8b31a0050cc9963a99641db2984c74e6bcc065f014855c",
+      "kind": "clinical",
+      "assessment": "Concurrent treatments and wart clearance.",
+      "remaining": "No post-excision recurrence estimates."
+    },
+    {
+      "section_id": "39ca7af3da2c2f355d050c4b",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "26a255c7c2d9218183298b4d7aa10553324bd5fa4c6ec8aeb7255d2f5f4b9aa7",
+      "kind": "clinical",
+      "assessment": "Rubber accelerators and glove exposure.",
+      "remaining": "Testing requires specialist selection."
+    },
+    {
+      "section_id": "0383edee7690360f591d0fe6",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "f75bc19defb567db275fe8990a03623f2bca6cad34de80d2757e6403e4c96a45",
+      "kind": "clinical",
+      "assessment": "Seasonal symptoms and plant contact.",
+      "remaining": "Positive testing alone cannot establish relevance."
+    },
+    {
+      "section_id": "310b194e741d14f761683b76",
+      "canonical_module": "knowledge/clinical/ECZEMA.md",
+      "content_sha256": "97f74bc466a3ffcfb69b245617f521c4dfa07bbae0f0d0e332e9bbd1318d805d",
+      "kind": "clinical",
+      "assessment": "Observed visits and maintenance schedules.",
+      "remaining": "No causal comparison by subtype or regimen."
+    },
+    {
+      "section_id": "876dea2e28aeffc2709b3d9d",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "25e114bb287f0df110deffd283ebdc75873da67fde12aa4b376595d56a8583ad",
+      "kind": "clinical",
+      "assessment": "Protocol differences and missing outcomes.",
+      "remaining": "No comparison against nonsurgical care."
+    },
+    {
+      "section_id": "17eeeca0fc0894d516bcb230",
+      "canonical_module": "knowledge/clinical/BILIARY.md",
+      "content_sha256": "ad54c83a9d53b4782c7e6c302e3f1d59c4b2622c46eb1f418b92db9294748d51",
+      "kind": "clinical",
+      "assessment": "Product warnings and oral contraceptive timing.",
+      "remaining": "Verify exact ingredients and jurisdiction."
+    },
+    {
+      "section_id": "833ec2a1cc777cefbab65afb",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "93702effb26b19b9cece366db96717f33c412235531fb6f097f458af15ae3378",
+      "kind": "clinical",
+      "assessment": "Urgent symptoms and interactions across products.",
+      "remaining": "Product, route and country require confirmation."
+    },
+    {
+      "section_id": "df5b42dcce448ceb48b04e07",
+      "canonical_module": "knowledge/clinical/WEED_POLLEN.md",
+      "content_sha256": "c5fcafe1b27f0e7225d2eb3e37eece4f4a7ae06d603cc33ec1ab0539710b002a",
+      "kind": "clinical",
+      "assessment": "Seasonal exposure and injectable withdrawal.",
+      "remaining": "Small trial does not establish tablet durability."
+    },
+    {
+      "section_id": "81c5281556470e8813bf72df",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "1ce0aca8fe29d46b066c4d5b2876b4c8810d68b647a9481dd4dcce1308174db5",
+      "kind": "clinical",
+      "assessment": "Compensatory effort in adults.",
+      "remaining": "Questionnaires cannot diagnose autism."
+    },
+    {
+      "section_id": "f349ca3ac576380f0863ea3f",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "5087e4b30a3ddfca91c697b25df9e7d2e2db0397756bc9518c667d797de42632",
+      "kind": "clinical",
+      "assessment": "Change in function and self-reported burnout.",
+      "remaining": "Discrimination from depression remains uncertain."
+    },
+    {
+      "section_id": "6ba9755f7e9f0b0d0b658818",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "33839decd9dabca6e93172e37efe49cb9f14e9f4891c69449778eab53d0a9a5b",
+      "kind": "clinical",
+      "assessment": "Control over sensory input and disclosure.",
+      "remaining": "Interview evidence does not rank workplace changes."
+    },
+    {
+      "section_id": "6e5c3b1f38ec9f43a2f5b3b8",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "4125c9a255c91f371c9df1af0efc4f9f70928de085f0e916fb0f4feda5d8c65e",
+      "kind": "clinical",
+      "assessment": "Separate organizational and emotional outcomes.",
+      "remaining": "Uncontrolled follow-up and uncertain subgroup applicability."
+    },
+    {
+      "section_id": "42f85e848d894a9ed488d9f9",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "2ac0d76295e402c5b3f8a1db752b020f249e181bac2d202de2468880063106e7",
+      "kind": "clinical",
+      "assessment": "Track the whole cycle including background mood.",
+      "remaining": "No ADHD-specific exacerbation threshold."
     }
   ]
 }

@@ -23,8 +23,27 @@ def _hash(value):
     return hashlib.sha256(value.encode('utf-8')).hexdigest()
 
 
+def expand_catalog(data):
+    """Return the canonical fields before calculating evidence fingerprints."""
+    if not isinstance(data, dict) or data.get('schema') != 'skill-source-catalog-v2':
+        return data
+    if data.get('medical_limits_default') != 'reading_status':
+        raise ValueError('Unknown catalog field mapping')
+    records = []
+    for row in data['records']:
+        if row.get('namespace') == 'medical' and 'limitations' not in row:
+            row = {**row, 'limitations': row['reading_status']}
+        records.append(row)
+    result = {**data, 'schema': 'unified-source-catalog-v1', 'records': records}
+    del result['medical_limits_default']
+    return result
+
+
 def _json(path, fallback):
-    return json.loads(path.read_text(encoding='utf-8')) if path.exists() else fallback
+    if not path.exists():
+        return fallback
+    data = json.loads(path.read_text(encoding='utf-8'))
+    return expand_catalog(data) if path.name == 'source-catalog.json' else data
 
 
 def discover_root():

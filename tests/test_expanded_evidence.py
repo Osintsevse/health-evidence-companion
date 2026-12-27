@@ -17,6 +17,24 @@ def load(name):
 
 
 class ExpandedEvidenceTests(unittest.TestCase):
+    def test_cross_specialty_search_in_standalone_explainer(self):
+        # Synthetic Russian navigation prompts. No patient or account data.
+        examples = [
+            ('\u0440\u0435\u0446\u0438\u0434\u0438\u0432 \u044d\u043d\u0434\u043e\u043c\u0435\u0442\u0440\u0438\u043e\u043c\u044b', 'Endometrioma recurrence'),
+            ('\u0412\u041f\u0427 16 \u0434\u0432\u043e\u0439\u043d\u043e\u0435 \u043e\u043a\u0440\u0430\u0448\u0438\u0432\u0430\u043d\u0438\u0435', 'Can a negative p16'),
+            ('\u0443\u043f\u0430\u0434\u0430\u0446\u0438\u0442\u0438\u043d\u0438\u0431 \u0412\u041f\u0427 CIN2', 'Can a report of genital warts'),
+            ('\u043a\u043e\u043b\u0435\u0441\u0435\u0432\u0435\u043b\u0430\u043c \u043a\u043e\u043d\u0442\u0440\u0430\u0446\u0435\u043f\u0446\u0438\u044f', 'Biliary symptoms during'),
+            ('\u0430\u0442\u043e\u043c\u043e\u043a\u0441\u0435\u0442\u0438\u043d \u0441\u0430\u043b\u044c\u0431\u0443\u0442\u0430\u043c\u043e\u043b', 'Hay fever medicines'),
+            ('\u0430\u0443\u0442\u0438\u0447\u043d\u043e\u0435 \u0432\u044b\u0433\u043e\u0440\u0430\u043d\u0438\u0435', 'Autistic burnout'),
+            ('\u0421\u0414\u0412\u0413 \u041f\u041c\u0414\u0420', 'Premenstrual worsening'),
+        ]
+        root = ROOT / 'skills/health-explain/references'
+        with tempfile.TemporaryDirectory() as tmp:
+            for query, heading in examples:
+                with self.subTest(heading=heading):
+                    hits = search(root, query, 5, Path(tmp) / 'public.db')['results']
+                    self.assertTrue(any(hit['heading'].startswith(heading) for hit in hits))
+
     def test_questions_link_to_reviewed_sources_and_fixtures(self):
         registry = {s['id']: s for s in load('knowledge/sources.json')}
         topics = [t for t in load('knowledge/clinical/navigation.json')['topics']

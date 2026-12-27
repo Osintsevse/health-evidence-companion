@@ -13,6 +13,24 @@ from source_review import combined_review_queue
 from validate import check_psychology_blank, check_source_citations, PSYCHOLOGY_BLANK_FORMS
 
 class CatalogTests(unittest.TestCase):
+    def test_skill_catalog_preserves_limits_and_evidence_identity(self):
+        from sync_references import skill_catalog
+        from knowledge_search import expand_catalog
+        original = (Path(__file__).resolve().parents[1] / 'knowledge/source-catalog.json').read_bytes()
+        packed = skill_catalog(original)
+        self.assertLess(len(packed), len(original))
+        self.assertEqual(expand_catalog(json.loads(packed)), json.loads(original))
+        custom = json.loads(original)
+        custom['records'][0]['limitations'] = 'Independent limit'
+        custom['records'][1]['limitations'] = ''
+        data = json.loads(skill_catalog(json.dumps(custom).encode()))
+        self.assertEqual(data['records'][0]['limitations'], 'Independent limit')
+        self.assertEqual(data['records'][1]['limitations'], '')
+        self.assertEqual(expand_catalog(data), custom)
+        del data['medical_limits_default']
+        with self.assertRaises(ValueError):
+            expand_catalog(data)
+
     def fixture(self, folder):
         (folder/'knowledge/psychology').mkdir(parents=True)
         (folder/'knowledge/clinical').mkdir()

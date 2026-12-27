@@ -163,6 +163,36 @@ Pause for distress or unclear willingness. Review consent, offer a different app
 
 An online survey included 97 autistic people aged 24–65 with a cervix, including people who self-identified as autistic. Participants lived independently and could consent for themselves. Accounts highlighted communication around screening and prior negative experiences. Ask which details to share in advance, how to signal a pause and how results should be communicated. Check whether a phone call is welcome and private before relying on it. The survey cannot quantify the effect of adaptations on attendance for colposcopy. [S1492, S1480]
 
+## Adult women, camouflaging and the cost of apparently successful routines
+
+Reconstruct the same demand with and without support. For a meeting, ask what had to be rehearsed beforehand, what helped keep track of turns and tasks during it, and what was no longer possible at home afterwards. A script might reduce fear of judgement, help interpret implicit expectations or keep the agenda in working memory. Ask what happens when the agenda changes. Trace social communication, sameness or sensory patterns and attention or impulse control separately across development and settings. A transition from structured study to independent work can expose longstanding difficulties. A genuinely new decline calls for its own assessment. [S1417, S1418, S1541, S1548]
+
+The CAT-Q study examined the structure of a self-report measure of camouflaging in 354 autistic and 478 non-autistic adults. Similar factor structure across groups does not establish diagnostic accuracy. Use the person's own examples to explore effort and impairment. Fluent interview behaviour cannot exclude autism, and a high score cannot establish it. Seek additional accounts with consent. Nobody needs to demonstrate distress or abandon protective routines to be taken seriously. [S1440, S1540, S1541]
+
+## Autistic burnout, depression and a change from usual functioning
+
+Establish onset first. Sudden confusion or new abrupt difficulty speaking, especially with one-sided weakness, needs emergency assessment now even if the person often goes quiet when overwhelmed. Immediate danger of self-harm also takes priority. For gradual exhaustion, compare previous and current ability to eat, wash, travel, work and tolerate familiar sounds. Ask about accumulating demands, available recovery time, loss of pleasure even in preferred activities, hopelessness, sleep, pain and medication changes. Reduce avoidable demands and protect essential support while arranging clinical review for declining function, including possible depression or physical illness. [S793, S1048, S1407, S804, S1417, S1542]
+
+The AASPIRE Autistic Burnout Measure study used 379 adults for factor analysis. Only 133 had the follow-up question about current burnout. Excluding 37 unsure respondents left 57 reporting burnout and 39 denying it. The area under the ROC curve of 0.92 (95% CI 0.86 to 0.97) describes discrimination between these two self-reports. It gives neither an individual's probability of burnout nor accuracy against an independent assessment separating burnout from depression. Both concerns can merit attention together. [S1542]
+
+## Sensory overload at work and at home, choice and disclosure
+
+Ask which inputs are painful, missed or actively sought, whether advance warning helps and who controls the exposure. In an online study of 49 autistic adults, accounts included sensory seeking and reduced sensitivity alongside overload. A quiet environment may help someone read but leave another person struggling to stay engaged. Agree on a low-demand way to signal a pause, reduce competing speech, offer text and allow time before asking for an explanation. Preserve access to safety cues and alarms. [S1543, S1417]
+
+For example, try a written handover in a quieter place for comparable shifts. Check missed tasks, effort and recovery at home together. If tasks improve but exhaustion worsens, revisit the arrangement. Keep any helpful movement or sensory input the person chooses. This is a reversible support example, not a tested treatment package. Before sharing a diagnosis, clarify what change is wanted, who needs information and what documentation local rules require. Interviews with 24 autistic adults described mixed experiences of workplace disclosure. Avoid pressure to disclose or promises about legal protection. [S1543, S1544, S1417]
+
+## Emotional regulation and executive function are separate treatment outcomes
+
+For a difficult episode, reconstruct the trigger, sensory load, physical warning signs, action and time to recover. Agree on one interruption option and a way to return to the task. Track recovery and harm separately from planning or deadlines. A sustained new increase in activity with little need for sleep and risky behaviour warrants prompt assessment for a mood episode. Distinguish this from feeling exhausted after too little sleep. Escalate immediately if safety is threatened. [S414, S1407, S1417, S1543]
+
+In a Norwegian randomized trial of 121 adults with ADHD, a 14-week group programme based on dialectical behaviour therapy improved self-reported executive functioning relative to usual care. The between-group difference in change on the emotion regulation measure (DERS) was not statistically significant at that point. The six-month follow-up lacked a concurrent control group. A gain in organisation does not establish an effect on emotional distress, and the trial cannot settle effectiveness specifically for autistic women with ADHD. [S1545]
+
+## Premenstrual worsening versus PMDD in adults with ADHD
+
+Compare individual symptoms across the whole cycle. If low mood remains clinically important after menstruation and worsens before the next period, consider premenstrual exacerbation (PME) of an underlying mood disorder. If a distinct cluster of disabling mood symptoms repeatedly emerges before bleeding, improves within days of onset and becomes minimal in the following week, ask about PMDD assessment. Longstanding inattention between periods alone cannot decide this distinction. A premenstrual drop in concentration alone is insufficient for PMDD. [S1476, S1546, S1442]
+
+For at least two symptomatic cycles, record daily mood, irritability, activation, sleep, pain, attention and functional impact alongside actual bleeding dates and treatment changes. Include better days and mark missing observations as unknown. Compare the person's usual mood symptoms with the suspected cyclical cluster separately. Concurrent tracking has been studied in people with mood disorders. It does not validate a numerical PME threshold for ADHD or autism. Bring the record to clinical review without adjusting stimulants independently. Severe deterioration or suicide risk requires help without waiting for a completed diary. [S1546, S1547, S1443, S1407, S1476]
+
 ## Adult autism with ADHD, support and treatment evidence
 
 Agree one personally meaningful goal and a tolerable format for review. For example, offer a written plan and chosen reminder for appointments. Ask separately about change in attention, follow-through, sensory distress, sleep and adverse effects. Involve supporters with permission. This approach is based on expert consensus and practical inference. [S1417, S1483]

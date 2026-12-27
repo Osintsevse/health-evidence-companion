@@ -13809,6 +13809,461 @@
       "focus_start": 211,
       "focus_end": 366,
       "review_sha256": "ea17e2570a0d121c3b365d1d8288fb454ac0daa0a8f59ed45f58c886a417ac8a"
+    },
+    {
+      "claim_id": "endometriosis.recurrence-reoperation",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Endometrioma recurrence on ultrasound and repeat surgery",
+      "passage_sha256": "f475422e54f095eaf8073179dddf8eb9cbbe2a1f3040df9046cab23554ceb9b2",
+      "applicability": "Selected Korean surgical cohort with an initially clear scan.",
+      "sources": [
+        {
+          "source_id": "medical:S1520",
+          "relation": "supports",
+          "version": "Choi et al. — Recurrence, Reoperation, Pregnancy Rates, and Risk Factors for Recurrence after Ovarian Endometrioma Surgery: Long-Term Follow-Up of 756 Women",
+          "location": "Results, Table 1 and Figures 2–4, recurrence and reoperation",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Retrospective single-centre selection with at least five years of follow-up. The cohort included 13 patients with a coexisting borderline or malignant ovarian tumour. Exposure time is constrained by recurrence. No competing interests declared.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971436/",
+          "catalog_sha256": "7c1fd6fc902ff52517567783518cb6aa61be06045c642771432a8ac1d666f3cd",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971436/",
+          "verified_location": "Results, Table 1 and Figures 2–4, recurrence and reoperation",
+          "terms_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "focus_start": 337,
+          "focus_end": 524
+        }
+      ],
+      "section_sha256": "70d6fd9a67c7b9dae9bdcd85b607958169f00832e997314bf6a75871592bf152",
+      "focus_start": 337,
+      "focus_end": 524,
+      "review_sha256": "2c8625897f6463b699edd2653c6e800e53a9216bd4def6a8b1c7a1aec490c449"
+    },
+    {
+      "claim_id": "endometriosis.adenomyosis-transfer",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Adenomyosis and pretreatment before frozen embryo transfer",
+      "passage_sha256": "5ee56270859af81e3a3629fdb409caf77ce6451e003a98b78ad8df704fbc6710",
+      "applicability": "Adenomyosis with frozen transfer in a selected group in Tehran.",
+      "sources": [
+        {
+          "source_id": "medical:S1521",
+          "relation": "supports",
+          "version": "Eslami Moayed et al. — Pregnancy outcomes in women with adenomyosis, undergoing artificial endometrial preparation with and without gonadotropin-releasing hormone agonist pretreatment in frozen embryo transfer cycles: An RCT",
+          "location": "Methods and results, randomized allocation, cancellations and live birth",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Single centre, ten post-randomization exclusions. Use counts because 13/65 equals 20.0% and the table prints 20.1%. No grant or conflict reported.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407916/",
+          "catalog_sha256": "357a6e970af759766e591ae973496cfd6cefc0f4407de75c8fe44dfda9b3700c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407916/",
+          "verified_location": "Methods and results, randomized allocation, cancellations and live birth",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 119,
+          "focus_end": 411
+        }
+      ],
+      "section_sha256": "4a459f5e3fee9cd509fe96cd2c24986fa31296a59f086212eb0a410e861a46b5",
+      "focus_start": 119,
+      "focus_end": 411,
+      "review_sha256": "39419c468a94dec28208e0514635a904001919c0e2a233910e7efaf3e229120f"
+    },
+    {
+      "claim_id": "endometriosis.analgesic-use",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "What would count as success after hysterectomy?",
+      "passage_sha256": "ac6a36c668b69b6d4b70ed1eb603e0b096eb01e8da312a4b3f7635ef8e432c7e",
+      "applicability": "Prescription use in Swedish registries.",
+      "sources": [
+        {
+          "source_id": "medical:S1524",
+          "relation": "supports",
+          "version": "Brunes et al. — Impact of hysterectomy on analgesic, psychoactive and neuroactive drug use in women with endometriosis: nationwide cohort study",
+          "location": "Registry methods and results on analgesic prescriptions before and after hysterectomy",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Observational study of benign total hysterectomy. Partial Intuitive Surgical funding and author relationships disclosed. Authors report no funder role.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984057/",
+          "catalog_sha256": "4e7fa7a7412831626e43236237383c33d6874fc00b15ab7eadcdd725b65c8a13",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984057/",
+          "verified_location": "Registry methods and results on analgesic prescriptions before and after hysterectomy",
+          "terms_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "focus_start": 105,
+          "focus_end": 344
+        }
+      ],
+      "section_sha256": "13d93010a7e072a89ae4516ccb14eb20c5c3edfa4b62579eee95391f29d6062e",
+      "focus_start": 105,
+      "focus_end": 344,
+      "review_sha256": "220c0332bc7072a5f5b91caa7c9a7e70e0de5e0c1c6ace05fce04772dcc8ea0a"
+    },
+    {
+      "claim_id": "neurodevelopment.burnout-discrimination",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Autistic burnout, depression and a change from usual functioning",
+      "passage_sha256": "47e34b396af4a3329dd5f68a7a5ec5cb814dfe88d0bd10a55dd582ff0a2cccb4",
+      "applicability": "Two self-reported categories excluding uncertain responses.",
+      "sources": [
+        {
+          "source_id": "medical:S1542",
+          "relation": "supports",
+          "version": "Bougoure et al. (2026) — Measuring autistic burnout: A psychometric validation of the AASPIRE Autistic Burnout Measure in autistic adults (doi:10.1177/13623613251355255)",
+          "location": "ROC analyses and Figure 3, current burnout self-report",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Selected English-speaking sample including self-identified participants. ROC analysis limited to 96 definite responses. No independent diagnostic reference.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12717295/",
+          "catalog_sha256": "7373db08ab45611913a7c52abe21bd6a007ae602f7e65f3c850ac9514376eb8e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12717295/",
+          "verified_location": "ROC analyses and Figure 3, current burnout self-report",
+          "terms_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "focus_start": 80,
+          "focus_end": 331
+        }
+      ],
+      "section_sha256": "5087e4b30a3ddfca91c697b25df9e7d2e2db0397756bc9518c667d797de42632",
+      "focus_start": 80,
+      "focus_end": 331,
+      "review_sha256": "97593c1d322f2f91bcf33468a4ac0225cbecc8f035d7dcb6b21cc0f417dc8802"
+    },
+    {
+      "claim_id": "neurodevelopment.executive-outcome",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Emotional regulation and executive function are separate treatment outcomes",
+      "passage_sha256": "e71f763ab2ec0f758c1e489f5790ac397be0188a14230390213fd40debc813fe",
+      "applicability": "Adults with ADHD assigned to group treatment or usual care.",
+      "sources": [
+        {
+          "source_id": "medical:S1545",
+          "relation": "supports",
+          "version": "Halmøy et al. (2022) — Dialectical behavioral therapy-based group treatment versus treatment as usual for adults with attention-deficit hyperactivity disorder: a multicenter randomized controlled trial (doi:10.1186/s12888-022-04356-6)",
+          "location": "Results at 14 weeks and follow-up, BRIEF-A and DERS",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Self-reported outcomes. No concurrent comparison at six months or specific estimate for autistic women with ADHD.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9706966/",
+          "catalog_sha256": "57b030f4491de6b7b109d4fc85040e8bee8cf742463a25560c80f701e456d758",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9706966/",
+          "verified_location": "Results at 14 weeks and follow-up, BRIEF-A and DERS",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 0,
+          "focus_end": 378
+        }
+      ],
+      "section_sha256": "4125c9a255c91f371c9df1af0efc4f9f70928de085f0e916fb0f4feda5d8c65e",
+      "focus_start": 0,
+      "focus_end": 378,
+      "review_sha256": "ce7ef4ecfadf42678ae868fd2bee2e53f5259c7e4f2f3abdf954c0a78984e79e"
+    },
+    {
+      "claim_id": "eczema.wart-trajectory",
+      "topic_ids": [
+        "eczema"
+      ],
+      "module": "ECZEMA.md",
+      "heading": "Can a report of genital warts guide CIN2 follow-up on upadacitinib?",
+      "passage_sha256": "52e50bb345efe14c879a8eebbd97aaa9c6266f1ab73efdd4d7099ee08c5e3a2f",
+      "applicability": "Single case with several simultaneous interventions.",
+      "sources": [
+        {
+          "source_id": "medical:S1561",
+          "relation": "supports",
+          "version": "Kennoki, Nohata and Nakamori. Impaired Human Papillomavirus (HPV) Clearance in a Patient on Upadacitinib for Atopic Dermatitis: A Case of Refractory Genital Warts Resolved After Drug Withdrawal (2025). doi 10.7759/cureus.97974",
+          "location": "Case presentation and Figure 1, local and systemic treatment chronology",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "One uncontrolled report. Cannot quantify a causal effect on HPV clearance or recurrent histologic CIN.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12743636/",
+          "catalog_sha256": "2c3f88b21910f8e21589d497c36425ba1068aba02eb4508f0e901fca0cee4f8f",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12743636/",
+          "verified_location": "Case presentation and Figure 1, local and systemic treatment chronology",
+          "terms_url": "https://europepmc.org/articles/PMC12743636",
+          "focus_start": 0,
+          "focus_end": 213
+        }
+      ],
+      "section_sha256": "1af1e9d78e1aa7ebee8b31a0050cc9963a99641db2984c74e6bcc065f014855c",
+      "focus_start": 0,
+      "focus_end": 213,
+      "review_sha256": "39a67ae564265091d2586a962dc0e8f905efa4ad8675fe80651eb94f1b49be48"
+    },
+    {
+      "claim_id": "eczema.visit-denominators",
+      "topic_ids": [
+        "eczema"
+      ],
+      "module": "ECZEMA.md",
+      "heading": "Delgocitinib maintenance and response rates in hand eczema",
+      "passage_sha256": "e56a2e998599449494a1ed6fa08af2a393a33b515d52c41f81ac1c7a005c5d5a",
+      "applicability": "Assessed participants in an Italian clinical cohort.",
+      "sources": [
+        {
+          "source_id": "medical:S1564",
+          "relation": "supports",
+          "version": "Pezzolo et al. Efficacy and Safety of Delgocitinib and Its Impact on Patient’s Perspective for Moderate-to-severe Chronic Hand Eczema in Adults: A 16-week Real-world Prospective Multicentre Study (2026). doi 10.2340/actadv.v106.adv-2026-0765",
+          "location": "Results, efficacy at weeks 4 and 16 around Table II",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "No concurrent control. Staggered enrollment limits follow-up. Industry relationships reported. Cannot establish a treatment-by-subtype interaction.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13642238/",
+          "catalog_sha256": "1412d1a44677aaac86250d4cffb89bc7b9935d1dc0bc7b6c8580960f7f167831",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13642238/",
+          "verified_location": "Results, efficacy at weeks 4 and 16 around Table II",
+          "terms_url": "https://europepmc.org/articles/PMC13642238",
+          "focus_start": 109,
+          "focus_end": 233
+        }
+      ],
+      "section_sha256": "97f74bc466a3ffcfb69b245617f521c4dfa07bbae0f0d0e332e9bbd1318d805d",
+      "focus_start": 109,
+      "focus_end": 233,
+      "review_sha256": "9fd35074cfd094402ac5a70fa43c95cefe8576be594dc7af95ba79b98fc39d16"
+    },
+    {
+      "claim_id": "weed-pollen.decongestant-restrictions",
+      "topic_ids": [
+        "weed-pollen"
+      ],
+      "module": "WEED_POLLEN.md",
+      "heading": "Hay fever medicines with ADHD treatment or an asthma reliever",
+      "passage_sha256": "0e6d76f23e802e566e56b24d740cf441c240121366842cd9cd996eb338a65597",
+      "applicability": "EU pseudoephedrine restrictions.",
+      "sources": [
+        {
+          "source_id": "medical:S1580",
+          "relation": "supports",
+          "version": "EMA. Pseudoephedrine-containing medicinal products, EU referral on PRES and RCVS (2024)",
+          "location": "Information for healthcare professionals, patient exclusions",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Specific to pseudoephedrine. No estimate for combinations with ADHD medicines.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/referrals/pseudoephedrine-containing-medicinal-products",
+          "catalog_sha256": "8120af506178eccfc917e8f6353447c3530f847c0c046efa4f52da0d6d34ecec",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.ema.europa.eu/en/medicines/human/referrals/pseudoephedrine-containing-medicinal-products",
+          "verified_location": "Information for healthcare professionals, patient exclusions",
+          "terms_url": "https://www.ema.europa.eu/en/about-us/about-website/legal-notice",
+          "focus_start": 264,
+          "focus_end": 378
+        }
+      ],
+      "section_sha256": "93702effb26b19b9cece366db96717f33c412235531fb6f097f458af15ae3378",
+      "focus_start": 264,
+      "focus_end": 378,
+      "review_sha256": "23ea9debae4eb1f56c70d9f851e82a36cf3389dfd207de132625b440035a99d1"
+    },
+    {
+      "claim_id": "biliary.binder-timing",
+      "topic_ids": [
+        "biliary"
+      ],
+      "module": "BILIARY.md",
+      "heading": "Biliary symptoms during endometriosis treatment and oral drug absorption",
+      "passage_sha256": "24a41b5f8562c6af32a5b76edd7322743ca8f4ab78c69785a7e0315883f3fb5a",
+      "applicability": "US Welchol interaction table, named contraceptive components.",
+      "sources": [
+        {
+          "source_id": "medical:S1581",
+          "relation": "supports",
+          "version": "FDA. Welchol (colesevelam hydrochloride), US prescribing information (2021), section 7.1",
+          "location": "Section 7.1, oral contraceptives containing ethinyl estradiol and norethindrone",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "US lipid and glucose indications. Recheck current label, formulation, jurisdiction and full medication list. No diarrhea indication inferred.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/022362s029%2C021176s049lbl.pdf",
+          "catalog_sha256": "befce084e935c3d7dcf51fa06b3da9bf065e17f1a8532385f288300c740221a7",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/022362s029%2C021176s049lbl.pdf",
+          "verified_location": "Section 7.1, oral contraceptives containing ethinyl estradiol and norethindrone",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 111,
+          "focus_end": 314
+        }
+      ],
+      "section_sha256": "ad54c83a9d53b4782c7e6c302e3f1d59c4b2622c46eb1f418b92db9294748d51",
+      "focus_start": 111,
+      "focus_end": 314,
+      "review_sha256": "9aa9f992cf590a5f94915d9d1669ed553ba168397cb151dac95dcaf143d79477"
+    },
+    {
+      "claim_id": "biliary.fatty-meal-limit",
+      "topic_ids": [
+        "biliary"
+      ],
+      "module": "BILIARY.md",
+      "heading": "Why can two HIDA reports use different normal ranges?",
+      "passage_sha256": "1b63f16fa03336d72844bbac12c4c8e0e254f49d18317b339c376b509d141725",
+      "applicability": "Healthy adults in a single reference sample.",
+      "sources": [
+        {
+          "source_id": "medical:S1582",
+          "relation": "supports",
+          "version": "Reference Values for Gallbladder Ejection Fraction in a Healthy Indian Cohort Using Fatty Meal Hepatobiliary Scintigraphy (2025), doi 10.4103/ijnm.ijnm_24_25",
+          "location": "Study design, meal composition and results at 60 minutes",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Small adult healthy reference sample. No diagnostic accuracy or surgery outcomes.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12503180/",
+          "catalog_sha256": "86f3c7d5b491dc8496eef556a720c42535b0ad63a4a0a926018499988aa749ee",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12503180/",
+          "verified_location": "Study design, meal composition and results at 60 minutes",
+          "terms_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "focus_start": 127,
+          "focus_end": 282
+        }
+      ],
+      "section_sha256": "25e114bb287f0df110deffd283ebdc75873da67fde12aa4b376595d56a8583ad",
+      "focus_start": 127,
+      "focus_end": 282,
+      "review_sha256": "fb1cc745fac9cfa70466a350d19fcfda31e1d559753350b99a0f0a0c0f086dfa"
+    },
+    {
+      "claim_id": "biliary.documented-follow-up",
+      "topic_ids": [
+        "biliary"
+      ],
+      "module": "BILIARY.md",
+      "heading": "Why can two HIDA reports use different normal ranges?",
+      "passage_sha256": "de76203357b012503b44b6e230105cfbd22de785fd46474ebcaf8d4352da4d26",
+      "applicability": "Operated patients with available clinical notes.",
+      "sources": [
+        {
+          "source_id": "medical:S1583",
+          "relation": "supports",
+          "version": "Chu and McGrath. Is abnormal gallbladder ejection fraction hokum? Retrospective chart review (2021), doi 10.4103/wjnm.wjnm_117_20",
+          "location": "Results on normal ejection fractions, postoperative symptoms and Table 2",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Selected operated group, incomplete records, no unoperated comparator.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8488886/",
+          "catalog_sha256": "e5b2166e470f3b18f17c1fc71dde496f6e7bff03cadd65eca536bb6306756118",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8488886/",
+          "verified_location": "Results on normal ejection fractions, postoperative symptoms and Table 2",
+          "terms_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "focus_start": 78,
+          "focus_end": 195
+        }
+      ],
+      "section_sha256": "25e114bb287f0df110deffd283ebdc75873da67fde12aa4b376595d56a8583ad",
+      "focus_start": 78,
+      "focus_end": 195,
+      "review_sha256": "6d03ea18123a4e096ad2a35d885219188099bf5b9b62403b56c31b671f4336b8"
+    },
+    {
+      "claim_id": "cervical-precancer.lesion-extent",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "How much does lesion size tell us during CIN 2 observation?",
+      "passage_sha256": "ea89b6ea44a058ffed5d057a30469980ec7aa63d0460ffef32df1f97a275e3b4",
+      "applicability": "Helsinki observation cohort, baseline extent groups.",
+      "sources": [
+        {
+          "source_id": "medical:S1585",
+          "relation": "supports",
+          "version": "Bergqvist et al. Predictors for regression and progression of actively surveilled cervical intraepithelial neoplasia grade 2 (2025), doi 10.1111/aogs.15032",
+          "location": "Results, progression risk table, ATZ size and denominators",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Single center. Excluded participants using immunosuppressive medication, with HIV, pregnant or lactating. Incomplete follow-up.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11919748/",
+          "catalog_sha256": "4449664a7a317fb5cdc2d74a6d598978367e13392975328b3d1bcbfe086f06f0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11919748/",
+          "verified_location": "Results, progression risk table, ATZ size and denominators",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 330,
+          "focus_end": 518
+        }
+      ],
+      "section_sha256": "0566712f13859a25390a5314f7510ec6691be7f6b3b3fe02d6e9915db063507f",
+      "focus_start": 330,
+      "focus_end": 518,
+      "review_sha256": "d1d6e85840b9ee8cf682193065d61c034865619162f52f7f06b07e1a2ba6d3c1"
+    },
+    {
+      "claim_id": "cervical-precancer.dual-stain-exceptions",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Can a negative p16/Ki67 dual stain cancel follow-up for HPV16 or CIN 2?",
+      "passage_sha256": "bf508ad3dce5bbaebb8c839a4845b161a3c96d0538eb11b457e3da3fe9e3c0fd",
+      "applicability": "US dual stain triage exceptions.",
+      "sources": [
+        {
+          "source_id": "medical:S1587",
+          "relation": "supports",
+          "version": "Clarke et al. Recommendations for Use of p16/Ki67 Dual Stain for Management of Individuals Testing Positive for Human Papillomavirus (2024), doi 10.1097/LGT.0000000000000802",
+          "location": "Recommendation on follow-up after abnormal screening, colposcopy or treatment",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "US triage guidance for specified settings. Does not replace management of a histologic diagnosis.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331430/",
+          "catalog_sha256": "d9bd0de67497adc86e67a50f8e45e907b224de1ff76c55c576213f826b9fc52c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331430/",
+          "verified_location": "Recommendation on follow-up after abnormal screening, colposcopy or treatment",
+          "terms_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "focus_start": 228,
+          "focus_end": 339
+        }
+      ],
+      "section_sha256": "854da5db574415fc947c191f7b550243872e42a8478a5f78fa3594719db9dde0",
+      "focus_start": 228,
+      "focus_end": 339,
+      "review_sha256": "cceeb5e9fb2b4eef272569887ac3b8c7f4f2be4ee43000d36c50cd4835c2fd66"
     }
   ]
 }

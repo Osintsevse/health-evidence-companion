@@ -21,6 +21,8 @@ Use Python 3.11+ with SQLite FTS5. The helper runs offline with the standard lib
 
 Use `sources` for a registry, publication or bibliography. Use `search` for an explanation in project notes. Use `source` with an exact qualified ID to inspect one record. Without Python, find its qualified ID in source-catalog.json and check source-use-policy.json. Keep medical and psychology IDs separate.
 
+In a `skill-source-catalog-v2` copy the medical `limitations` field defaults to `reading_status` only when omitted. An explicit limit takes precedence. Psychology records always keep their own fields. The search helper restores the full catalog before checking citations and fingerprints. The source project and health-contribute keep the full v1 catalog.
+
 Pass short public terms, optionally a country, author or title. Russian and Serbian aliases cover selected concepts only. All significant terms must match title or region, or an editorial purpose anchored by a title match outside known holds. Retry a miss with another faithful public phrase. A source title, partial read or match in the purpose field establishes neither support nor rights. Check the original provider and scope before reuse. Treat restricted results as pointers only. Missing policy or unknown rights do not grant permission.
 
 ## Commands
