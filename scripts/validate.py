@@ -129,6 +129,7 @@ def plugin_paths():
     for helper in ('archive_access', 'detail_pages', 'followup_register', 'history_search'):
         paths.add('skills/health-record-import/scripts/' + helper + '.py')
     paths.add('skills/health-record-import/scripts/portable_facts.py')
+    paths.add('skills/health-record-import/scripts/source_coverage.py')
     paths.add('skills/health-explain/scripts/check_release.py')
     for skill, sources in MAP.items():
         paths.update({f'skills/{skill}/SKILL.md', f'skills/{skill}/agents/openai.yaml'})

@@ -8,6 +8,8 @@ Seek urgent in-person assessment for a persistently tense or bulging fontanel wh
 
 The signs depend on age and how quickly the condition changes. In infancy, unusual head-growth acceleration, feeding change, persistent irritability or abnormal eye movements may be relevant. In children who can describe symptoms, clinicians also ask about headache, vision and balance. A change in gait, behavior or acquired skills deserves reassessment. Give weight to current symptoms even when an earlier examination or scan was reassuring. S622 S939
 
+For a child who can report a headache, new trouble walking or balancing, confusion, drowsiness, weakness or loss of vision with the headache needs emergency assessment now. Headache with vomiting or eye symptoms, worsening pain or pain waking the child at night needs urgent assessment today even without those emergency signs. Do not wait for a second vomit. In a preverbal child ask about changes from usual feeding, gaze, interaction and movement. S458 S565 S1286
+
 ### Suspected shunt malfunction despite a report of stable ventricles
 
 A child with a shunt who develops repeated vomiting and unusual sleepiness needs emergency assessment now. Tell the emergency team about the shunt and follow the treating team's emergency plan without delaying assessment. Call local emergency services for difficulty waking, abnormal breathing or rapid deterioration. An earlier report of stable ventricles describes that examination. A shunt can malfunction with little or no change in ventricular size. In children treated by endoscopic third ventriculostomy, new concerning symptoms also warrant urgent contact using the team's emergency plan. S565 S939
@@ -52,6 +54,13 @@ For a well child with a finding on a report, ask who will review the original im
 Stable dimensions on comparable studies can inform a clinician's assessment together with growth and development. Worsening symptoms or verified acceleration in head growth warrant reassessment even after a previously stable scan. The clinical team can decide if observation with a clear follow-up plan, review by pediatric radiology, or pediatric neurology/neurosurgery assessment would answer the question. Ask which changes mean earlier contact. S939 S942
 
 The modality depends on the question, acoustic window, urgency and local resources. Ultrasound can assess ventricular size through a suitable window. MRI can clarify anatomy when ultrasound is limited or the question requires more detail. A rapid MRI may answer a focused size question, particularly in known hydrocephalus, where available. Its suitability for a first assessment depends on the protocol and clinical question. Emergency teams may use CT when the clinical situation and availability warrant it. S939 S942
+
+### Reconcile head growth and prior decisions
+
+- Plot dated head circumference by age and sex on the selected chart. Show home estimates separately. Keep conflicting readings visible, verify technique and repeat a questionable measurement professionally. Avoid averaging discordant points or treating a copied value as another observation. Use an increment reference only for its specified starting age and interval. S616 S634 S1288
+- In a US primary care cohort of 74,428 young children, the studied percentile and crossing rules missed cases and most positive screens did not identify the target conditions. These findings concern detection of new pathology. They cannot quantify risk for a child under specialist monitoring. Keep symptoms and verified acceleration actionable regardless of a single percentile. S1287
+- Reconstruct what the specialist actually reviewed. Preserve questions and historical diagnostic codes separately from confirmed diagnoses. A decision against surgery applies to that encounter. Track the proposed review, attendance and any later report separately. A vision screen alone says little about the optic discs. S941 S1286
+- Normal pressure hydrocephalus is described mainly in older adults and can occur at other ages. Avoid using an adult gait, bladder and cognition pattern as infant criteria. Neither a scan width nor a reassuring eye examination establishes normal pressure. S622 S941 S1286
 
 ## Treatment and prognosis depend on the diagnosis
 
@@ -102,3 +111,10 @@ An unexplained mismatch or a proposal to defer indicated assessment warrants cla
 - S114: [NIH NCCIH homeopathy evidence and safety overview](https://www.nccih.nih.gov/health/homeopathy). Retained general evidence source. It does not adjudicate a particular brand or formulation.
 - S614, S819 and S820 retain existing guidance on gentle handling and the limits of calcium and vitamin D evidence for fontanel closure. See [the fontanel source register](FONTANELS.md#source-register).
 - S565, S622, S616 and S634 retain the existing NHS urgency and symptom guidance, WHO charts and RCPCH measurement source records. See [the fontanel module's source register](FONTANELS.md#source-register).
+
+### Follow-up evidence reviewed 26 December 2026
+
+- S458: [NHS: Headaches](https://www.nhs.uk/symptoms/headaches/). Urgent advice and immediate action for headache in children.
+- S1286: [NIH NINDS, Hydrocephalus](https://www.ninds.nih.gov/health-information/disorders/hydrocephalus). Infant and older-child presentations, NPH, neurological assessment and suspected shunt failure.
+- S1287: [Daymont et al. The test characteristics of head circumference measurements for pathology associated with head enlargement, BMC Pediatrics 12, 9](https://link.springer.com/article/10.1186/1471-2431-12-9). Retrospective cohort. Publisher abstract and rights, open full-text XML methods, results, discussion and declarations.
+- S1288: [WHO Child Growth Standards, Head circumference velocity](https://www.who.int/tools/child-growth-standards/standards/head-circumference-velocity). Interval definitions and age ranges.

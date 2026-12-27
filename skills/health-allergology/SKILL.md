@@ -24,6 +24,10 @@ Address emergencies first. For other questions, open only the relevant section. 
 
 ## Related topics
 
+- For apparently conflicting eosinophil results, check the [sample, units and absolute count](references/16_LABORATORY_LITERACY.md).
+- For a new prescription or drowsiness, review [actual exposure and safety](references/DRUG_INTERACTIONS.md).
+- For sudden hearing change, start with [urgent assessment](references/SYMPTOMS.md).
+
 - [Daily life with asthma, allergy or diabetes](references/LIVING_WITH_CONDITIONS.md)
 - [Skin diseases and changing lesions](references/DERMATOLOGY.md)
 

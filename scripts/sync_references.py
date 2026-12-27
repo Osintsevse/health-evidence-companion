@@ -161,6 +161,7 @@ for _skill in LONGEVITY_SKILLS:
     MAP[_skill] = list(dict.fromkeys(MAP[_skill] + LONGEVITY_FILES))
 
 MAP['health-allergology'] = COMMON + [
+    'knowledge/16_LABORATORY_LITERACY.md', 'knowledge/clinical/DRUG_INTERACTIONS.md', 'knowledge/clinical/SYMPTOMS.md', 'knowledge/22_LAB_IDENTITY_AND_FEEDBACK.md', 'knowledge/54_MODELS_STRATEGIES_AND_IRON_MARKERS.md', 'knowledge/55_VOLUME_INFECTION_AND_PREGNANCY.md', 'knowledge/56_BILIRUBIN_AND_PUBERTAL_DEVELOPMENT.md',
     'knowledge/05_ALLERGY_SKIN_EYES.md', 'knowledge/15_ALLERGOLOGY.md',
     'knowledge/44_LABS_BP_ALLERGY_CHILDREN.md', 'knowledge/clinical/EMERGENCY.md',
     'knowledge/clinical/IMMUNE_HEALTH.md', 'knowledge/clinical/VERIFY_EVIDENCE.md',
@@ -197,6 +198,18 @@ for _skill in SEARCH_SKILLS:
     MAP[_skill] = list(dict.fromkeys(MAP[_skill] + [
         'docs/knowledge-search.md', 'knowledge/search-aliases.json',
         'knowledge/source-catalog.json', 'knowledge/clinical/source-use-policy.json']))
+
+# Keep the human-readable bibliography where the skill links to it.
+# The qualified catalog includes all seven medical fields. Other skills can
+# resolve medical:S IDs without a second, unqualified copy of those records.
+for _skill in MAP:
+    if _skill not in {'health-explain', 'health-mental-health', 'health-medicine-info', 'health-research'}:
+        omit = {'knowledge/01_SOURCE_MAP.md'}
+        # The intake emergency form has a direct registry integrity check.
+        if _skill != 'health-history-intake' and 'knowledge/source-catalog.json' in MAP[_skill]:
+            omit.add('knowledge/sources.json')
+        MAP[_skill] = [src for src in MAP[_skill] if src not in omit]
+
 
 def search_map(skill):
     entries = [{'canonical_path': src, 'local_path': destination(src)}

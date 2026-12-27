@@ -579,7 +579,13 @@
         "GI/urinary",
         "eyes/ENT",
         "skin",
-        "trauma/surgery"
+        "trauma/surgery",
+        "sudden hearing loss",
+        "middle ear effusion",
+        "Eustachian tube dysfunction",
+        "tympanometry",
+        "audiometry",
+        "nasopharyngoscopy"
       ],
       "source_ids": [
         "S168",
@@ -615,7 +621,22 @@
         "S485",
         "S486",
         "S487",
-        "S488"
+        "S488",
+        "S1305",
+        "S2602",
+        "S2603",
+        "S2604",
+        "S2605",
+        "S2606",
+        "S2607",
+        "S2608",
+        "S2609",
+        "S2610",
+        "S2611",
+        "S2612",
+        "S2613",
+        "S275",
+        "S1095"
       ],
       "route_ids": [
         "symptoms.symptoms-headache",
@@ -664,12 +685,27 @@
         "symptoms.symptoms-eye-contrast",
         "symptoms.symptoms-chemical-wound",
         "symptoms.symptoms-skin-joint-back",
-        "symptoms.drug-skin-mucosa"
+        "symptoms.drug-skin-mucosa",
+        "symptoms.ent-1-1",
+        "symptoms.ent-1-2",
+        "symptoms.ent-1-3",
+        "symptoms.ent-2-4",
+        "symptoms.ent-2-5",
+        "symptoms.ent-3-6",
+        "symptoms.ent-3-7",
+        "symptoms.ent-4-8",
+        "symptoms.ent-5-9",
+        "symptoms.ent-5-10",
+        "symptoms.ent-6-11",
+        "symptoms.ent-6-12",
+        "symptoms.ent-7-13",
+        "symptoms.ent-7-14"
       ],
-      "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
+      "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed. ENT-1 to ENT-7. Adult hearing and middle ear guidance, diagnostic and cohort studies and an abstract-level review checked 2026-12-26. See source-review.json for scope.",
       "coverage_limits": [
         "Representative entry cards cannot rule out every disease or replace examination.",
-        "Normal consumer readings/photos and earlier benign hypotheses do not clear changing danger signs."
+        "Normal consumer readings/photos and earlier benign hypotheses do not clear changing danger signs.",
+        "Adult hearing routes do not establish the current cause from childhood ear disease, a letter code or a single normal examination. Local referral procedures vary. No universal biopsy, imaging or treatment rule."
       ]
     },
     {
@@ -1182,7 +1218,11 @@
         "ear/urine/limb pain",
         "medicine errors",
         "batteries/magnets",
-        "pediatric tests and intervals"
+        "pediatric tests and intervals",
+        "hip ultrasound and ossification",
+        "preverbal head injury",
+        "elemental iron",
+        "overlapping supplements"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1227,7 +1267,15 @@
         "S630",
         "S631",
         "S632",
-        "S633"
+        "S633",
+        "S1289",
+        "S624",
+        "S277",
+        "S1290",
+        "S1291",
+        "S1292",
+        "S1293",
+        "S1294"
       ],
       "route_ids": [
         "pediatrics-acute.pediatrics-acute-fever",
@@ -1247,7 +1295,8 @@
         "pediatrics-acute.pediatrics-acute-newborn",
         "pediatrics-acute.pediatrics-acute-jaundice",
         "pediatrics-acute.pediatrics-acute-infant-feeds",
-        "pediatrics-acute.pediatrics-acute-norms-tests"
+        "pediatrics-acute.pediatrics-acute-norms-tests",
+        "pediatrics-acute.hip-followup"
       ],
       "evaluation_ids": [
         "pediatrics-acute.pediatrics-acute-eval-fever-number",
@@ -1267,13 +1316,20 @@
         "pediatrics-acute.pediatrics-acute-eval-young-infant",
         "pediatrics-acute.pediatrics-acute-eval-jaundice-age",
         "pediatrics-acute.pediatrics-acute-eval-reflux-water",
-        "pediatrics-acute.pediatrics-acute-eval-lab-method"
+        "pediatrics-acute.pediatrics-acute-eval-lab-method",
+        "child-review.iron-label",
+        "child-review.possible-poison",
+        "child-review.infant-hip",
+        "child-review.limp",
+        "child-review.head-feeding",
+        "child-review.head-return"
       ],
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed.",
       "coverage_limits": [
         "Selected illness and lay-action pathways, not a neonatal hospital protocol or pediatric prescribing engine.",
         "Young-infant urgency, medicine labels, test intervals and follow-up need matching age and current local guidance.",
-        "Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only."
+        "Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only.",
+        "Hip screening pathways depend on setting. No sonographic grading, poisoning calculation, home injury clearance or pediatric dose transfer."
       ],
       "bibliographic_source_ids": [
         "S562",
@@ -1300,7 +1356,17 @@
         "teeth/hearing/vision",
         "toileting",
         "vaccines/catch-up navigation",
-        "local plans"
+        "local plans",
+        "Apgar score",
+        "birth asphyxia",
+        "neonatal encephalopathy",
+        "minute missing",
+        "newborn record",
+        "faltering weight",
+        "weight-for-length",
+        "hearing after screening",
+        "middle ear fluid",
+        "Russia preventive examinations"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1346,7 +1412,30 @@
         "S605",
         "S606",
         "S607",
-        "S608"
+        "S608",
+        "S3401",
+        "S3402",
+        "S3403",
+        "S3404",
+        "S1295",
+        "S1296",
+        "S1297",
+        "S1298",
+        "S1299",
+        "S01",
+        "S1300",
+        "S1301",
+        "S1302",
+        "S1303",
+        "S1304",
+        "S1305",
+        "S474",
+        "S557",
+        "S1306",
+        "S1307",
+        "S1308",
+        "S108",
+        "S1309"
       ],
       "route_ids": [
         "pediatrics-care.care-development",
@@ -1388,12 +1477,27 @@
         "pediatrics-care.care-eval-infant-sleep-head",
         "pediatrics-care.care-eval-2026-vaccine-cohort",
         "pediatrics-care.care-eval-infant-age-progression",
-        "pediatrics-care.care-eval-missed-screen-result"
+        "pediatrics-care.care-eval-missed-screen-result",
+        "neonatal-minute",
+        "neonatal-education",
+        "neonatal-ill",
+        "child-review.paired-size",
+        "child-review.recent-loss",
+        "child-review.velocity",
+        "child-review.screen-session",
+        "child-review.hearing-after-pass",
+        "child-review.sudden-hearing",
+        "child-review.language-sample",
+        "child-review.russia-polio",
+        "child-review.russia-exam",
+        "child-review.vaccine-proof"
       ],
-      "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed.",
+      "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed. Birth assessment opinion abstract, registry methods, a Dutch cohort and selected 2026 Queensland diagnostic guidance.",
       "coverage_limits": [
         "Original surveillance and planning aids, not a licensed questionnaire, diagnostic milestone score or universal appointment calendar.",
-        "Dated UK/US programme examples are localized; Serbia/Russia calendars, exact products and individual catch-up remain live verification tasks."
+        "UK, US and selected Russian programme examples are jurisdiction-specific. Recheck amendments, Serbian schedules, exact products and catch-up requirements at use.",
+        "Assessment requires comparable measurements and a clinical review. A dated schedule or screening benchmark does not establish individual eligibility or completion.",
+        "Historical Apgar readings and one school outcome illustrate record limits. No retrospective HIE grading or individual prediction."
       ]
     },
     {
@@ -1507,7 +1611,10 @@
         "shunt or endoscopic third ventriculostomy",
         "pediatric hydrocephalus treatment evidence",
         "acetazolamide and furosemide",
-        "nootropic for enlarged ventricles"
+        "nootropic for enlarged ventricles",
+        "head circumference velocity",
+        "normal pressure hydrocephalus in children",
+        "historical neurosurgical opinion"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1540,7 +1647,11 @@
         "S952",
         "S953",
         "S954",
-        "S955"
+        "S955",
+        "S1286",
+        "S1287",
+        "S458",
+        "S1288"
       ],
       "route_ids": [
         "pediatric-neurosonography.compare-reports",
@@ -1557,14 +1668,18 @@
         "pediatric-neurosonography.known-shunt",
         "pediatric-neurosonography.prognosis-by-diagnosis",
         "pediatric-neurosonography.preterm-therapy-boundary",
-        "pediatric-neurosonography.product-label-mismatch"
+        "pediatric-neurosonography.product-label-mismatch",
+        "child-review.growth-record",
+        "child-review.headache",
+        "child-review.followup"
       ],
       "reading_depth": "Original English synthesis from selected guideline sections, primary measurement and outcome reports, formulation-specific labeling and trial registry fields. Actual reading and rights recorded per source.",
       "coverage_limits": [
         "Compare written reports with scope for specialist image review. No image diagnosis, individualized ICP estimate, universal threshold or care interval.",
         "Prenatal, preterm neonatal and postoperative evidence stays in its clinical setting. Practice and access depend on the treating service.",
         "Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.",
-        "Synthetic behavior checks and source review support maintainership. No clinical validation."
+        "Synthetic behavior checks and source review support maintainership. No clinical validation.",
+        "General primary-care screening performance cannot estimate risk during specialist follow-up."
       ]
     },
     {
@@ -1583,7 +1698,12 @@
         "visible blood in urine",
         "kidney infection",
         "acute scrotal pain",
-        "UTI prevention"
+        "UTI prevention",
+        "intermittent testicular torsion",
+        "scrotal ultrasound",
+        "testicular hypermobility",
+        "orchidopexy",
+        "scrotal exploration"
       ],
       "source_ids": [
         "S169",
@@ -1595,7 +1715,13 @@
         "S168",
         "S999",
         "S1000",
-        "S1001"
+        "S1001",
+        "S2401",
+        "S2402",
+        "S2403",
+        "S2404",
+        "S2405",
+        "S2406"
       ],
       "route_ids": [
         "adult-urology.review"
@@ -1606,12 +1732,23 @@
         "adult-uro-3",
         "adult-uro-4",
         "adult-uro-5",
-        "adult-uro-6"
+        "adult-uro-6",
+        "adult-uro-7-1",
+        "adult-uro-7-2",
+        "adult-uro-7-3",
+        "adult-uro-8-4",
+        "adult-uro-8-5",
+        "adult-uro-9-6",
+        "adult-uro-9-7",
+        "adult-uro-10-8",
+        "adult-uro-11-9",
+        "adult-uro-11-10"
       ],
-      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15. URO-7 to URO-11. Adult referral criteria, emergency surgical guidance, a mixed-age prospective cohort and a review of published cases checked 2026-12-26, with details in source-review.json.",
       "coverage_limits": [
         "Avoid inferring uncomplicated cystitis or proposing manipulation from a symptom description.",
-        "Selected adult questions only. Recheck local guidance at use."
+        "Selected adult questions only. Recheck local guidance at use.",
+        "Clinical evaluation is necessary. No safe waiting interval after relief, validation of self-examination, personal surgical benefit, adult recurrence estimate or export of local referral times."
       ]
     },
     {
@@ -1766,14 +1903,33 @@
         "insomnia",
         "sleep apnea testing",
         "positive airway pressure",
-        "drowsy driving"
+        "drowsy driving",
+        "breathing pauses",
+        "negative polysomnography",
+        "respiratory event index",
+        "nasal obstruction",
+        "septoplasty",
+        "wearable alerts",
+        "mouth taping",
+        "hypoventilation"
       ],
       "source_ids": [
         "S657",
         "S975",
         "S978",
         "S976",
-        "S977"
+        "S977",
+        "S2201",
+        "S2202",
+        "S2203",
+        "S2204",
+        "S2205",
+        "S2206",
+        "S2207",
+        "S2208",
+        "S673",
+        "S901",
+        "S469"
       ],
       "route_ids": [
         "adult-sleep.review"
@@ -1782,12 +1938,23 @@
         "adult-slp-1",
         "adult-slp-2",
         "adult-slp-3",
-        "adult-slp-4"
+        "adult-slp-4",
+        "adult-slp-5-1",
+        "adult-slp-6-2",
+        "adult-slp-6-3",
+        "adult-slp-7-4",
+        "adult-slp-7-5",
+        "adult-slp-8-6",
+        "adult-slp-9-7",
+        "adult-slp-10-8",
+        "adult-slp-10-9",
+        "adult-slp-11-10"
       ],
-      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.",
+      "reading_depth": "Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15. SLP-5 to SLP-11. Selected test guidance, regulatory documents, trials and review sections checked 2026-12-26, with per-source scope in source-review.json.",
       "coverage_limits": [
         "Avoid inferring control from a device-use threshold or a single inconclusive study.",
-        "Selected adult questions only. Recheck local guidance at use."
+        "Selected adult questions only. Recheck local guidance at use.",
+        "Adult pathways vary across jurisdictions. The Serbian ventilation guide applies to specific comorbidities. No universal rule for negative tests, setting changes, surgical eligibility or wearable performance."
       ]
     },
     {
@@ -2028,7 +2195,17 @@
         "ingredient duplication",
         "food interactions",
         "sedation",
-        "medicine compatibility"
+        "medicine compatibility",
+        "new allergy prescription",
+        "sedation and driving",
+        "oral ketotifen",
+        "after opening",
+        "montelukast and nightmares",
+        "psychotropic polypharmacy",
+        "zolpidem",
+        "complex sleep behaviors",
+        "serotonin toxicity",
+        "duplicate diphenhydramine dose"
       ],
       "source_ids": [
         "S995",
@@ -2039,7 +2216,25 @@
         "S1029",
         "S70",
         "S1028",
-        "S1027"
+        "S1027",
+        "S2701",
+        "S2702",
+        "S2703",
+        "S2704",
+        "S2705",
+        "S2706",
+        "S2707",
+        "S2708",
+        "S2709",
+        "S994",
+        "S1132",
+        "S1280",
+        "S277",
+        "S828",
+        "S808",
+        "S411",
+        "S1258",
+        "S2710"
       ],
       "route_ids": [
         "expanded-interactions.review"
@@ -2049,12 +2244,33 @@
         "expanded-rx-2",
         "expanded-rx-3",
         "expanded-rx-4",
-        "expanded-rx-5"
+        "expanded-rx-5",
+        "expanded-rx-10-pack",
+        "expanded-rx-19-duplicate",
+        "expanded-rx-11-alert",
+        "expanded-rx-11-road",
+        "expanded-rx-12-restriction",
+        "expanded-rx-12-warning",
+        "expanded-rx-13-unit",
+        "expanded-rx-13-transfer",
+        "expanded-rx-14-dreams",
+        "expanded-rx-14-markets",
+        "expanded-rx-14-claims",
+        "expanded-rx-15-switch",
+        "expanded-rx-15-urgent",
+        "expanded-rx-16-morning",
+        "expanded-rx-16-activity",
+        "expanded-rx-17-exposure",
+        "expanded-rx-17-overlap",
+        "expanded-rx-18-symptoms",
+        "expanded-rx-18-case-count",
+        "expanded-rx-19-severe"
       ],
-      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15. RX-10 to RX-19. Selected product labels, regulatory warnings, safety advice and Serbian catalogue metadata checked 2026-12-26. Source-specific scope and limitations are in source-review.json.",
       "coverage_limits": [
         "Avoid treating a negative lookup or spacing medicines as proof of safety.",
-        "Selected questions only. Recheck local guidance at use."
+        "Selected questions only. Recheck local guidance at use.",
+        "Adult medication safety examples. French and US product warnings require a market and formulation match. No Serbian product label, individual risk, dose change, return-to-driving interval or whole regimen verified."
       ]
     },
     {
@@ -2406,7 +2622,14 @@
         "adhesions",
         "asplenia",
         "solitary kidney",
-        "stomach and thyroid surgery"
+        "stomach and thyroid surgery",
+        "intestinal malrotation",
+        "Ladd procedure",
+        "midgut volvulus",
+        "adhesive small bowel obstruction",
+        "partial bowel obstruction",
+        "water-soluble contrast",
+        "elective adhesiolysis"
       ],
       "source_ids": [
         "S1068",
@@ -2421,7 +2644,12 @@
         "S1075",
         "S1077",
         "S1078",
-        "S1079"
+        "S1079",
+        "S2801",
+        "S2802",
+        "S2803",
+        "S2804",
+        "S2805"
       ],
       "route_ids": [
         "expanded-surgery.review"
@@ -2435,12 +2663,19 @@
         "expanded-post-6",
         "expanded-post-7",
         "expanded-post-8",
-        "expanded-post-9"
+        "expanded-post-9",
+        "surgery-indication",
+        "surgery-remote",
+        "surgery-old-study",
+        "surgery-ws-therapy",
+        "surgery-elective-pain",
+        "surgery-bilious"
       ],
-      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.",
+      "reading_depth": "Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15. POST-10 to POST-15. Emergency recognition, reconstruction of childhood operations and elective decisions. Selected guideline passages, two cohorts and a trial synthesis checked 2026-12-26.",
       "coverage_limits": [
         "Avoid applying one permanent diet or timetable to every patient after surgery.",
-        "Selected questions only. Recheck local guidance at use."
+        "Selected questions only. Recheck local guidance at use.",
+        "No prediction of late adult recurrence from early paediatric reoperations. No remote diagnosis, contrast dosing, self-management protocol or universal elective operation."
       ]
     },
     {
@@ -3243,15 +3478,15 @@
         "cervical screening and immunosuppression"
       ],
       "source_ids": [
-        "S1301",
-        "S1302",
-        "S1303",
-        "S1304",
-        "S1305",
-        "S1306",
-        "S1307",
-        "S1308",
-        "S1309",
+        "S1501",
+        "S1502",
+        "S1503",
+        "S1504",
+        "S1505",
+        "S1506",
+        "S1507",
+        "S1508",
+        "S1509",
         "S1310",
         "S1311",
         "S1312",
@@ -3323,7 +3558,8 @@
         "cervical-precancer.post_treatment_sampling.case-1",
         "cervical-precancer.post_treatment_sampling.case-2",
         "cervical-precancer.eczema_exposure.case-1",
-        "cervical-precancer.eczema_exposure.case-2"
+        "cervical-precancer.eczema_exposure.case-2",
+        "cervical-precancer.home_devices.audit27"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3481,7 +3717,8 @@
         "eczema.weed_immunotherapy.case-1",
         "eczema.weed_immunotherapy.case-2",
         "eczema.weed_immunotherapy.case-3",
-        "eczema.weed_immunotherapy.case-4"
+        "eczema.weed_immunotherapy.case-4",
+        "eczema.prevention_methods.audit27"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3518,8 +3755,8 @@
       "source_ids": [
         "S1365",
         "S1085",
-        "S1366",
-        "S1367",
+        "S3602",
+        "S3603",
         "S1368",
         "S1070",
         "S1073",
@@ -3581,7 +3818,8 @@
         "biliary.edition.case-1",
         "biliary.selection.case-1",
         "biliary.selection.case-2",
-        "biliary.selection.case-3"
+        "biliary.selection.case-3",
+        "biliary.selection.audit27"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3649,7 +3887,10 @@
         "S1448",
         "S1451",
         "S1449",
-        "S1450"
+        "S1450",
+        "S1486",
+        "S1487",
+        "S1488"
       ],
       "route_ids": [
         "weed-pollen.emergency",
@@ -3688,7 +3929,8 @@
         "weed-pollen.denominators.case-1",
         "weed-pollen.denominators.case-2",
         "weed-pollen.denominators.case-3",
-        "weed-pollen.denominators.case-4"
+        "weed-pollen.denominators.case-4",
+        "weed-pollen.trials.audit27"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3798,7 +4040,8 @@
         "S1483",
         "S1484",
         "S1407",
-        "S368"
+        "S368",
+        "S1485"
       ],
       "route_ids": [
         "neurodevelopment.urgent",
@@ -3875,7 +4118,8 @@
         "neurodevelopment.cervical_access.case-2",
         "neurodevelopment.adult_combined.case-1",
         "neurodevelopment.adult_combined.case-2",
-        "neurodevelopment.adult_combined.case-3"
+        "neurodevelopment.adult_combined.case-3",
+        "neurodevelopment.adult_combined.audit27"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [

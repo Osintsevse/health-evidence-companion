@@ -94,6 +94,56 @@ Confirm whether the surgeon removed one lobe or the whole gland. Total thyroidec
 
 **Recheck.** Search site:nhs.uk thyroid cancer hormone therapy and levothyroxine supplements. Verify the product leaflet and specialist follow-up plan.
 
+## POST-10 — Can an old malrotation diagnosis identify a Ladd procedure?
+
+**First check the present.** Possible obstruction or volvulus requires emergency assessment now. Green vomit in a baby is an emergency. Do not delay for old notes. Absence of green vomit cannot reliably exclude serious disease. [S2801](https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/malrotation) [S2803](https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2024.1390856/full)
+
+Intestinal malrotation concerns how the bowel developed and lies in the abdomen. Bands can compress the duodenum. Volvulus means twisting with potential loss of blood supply. The anatomy, an episode of twisting and surgical repair are distinct facts. [S2801](https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/malrotation)
+
+For a stable adult reconstructing childhood surgery, use the operative report and discharge summary. Capture the indication, what the surgeon saw, division of bands, repositioning, any untwisting, bowel viability, the location and length of any resection, whether the appendix was removed and later operations. Leave each undocumented component unknown. Possible steps differ. A named condition or abdominal scar alone cannot establish which steps were performed. [S2801](https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/malrotation) [S2803](https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2024.1390856/full)
+
+**Recheck.** Keep approximate age, admission, transfer and operation dates separate. Retain the exact wording if a later history names an operation that the original only calls surgery. Do not presume short bowel or an absent appendix.
+
+## POST-11 — Can volvulus or adhesive small bowel obstruction recur years after childhood abdominal surgery?
+
+**New symptoms come first.** Acute cramping or severe abdominal pain with distension or vomiting, or inability to pass gas or stool, can indicate obstruction. Direct suspected cases to emergency care now. Severe worsening pain, blood in stool or signs of shock increase concern. A past repair does not make an acute abdomen safe. [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions) [S2801](https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/malrotation)
+
+Adhesive bands can cause problems many years after surgery. Other causes remain possible. In a six-centre retrospective paediatric study, early reoperations after treatment of malrotation included both adhesive obstruction and recurrent volvulus. This supports keeping alternatives open. It cannot estimate the likelihood of either cause in adults decades later. [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions) [S2803](https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2024.1390856/full)
+
+**Recheck.** Give the receiving team the known congenital anatomy, prior operations, prior proven obstruction and uncertain items. Distinguish a referral question, the treating clinician’s conclusion and any operative confirmation. Obtain old reports after urgent care is underway.
+
+## POST-12 — Can passing stool or having diarrhoea rule out partial bowel obstruction?
+
+**No. Suspected obstruction needs emergency assessment now.** Intermittent cramps, progressive bloating and vomiting after abdominal surgery remain concerning even with a recent bowel movement. Watery diarrhoea can accompany incomplete obstruction. With a high blockage, stool already downstream can still pass early. Vomiting or constipation can be absent. [S2802](https://link.springer.com/article/10.1186/s13017-018-0185-2) [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions)
+
+Ask when symptoms started, progression between cramps, vomiting, stool and gas, distension, fever, bleeding, faintness, previous abdominal operations and hernias. Do not require every feature or delay transfer to finish the list. Do not direct the person to try laxatives or a home contrast challenge. [S2802](https://link.springer.com/article/10.1186/s13017-018-0185-2) [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions)
+
+**Recheck.** A prior functional bowel diagnosis, gastroenteritis label or symptom-free interval cannot settle a new acute presentation. In a stable interval with recurrent symptoms, arrange medical review of the pattern and actual imaging reports. Explain when to seek emergency reassessment.
+
+## POST-13 — Can CT, a normal X-ray or a past contrast study exclude bowel obstruction or adhesions?
+
+In suspected obstruction, emergency teams assess circulation, dehydration, tenderness and other causes such as a hernia. History and examination alone can miss threatened bowel. Plain films have limited sensitivity. An old report of open passage describes that examination only. A future obstruction remains possible. [S2802](https://link.springer.com/article/10.1186/s13017-018-0185-2) [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions)
+
+CT can locate a blockage, suggest its cause, exclude alternatives and identify complications even when the adhesion itself is invisible. A closed loop, signs of ischaemia or concerning free fluid demand immediate surgical assessment. Hospital observation with serial examination is a monitored treatment decision. It is unsafe to translate it into waiting at home. [S2802](https://link.springer.com/article/10.1186/s13017-018-0185-2)
+
+**Limits.** A routine scan without visible bands does not exclude adhesions. Finding adhesions does not establish the cause of chronic pain. Imaging choice depends on current findings, age, pregnancy and local expertise. [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions) [S2802](https://link.springer.com/article/10.1186/s13017-018-0185-2)
+
+## POST-14 — Does water-soluble contrast itself treat adhesive obstruction?
+
+Separate the **prognostic question** from the **treatment question**. During hospital care for selected suspected adhesive small bowel obstruction, the team may follow contrast transit to assess whether conservative management is likely to succeed. Suspected compromised bowel takes priority over testing. [S2802](https://link.springer.com/article/10.1186/s13017-018-0185-2)
+
+A 2025 synthesis of 11 adult randomized trials found no clear reduction in operations with water-soluble contrast. The odds ratio was 0.63 with a 95% confidence interval of 0.39–1.01. The interval includes no effect and potentially important benefit. Small, mostly single-centre trials, varying diagnostic methods and risk of bias limit confidence. The review excluded trials enrolling partial or resolving obstruction at baseline. [S2804](https://academic.oup.com/bjsopen/article/9/3/zraf049/8127693)
+
+**Recheck.** This qualifies older suggestions of therapeutic benefit [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions). It does not invalidate clinician-directed prognostic use. Never advise self-administration, interpret a historic barium study as a present challenge or promise surgery can be avoided.
+
+## POST-15 — Would elective adhesiolysis prevent further admissions or relieve chronic pain?
+
+First exclude urgent obstruction. In a stable person, separate incidental adhesions, persistent pain and recurrent **documented admissions** for obstruction. Ask which outcome matters. Asymptomatic adhesions generally need no treatment. A further abdominal operation can create new adhesions. [S1072](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions)
+
+In a tertiary-centre cohort of people with chronic symptoms and cine-MRI evidence of adhesions, those who chose surgery with their team had fewer readmissions for adhesive obstruction over five years. The prevalence of self-reported pain did not differ. Some operated patients sustained bowel injury. Selection, imaging and use of barriers limit the comparison. This association cannot establish a preventive benefit for an unselected adult. [S2805](https://link.springer.com/article/10.1186/s13017-023-00477-9)
+
+**Recheck.** For recurrent documented obstruction or disabling symptoms, discuss prior imaging, alternative explanations, previous operative difficulty, the probability of relief and injury risk with a surgeon. Neither isolated pain nor a remote scar defines an indication for elective adhesiolysis. [S2802](https://link.springer.com/article/10.1186/s13017-018-0185-2) [S2805](https://link.springer.com/article/10.1186/s13017-023-00477-9)
+
 ## Sources and reading limits
 
 Check the source register for sections read, dates, rights and limits. Directories and product pages cannot establish clinical effects.

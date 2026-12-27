@@ -106,3 +106,62 @@ Coordinate and identifier must be reviewed together for arrays. A mismatched rs 
 The optional Genetics sidebar renders separately reviewed private text, source metadata and searchable/paginated candidate records. Classification, review status and technical flags remain distinct; priorities are operational review signals, not numerical disease probabilities. The entire per-person model and outputs stay outside the public checkout. Full raw calls and all annotation records remain in separate private databases, rather than time-series clinical observations.
 
 WHO released a second edition of dementia-risk guidance on July15 2026. Its overview and official announcement were read [S247,S248]; not every guideline table was reviewed. General risk-factor management does not establish an APOE-specific prevention percentage. The announcement advises against preventive vitamin/omega-3/multivitamin supplementation without a diagnosed deficiency. Refresh exact guidance for an actual clinical decision. Common MTHFR variants do not establish inability to process folic acid [S240], and lactase-persistence markers are distinct from present symptoms or secondary disease [S241,S242].
+## Rare variant calls on a consumer SNP chip and false positives
+
+**How often does a positive call agree with sequencing?** This is the positive predictive value (PPV) for detection. Overall agreement can look excellent when almost everyone lacks a particular rare variant. Even a small false-positive fraction among those people can generate more alerts than there are true positives. Disease risk is a separate question. [S2901, Table 1 and Discussion] [S198, FAQ 5]
+
+Weedon and colleagues compared genotyping arrays with exome sequencing in 49,908 UK Biobank participants. Agreement was high for common sites. Very rare sites performed much worse. A manufacturer-funded reanalysis of overlapping data illustrates why the pipeline matters. For the UK Biobank Axiom array using the first exome release and chip frequencies below 0.001%, mean PPV across sites rose from 16% to 67% after additional filtering. Some calls became missing and some sites no longer contributed to that mean. [S2901, Results] [S2902, Figure 4 and disclosures]
+
+Neither figure estimates the chance that a particular consumer result is real. Ask which platform, processing version and validation apply to the reported finding. Seek clinical confirmation before acting on a rare raw-data alert. [S2907, Raw Data]
+
+## SNP array errors, strand mismatch and missing calls
+
+**Check the measurement first.** A chip estimates a genotype from probe signals. With very few carriers in a batch, noise may look like a separate cluster and create a false positive. A poorly responsive probe can also miss an allele. A text export alone cannot distinguish these mechanisms. Check whether the finding came from a validated report, a direct call, an estimate by imputation or a third-party interpretation. [S2901, Limitations and Policy implications] [S2902, non-responsive probes] [S2907, Raw Data]
+
+**Check the mapping separately.** A real signal can be annotated against the wrong allele. Verify the assembly, chromosome, position, strand and reference and alternate alleles together. An identifier alone cannot resolve ambiguous orientation. If two readings disagree, preserve both and mark the mapping unresolved. Never choose the orientation that produces the most alarming annotation. [S2905, strand and reference handling] [S209]
+
+Keep an absent probe, a no-call and an explicit reference call separate. None excludes changes elsewhere in a gene. Reinterpreting the same file twice supplies no independent laboratory measurement. [S2902, missing calls] [S198, Limitations]
+
+## Chromosome X, pseudoautosomal regions and unexpected heterozygosity
+
+**Start with the region.** PAR1 and PAR2 are pseudoautosomal regions shared by X and Y. Their reference boundaries depend on genome assembly and chromosome. Verify the declared build before applying any ploidy rule. If the build or export convention is unclear, record that uncertainty. [S2904, GRCh37.p13 and GRCh38.p14]
+
+A heterozygous call is possible in a PAR with two copies. Software that treats the whole X as haploid can flag this as an error. One documented example is a mismatch between an imported file and PLINK’s PAR convention. Check how the exporter and reader represent PAR and single-copy calls. Preserve the original representation. [S2905, X chromosome pseudo-autosomal region]
+
+**Outside PAR**, if the assay expects one copy, an apparent heterozygote needs review of the probe, genotype call and import assumptions. A repeated letter also fails to establish two biological copies. Never infer sex, karyotype, mosaicism or a chromosome disorder from one row. Ask the laboratory to clarify a consequential discrepancy. A clinical question about chromosome number or structure needs separate assessment. [S2901] [S2905] [S2906] [S2908]
+
+## ClinVar pathogenic classification and an unconfirmed genotype
+
+**What does the evidence describe?** A ClinVar classification concerns a specific variant and condition. It cannot verify that a consumer chip detected the allele correctly. Even a technically confirmed finding requires clinical interpretation in the context of inheritance, symptoms and family history. [S2903, classification terminology] [S198, FAQ 5] [S2907, genetics referral]
+
+For an inherited condition, check the germline classification. Compare the variant summary (VCV) with the relevant variant–condition record (RCV) and individual submissions (SCV). Record the accession and version, condition, review text, evaluation dates and rationale. An expert panel can determine the aggregate result even when other submissions differ. One star can indicate a single submitter or a conflict. Stars cannot quantify an individual’s disease risk or the accuracy of a raw call. [S209] [S223] [S2903, aggregation]
+
+A variant of uncertain significance (VUS) can be genuinely present while its role remains unresolved. Avoid treating a VUS as a diagnosis. Ask the genetics service who can revisit the classification if evidence changes. [S161] [S209]
+
+## Clinical confirmation after a consumer DNA test and questions for a genetic counselor
+
+**What would change if this result were confirmed?** Discuss a potentially consequential raw-data finding with a genetics professional before changing surveillance, planning treatment or testing relatives. Specify whether the alert came from the laboratory report or from an interpretation service. Keep genotype files private. Use a secure channel with the clinical team for the minimum necessary information. Avoid uploading a raw file to another interpretation website. [S2907, limitations, referral and privacy]
+
+**Questions for the clinician and laboratory**
+
+- Can a validated test establish whether this exact change is present? Which changes are outside its scope?
+- Does the history call for a broader evaluation even if this one site is absent? A targeted assay, a gene panel and a test for chromosome changes answer different questions.
+- If the result is uncertain or discordant, who will review the assay coverage, classification and need for follow-up?
+
+A negative selected-variant report can miss relevant changes. Continue recommended preventive care. Symptoms or a concerning family history can justify assessment independently of a chip result. [S2908, molecular and chromosomal tests] [S198, Limitations and FAQ 4] [S2907, clinic-based testing]
+
+## Consumer pharmacogenomics reports and medication decisions
+
+**Separate the drug question.** A disease classification does not establish a drug response. For pharmacogenomics (PGx), identify the exact medicine, clinical decision, test version, genes and variants covered, any missing calls and whether the laboratory could assign a phenotype. Do not interpret incomplete coverage as normal metabolism. [S2903] [S2907, pharmacogenomics] [S2910, pp. 3–4]
+
+Check the intended use and confirmation requirements for this particular report. In the US FDA decision K221885 from 2022, different portions of one product had different limits on drug-specific information and independent confirmation. Those terms apply only to the reviewed report. A third-party calculation from raw data needs its own clinical verification. [S2910] [S2907, Raw Data]
+
+An association with altered drug concentrations can lack evidence about benefit or harm. A table entry alone cannot decide whether testing is needed. Have the prescriber or pharmacist check current local labeling, applicable gene–drug guidance, other medicines and clinical factors. Never start, stop or adjust medication from consumer results alone. [S2909, introduction] [S198]
+
+## Fabry disease, GLA, alpha-galactosidase A and lyso-Gb3
+
+**A separate diagnostic example.** In this X-linked lysosomal disorder, GLA encodes alpha-galactosidase A. Enzyme activity measures function. Lyso-Gb3 is a marker of substrate accumulation. Clinical molecular testing assesses the genetic cause. Neither blood measurement identifies the exact variant or establishes the extent of organ involvement. [S2911, Definition and Diagnostic confirmation]
+
+In males, very low enzyme activity is a strong clue. A low screening result can reflect sample problems. A specialist can arrange verification in a suitable specimen and molecular assessment. In females, X inactivation can leave blood enzyme activity within range. In that setting, normal enzyme activity or normal lyso-Gb3 cannot exclude Fabry disease. Discuss clinical GLA testing if suspicion persists. In one retrospective series of probands and relatives, 325 of 453 females with variants classified as causative by the authors had enzyme activity in the laboratory’s normal range. This selected series cannot supply a population screening rate. [S2911] [S2912, Table 2]
+
+Ask a metabolic specialist or clinical geneticist how the molecular classification fits the biochemical findings, family history and clinical features. A GLA VUS alone cannot establish Fabry disease. A biomarker result alone cannot resolve its pathogenicity. [S2911, interpretation challenges] [S161]

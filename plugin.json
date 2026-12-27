@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "health-evidence-companion",
-  "version": "0.20.1",
+  "version": "0.22.0",
   "description": "Evidence-based medical and adult psychological education with separate private-record workflows.",
   "author": {
     "name": "Osintsevse",
@@ -66,7 +66,7 @@
       },
       "onboardingSkill": "./skills/health-explain/SKILL.md",
       "publication": {
-        "release_notes": "Version 0.20.1 expands reproductive health, eczema, weed pollen allergy, biliary disorders, autism and ADHD. It includes the verified archive access and follow-up tools from 0.20.0."
+        "release_notes": "Version 0.22.0 expands reproductive health, eczema, weed pollen allergy, biliary disorders, autism and ADHD."
       }
     }
   }

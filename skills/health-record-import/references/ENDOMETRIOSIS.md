@@ -256,6 +256,8 @@ Ask which outcomes matter, such as daily function, physical quality of life or p
 
 COGENS randomized 100 participants equally and retained 91 at the last assessment, 32 weeks after surgery and 16 weeks after therapy. In baseline-adjusted mixed models, selected quality-of-life outcomes favored added therapy. The EHP-30 modular score difference was −7.7 points (95% CI −13.8 to −1.6, lower better) and the SF-36 physical component difference was +3.9 (1.2 to 6.5, higher better). The added effect on average pain intensity was 0.0 points (−0.8 to +0.8). Improvement in function can matter even when a pain score changes little. [S1462]
 
+Keep the EHP-30 core and modular outcomes separate. The COGENS authors describe a significant between-group difference on the core questionnaire at 16 weeks after surgery, with no significant difference at 32 weeks. The modular improvement at 32 weeks cannot be applied to the core score. Withhold the disputed core confidence interval pending clarification. [S1462]
+
 Several subscales were modeled separately. Do not generalize to every quality-of-life measure or promise meaningful benefit for an individual. The intervention also involved more professional contact. These findings concern patients selected for surgery and cannot establish persistence of the HaPPI effect at six or twelve months. Continue medical evaluation of new or worsening symptoms regardless of psychological support. [S1462, S1463, S1330]
 
 ## Source register

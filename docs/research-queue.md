@@ -76,3 +76,12 @@ Completed targeted assessments are in the six clinical chapters. The following a
 | DEV-2 | S1477 is an unreviewed preprint. Recheck publication status and multi-cycle replication. |
 | DEV-3 | S1483–S1484 separate adult open-label symptoms from dispensing. Controlled comparative function and tolerability remain open. |
 | QA-1 to QA-3 | Added 47 fixtures and eight passage-level links. Repeat independent response review, release integration and installed-version checks on the final candidate. Do not infer clinical validation. |
+
+## Rechecks on 2026-12-27
+
+- CIN-1 and GYN-2. S1456 separates SHIP agreement and sensitivity denominators. S1462 confirms the core versus modular distinction. Keep the disputed core interval on hold pending clarification.
+- DER-3. S1354 separates exclusions and imputation. Earlier crude scenarios cannot recover the adjusted 24-month tipping point. Seek arm-specific observed outcomes or published sensitivity results.
+- BIL-2. S1372 Table 1 supports extreme attrition bounds for the Knott series. Seek controlled outcomes including school participation. Do not aggregate with high-fraction cohorts.
+- POL-3. NCT05318157 links to Li 2026 despite no posted tabular results. S1486-S1488 separate preference allocation, start timing and the week-16 trial. Seek replication by sensitization pattern and follow-up off treatment.
+- DEV-1 to DEV-3. S1474 has conflicting upper bounds, both intervals include one. Reopen for an authoritative correction. S1477 remains a preprint. S1485 adds a retrospective treated comparison. Seek prospective discontinuation reasons and daily function.
+- QA-3. Reconciled the registry with the 0.21.0 branch. Use S1501-S1509 for the added cervical records and S3602-S3603 for the shared gallstone pages. Keep clinical review and installed-version checks separate.

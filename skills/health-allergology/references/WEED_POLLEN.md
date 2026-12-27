@@ -109,3 +109,9 @@ The adult registration records help interpret the US label. Trial 1 enrolled 565
 ## Checking a Serbian ragweed prescription
 
 Ask for the exact local product, pack and current leaflet. The Serbian search links separate authorization records for the 3 × 10 and 9 × 10 packs. Use the corresponding national locator for verification. These references are bibliographic pointers only [S1391, S1452]. Do not derive eligibility, restart timing, reimbursement or current stock from either record. Recheck with the local prescriber before applying US trial or label information. [S1388]
+
+## Starting Artemisia immunotherapy before or after the season
+
+Check species and study design first. For Chinese Artemisia annua drops, NCT05318157 lists random allocation to two arms and no posted results. A linked 2026 publication describes treatment chosen by preference and start timing determined by recruitment month. The registry was first submitted in March 2022 despite a 2008 date in the paper. Use the reported methods when judging bias. A registry without uploaded results can still have a linked publication. [S1486, S1487]
+
+Of 141 eligible people, 94 receiving immunotherapy and 18 controls completed the study. The model detected no interaction between treatment and starting season on the combined symptom and medication score (p = 0.42). The small control groups, unequal treatment duration and recalled baseline limit interpretation. This cannot establish equivalent start dates, a safe restart after interruption or lasting benefit after stopping. It does not answer whether sensitization to multiple pollens modifies benefit. A separate 71-person placebo comparison, NCT03649139, lists a week-16 symptom endpoint without posted results. Do not pool its enrollment with the timing study. [S1486, S1487, S1488]

@@ -35,27 +35,27 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | [Anatomy, physiology and disease families](ANATOMY.md) | organ networks, disease mechanisms, sex/life stages, ancestry, measurement bias | 20 / 7 / 12 |
 | [Chronic conditions and multimorbidity](CHRONIC.md) | blood pressure, diabetes/insulin plans, asthma/COPD, CKD, vascular disease, care plans | 35 / 11 / 14 |
 | [Neuropsychiatry and dementia](NEURO.md) | brain physiology, psychiatry, withdrawal, delirium, Alzheimer, antiamyloid/biomarkers | 28 / 8 / 14 |
-| [Symptom and specialty entry cards](SYMPTOMS.md) | head/chest/abdominal pain, dizziness, GI/urinary, eyes/ENT, skin, trauma/surgery | 34 / 28 / 17 |
+| [Symptom and specialty entry cards](SYMPTOMS.md) | head/chest/abdominal pain, dizziness, GI/urinary, eyes/ENT, skin, trauma/surgery, sudden hearing loss, middle ear effusion, Eustachian tube dysfunction, tympanometry, audiometry, nasopharyngoscopy | 49 / 28 / 31 |
 | [Tests, reports, history and risk tools](DIAGNOSTICS.md) | blood/urine/stool/semen, pathology, units/assays, critical results, risk scores, anamnesis | 28 / 14 / 16 |
 | [Local care and travel assistance](NAVIGATION.md) | current location, service capability, official directories, local language, insurance, medicines in transit | 19 / 9 / 14 |
 | [Ageing, function and rehabilitation](AGEING_REHAB.md) | frailty/falls, polypharmacy, urology, hair/nails, massage/devices, rehabilitation | 21 / 10 / 13 |
 | [Endometriosis, fertility and emerging evidence](ENDOMETRIOSIS.md) | pelvic pain, clinical diagnosis, imaging limits, hormonal/surgical choices, fertility, biomarkers, endometrioma, chocolate cyst, deep endometriosis, adenomyosis, adenomyomectomy, endometrioma in pregnancy, ovarian reserve, AMH after cystectomy, endometriosis MRI, rectosigmoid endometriosis, ureteral endometriosis, incidental endometriosis, CA-125, ovarian cancer concern, EDELWEISS, linzagolix, relugolix, SPIRIT, PRE-EMPT, ESPriT1, endometriosis CBT, HaPPI, EndoFOD, endometriosis bloating | 42 / 20 / 38 |
 | [Learning resources and evidence architecture](ARCHITECTURE.md) | legal textbooks, curricula/CPD, repositories, AI research, decision cards, evaluation design | 25 / 10 / 12 |
-| [Under-five illness, urgent care and procedures](PEDIATRICS.md) | birth/newborn, young-infant fever, jaundice, reflux, croup/wheeze, seizures, dehydration/ORS, ear/urine/limb pain, medicine errors, batteries/magnets, pediatric tests and intervals | 37 / 18 / 18 |
-| [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans | 38 / 19 / 19 |
+| [Under-five illness, urgent care and procedures](PEDIATRICS.md) | birth/newborn, young-infant fever, jaundice, reflux, croup/wheeze, seizures, dehydration/ORS, ear/urine/limb pain, medicine errors, batteries/magnets, pediatric tests and intervals, hip ultrasound and ossification, preverbal head injury, elemental iron, overlapping supplements | 45 / 19 / 24 |
+| [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans, Apgar score, birth asphyxia, neonatal encephalopathy, minute missing, newborn record, faltering weight, weight-for-length, hearing after screening, middle ear fluid, Russia preventive examinations | 61 / 19 / 32 |
 | [Fontanelles, sutures, skull shape and head growth](FONTANELS.md) | anterior/posterior fontanel, closure variation, sutures/craniosynostosis, head circumference, bulging/sunken/pulsation, positional flattening/torticollis, vitamin D, brain/suture ultrasound, CT/MRI/referral/surgery | 25 / 11 / 12 |
-| [Cranial ultrasound and ventricular enlargement in young children](PEDIATRIC_NEUROSONOGRAPHY.md) | postnatal cranial ultrasound, repeat ventricular measurements, ventriculomegaly, hydrocephalus, intracranial pressure, papilledema, head-growth follow-up, shunt malfunction despite stable ventricles, pediatric hydrocephalus prognosis, shunt or endoscopic third ventriculostomy, pediatric hydrocephalus treatment evidence, acetazolamide and furosemide, nootropic for enlarged ventricles | 25 / 5 / 8 |
-| [Adult urology](UROLOGY.md) | urinary retention, visible blood in urine, kidney infection, acute scrotal pain, UTI prevention | 10 / 1 / 6 |
+| [Cranial ultrasound and ventricular enlargement in young children](PEDIATRIC_NEUROSONOGRAPHY.md) | postnatal cranial ultrasound, repeat ventricular measurements, ventriculomegaly, hydrocephalus, intracranial pressure, papilledema, head-growth follow-up, shunt malfunction despite stable ventricles, pediatric hydrocephalus prognosis, shunt or endoscopic third ventriculostomy, pediatric hydrocephalus treatment evidence, acetazolamide and furosemide, nootropic for enlarged ventricles, head circumference velocity, normal pressure hydrocephalus in children, historical neurosurgical opinion | 29 / 5 / 11 |
+| [Adult urology](UROLOGY.md) | urinary retention, visible blood in urine, kidney infection, acute scrotal pain, UTI prevention, intermittent testicular torsion, scrotal ultrasound, testicular hypermobility, orchidopexy, scrotal exploration | 16 / 1 / 16 |
 | [Gynaecology and cervical screening](GYNAECOLOGY.md) | pelvic pain, pregnancy bleeding, endometriosis, postmenopausal bleeding, cervical HPV testing | 7 / 1 / 4 |
 | [Geriatrics and maintaining independence](GERIATRICS.md) | frailty, falls, delirium, medication reconciliation, fracture prevention | 11 / 1 / 6 |
 | [Dementia and Alzheimer disease](DEMENTIA.md) | memory, mild cognitive impairment, Alzheimer disease, amyloid blood tests, caregiving | 9 / 1 / 3 |
-| [Sleep health and daytime alertness](SLEEP_HEALTH.md) | insomnia, sleep apnea testing, positive airway pressure, drowsy driving | 5 / 1 / 4 |
+| [Sleep health and daytime alertness](SLEEP_HEALTH.md) | insomnia, sleep apnea testing, positive airway pressure, drowsy driving, breathing pauses, negative polysomnography, respiratory event index, nasal obstruction, septoplasty, wearable alerts, mouth taping, hypoventilation | 16 / 1 / 14 |
 | [Immune function and recurrent infections](IMMUNE_HEALTH.md) | immunodeficiency, recurrent infection, immunoglobulins, zinc and supplements | 5 / 1 / 3 |
 | [Nutrition evidence and diagnostic pitfalls](NUTRITION_EVIDENCE.md) | food substitutions, saturated fat, blood pressure, residential nutrition, celiac testing | 7 / 1 / 5 |
 | [Healthy ageing and prevention outcomes](HEALTHY_AGEING.md) | mobility, serious injury, cognitive rehabilitation, epigenetic clocks, screening follow-up | 6 / 1 / 5 |
 | [Cancer assessment and care](ONCOLOGY.md) | oncology, screening, biopsy, stage and grade, biomarkers, fever on chemotherapy, palliative care | 9 / 1 / 6 |
 | [Emerging therapies and trial evidence](EMERGING_THERAPIES.md) | clinical trials, accelerated approval, tumor response, gene therapy, ctDNA | 8 / 1 / 5 |
-| [Checking medicine combinations](DRUG_INTERACTIONS.md) | drug interactions, ingredient duplication, food interactions, sedation, medicine compatibility | 9 / 1 / 5 |
+| [Checking medicine combinations](DRUG_INTERACTIONS.md) | drug interactions, ingredient duplication, food interactions, sedation, medicine compatibility, new allergy prescription, sedation and driving, oral ketotifen, after opening, montelukast and nightmares, psychotropic polypharmacy, zolpidem, complex sleep behaviors, serotonin toxicity, duplicate diphenhydramine dose | 27 / 1 / 25 |
 | [Older medicines and alternatives](MEDICINE_REVIEW.md) | generics, withdrawals, restrictions, therapeutic alternatives, monitoring | 5 / 1 / 4 |
 | [Dental pain, injury and imaging](DENTISTRY.md) | dentistry, dental trauma, gum disease, dental swelling, cone beam CT | 7 / 1 / 5 |
 | [X-rays, CT and reports](IMAGING.md) | radiology, X-ray, CT, projection, windows, contrast, radiation, report | 7 / 1 / 5 |
@@ -63,7 +63,7 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | [Safe home observations](SELF_CHECKS.md) | blood pressure, oximeter, thermometer, glucose meter, measurement limits | 10 / 1 / 4 |
 | [Daily life with asthma, allergy or diabetes](LIVING_WITH_CONDITIONS.md) | asthma action plan, food allergy, exercise, diabetes travel, sick days, hypoglycaemia | 11 / 1 / 8 |
 | [When conditions and treatments interact](MULTIMORBIDITY.md) | multimorbidity, asthma and allergy, steroids and glucose, kidney and heart disease, diabetes complications | 10 / 1 / 6 |
-| [Life after organ removal](AFTER_SURGERY.md) | appendectomy, cholecystectomy, adhesions, asplenia, solitary kidney, stomach and thyroid surgery | 13 / 1 / 9 |
+| [Life after organ removal](AFTER_SURGERY.md) | appendectomy, cholecystectomy, adhesions, asplenia, solitary kidney, stomach and thyroid surgery, intestinal malrotation, Ladd procedure, midgut volvulus, adhesive small bowel obstruction, partial bowel obstruction, water-soluble contrast, elective adhesiolysis | 18 / 1 / 15 |
 | [Map of operations and surgical sources](OPERATIONS.md) | surgery, operation name, surgical access, indication, reconstruction, operative report | 46 / 1 / 8 |
 | [Before and after an operation](PERIOPERATIVE.md) | anaesthesia, preparation, medication review, complications, transfusion, intensive care, transplant | 12 / 1 / 9 |
 | [Organ diseases and overlapping symptoms](ORGAN_SYSTEMS.md) | heart, lungs, liver, pancreas, bowel, kidneys, thyroid, brain, nerves, eyes, ears, joints, blood, systemic disease | 32 / 1 / 24 |
@@ -76,11 +76,11 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | [Choosing and practising yoga](YOGA.md) | yoga, class selection, modifications, chronic back pain, hot yoga | 7 / 1 / 7 |
 | [Building, changing and sustaining habits](HABITS.md) | habits, automaticity, cues, repetition, barriers, recovery from lapses | 9 / 1 / 8 |
 | [Harm reduction and dependence](HARMFUL_HABITS.md) | smoking, alcohol withdrawal, sedative dependence, gaming, gambling, lapse | 14 / 1 / 6 |
-| [Cervical dysplasia, histologic CIN 2 and follow-up](CERVICAL_PRECANCER.md) | cervical intraepithelial neoplasia, CIN 2, CIN2, CIN II, HSIL, cervical dysplasia, HPV, Pap smear, colposcopy, cervical biopsy, p16, LEEP, LLETZ, conization, endocervical curettage, excision margins, cervical surveillance, postpartum colposcopy, CIN and IUD, cervical excision and pregnancy, HPV vaccination after excision, test of cure, ASC-H, Pap HSIL, HPV self-collection, home HPV, cervical screening and immunosuppression | 34 / 12 / 31 |
-| [Atopic dermatitis, dyshidrotic eczema and recurrent hand disease](ECZEMA.md) | atopic dermatitis, atopic eczema, eczema herpeticum, dyshidrotic eczema, dyshidrosis, pompholyx, vesicular hand eczema, chronic hand eczema, hand and foot dermatitis, contact dermatitis, patch testing, eczema and food allergy, topical steroid withdrawal, dupilumab, delgocitinib, atopijski dermatitis, ekcem šaka | 53 / 16 / 47 |
-| [Biliary dyskinesia, gallbladder emptying and pain after surgery](BILIARY.md) | biliary dyskinesia, gallbladder ejection fraction, biliary pain, HIDA, Rome V, sphincter of Oddi, cholecystectomy, bile acid diarrhea, ERCP | 30 / 9 / 23 |
-| [Weed pollen allergy, ragweed and mugwort](WEED_POLLEN.md) | ragweed, mugwort, Ambrosia, Artemisia, weed pollen, pollen-food allergy, RAGWITEK, seasonal allergic rhinitis, sublingual immunotherapy | 36 / 8 / 27 |
-| [Autism, ADHD and co-occurrence in children and adults](NEURODEVELOPMENT.md) | autism spectrum disorder, autistic, ASD assessment, ADHD, attention deficit hyperactivity disorder, ADD inattentive presentation, AuDHD, developmental regression, early intervention, sensory overload, social communication, masking, camouflaging, executive functioning, attention at school, caregiver training, adult ADHD assessment, stimulant safety, methylphenidate, guanfacine, atomoxetine, centanafadine, prolonged-release melatonin, leucovorin, FOLR1 | 61 / 17 / 56 |
+| [Cervical dysplasia, histologic CIN 2 and follow-up](CERVICAL_PRECANCER.md) | cervical intraepithelial neoplasia, CIN 2, CIN2, CIN II, HSIL, cervical dysplasia, HPV, Pap smear, colposcopy, cervical biopsy, p16, LEEP, LLETZ, conization, endocervical curettage, excision margins, cervical surveillance, postpartum colposcopy, CIN and IUD, cervical excision and pregnancy, HPV vaccination after excision, test of cure, ASC-H, Pap HSIL, HPV self-collection, home HPV, cervical screening and immunosuppression | 34 / 12 / 32 |
+| [Atopic dermatitis, dyshidrotic eczema and recurrent hand disease](ECZEMA.md) | atopic dermatitis, atopic eczema, eczema herpeticum, dyshidrotic eczema, dyshidrosis, pompholyx, vesicular hand eczema, chronic hand eczema, hand and foot dermatitis, contact dermatitis, patch testing, eczema and food allergy, topical steroid withdrawal, dupilumab, delgocitinib, atopijski dermatitis, ekcem šaka | 53 / 16 / 48 |
+| [Biliary dyskinesia, gallbladder emptying and pain after surgery](BILIARY.md) | biliary dyskinesia, gallbladder ejection fraction, biliary pain, HIDA, Rome V, sphincter of Oddi, cholecystectomy, bile acid diarrhea, ERCP | 30 / 9 / 24 |
+| [Weed pollen allergy, ragweed and mugwort](WEED_POLLEN.md) | ragweed, mugwort, Ambrosia, Artemisia, weed pollen, pollen-food allergy, RAGWITEK, seasonal allergic rhinitis, sublingual immunotherapy | 39 / 8 / 28 |
+| [Autism, ADHD and co-occurrence in children and adults](NEURODEVELOPMENT.md) | autism spectrum disorder, autistic, ASD assessment, ADHD, attention deficit hyperactivity disorder, ADD inattentive presentation, AuDHD, developmental regression, early intervention, sensory overload, social communication, masking, camouflaging, executive functioning, attention at school, caregiver training, adult ADHD assessment, stimulant safety, methylphenidate, guanfacine, atomoxetine, centanafadine, prolonged-release melatonin, leucovorin, FOLR1 | 62 / 17 / 57 |
 
 Counts measure navigation/provenance records, not independent studies, medical completeness or a validated pass rate. Sources may overlap between topics. Reusable synthetic cases are fixtures; executed checks are reported separately.
 
@@ -138,10 +138,11 @@ Original targeted synthesis; actual section/abstract/indexed access, versions an
 
 ### Symptom and specialty entry cards
 
-Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.
+Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed. ENT-1 to ENT-7. Adult hearing and middle ear guidance, diagnostic and cohort studies and an abstract-level review checked 2026-12-26. See source-review.json for scope.
 
 - Representative entry cards cannot rule out every disease or replace examination.
 - Normal consumer readings/photos and earlier benign hypotheses do not clear changing danger signs.
+- Adult hearing routes do not establish the current cause from childhood ear disease, a letter code or a single normal examination. Local referral procedures vary. No universal biopsy, imaging or treatment rule.
 
 ### Tests, reports, history and risk tools
 
@@ -191,13 +192,16 @@ Original targeted synthesis excluding sources with explicit unverified AI-use re
 - Selected illness and lay-action pathways, not a neonatal hospital protocol or pediatric prescribing engine.
 - Young-infant urgency, medicine labels, test intervals and follow-up need matching age and current local guidance.
 - Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only.
+- Hip screening pathways depend on setting. No sonographic grading, poisoning calculation, home injury clearance or pediatric dose transfer.
 
 ### Well-child care, development and prevention under five
 
-Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed.
+Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed. Birth assessment opinion abstract, registry methods, a Dutch cohort and selected 2026 Queensland diagnostic guidance.
 
 - Original surveillance and planning aids, not a licensed questionnaire, diagnostic milestone score or universal appointment calendar.
-- Dated UK/US programme examples are localized; Serbia/Russia calendars, exact products and individual catch-up remain live verification tasks.
+- UK, US and selected Russian programme examples are jurisdiction-specific. Recheck amendments, Serbian schedules, exact products and catch-up requirements at use.
+- Assessment requires comparable measurements and a clinical review. A dated schedule or screening benchmark does not establish individual eligibility or completion.
+- Historical Apgar readings and one school outcome illustrate record limits. No retrospective HIE grading or individual prediction.
 
 ### Fontanelles, sutures, skull shape and head growth
 
@@ -214,13 +218,15 @@ Original English synthesis from selected guideline sections, primary measurement
 - Prenatal, preterm neonatal and postoperative evidence stays in its clinical setting. Practice and access depend on the treating service.
 - Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.
 - Synthetic behavior checks and source review support maintainership. No clinical validation.
+- General primary-care screening performance cannot estimate risk during specialist follow-up.
 
 ### Adult urology
 
-Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15. URO-7 to URO-11. Adult referral criteria, emergency surgical guidance, a mixed-age prospective cohort and a review of published cases checked 2026-12-26, with details in source-review.json.
 
 - Avoid inferring uncomplicated cystitis or proposing manipulation from a symptom description.
 - Selected adult questions only. Recheck local guidance at use.
+- Clinical evaluation is necessary. No safe waiting interval after relief, validation of self-examination, personal surgical benefit, adult recurrence estimate or export of local referral times.
 
 ### Gynaecology and cervical screening
 
@@ -245,10 +251,11 @@ Selected sections and abstracts are identified per source in the module and sour
 
 ### Sleep health and daytime alertness
 
-Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15.
+Selected sections and abstracts are identified per source in the module and source-review.json. Checked 2026-12-15. SLP-5 to SLP-11. Selected test guidance, regulatory documents, trials and review sections checked 2026-12-26, with per-source scope in source-review.json.
 
 - Avoid inferring control from a device-use threshold or a single inconclusive study.
 - Selected adult questions only. Recheck local guidance at use.
+- Adult pathways vary across jurisdictions. The Serbian ventilation guide applies to specific comorbidities. No universal rule for negative tests, setting changes, surgical eligibility or wearable performance.
 
 ### Immune function and recurrent infections
 
@@ -287,10 +294,11 @@ Reading scope and limitations are identified per source in source-review.json. C
 
 ### Checking medicine combinations
 
-Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15. RX-10 to RX-19. Selected product labels, regulatory warnings, safety advice and Serbian catalogue metadata checked 2026-12-26. Source-specific scope and limitations are in source-review.json.
 
 - Avoid treating a negative lookup or spacing medicines as proof of safety.
 - Selected questions only. Recheck local guidance at use.
+- Adult medication safety examples. French and US product warnings require a market and formulation match. No Serbian product label, individual risk, dose change, return-to-driving interval or whole regimen verified.
 
 ### Older medicines and alternatives
 
@@ -343,10 +351,11 @@ Reading scope and limitations are identified per source in source-review.json. C
 
 ### Life after organ removal
 
-Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15.
+Reading scope and limitations are identified per source in source-review.json. Checked 2026-12-15. POST-10 to POST-15. Emergency recognition, reconstruction of childhood operations and elective decisions. Selected guideline passages, two cohorts and a trial synthesis checked 2026-12-26.
 
 - Avoid applying one permanent diet or timetable to every patient after surgery.
 - Selected questions only. Recheck local guidance at use.
+- No prediction of late adult recurrence from early paediatric reoperations. No remote diagnosis, contrast dosing, self-management protocol or universal elective operation.
 
 ### Map of operations and surgical sources
 

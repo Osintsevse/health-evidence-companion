@@ -42,7 +42,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -67,7 +67,7 @@
           "heading": "Contents",
           "line": 5,
           "line_end": 34,
-          "text_sha256": "4e12053a6885ed1b24ce66495c716f7c9d127f31f8f80c2b0ea53e6c2311bce8",
+          "text_sha256": "8ffbf472e89bba427bba50e7c52b91abd1a79f0dfd2424ab0e35301edc6f28f2",
           "relevance": 3,
           "justification": "The contents table maps the bundled medical modules.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -92,7 +92,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -117,7 +117,7 @@
           "heading": "Contents",
           "line": 5,
           "line_end": 34,
-          "text_sha256": "4e12053a6885ed1b24ce66495c716f7c9d127f31f8f80c2b0ea53e6c2311bce8",
+          "text_sha256": "8ffbf472e89bba427bba50e7c52b91abd1a79f0dfd2424ab0e35301edc6f28f2",
           "relevance": 3,
           "justification": "The contents table names modules and purposes.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -142,7 +142,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -192,7 +192,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -242,7 +242,7 @@
         {
           "path": "knowledge/00_INDEX.md",
           "relevance": 3,
-          "sha256": "fae23bc305ff883ac0bbebe6b90a2969ae7eefb6be16eff454dbfdd5105b5035"
+          "sha256": "35b1aa8483a606881e57895eec5dddab97f40ea93a969352af901d4a01e52b1b"
         }
       ],
       "expected_headings": [
@@ -292,13 +292,13 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "relevance": 3,
-          "sha256": "97e6cd176cbafd32c201eb79d137255ab0ae1844305afce2c56c2759e05deb18"
+          "sha256": "33aac272494f4198a22199716d6fc0deeda210d6d9139e2bb1dabc1c9a769a9e"
         }
       ],
       "expected_headings": [
         {
           "heading": "S76 - ALIMS - National medicines register",
-          "line": 332,
+          "line": 550,
           "relevance": 3
         }
       ],
@@ -315,9 +315,9 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "heading": "S76 - ALIMS - National medicines register",
-          "line": 332,
-          "line_end": 336,
-          "text_sha256": "ce243ab4f37ffac2ed454d4264aed137a0f0a104e714406d53393332a3f2d8ef",
+          "line": 625,
+          "line_end": 633,
+          "text_sha256": "f2b88fe3f4fce1f349b11ee21985b35df8041d13688127bb94427d9c15965055",
           "relevance": 3,
           "justification": "The entry directly identifies the Serbian national medicines register.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -342,13 +342,13 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "relevance": 3,
-          "sha256": "97e6cd176cbafd32c201eb79d137255ab0ae1844305afce2c56c2759e05deb18"
+          "sha256": "33aac272494f4198a22199716d6fc0deeda210d6d9139e2bb1dabc1c9a769a9e"
         }
       ],
       "expected_headings": [
         {
           "heading": "S100 - WHO - Ferritin guideline, 2020",
-          "line": 430,
+          "line": 718,
           "relevance": 3
         }
       ],
@@ -365,9 +365,9 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "heading": "S100 - WHO - Ferritin guideline, 2020",
-          "line": 430,
-          "line_end": 434,
-          "text_sha256": "6754b5a0635ffa980110507eaa83e31532e9f0594d840b53a867d62942ae9478",
+          "line": 817,
+          "line_end": 825,
+          "text_sha256": "ca4facfb73b08e6afa39aa1c336a0c8967fe2ab327184d40cd4e1f569800271c",
           "relevance": 3,
           "justification": "The entry names WHO ferritin guidance and its reading scope.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -392,13 +392,13 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "relevance": 3,
-          "sha256": "97e6cd176cbafd32c201eb79d137255ab0ae1844305afce2c56c2759e05deb18"
+          "sha256": "33aac272494f4198a22199716d6fc0deeda210d6d9139e2bb1dabc1c9a769a9e"
         }
       ],
       "expected_headings": [
         {
           "heading": "S138 - LOINC Users Guide - Type of Scale; page revision 2026-04-10",
-          "line": 588,
+          "line": 984,
           "relevance": 3
         }
       ],
@@ -415,9 +415,9 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "heading": "S138 - LOINC Users Guide - Type of Scale; page revision 2026-04-10",
-          "line": 588,
-          "line_end": 592,
-          "text_sha256": "a4e9e77610bcbdc3916a1fc9b281decc04ee3aefae340edb253a5bcda0db72c8",
+          "line": 1121,
+          "line_end": 1129,
+          "text_sha256": "5e96a28ffe9954ad187ef431aefcf2dc680a46110833b494a7ccbfd3896a5c76",
           "relevance": 3,
           "justification": "The entry identifies the LOINC scale source and distinctions.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -442,13 +442,13 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "relevance": 3,
-          "sha256": "97e6cd176cbafd32c201eb79d137255ab0ae1844305afce2c56c2759e05deb18"
+          "sha256": "33aac272494f4198a22199716d6fc0deeda210d6d9139e2bb1dabc1c9a769a9e"
         }
       ],
       "expected_headings": [
         {
           "heading": "S61 - RxNav - Interaction API retirement FAQ",
-          "line": 272,
+          "line": 445,
           "relevance": 3
         }
       ],
@@ -465,9 +465,9 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "heading": "S61 - RxNav - Interaction API retirement FAQ",
-          "line": 272,
-          "line_end": 276,
-          "text_sha256": "6e8d701c7614dfac59f99117a748c75f7dd322b8bfb9caaf00f090fed74aaa3b",
+          "line": 505,
+          "line_end": 513,
+          "text_sha256": "1a7383a296d0912229dc21440f3d9edde80fa5c4fef0545565aee2b8aed923a0",
           "relevance": 3,
           "justification": "The entry records the RxNav interaction endpoint retirement.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."
@@ -492,13 +492,13 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "relevance": 3,
-          "sha256": "97e6cd176cbafd32c201eb79d137255ab0ae1844305afce2c56c2759e05deb18"
+          "sha256": "33aac272494f4198a22199716d6fc0deeda210d6d9139e2bb1dabc1c9a769a9e"
         }
       ],
       "expected_headings": [
         {
           "heading": "S160 - MedlinePlus Genetics: Reduced penetrance and variable expressivity",
-          "line": 677,
+          "line": 1138,
           "relevance": 3
         }
       ],
@@ -515,9 +515,9 @@
         {
           "path": "knowledge/01_SOURCE_MAP.md",
           "heading": "S160 - MedlinePlus Genetics: Reduced penetrance and variable expressivity",
-          "line": 677,
-          "line_end": 681,
-          "text_sha256": "95fc0040377200f4f90f52aff4b2419934570e91510a6ce989486c322ddf0486",
+          "line": 1297,
+          "line_end": 1305,
+          "text_sha256": "d0b64ced31b985adb663afce979ba4b0b206f7617d769739e55543d87ba41b75",
           "relevance": 3,
           "justification": "The entry names reduced penetrance and variable expressivity.",
           "hash_basis": "UTF-8 decoded canonical section text including heading; universal newlines; through next equal-or-higher heading, or introduction only for H1."

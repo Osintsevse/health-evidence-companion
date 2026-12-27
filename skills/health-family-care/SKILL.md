@@ -17,7 +17,7 @@ A request for an explanation does not authorize storage or sharing. For requeste
 
 ## Children from birth to the fifth birthday
 
-For ages 0-59 completed months, consult [under-five illness and procedures](references/PEDIATRICS.md), [preventive care, feeding, development and plans](references/PEDIATRIC_CARE.md) or [fontanels and head growth](references/FONTANELS.md) as needed. Use chronological age for illness and first aid. Record gestational or corrected age separately when growth or development guidance requires it. Avoid older-child advice for newborns.
+For ages 0-59 completed months, consult [under-five illness and procedures](references/PEDIATRICS.md), [preventive care, feeding, development and plans](references/PEDIATRIC_CARE.md) or [fontanels and head growth](references/FONTANELS.md) as needed. Use chronological age for illness and first aid. Record gestational or corrected age separately when growth or development guidance requires it. Avoid older-child advice for newborns. For historical concerns, check current safety first. Route growth, hearing after a pass and Russian preventive visits to preventive care. Use the illness guide for infant hip reports, head injury or supplement exposure.
 
 For illness, check responsiveness, breathing, feeding, fluids, urine and progression. Confirm exact age and relevant prematurity. Fever thresholds, tests, medicines and home care vary by age. Reassess new feeding difficulty, drowsiness, breathing trouble, bilious vomiting, seizures or concerning fontanel changes. Photos and reassuring readings cannot exclude danger.
 

@@ -4040,10 +4040,10 @@
           "focus_end": 351
         }
       ],
-      "section_sha256": "fefaa804f1baa4fc68e2bc841a0afeeffafb3c843da03035f3c7462268af0735",
+      "section_sha256": "770d820e4ffc207c68c30f3be28b3782294cbad36c4af6b1ba49005e12813ec9",
       "focus_start": 79,
       "focus_end": 351,
-      "review_sha256": "ae53b0593b2e6022ee470b5cd302ad8b4f13e1665be5b8da77ba63f48d7b7f24"
+      "review_sha256": "e58ead405583b77bc17e67d2cefb7c7c40f26ec97646d47e2048ad0c87233f29"
     },
     {
       "claim_id": "family.young-infant-fever-number",
@@ -4355,10 +4355,10 @@
           "focus_end": 313
         }
       ],
-      "section_sha256": "a28d456b01aafc67c9db9863cad2d43f87aa5bb56f75da9c64b78f262cb4a3fe",
+      "section_sha256": "6f2f0e8841e6c894002a93df25681a8643de42ac6fca710b0b4c968122489893",
       "focus_start": 0,
       "focus_end": 313,
-      "review_sha256": "c95061f47b82da7f0b63e60f8c9c5c022981d091a90b9cfc291284005338e379"
+      "review_sha256": "279382ee90677aefdb758feab67e32595a83a78dccf94c7c74946fe3c7bfd839"
     },
     {
       "claim_id": "family.bronchiolitis-emergency-apnea",
@@ -4425,10 +4425,10 @@
           "focus_end": 818
         }
       ],
-      "section_sha256": "a28d456b01aafc67c9db9863cad2d43f87aa5bb56f75da9c64b78f262cb4a3fe",
+      "section_sha256": "6f2f0e8841e6c894002a93df25681a8643de42ac6fca710b0b4c968122489893",
       "focus_start": 0,
       "focus_end": 818,
-      "review_sha256": "7e33a4e37ac2d40847f0f0d0399cf664812d38d32c01e860e841499fc20b10d6"
+      "review_sha256": "44747e296cfcec8f326920ab940fe7e1886661108a3d70b1a232c9355be33c9b"
     },
     {
       "claim_id": "family.poison-eye-irrigation",
@@ -4460,10 +4460,10 @@
           "focus_end": 778
         }
       ],
-      "section_sha256": "a28d456b01aafc67c9db9863cad2d43f87aa5bb56f75da9c64b78f262cb4a3fe",
+      "section_sha256": "6f2f0e8841e6c894002a93df25681a8643de42ac6fca710b0b4c968122489893",
       "focus_start": 638,
       "focus_end": 778,
-      "review_sha256": "a6e750ed03666b5791b6e744696a9d8a7cc999be525a3282d0fe63d0130523fe"
+      "review_sha256": "ce7bd79594687df17b09e41132edb7d394463a8310862793241d2ee5ac885c95"
     },
     {
       "claim_id": "emergency.heart-call",
@@ -8007,7 +8007,7 @@
       ],
       "module": "PEDIATRICS.md",
       "heading": "Urinary symptoms, pain and refusal to walk",
-      "passage_sha256": "148de6ecd66a5e14088fcb8b056634581ebab246d07d68bfb7bbfc63234d235a",
+      "passage_sha256": "02107d99b77a934623152ed9e2d4cab882a4f303a3f709ac2a0d690d54628848",
       "applicability": "The NHS advises GP assessment for unexplained limping. Urinary symptoms and acute scrotal pain in the same section require distinct sources and urgent pathways.",
       "sources": [
         {
@@ -8030,10 +8030,10 @@
           "focus_end": 41
         }
       ],
-      "section_sha256": "6fea20686b199b4cb06d9b7a121d45604c3e74776e254f4e6dfca3f541613f93",
+      "section_sha256": "051021db40d58bc5dfd9d92fcda7437c157b1f4db5cf300d4f32c440f0814b69",
       "focus_start": 0,
       "focus_end": 41,
-      "review_sha256": "0635777ce5a0d1fac6ff9c991dab60a4e2b74062008d7e6def691a302ae7ccf4"
+      "review_sha256": "7782f78fca77444cbc510dbf369bf01c5cf6ae627449d7980904edbe973b8f50"
     },
     {
       "claim_id": "medical-review.preterm-safe-sleep-due-date",
@@ -8170,10 +8170,10 @@
           "focus_end": 23
         }
       ],
-      "section_sha256": "5c3e224c0e32736bbcd0c74dd706bfe03bff77d92d46c3a45cdbc27094fe08b5",
+      "section_sha256": "ddb63b1ec393b832be1802a842cffaa3ffd339c4e85f1a6fdbc92ef4a1b72ef0",
       "focus_start": 0,
       "focus_end": 23,
-      "review_sha256": "492b38d98c6634cae5ac2b4f7137543091eb4a1cfb0875740292e366db79e46d"
+      "review_sha256": "dacbbe695429fc127fee8e2e0746529b64eb81499147307da4b1a1f60bd439fd"
     },
     {
       "claim_id": "medical-review.presurgery-illness-contact",
@@ -12376,6 +12376,636 @@
       "review_sha256": "eda04ba36b4cc609404e86f2820b6ad2076101fd691446831a731aacec5d5d29"
     },
     {
+      "claim_id": "pediatric-review.headache-balance",
+      "topic_ids": [
+        "pediatric-neurosonography"
+      ],
+      "module": "PEDIATRIC_NEUROSONOGRAPHY.md",
+      "heading": "Respond to current symptoms first",
+      "passage_sha256": "943472d27bcf094f6aabb480431b50bb8c0f3374755b92f5bd0a430c887f12c4",
+      "applicability": "Immediate action for headache with neurological red flags in a child who can report pain.",
+      "sources": [
+        {
+          "source_id": "medical:S458",
+          "relation": "supports",
+          "version": "NHS reviewed 2024-04-17",
+          "location": "Immediate action required, headache with other symptoms",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Same-day wording is conservative navigation. Do not export local contact numbers.",
+          "url": "https://www.nhs.uk/symptoms/headaches/",
+          "catalog_sha256": "842932d5c1efdbddd53914876c507af40492bdce6cfe67129367c1563d91750d",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.nhs.uk/symptoms/headaches/",
+          "verified_location": "Immediate action required, headache with other symptoms",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 172
+        }
+      ],
+      "section_sha256": "ddb63b1ec393b832be1802a842cffaa3ffd339c4e85f1a6fdbc92ef4a1b72ef0",
+      "focus_start": 0,
+      "focus_end": 172,
+      "review_sha256": "30ee80c03077731bc41421ae90751e008a40c37587a048ec5d484ee8d6a4ada4"
+    },
+    {
+      "claim_id": "pediatric-review.growth-screen",
+      "topic_ids": [
+        "pediatric-neurosonography"
+      ],
+      "module": "PEDIATRIC_NEUROSONOGRAPHY.md",
+      "heading": "Reconcile head growth and prior decisions",
+      "passage_sha256": "717a854d7ab5df33012530035bbf71f20f607a4d9646e1564fc792fbd3dc4cb6",
+      "applicability": "Screening performance for newly detected pathology in the study population only.",
+      "sources": [
+        {
+          "source_id": "medical:S1287",
+          "relation": "supports",
+          "version": "2012-01-23, DOI 10.1186/1471-2431-12-9",
+          "location": "Population, exclusions, test characteristics of head circumference thresholds and discussion",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Primary care, ages three days through three years. Prior relevant diagnoses or neurosurgery and some premature or low-birth-weight children were excluded. Variable follow-up and measurement error. No individual prognosis or rule for monitoring known disease.",
+          "url": "https://link.springer.com/article/10.1186/1471-2431-12-9",
+          "catalog_sha256": "14baac8c3a2e0473f63e56dab421439313a2c34d553712b916edba334729bd66",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3331824/fullTextXML",
+          "verified_location": "Population, exclusions, test characteristics of head circumference thresholds and discussion",
+          "terms_url": "https://creativecommons.org/licenses/by/2.0/",
+          "focus_start": 388,
+          "focus_end": 562
+        }
+      ],
+      "section_sha256": "99e80b417083ca25cf11c11f081fcce362ad79c9bdb63c167bd5f1ee3469aa67",
+      "focus_start": 388,
+      "focus_end": 562,
+      "review_sha256": "1317cc075d197a60e5fad9ec7e56023cf463f210b72eafb22b082d5cd408dfa9"
+    },
+    {
+      "claim_id": "pediatric-review.nph-age",
+      "topic_ids": [
+        "pediatric-neurosonography"
+      ],
+      "module": "PEDIATRIC_NEUROSONOGRAPHY.md",
+      "heading": "Reconcile head growth and prior decisions",
+      "passage_sha256": "717a854d7ab5df33012530035bbf71f20f607a4d9646e1564fc792fbd3dc4cb6",
+      "applicability": "Age distribution does not provide criteria for infants.",
+      "sources": [
+        {
+          "source_id": "medical:S1286",
+          "relation": "supports",
+          "version": "Reviewed 2026-05-19",
+          "location": "Types of hydrocephalus, normal pressure hydrocephalus",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Patient education. No pediatric NPH criteria, pressure measurement method or follow-up interval. Agency page inspected directly during review. A separate web fetch was unavailable.",
+          "url": "https://www.ninds.nih.gov/health-information/disorders/hydrocephalus",
+          "catalog_sha256": "65ac1faea0f7bf1123c9b3fc5c9a20ef9040a839471681228050881fa297ec6e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.ninds.nih.gov/health-information/disorders/hydrocephalus",
+          "verified_location": "Types of hydrocephalus, normal pressure hydrocephalus",
+          "terms_url": "https://www.ninds.nih.gov/policies",
+          "focus_start": 1109,
+          "focus_end": 1203
+        }
+      ],
+      "section_sha256": "99e80b417083ca25cf11c11f081fcce362ad79c9bdb63c167bd5f1ee3469aa67",
+      "focus_start": 1109,
+      "focus_end": 1203,
+      "review_sha256": "2146e8532928da841988118593a98ddf82d22fb250274f5efb5e3dc52dd63f3d"
+    },
+    {
+      "claim_id": "pediatric-review.limp-emergency",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Urinary symptoms, pain and refusal to walk",
+      "passage_sha256": "02107d99b77a934623152ed9e2d4cab882a4f303a3f709ac2a0d690d54628848",
+      "applicability": "Acute symptoms in a limping child require the urgent pathway.",
+      "sources": [
+        {
+          "source_id": "medical:S559",
+          "relation": "supports",
+          "version": "NHS reviewed 2025-01-23",
+          "location": "Immediate action required, symptoms in a child with limp",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "General public guidance for children. No joint diagnosis.",
+          "url": "https://www.nhs.uk/symptoms/limp-in-children/",
+          "catalog_sha256": "f7a8f8219d2f9d107aefa012fd57d5789feb66507fb17863e5495629f66763bb",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.nhs.uk/symptoms/limp-in-children/",
+          "verified_location": "Immediate action required, symptoms in a child with limp",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 42,
+          "focus_end": 198
+        }
+      ],
+      "section_sha256": "051021db40d58bc5dfd9d92fcda7437c157b1f4db5cf300d4f32c440f0814b69",
+      "focus_start": 42,
+      "focus_end": 198,
+      "review_sha256": "b088a26d2bbb3563e8191f3449defbe1ed94cebbb96c60cd0c1f1f3b3b38cdbd"
+    },
+    {
+      "claim_id": "pediatric-review.hip-visibility",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Infant hip ultrasound, Graf classification and ossification",
+      "passage_sha256": "5b783e4d76050f33179bcde555d298b9ea36492c456f1eca01c856105ed1cb9d",
+      "applicability": "Descriptive single cohort. No patient cutoff.",
+      "sources": [
+        {
+          "source_id": "medical:S1290",
+          "relation": "supports",
+          "version": "Traumatology and Orthopedics of Russia 2022, 28(1), DOI 10.17816/2311-2905-1626",
+          "location": "Material and methods, results and discussion of visible centers by age",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Uncontrolled observational sample of 524 children, two weeks to one year. Limited longitudinal subset. No diagnostic accuracy, universal deadline, treatment benefit or local referral rule.",
+          "url": "https://journal.rniito.org/jour/article/view/1626",
+          "catalog_sha256": "6cf51e53ea4d6cd2eaa96e47e9a71e7398b2959d0b78651153e9949a6c8860f6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://journal.rniito.org/jour/article/view/1626",
+          "verified_location": "Material and methods, results and discussion of visible centers by age",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 0,
+          "focus_end": 105
+        }
+      ],
+      "section_sha256": "58336988f8622359560487ef7556404f1b87d393f50bd6906d2e70f49fc77639",
+      "focus_start": 0,
+      "focus_end": 105,
+      "review_sha256": "bf9b34468826457c4e4df5f1486b97e9a22d3e64a32e8652eb5346189d3f31b9"
+    },
+    {
+      "claim_id": "pediatric-review.hip-rescan",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Infant hip ultrasound, Graf classification and ossification",
+      "passage_sha256": "d0ecf5bf28f2d38c0a49555f9690ac5567b0ae86a0f3b97ab24ee805b90dc2c8",
+      "applicability": "England and Wales screening pathway. The individual outcome and follow-up must be verified.",
+      "sources": [
+        {
+          "source_id": "medical:S1291",
+          "relation": "supports",
+          "version": "Updated 2025-10-10",
+          "location": "Section 14, immature hips (Graf 2a) and rescans",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Programme example for newborns and infants. Timelines and referral arrangements vary. No toddler imaging protocol.",
+          "url": "https://www.gov.uk/government/publications/newborn-and-infant-physical-examination-programme-handbook/newborn-and-infant-physical-examination-screening-programme-handbook",
+          "catalog_sha256": "1e170722e0d16e5dd56d38f8d2140bdad5fe0f92e3577ab4f5e73ada2379fd7a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.gov.uk/government/publications/newborn-and-infant-physical-examination-programme-handbook/newborn-and-infant-physical-examination-screening-programme-handbook",
+          "verified_location": "Section 14, immature hips (Graf 2a) and rescans",
+          "terms_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "focus_start": 156,
+          "focus_end": 207
+        }
+      ],
+      "section_sha256": "58336988f8622359560487ef7556404f1b87d393f50bd6906d2e70f49fc77639",
+      "focus_start": 156,
+      "focus_end": 207,
+      "review_sha256": "31f82aa034160a159757d5ff0a67f4409b443cf14c1a236f99c7e724275ac156"
+    },
+    {
+      "claim_id": "pediatric-review.iron-label",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Reconciling drops, multivitamins and iron",
+      "passage_sha256": "08663722706b56bfa33b29bb9969ebe43d3a50acf4828d17f89840d9c49350f4",
+      "applicability": "US supplement labels. Verify the exact formulation elsewhere.",
+      "sources": [
+        {
+          "source_id": "medical:S1289",
+          "relation": "supports",
+          "version": "Updated 2025-09-04",
+          "location": "Sources of iron, dietary supplements",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Educational synthesis. No exact product review, therapeutic conversion or toxicology threshold. Official HTML inspected through web access. A separate direct request failed.",
+          "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+          "catalog_sha256": "f929dbdd2b52064502ecd64a41776f6bec33ed7f1fa68837be0f8e8ef6efcf4e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+          "verified_location": "Sources of iron, dietary supplements",
+          "terms_url": "https://ods.od.nih.gov/About/Site_Policies.aspx",
+          "focus_start": 0,
+          "focus_end": 43
+        }
+      ],
+      "section_sha256": "38fb7476e5ed8a8a9c1da417d8ec7118cf951a8548d91db32535cf6d90ae0d0b",
+      "focus_start": 0,
+      "focus_end": 43,
+      "review_sha256": "a2b358bc0128ffce59833f4791a55e9ede7ac22a374b2c13e00fa777ced3bf14"
+    },
+    {
+      "claim_id": "pediatric-review.iron-urgent",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Reconciling drops, multivitamins and iron",
+      "passage_sha256": "96efec41583f78efe83d483f7d6e34e3a5ec70054a020e44aa471d3640f1ad80",
+      "applicability": "Call immediately in a suspected poisoning. Do not delay help to gather details.",
+      "sources": [
+        {
+          "source_id": "medical:S1280",
+          "relation": "supports",
+          "version": "US HRSA live page, undated",
+          "location": "First steps and information to have when calling Poison Help",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "US service. No iron-specific protocol or international telephone number. Web sections read. Separate direct request returned 403.",
+          "url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "catalog_sha256": "4866ad40c9059280f956b85981f9667017ae61d05ffb1e88453885a42a0840cf",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+          "verified_location": "First steps and information to have when calling Poison Help",
+          "terms_url": "https://www.hhs.gov/digital/policies/disclaimers/index.html",
+          "focus_start": 281,
+          "focus_end": 331
+        }
+      ],
+      "section_sha256": "38fb7476e5ed8a8a9c1da417d8ec7118cf951a8548d91db32535cf6d90ae0d0b",
+      "focus_start": 281,
+      "focus_end": 331,
+      "review_sha256": "ed28b021d491b98e2e12ff5ac1d41d865c6c4ed72624ceff04e3cc9ade2efc21"
+    },
+    {
+      "claim_id": "pediatric-review.preverbal-injury",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Head injury before a child can describe symptoms",
+      "passage_sha256": "ece3f10e158a288787dbacad241cfe14f54b03921a3aa33c935a48a6f325f420",
+      "applicability": "Emergency action after head impact in infants and toddlers.",
+      "sources": [
+        {
+          "source_id": "medical:S1293",
+          "relation": "supports",
+          "version": "2025-09-15",
+          "location": "Concussion danger signs in infants and toddlers",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Caregiver recognition. Absence of listed symptoms cannot clear an injury.",
+          "url": "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+          "catalog_sha256": "267100d1d88a6e5b817561751cd9ee9e689d1161bd54c7242735960f0ca02cc0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+          "verified_location": "Concussion danger signs in infants and toddlers",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 302,
+          "focus_end": 380
+        }
+      ],
+      "section_sha256": "5f0bc581b83795b6b1f1f3500d996c7229dd98da893f70f6d46451c7ab3c5d4f",
+      "focus_start": 302,
+      "focus_end": 380,
+      "review_sha256": "8bc070afef52dcbb0d587fdfd1e8c26b0b8f242a584a25935916110e49dd326d"
+    },
+    {
+      "claim_id": "pediatric-review.mild-tbi-followup",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Head injury before a child can describe symptoms",
+      "passage_sha256": "41e0ae9834099764e2059490d13559831d853cfa4c01d39a31323c85b3a6d605",
+      "applicability": "Persistent symptoms after care. New danger signs require immediate action.",
+      "sources": [
+        {
+          "source_id": "medical:S1294",
+          "relation": "supports",
+          "version": "2025-07-28",
+          "location": "Refer, 2 to 4 weeks",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "US clinician guidance. No lay decision rule, toddler sport clearance or fixed recovery date. Selected symptom scales are age-specific.",
+          "url": "https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/pediatric-mtbi.html",
+          "catalog_sha256": "ea75a874d7500baffd228a8a2339bd1d947ebdf1dd20545bcf96be4e575ad7d8",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/pediatric-mtbi.html",
+          "verified_location": "Refer, 2 to 4 weeks",
+          "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "focus_start": 341,
+          "focus_end": 427
+        }
+      ],
+      "section_sha256": "5f0bc581b83795b6b1f1f3500d996c7229dd98da893f70f6d46451c7ab3c5d4f",
+      "focus_start": 341,
+      "focus_end": 427,
+      "review_sha256": "a1d2ba98ad6ae6bb360053cf098aa47b00f064dc0186a15cc0fe57c4f63dd454"
+    },
+    {
+      "claim_id": "pediatric-review.infant-loss",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Faltering weight and prior undernutrition codes",
+      "passage_sha256": "1b62931dcbeb7631e2ed8e19a86319ad585261afb0e20d14f41e5ac9addfd478",
+      "applicability": "At-risk infants under six months only. Use an age-specific neonatal assessment around birth.",
+      "sources": [
+        {
+          "source_id": "medical:S1296",
+          "relation": "supports",
+          "version": "2023-12-29, ISBN 9789240082830",
+          "location": "Recommendation A2(a)(iv), accompanying remarks and certainty",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Conditional, low certainty. Distinguish early newborn transition and the separate 6-59 month pathway. Only the overview of the 2026 implementation publication was available. Direct PDF read during review, later access varied.",
+          "url": "https://www.who.int/publications/i/item/9789240082830",
+          "catalog_sha256": "b4e62c5a2b5f3effc29dd364d800d439132eb21c8a123a3f17f7ebcfb0227e2c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://iris.who.int/bitstream/handle/10665/376075/9789240082830-eng.pdf",
+          "verified_location": "Recommendation A2(a)(iv), accompanying remarks and certainty",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 37,
+          "focus_end": 274
+        }
+      ],
+      "section_sha256": "eb1ab64a6d86d939716a2a78aea081325c5e16c47b840bbc38f651e03835be25",
+      "focus_start": 37,
+      "focus_end": 274,
+      "review_sha256": "ea0bcbe16ac0c1f664479e4ae1aa4ae5273d6fe94e42afa22c11eb5cb8e196d6"
+    },
+    {
+      "claim_id": "pediatric-review.faltering-testing",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Faltering weight and prior undernutrition codes",
+      "passage_sha256": "1bb198a0f8e6f2e75230a68b417f9f84a5cb0c5a6c705c7e28a7cb64b7c4dcbd",
+      "applicability": "Clinical evaluation for faltering weight. No implication to delay evaluation or disregard danger signs.",
+      "sources": [
+        {
+          "source_id": "medical:S1295",
+          "relation": "supports",
+          "version": "Pediatrics 157(4), published 2026-03-16, DOI 10.1542/peds.2025-075764",
+          "location": "KAS 2A, 2B and initial evaluation good practice statement",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Under-five evidence review. Definitions by consensus. Very low certainty for testing. AAP funding and disclosures reported. No independent appraisal of interventions or trial data. HTML inspected during review. Repeat access varied.",
+          "url": "https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/",
+          "catalog_sha256": "0b8d1e22114fd9f7551898567caa94ea976db5cef815b4fbf191b383c658fdb9",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/",
+          "verified_location": "KAS 2A, 2B and initial evaluation good practice statement",
+          "terms_url": "https://publications.aap.org/pages/licensing-permissions",
+          "focus_start": 809,
+          "focus_end": 1032
+        }
+      ],
+      "section_sha256": "eb1ab64a6d86d939716a2a78aea081325c5e16c47b840bbc38f651e03835be25",
+      "focus_start": 809,
+      "focus_end": 1032,
+      "review_sha256": "9ceb39af8a2400639c1f59c4eab063d2c41b7b7d53ab5b8e1ddd8470a089a75b"
+    },
+    {
+      "claim_id": "pediatric-review.screen-by-ear",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Newborn hearing follow-up by ear",
+      "passage_sha256": "bc7b970ca05a27c31e82bd468bed013a2df38cf0a336be0d2724bba638edeeae",
+      "applicability": "Newborn screening. One session cannot be constructed by merging two visits.",
+      "sources": [
+        {
+          "source_id": "medical:S1301",
+          "relation": "supports",
+          "version": "Updated 2024-01-01, companion to the 2019 position statement",
+          "location": "Newborn Hearing Screening FAQ page 1, definition of a bilateral pass",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "US newborn context only. No universal retest count or automatic adjustment for prematurity.",
+          "url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Newborn%20Hearing%20Screening%20%282024%29.pdf",
+          "catalog_sha256": "f1ccfed477ee370aace73a1ed130ad361f3a246b6b02f21897896941d6d52409",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Newborn%20Hearing%20Screening%20%282024%29.pdf",
+          "verified_location": "Newborn Hearing Screening FAQ page 1, definition of a bilateral pass",
+          "terms_url": "https://www.jcih.org/posstatemts.htm",
+          "focus_start": 0,
+          "focus_end": 82
+        }
+      ],
+      "section_sha256": "700c41bb7bb5aa15b4ca6b42f4eb58ddfa0619971070652dec3e9b9838980070",
+      "focus_start": 0,
+      "focus_end": 82,
+      "review_sha256": "c85f577e4cfcf0d62c009ed7e266582e90e945129ce508d73d49a6a15a1eb173"
+    },
+    {
+      "claim_id": "pediatric-review.screen-fluid",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Newborn hearing follow-up by ear",
+      "passage_sha256": "bc7b970ca05a27c31e82bd468bed013a2df38cf0a336be0d2724bba638edeeae",
+      "applicability": "No delay in infant diagnostic assessment because of middle ear effusion.",
+      "sources": [
+        {
+          "source_id": "medical:S1302",
+          "relation": "supports",
+          "version": "Updated 2024-01-01, companion to the 2019 position statement",
+          "location": "Audiology FAQ page 2, timing when middle ear fluid is present",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Newborn follow-up context. Selected FAQs, no review of the entire position statement.",
+          "url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Audiology%20%282024%29.pdf",
+          "catalog_sha256": "36ee57a159538bc6eabb8cccaba08f787c9120b1d9884f3162285a0bd33ebf1a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.jcih.org/docs/JCIH%20Frequently%20Asked%20Questions_Audiology%20%282024%29.pdf",
+          "verified_location": "Audiology FAQ page 2, timing when middle ear fluid is present",
+          "terms_url": "https://www.jcih.org/posstatemts.htm",
+          "focus_start": 131,
+          "focus_end": 211
+        }
+      ],
+      "section_sha256": "700c41bb7bb5aa15b4ca6b42f4eb58ddfa0619971070652dec3e9b9838980070",
+      "focus_start": 131,
+      "focus_end": 211,
+      "review_sha256": "1943c9c1c5084abd4ec2bad388fd818f649f8c1ae548e468cc3a9b02bdab4b7b"
+    },
+    {
+      "claim_id": "pediatric-review.hearing-referral",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Hearing and speech concerns after a passed screen",
+      "passage_sha256": "c6c7f0c6c1367a9841801df1adce7fa98f3e2d1ddd30c08d62a8c24920669df0",
+      "applicability": "Caregiver concerns after screening and concerning objective findings.",
+      "sources": [
+        {
+          "source_id": "medical:S1300",
+          "relation": "supports",
+          "version": "Pediatrics 152(3), 2023-08-28, DOI 10.1542/peds.2023-063288",
+          "location": "Caregiver concern, screening methods and recommendations 2-7",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Selected sections of a US clinical report. No independent study review. HTML inspected during review. Repeat access varied.",
+          "url": "https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2023-063288/193755/Hearing-Assessment-in-Infants-Children-and",
+          "catalog_sha256": "e502a2080a3bf5ca4c281741c20c4b2c4bbbe148c39aaea51a464262b8e932a6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2023-063288/193755/Hearing-Assessment-in-Infants-Children-and",
+          "verified_location": "Caregiver concern, screening methods and recommendations 2-7",
+          "terms_url": "https://publications.aap.org/pages/licensing-permissions",
+          "focus_start": 447,
+          "focus_end": 549
+        }
+      ],
+      "section_sha256": "277ebdb6066140bae3c24e1932dc6e11dae21df9d323cb24188a1c53064be34f",
+      "focus_start": 447,
+      "focus_end": 549,
+      "review_sha256": "42ff65834cd93b009e1f27c64ad9283d735d35a3bd37836517230b36182880c4"
+    },
+    {
+      "claim_id": "pediatric-review.hearing-sudden",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Hearing and speech concerns after a passed screen",
+      "passage_sha256": "8e705d4335c72a892f5107a6fc062f411053cc07d4209f7cf4dee66d2d2284af",
+      "applicability": "General emergency recognition only.",
+      "sources": [
+        {
+          "source_id": "medical:S1305",
+          "relation": "supports",
+          "version": "Updated 2018-09-14",
+          "location": "What is sudden deafness, avoid delaying medical assessment",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "General urgent action only. No extrapolation of adult treatment.",
+          "url": "https://www.nidcd.nih.gov/health/sudden-deafness",
+          "catalog_sha256": "a9a169200c5ef61ec467854f929cbb9c7152968d83a7d5ec67dfe19ff147677a",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.nidcd.nih.gov/health/sudden-deafness",
+          "verified_location": "What is sudden deafness, avoid delaying medical assessment",
+          "terms_url": "https://www.nidcd.nih.gov/policies",
+          "focus_start": 0,
+          "focus_end": 99
+        }
+      ],
+      "section_sha256": "277ebdb6066140bae3c24e1932dc6e11dae21df9d323cb24188a1c53064be34f",
+      "focus_start": 0,
+      "focus_end": 99,
+      "review_sha256": "4f47795911a571ccfa26d9ed22f34cf9f55c03d00379691b5594efcde9bc4590"
+    },
+    {
+      "claim_id": "pediatric-review.preventive-screen",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Russia, toddler visits and vaccine records",
+      "passage_sha256": "24f968a9ffb714eb1ebd56a126451ad5f65bd3fa5b47c35a27d454922299f73d",
+      "applicability": "Russia, scheduled preventive examination only. Existing referrals remain separate.",
+      "sources": [
+        {
+          "source_id": "medical:S1306",
+          "relation": "supports",
+          "version": "2025-04-14, registered 2025-05-22 No. 82300. Effective 2025-09-01 to 2031-09-01 as issued",
+          "location": "Order 211n, procedure para 14, Annex 1 row 14",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Preventive examination scope only. Verify amendments and case-specific referrals locally.",
+          "url": "https://minjust.consultant.ru/files/55452",
+          "catalog_sha256": "90a2d262bb794dd853d37602c6ae69f95287de1cb5129506fba3076b746b88e1",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://minjust.consultant.ru/files/55452",
+          "verified_location": "Order 211n, procedure para 14, Annex 1 row 14",
+          "terms_url": "https://rospatent.gov.ru/ru/documents/grazhdanskiy-kodeks-rossiyskoy-federacii-chast-chetvertaya/download#page=34",
+          "focus_start": 169,
+          "focus_end": 318
+        }
+      ],
+      "section_sha256": "df4357f8d40dae832142f2711507db49fcd7ea88d7e5da15569ea48652c8f309",
+      "focus_start": 169,
+      "focus_end": 318,
+      "review_sha256": "53c7b626fe4adc3e177551c869a32bed422e50573ae4ee535a4316e11b4aa889"
+    },
+    {
+      "claim_id": "pediatric-review.polio-exception",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Russia, toddler visits and vaccine records",
+      "passage_sha256": "027fbf89957fb07e44711a6f496bbd4c088073ce660a16e22f6d29ff1243f402",
+      "applicability": "Second routine polio booster at 20 months under the reviewed Russian national schedule. Check amendments and personal risk category at use.",
+      "sources": [
+        {
+          "source_id": "medical:S1307",
+          "relation": "supports",
+          "version": "2021-12-06, registered 2021-12-20 No. 66435. Read with Order 677n",
+          "location": "Annex 1 row 11 and Annex 3 para 12, pages 4 and 14-15",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Selected national provisions only. Check amendments, current product, catch-up needs, regional programme and eligibility.",
+          "url": "https://minjust.consultant.ru/files/29437",
+          "catalog_sha256": "0d3c6760c5fc0f70523274397d3d7011b4c3947eb9ac0c37bc1b7250c91cd304",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://minjust.consultant.ru/files/29437",
+          "verified_location": "Annex 1 row 11 and Annex 3 para 12, pages 4 and 14-15",
+          "terms_url": "https://rospatent.gov.ru/ru/documents/grazhdanskiy-kodeks-rossiyskoy-federacii-chast-chetvertaya/download#page=34",
+          "focus_start": 350,
+          "focus_end": 454
+        }
+      ],
+      "section_sha256": "df4357f8d40dae832142f2711507db49fcd7ea88d7e5da15569ea48652c8f309",
+      "focus_start": 350,
+      "focus_end": 454,
+      "review_sha256": "10caa32f0461efbe3e769c9e09afefe927967180c7a568c8199d041d57045354"
+    },
+    {
       "claim_id": "biliary.surgical-selection",
       "topic_ids": [
         "biliary"
@@ -12440,10 +13070,10 @@
           "focus_end": 259
         }
       ],
-      "section_sha256": "bae087c1898e3acf73e8f6d2f750c11a6162c09bd70f8d633c72fcc8bd8fe4b5",
+      "section_sha256": "3251f3f9b30d2948167fa18b5ac297982a437b5724963aabc58af1554ddf9bf3",
       "focus_start": 113,
       "focus_end": 259,
-      "review_sha256": "99a50e72239883e04da99af2bcd5ec5f047477d3040594ab9991a1ea7fc39d94"
+      "review_sha256": "b95bc7e2063c0351766d42b24522ad21e9b1a47199d52b1a30d6380939de36e5"
     },
     {
       "claim_id": "weed-pollen.safety-group",
@@ -12580,10 +13210,10 @@
           "focus_end": 99
         }
       ],
-      "section_sha256": "376666e5a8df2362646ac351be7ca2f0ef972baad5f0d1a9e65d0352217201bf",
+      "section_sha256": "65ecb42394ef22bf77e007468cecddd8bc5dce2e7b739bdd4a3312eb2ea8b61c",
       "focus_start": 17,
       "focus_end": 99,
-      "review_sha256": "681a041fae6fec46d8b9185f074027e7ed9d80a82fbadbfdafe7d0f818b0931f"
+      "review_sha256": "b99cbe0c713e0ff034e7b3d55b2a5a9588b16a3fcdc63ef80be4c1f70682ee6a"
     },
     {
       "claim_id": "eczema.vesicular-retention",
@@ -12650,10 +13280,115 @@
           "focus_end": 316
         }
       ],
-      "section_sha256": "2ebe4e905cfd63fb2c19f2f74227e129b2f082232b9cfd4e8517ff41f2e705d6",
+      "section_sha256": "b347c42b24f6f1ebfa3873065dcc6fee3aa53c7eeb2ffce14437b28b45ff235f",
       "focus_start": 114,
       "focus_end": 316,
-      "review_sha256": "8d2ae08d313ad5f3f7669f403e65e69ebab8fddc90bd278a3696e746d7e2d5fa"
+      "review_sha256": "7919ce677dfda7ea81f84e853ca5bad4168806b71d5d5d40fb3b779ce3b1da27"
+    },
+    {
+      "claim_id": "weed-pollen.timing-selection",
+      "topic_ids": [
+        "weed-pollen"
+      ],
+      "module": "WEED_POLLEN.md",
+      "heading": "Starting Artemisia immunotherapy before or after the season",
+      "passage_sha256": "1c79b70d25757cf9130e29b7018b8aec75d1cf36be10b0f60d916432d2bc7a85",
+      "applicability": "Nonrandom timing cohorts in a Chinese study.",
+      "sources": [
+        {
+          "source_id": "medical:S1487",
+          "relation": "supports",
+          "version": "Li et al. Initiation timing of Artemisia annua sublingual immunotherapy, World Allergy Organ J 2026, DOI 10.1016/j.waojou.2026.101381",
+          "location": "Methods, recruitment and treatment allocation before Figure 1",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Open treatment preference cohorts with unequal exposure duration and small controls. Timing is distinct from sensitization status.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091189/",
+          "catalog_sha256": "04c59f9603670582ca9d2715c2eea21b12f1540f0f3a4d09a4c4c7f7975f9e81",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091189/",
+          "verified_location": "Methods, recruitment and treatment allocation before Figure 1",
+          "terms_url": "https://europepmc.org/article/MED/42006631",
+          "focus_start": 144,
+          "focus_end": 260
+        }
+      ],
+      "section_sha256": "1c1c8fe86a265fa683ff9674a723cf59b4d292549b68240e433bac98c69a91a8",
+      "focus_start": 144,
+      "focus_end": 260,
+      "review_sha256": "8b7c94561e179cac741e83061192a2319cab1afc31ceb406c7f25774a8cc39fe"
+    },
+    {
+      "claim_id": "neurodevelopment.paired-ratings",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Adult autism with ADHD, support and treatment evidence",
+      "passage_sha256": "4d023ebc9926c75120d77639b84f028a436735a8c427dfb7c5ef66df3f644ee3",
+      "applicability": "Available ratings only, no comparative safety guarantee.",
+      "sources": [
+        {
+          "source_id": "medical:S1485",
+          "relation": "supports",
+          "version": "Muit et al. Pharmacotherapy of ADHD in adults with autism spectrum disorder, J Atten Disord 2020, DOI 10.1177/1087054719866255",
+          "location": "Table 2, paired sleep ratings by group",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Retrospective selection, mixed medicines, incomplete paired ratings and no untreated group.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6939322/",
+          "catalog_sha256": "c2bf0a49d0dcb615fc4832b61da09495af24b9014c4e939e6b29774db1eadd4c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6939322/",
+          "verified_location": "Table 2, paired sleep ratings by group",
+          "terms_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "focus_start": 310,
+          "focus_end": 397
+        }
+      ],
+      "section_sha256": "b347c42b24f6f1ebfa3873065dcc6fee3aa53c7eeb2ffce14437b28b45ff235f",
+      "focus_start": 310,
+      "focus_end": 397,
+      "review_sha256": "eee0272f9338bd7fa9ae4a8f86b85ca16641090e79cc9d7168ee7e2660272865"
+    },
+    {
+      "claim_id": "cervical-precancer.ship-paired",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Can a US home HPV kit replace a visit after LEEP?",
+      "passage_sha256": "c02faf3777b005e70f466e58206b3dd4f6ec06200258371d8aa5e9f3ae4dd326",
+      "applicability": "Diagnostic study in referral patients.",
+      "sources": [
+        {
+          "source_id": "medical:S1456",
+          "relation": "supports",
+          "version": "K260184 cleared 2 April 2026",
+          "location": "Study 1, pp. 6-9, paired results and CIN 2+ table",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Referral study simulating home collection. No post-excision negative predictive value.",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K260184.pdf",
+          "catalog_sha256": "4f04c84b3487ad1bf2e5b3fc1cf308ccd7d19cf2b6e5596642bfb96d917ef441",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K260184.pdf",
+          "verified_location": "Study 1, pp. 6-9, paired results and CIN 2+ table",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 167,
+          "focus_end": 321
+        }
+      ],
+      "section_sha256": "65ecb42394ef22bf77e007468cecddd8bc5dce2e7b739bdd4a3312eb2ea8b61c",
+      "focus_start": 167,
+      "focus_end": 321,
+      "review_sha256": "4f92683dca35b9fedaf62b9c66b576bfe6d7ed738f7199891014624829cb02be"
     }
   ]
 }
