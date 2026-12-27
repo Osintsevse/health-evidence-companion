@@ -67,6 +67,24 @@ class PackageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Unexpected source file'):
             build(self.root)
 
+    def test_standalone_catalog_retains_medical_fields(self):
+        from sync_references import MAP
+        from build_platforms import upload_bytes
+        sources = json.loads((self.root / 'knowledge/sources.json').read_text('utf8'))
+        for skill, paths in MAP.items():
+            if 'knowledge/clinical/source-review.json' not in paths or 'knowledge/sources.json' in paths:
+                continue
+            with self.subTest(skill=skill):
+                self.assertIn('knowledge/source-catalog.json', paths)
+                rel = Path('skills') / skill / 'references/source-catalog.json'
+                records = json.loads(upload_bytes(self.root, rel))['records']
+                indexed = {r['qualified_id']: r for r in records}
+                for source in sources:
+                    record = indexed['medical:' + source['id']]
+                    for field, value in source.items():
+                        name = {'retrieval_status': 'reading_status', 'use': 'purpose'}.get(field, field)
+                        self.assertEqual(record[name], value)
+
     def test_compact_registry_preserves_records_and_source_bytes(self):
         from build_platforms import upload_bytes
         rel = Path('skills/health-explain/references/source-catalog.json')

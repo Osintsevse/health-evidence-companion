@@ -1456,10 +1456,10 @@
       "module": "ENDOMETRIOSIS.md",
       "heading": "Choosing treatment without turning information into a prescription",
       "applicability": "US MEC contraceptive methods only.",
-      "passage_sha256": "4d97702bf5281215684476dff94b6d747a1bcd838106a4f3542a2d869e72dc98",
-      "section_sha256": "49fa9bf2ff36d1b866209d0c5ac606c1bf82b4afa96ca3f029a3b8926e8d74e2",
-      "focus_start": 397,
-      "focus_end": 481,
+      "passage_sha256": "e53d8a90a7dda4804bcfdf4e76483d3cedb7eeefb631abba28421f9b0dfd5829",
+      "section_sha256": "9ec49d282ebc466f544a8658d5406e0e0bf04ebf282ea4450924d0a18f4a0b4c",
+      "focus_start": 487,
+      "focus_end": 557,
       "sources": [
         {
           "source_id": "medical:S369",
@@ -1477,11 +1477,11 @@
           "verified_url": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html",
           "verified_location": "Summary table, breast disease, current breast cancer",
           "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
-          "focus_start": 397,
-          "focus_end": 481
+          "focus_start": 487,
+          "focus_end": 557
         }
       ],
-      "review_sha256": "83349c86b8dd7d19557b56582a5281e8c5c4df022ea44d3b5c71f671bab5f70e"
+      "review_sha256": "e61fd0424ac201ed669ef88967d46328166028b1dadcc017c15fad58f578193b"
     },
     {
       "claim_id": "gynaecology.postmenopausal-spotting",
@@ -2920,10 +2920,10 @@
           "focus_end": 542
         }
       ],
-      "section_sha256": "7a5634d674faa8535bc44b46fcfac07fa2089a44aa3bbb78cbe08f6f5dbeabaa",
+      "section_sha256": "71028b58e65638fdcc289536fe618a6368046cbeaf4c5ac442f384b898193b27",
       "focus_start": 327,
       "focus_end": 542,
-      "review_sha256": "5fe339ca6a5b5f394afb2dacf1e4900235fe39969b4212692c3647d22f4cce9b"
+      "review_sha256": "f2e3c4d370bda894560a3ed5e41cb9028afe49fede9797e98708d38f0616e961"
     },
     {
       "claim_id": "emergency.anaphylaxis-no-rash-needed",
@@ -2955,10 +2955,10 @@
           "focus_end": 181
         }
       ],
-      "section_sha256": "7a5634d674faa8535bc44b46fcfac07fa2089a44aa3bbb78cbe08f6f5dbeabaa",
+      "section_sha256": "71028b58e65638fdcc289536fe618a6368046cbeaf4c5ac442f384b898193b27",
       "focus_start": 0,
       "focus_end": 181,
-      "review_sha256": "64d2de1d62ff18f8a02ec011a2bbfdea91e670de979c8135c606653c3b171743"
+      "review_sha256": "e6b0a1582ada539e95056fb9dd4f54828ba3eb2dc5a778a51adea4a552d7bf8e"
     },
     {
       "claim_id": "emergency.seizure-five-minutes",
@@ -13214,6 +13214,601 @@
       "focus_start": 0,
       "focus_end": 132,
       "review_sha256": "fb9b912262b789db9b73fd0eb3c7a19606111814350ce8c48b45bdeed19b40a4"
+    },
+    {
+      "claim_id": "biliary.surgical-selection",
+      "topic_ids": [
+        "biliary"
+      ],
+      "module": "BILIARY.md",
+      "heading": "What does a high ejection fraction surgical study actually compare?",
+      "passage_sha256": "5a81da56b3aa47381f48c3f8dce15b873408bac3c1b16be011045f952c88b4a2",
+      "applicability": "Single-center adult experience including patients with stones.",
+      "sources": [
+        {
+          "source_id": "medical:S1446",
+          "relation": "supports",
+          "version": "Cureus 2024, 16, e63237. DOI 10.7759/cureus.63237",
+          "location": "Results, HIDA scan selection and postoperative outcomes",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Retrospective, mixed stone status, no comparison group. No direct study funding reported. Authors disclose other grants and travel support.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281832/",
+          "catalog_sha256": "59bb8689088b1f4e454e51597dbe311adbfb409deadcef7e88b1f17d6acdabff",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281832/",
+          "verified_location": "Results, HIDA scan selection and postoperative outcomes",
+          "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+          "focus_start": 107,
+          "focus_end": 238
+        }
+      ],
+      "section_sha256": "435bda796690bfb50fb2c7478143f5d0ee13ce0f6d1643f8b24fb1720dc27fd6",
+      "focus_start": 107,
+      "focus_end": 238,
+      "review_sha256": "1b38c826f7ec7c93daaf4c6c1a539e04dc244c8d6ef23115932efabc54479730"
+    },
+    {
+      "claim_id": "biliary.adolescent-followup",
+      "topic_ids": [
+        "biliary"
+      ],
+      "module": "BILIARY.md",
+      "heading": "Children with persistent pain or a high scan result",
+      "passage_sha256": "3d9bad11004dd069ce97771278d2cdb3fdc2b50a9322bb1627b4a0ff60366862",
+      "applicability": "Two centers and early postoperative visits only.",
+      "sources": [
+        {
+          "source_id": "medical:S1447",
+          "relation": "supports",
+          "version": "Transl Gastroenterol Hepatol, DOI 10.21037/tgh-20-258",
+          "location": "Results and discussion of follow-up limitations",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Small retrospective series. No control. No funding declared. Unpaid guest editor disclosed.",
+          "url": "https://tgh.amegroups.org/article/view/6378/html",
+          "catalog_sha256": "09d3796e64b17feaae0b180d030a937a9ea4d50f5445ed2a45973c22f7c3d058",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://tgh.amegroups.org/article/view/6378/html",
+          "verified_location": "Results and discussion of follow-up limitations",
+          "terms_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "focus_start": 113,
+          "focus_end": 259
+        }
+      ],
+      "section_sha256": "3251f3f9b30d2948167fa18b5ac297982a437b5724963aabc58af1554ddf9bf3",
+      "focus_start": 113,
+      "focus_end": 259,
+      "review_sha256": "b95bc7e2063c0351766d42b24522ad21e9b1a47199d52b1a30d6380939de36e5"
+    },
+    {
+      "claim_id": "weed-pollen.safety-group",
+      "topic_ids": [
+        "weed-pollen"
+      ],
+      "module": "WEED_POLLEN.md",
+      "heading": "Ragweed trial enrollment, missing diaries and safety",
+      "passage_sha256": "16e275aa32811ee37703f83e62a3af01513d45b481bde9d6ea24c46caa35ef00",
+      "applicability": "Actual exposure differs from treatment assignment in one child.",
+      "sources": [
+        {
+          "source_id": "medical:S1448",
+          "relation": "supports",
+          "version": "ClinicalTrials.gov results updated 2019-09-06",
+          "location": "Adverse Events, description and groups EG000 and EG001",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Industry submission. Same trial as in label. No proof of benefit after stopping.",
+          "url": "https://clinicaltrials.gov/study/NCT02478398",
+          "catalog_sha256": "529fd22c0155b4887786bbe746aa5104358cef90db0a8013431cfea6bba50768",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://clinicaltrials.gov/study/NCT02478398",
+          "verified_location": "Adverse Events, description and groups EG000 and EG001",
+          "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 878,
+          "focus_end": 1020
+        }
+      ],
+      "section_sha256": "5be1dd4e42d89d1d439047ba2154461199443afa099e76a4350c7fd4620ffeaa",
+      "focus_start": 878,
+      "focus_end": 1020,
+      "review_sha256": "e7953fb17719fbcc3d911fafa772e303717f9bd2764ee0bb1004aaf587a525f0"
+    },
+    {
+      "claim_id": "weed-pollen.missing-diaries",
+      "topic_ids": [
+        "weed-pollen"
+      ],
+      "module": "WEED_POLLEN.md",
+      "heading": "Ragweed trial enrollment, missing diaries and safety",
+      "passage_sha256": "16e275aa32811ee37703f83e62a3af01513d45b481bde9d6ea24c46caa35ef00",
+      "applicability": "Sensitivity to one missing data model for peak scores in a US product review.",
+      "sources": [
+        {
+          "source_id": "medical:S1451",
+          "relation": "supports",
+          "version": "STN 125478/293, 2021 regulatory review",
+          "location": "Table 2 and multiple imputation sensitivity analysis following it",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Narrative and Table 5 differ on as-treated counts. Use the registry explanation with the table. No individual prediction.",
+          "url": "https://www.fda.gov/media/147811/download",
+          "catalog_sha256": "45ddbf79fdca27ea55010bf89341c2a048b7bc329139ab21d245e647fc78d1f0",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.fda.gov/media/147811/download",
+          "verified_location": "Table 2 and multiple imputation sensitivity analysis following it",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 581,
+          "focus_end": 706
+        }
+      ],
+      "section_sha256": "5be1dd4e42d89d1d439047ba2154461199443afa099e76a4350c7fd4620ffeaa",
+      "focus_start": 581,
+      "focus_end": 706,
+      "review_sha256": "08b291ca496fc7dba922c19a034c5de8ada7a8d6ab2618ac3785416228f0abbb"
+    },
+    {
+      "claim_id": "endometriosis.extension-entry",
+      "topic_ids": [
+        "endometriosis"
+      ],
+      "module": "ENDOMETRIOSIS.md",
+      "heading": "Linzagolix follow-up, inconsistent percentages and the safety window",
+      "passage_sha256": "a8faef635204f874d69eaa3912ab496f0bc902d48f52acb1cd1cc7f23d12134a",
+      "applicability": "Enrollment in the extension is distinct from treatment completion in the parent trial.",
+      "sources": [
+        {
+          "source_id": "medical:S1326",
+          "relation": "supports",
+          "version": "Results first posted 2024-04-30. Last update posted 2025-04-02. API data processed 2026-12-22T10:00:05.",
+          "location": "Enrollment and participant flow for NCT04335591",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Sponsor-entered data. Endpoint analysis and participant-flow completion use different fields.",
+          "url": "https://clinicaltrials.gov/study/NCT04335591?tab=results",
+          "catalog_sha256": "5831bad966ed920a2547ea6fab067682fd26bfe1e626ae5e9a90433d93da1cc6",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://clinicaltrials.gov/study/NCT04335591?tab=results",
+          "verified_location": "Enrollment and participant flow for NCT04335591",
+          "terms_url": "https://clinicaltrials.gov/terms-conditions",
+          "focus_start": 203,
+          "focus_end": 248
+        }
+      ],
+      "section_sha256": "2577dabef0f106b877d7f778ccbac94c08a04e5b0f2b7423bcc81666394c17b1",
+      "focus_start": 203,
+      "focus_end": 248,
+      "review_sha256": "4baf59c673f7fd304ca1213e477130393b94dcd27dd6eea50830b4ec25c606fe"
+    },
+    {
+      "claim_id": "cervical-precancer.home-device",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Can a US home HPV kit replace a visit after LEEP?",
+      "passage_sha256": "311af9701eb81b6a8259b73db447c052e5d4281f723d997052e1aea7a8aa64f3",
+      "applicability": "US device and vaginal sampling only. Does not establish suitability after treatment.",
+      "sources": [
+        {
+          "source_id": "medical:S1453",
+          "relation": "supports",
+          "version": "DEN240045 granted 9 May 2025",
+          "location": "De Novo decision summary page 1, indications for use and special conditions",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Device review. No post-excision performance guarantee or commercial availability inferred.",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240045.pdf",
+          "catalog_sha256": "2f787d0ca1995906ccecfe05c1ec6c65b35f8c43bff871af0a5ef8daabd6dd56",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240045.pdf",
+          "verified_location": "De Novo decision summary page 1, indications for use and special conditions",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 17,
+          "focus_end": 99
+        }
+      ],
+      "section_sha256": "65ecb42394ef22bf77e007468cecddd8bc5dce2e7b739bdd4a3312eb2ea8b61c",
+      "focus_start": 17,
+      "focus_end": 99,
+      "review_sha256": "b99cbe0c713e0ff034e7b3d55b2a5a9588b16a3fcdc63ef80be4c1f70682ee6a"
+    },
+    {
+      "claim_id": "eczema.vesicular-retention",
+      "topic_ids": [
+        "eczema"
+      ],
+      "module": "ECZEMA.md",
+      "heading": "Pompholyx after delgocitinib, withdrawal and retreatment",
+      "passage_sha256": "2aa0f13f62b3229e1fced0390a61a847356bfc07f2d0e35d940420be6d5a8b8e",
+      "applicability": "Selected responders after active treatment, descriptive follow-up.",
+      "sources": [
+        {
+          "source_id": "medical:S1464",
+          "relation": "supports",
+          "version": "25 July 2024, EMA/372390/2024, EMEA/H/C/006109/0000",
+          "location": "Printed p. 130, study 1403, responder retention by main subtype",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Adult LEO Pharma program. Main subtype may coexist with other subtypes. No reliable interaction estimate or precision for vesicular maintenance in the passages read. Use the current label for treatment.",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/anzupgo-epar-public-assessment-report_en.pdf",
+          "catalog_sha256": "def74684fdfaf9512ed6fff0d977461c3fed2ac64cfa1a4e9215c95f157f70ae",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://www.ema.europa.eu/en/documents/assessment-report/anzupgo-epar-public-assessment-report_en.pdf",
+          "verified_location": "Printed p. 130, study 1403, responder retention by main subtype",
+          "terms_url": "https://www.ema.europa.eu/en/about-us/about-website/legal-notice",
+          "focus_start": 268,
+          "focus_end": 395
+        }
+      ],
+      "section_sha256": "ad51c01ee931189d99f7ba7d3c3e38c429ecbde4e2d9d94d4b4c649ce4bb70e0",
+      "focus_start": 268,
+      "focus_end": 395,
+      "review_sha256": "b04f071411a0ec8f2b0e286e0ef2ceadb7f84177f8968f8cb053f84fa11829fe"
+    },
+    {
+      "claim_id": "neurodevelopment.combined-adult-study",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Adult autism with ADHD, support and treatment evidence",
+      "passage_sha256": "d89f11ebd4343a0df24f8b59bf59704d1485d5595f128cde24c88289e7e6d80c",
+      "applicability": "Uncontrolled six-week study in adults with both diagnoses.",
+      "sources": [
+        {
+          "source_id": "medical:S1483",
+          "relation": "supports",
+          "version": "NCT02096952, updated 1 July 2024, checked 26 December 2026",
+          "location": "Participant flow, primary outcome and adverse events, NCT02096952",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Sponsor-submitted record, no control, selected adults aged 18–40, short follow-up and one noncompletion due to an adverse event. Causality and handling of incomplete outcome data unresolved.",
+          "url": "https://clinicaltrials.gov/study/NCT02096952",
+          "catalog_sha256": "bd474b6d1ec196b177fe6cdb0044e9769f0fba85e42708bcfec9422d5218ee02",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-26",
+          "verified_url": "https://clinicaltrials.gov/study/NCT02096952",
+          "verified_location": "Participant flow, primary outcome and adverse events, NCT02096952",
+          "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "focus_start": 114,
+          "focus_end": 316
+        }
+      ],
+      "section_sha256": "b347c42b24f6f1ebfa3873065dcc6fee3aa53c7eeb2ffce14437b28b45ff235f",
+      "focus_start": 114,
+      "focus_end": 316,
+      "review_sha256": "7919ce677dfda7ea81f84e853ca5bad4168806b71d5d5d40fb3b779ce3b1da27"
+    },
+    {
+      "claim_id": "weed-pollen.timing-selection",
+      "topic_ids": [
+        "weed-pollen"
+      ],
+      "module": "WEED_POLLEN.md",
+      "heading": "Starting Artemisia immunotherapy before or after the season",
+      "passage_sha256": "1c79b70d25757cf9130e29b7018b8aec75d1cf36be10b0f60d916432d2bc7a85",
+      "applicability": "Nonrandom timing cohorts in a Chinese study.",
+      "sources": [
+        {
+          "source_id": "medical:S1487",
+          "relation": "supports",
+          "version": "Li et al. Initiation timing of Artemisia annua sublingual immunotherapy, World Allergy Organ J 2026, DOI 10.1016/j.waojou.2026.101381",
+          "location": "Methods, recruitment and treatment allocation before Figure 1",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Open treatment preference cohorts with unequal exposure duration and small controls. Timing is distinct from sensitization status.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091189/",
+          "catalog_sha256": "04c59f9603670582ca9d2715c2eea21b12f1540f0f3a4d09a4c4c7f7975f9e81",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091189/",
+          "verified_location": "Methods, recruitment and treatment allocation before Figure 1",
+          "terms_url": "https://europepmc.org/article/MED/42006631",
+          "focus_start": 144,
+          "focus_end": 260
+        }
+      ],
+      "section_sha256": "1c1c8fe86a265fa683ff9674a723cf59b4d292549b68240e433bac98c69a91a8",
+      "focus_start": 144,
+      "focus_end": 260,
+      "review_sha256": "8b7c94561e179cac741e83061192a2319cab1afc31ceb406c7f25774a8cc39fe"
+    },
+    {
+      "claim_id": "neurodevelopment.paired-ratings",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Adult autism with ADHD, support and treatment evidence",
+      "passage_sha256": "4d023ebc9926c75120d77639b84f028a436735a8c427dfb7c5ef66df3f644ee3",
+      "applicability": "Available ratings only, no comparative safety guarantee.",
+      "sources": [
+        {
+          "source_id": "medical:S1485",
+          "relation": "supports",
+          "version": "Muit et al. Pharmacotherapy of ADHD in adults with autism spectrum disorder, J Atten Disord 2020, DOI 10.1177/1087054719866255",
+          "location": "Table 2, paired sleep ratings by group",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Retrospective selection, mixed medicines, incomplete paired ratings and no untreated group.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6939322/",
+          "catalog_sha256": "c2bf0a49d0dcb615fc4832b61da09495af24b9014c4e939e6b29774db1eadd4c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6939322/",
+          "verified_location": "Table 2, paired sleep ratings by group",
+          "terms_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "focus_start": 310,
+          "focus_end": 397
+        }
+      ],
+      "section_sha256": "b347c42b24f6f1ebfa3873065dcc6fee3aa53c7eeb2ffce14437b28b45ff235f",
+      "focus_start": 310,
+      "focus_end": 397,
+      "review_sha256": "eee0272f9338bd7fa9ae4a8f86b85ca16641090e79cc9d7168ee7e2660272865"
+    },
+    {
+      "claim_id": "cervical-precancer.ship-paired",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Can a US home HPV kit replace a visit after LEEP?",
+      "passage_sha256": "c02faf3777b005e70f466e58206b3dd4f6ec06200258371d8aa5e9f3ae4dd326",
+      "applicability": "Diagnostic study in referral patients.",
+      "sources": [
+        {
+          "source_id": "medical:S1456",
+          "relation": "supports",
+          "version": "K260184 cleared 2 April 2026",
+          "location": "Study 1, pp. 6-9, paired results and CIN 2+ table",
+          "checked_on": "2026-12-26",
+          "reading_depth": "primary_sections",
+          "limits": "Referral study simulating home collection. No post-excision negative predictive value.",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K260184.pdf",
+          "catalog_sha256": "4f04c84b3487ad1bf2e5b3fc1cf308ccd7d19cf2b6e5596642bfb96d917ef441",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K260184.pdf",
+          "verified_location": "Study 1, pp. 6-9, paired results and CIN 2+ table",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 167,
+          "focus_end": 321
+        }
+      ],
+      "section_sha256": "65ecb42394ef22bf77e007468cecddd8bc5dce2e7b739bdd4a3312eb2ea8b61c",
+      "focus_start": 167,
+      "focus_end": 321,
+      "review_sha256": "4f92683dca35b9fedaf62b9c66b576bfe6d7ed738f7199891014624829cb02be"
+    },
+    {
+      "claim_id": "neurodevelopment.miscarriage-odds",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Miscarriage, medication changes and functioning during pregnancy",
+      "passage_sha256": "bd00787814e5f0b42d93c83e6c31b859348561b30476965773cfac989c11bfaf",
+      "applicability": "Norwegian register sample with ADHD.",
+      "sources": [
+        {
+          "source_id": "medical:S1489",
+          "relation": "supports",
+          "version": "Srinivas et al. Attention-deficit hyperactivity disorder medication use in pregnancy and risk of miscarriage, Br J Psychiatry, online 2025, DOI 10.1192/bjp.2025.10467",
+          "location": "Abstract, Methods and Results, any medication exposure",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "No full-text audit of time matching, disease severity or exposure windows. Dispensing may differ from use.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41199455/",
+          "catalog_sha256": "32abedec1f2c6edf4697ae8934655009ca9688bd115b5943ba7deabf0d946096",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/41199455/",
+          "verified_location": "Abstract, Methods and Results, any medication exposure",
+          "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+          "focus_start": 169,
+          "focus_end": 299
+        }
+      ],
+      "section_sha256": "b40d18f709e2e0bbc01fee579f88240aead09fc22319863ad8716c9ba048fac4",
+      "focus_start": 169,
+      "focus_end": 299,
+      "review_sha256": "a0c9ca281df2c07112e684afbd38197f740e9c2d06799227d41fbbf4a5551288"
+    },
+    {
+      "claim_id": "neurodevelopment.miscarriage-reference",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Miscarriage, medication changes and functioning during pregnancy",
+      "passage_sha256": "58f57e2cfc78ae5703b3b5038335fbb1ae91ff373531e5ee7ab074056ce47a07",
+      "applicability": "Danish cohort with a common reference.",
+      "sources": [
+        {
+          "source_id": "medical:S1490",
+          "relation": "supports",
+          "version": "Bro et al. Adverse pregnancy outcomes after exposure to methylphenidate or atomoxetine during pregnancy, 2015, DOI 10.2147/clep.s72906",
+          "location": "Abstract, Results, relative risks for spontaneous abortion",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "Combined exposures, small groups and a different pregnancy-loss definition. No head-to-head estimate.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/",
+          "catalog_sha256": "816ca7949d71b95a2008f669da5663639bf75c95e27165f91c63645deef86330",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/",
+          "verified_location": "Abstract, Results, relative risks for spontaneous abortion",
+          "terms_url": "https://europepmc.org/articles/PMC4317061",
+          "focus_start": 103,
+          "focus_end": 262
+        }
+      ],
+      "section_sha256": "b40d18f709e2e0bbc01fee579f88240aead09fc22319863ad8716c9ba048fac4",
+      "focus_start": 103,
+      "focus_end": 262,
+      "review_sha256": "a8e4a016572ff44e380ce0642547eb1d514f929451e2cb5b60238ed09f9a3f06"
+    },
+    {
+      "claim_id": "neurodevelopment.family-function",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Miscarriage, medication changes and functioning during pregnancy",
+      "passage_sha256": "98b21dc0ce614a06f4028a9b9c321f22850231f4e31bfe85229ebbdb2d14a664",
+      "applicability": "Small prospective observational study.",
+      "sources": [
+        {
+          "source_id": "medical:S1491",
+          "relation": "supports",
+          "version": "Baker et al. The Course of ADHD during Pregnancy, J Atten Disord 2022, DOI 10.1177/1087054720975864",
+          "location": "Europe PMC MED/33307923, abstract Methods and Results",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "Only 25 analyzed. No random assignment or confirmed treatment effect. Subgroup counts and attrition not verified.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33307923/",
+          "catalog_sha256": "f61e7271865d9e371e5de8b593c71fe197ea70bb617e0e1863877adc36b6bc08",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/33307923/",
+          "verified_location": "Europe PMC MED/33307923, abstract Methods and Results",
+          "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+          "focus_start": 26,
+          "focus_end": 281
+        }
+      ],
+      "section_sha256": "b40d18f709e2e0bbc01fee579f88240aead09fc22319863ad8716c9ba048fac4",
+      "focus_start": 26,
+      "focus_end": 281,
+      "review_sha256": "21f14d429af7da1e96680aae204402179a70bd3bbeff8523e6d791026aaac6eb"
+    },
+    {
+      "claim_id": "neurodevelopment.screening-experience",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Accessible cervical appointments and ongoing consent",
+      "passage_sha256": "c6c3a19ebe338aaa78f6d87bde4735cc78969b952b02fb8e4d9ee02b7e2204b9",
+      "applicability": "Self-report by people living independently.",
+      "sources": [
+        {
+          "source_id": "medical:S1492",
+          "relation": "supports",
+          "version": "Murdoch et al. Exploring Autistic People’s Experiences of and Attitudes Towards Cervical Screening, 2026, DOI 10.1177/13623613261439937",
+          "location": "Design, Participants, Measures, Discussion",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Online cross-sectional self-report. Independent living and self-consent restrict applicability. No colposcopy intervention tested.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/",
+          "catalog_sha256": "21a5e2af89b060bdd0b0dad49ecc7e745fae52b08674cc9ef20f6067175baf82",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/",
+          "verified_location": "Design, Participants, Measures, Discussion",
+          "terms_url": "https://europepmc.org/articles/PMC13287507",
+          "focus_start": 0,
+          "focus_end": 187
+        }
+      ],
+      "section_sha256": "eb4e59354863c738261f43b7ca9c809a75ceb758bb80454999e8e9c812e3b96a",
+      "focus_start": 0,
+      "focus_end": 187,
+      "review_sha256": "7d9392967ddaf851ffee8d56ebd2fded6cd6db02cc7b9fa38314c10313b1e822"
+    },
+    {
+      "claim_id": "cervical-precancer.previsit-contact",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Missed colposcopy and return after treatment",
+      "passage_sha256": "baa595b964751b736be51b5409cc1a35e4cad4ab01ef06215f38d5274cf11309",
+      "applicability": "Cornwall colposcopy appointments.",
+      "sources": [
+        {
+          "source_id": "medical:S1493",
+          "relation": "supports",
+          "version": "Oladipo et al. Preclinic appointment telephone contact and colposcopy attendance, 2007, DOI 10.1097/01.lgt.0000236970.35125.4b",
+          "location": "Abstract, Materials and Methods and Results",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "Older single service. Arm sizes unavailable in the abstract. No autism subgroup or treatment outcome established.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17194949/",
+          "catalog_sha256": "23771ab29d7aac40a8baa3ee235910ef29c6055ceeba3d5a03aece72c9e2cf1b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/17194949/",
+          "verified_location": "Abstract, Materials and Methods and Results",
+          "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+          "focus_start": 0,
+          "focus_end": 196
+        }
+      ],
+      "section_sha256": "a9e7ffbba8f9f15484a9ce96ed5855fd2bf0d10eac11632038479771644165f2",
+      "focus_start": 0,
+      "focus_end": 196,
+      "review_sha256": "ea6343d11ec4dd0d7a3eceabc36257a7b617798ee9863dbac0bd17a4cac7f1d7"
+    },
+    {
+      "claim_id": "cervical-precancer.outreach-loss",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Missed colposcopy and return after treatment",
+      "passage_sha256": "ae9ae12a35425a852b5c45445d476964cb3ffc7b06d7b9f1b718bc74828088b8",
+      "applicability": "Posttreatment outreach after visual screening.",
+      "sources": [
+        {
+          "source_id": "medical:S1494",
+          "relation": "supports",
+          "version": "Nkfusai et al. Telephone reminders after treatment for cervical precancer in Cameroon, 2025, DOI 10.1016/j.gore.2025.101745",
+          "location": "Randomization, Description of the study population and study arms, Figure 1, adherence results at six months",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Screen-and-treat after positive visual testing. Allocation by serial number after a ballot, 18 unreachable, no autism-specific or CIN 2 histology comparison.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/",
+          "catalog_sha256": "66aad0c04ca5be69a3dc7e71d33650d0c77b14dbfe21949bc8ee517d7f640f42",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/",
+          "verified_location": "Randomization, Description of the study population and study arms, Figure 1, adherence results at six months",
+          "terms_url": "https://europepmc.org/articles/PMC12041788",
+          "focus_start": 211,
+          "focus_end": 366
+        }
+      ],
+      "section_sha256": "a9e7ffbba8f9f15484a9ce96ed5855fd2bf0d10eac11632038479771644165f2",
+      "focus_start": 211,
+      "focus_end": 366,
+      "review_sha256": "ea17e2570a0d121c3b365d1d8288fb454ac0daa0a8f59ed45f58c886a417ac8a"
     }
   ]
 }

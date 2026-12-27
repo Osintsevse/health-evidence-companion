@@ -52,3 +52,5 @@ For longevity, ageing, smoking cessation or rejuvenation, read [the longevity en
 Address emergencies first. For other questions, open only the relevant section. Follow [source verification](references/VERIFY_EVIDENCE.md). Cite each key claim with its source, version, population, outcome and reading limits. Check current local guidance and conflicting evidence. Flag unverified claims. Separate observations from diagnoses and treatment decisions.
 
 After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.
+
+Use the [research queue](references/research-queue.md) for unfinished evidence work. Update its canonical copy in the checkout before syncing the installed snapshots.

@@ -8,7 +8,7 @@ For possible life-threatening emergencies, start with three to five short action
 
 1. Check that approaching is safe; avoid traffic, electricity, fire, fumes and violence.
 2. Call the local emergency service now, ideally on speakerphone. Give the exact location first, then what happened, approximate age, responsiveness and breathing. Send a specific bystander to call or bring an AED when available.
-3. Take the immediately relevant action: CPR for an unresponsive person breathing abnormally, pressure for severe external bleeding, age-appropriate choking care or the prescribed adrenaline auto-injector for suspected anaphylaxis.
+3. Take the immediately relevant action: CPR for an unresponsive person breathing abnormally, pressure for severe external bleeding, age-appropriate choking care or the prescribed adrenaline rescue device for suspected anaphylaxis. [S333]
 4. Stay with the person and follow the dispatcher. Report deterioration immediately. If safe and another person can do it, arrange access for responders.
 
 Never delay the call for diagnosis or photos. Give nothing by mouth if swallowing is unsafe. A deteriorating person must not drive. Consider photos only after ensuring safety and care. S267 S268 S277
@@ -68,6 +68,8 @@ First actions: **Call emergency services and press firmly on the bleeding wound 
 Pooling/rapidly flowing blood, amputation or collapse makes this urgent; no invented millilitre estimate is needed. A tourniquet is for a limb, not neck or torso. Guidance places it above the wound, clear of joints, tight enough to stop bleeding; note time and do not loosen it. Trained packing/hemostatic dressings can help appropriate wounds, but do not turn this into probing a chest, abdominal or head wound. Do not remove embedded objects or push exposed bone back in: press around and describe to the dispatcher. Do not interrupt bleeding control to clean or photograph. S268 S284 S294
 
 ## Suspected anaphylaxis and the prescribed auto-injector
+
+For a prescribed nasal epinephrine rescue device, use it immediately as directed for suspected anaphylaxis and call emergency services now, even if symptoms improve. Do not transfer the auto-injector repeat interval to a spray. Follow the device, local plan and dispatcher. [S333, S1396, S1397]
 
 First actions: **Use the person's prescribed adrenaline/epinephrine auto-injector promptly for suspected anaphylaxis, following that device's instructions; call an ambulance.** Tell the dispatcher “suspected anaphylaxis.” Lie flat; with breathing difficulty, sit with legs extended instead of standing/walking. Stay with them. In England, NHS guidance advises using a second prescribed injector if symptoms have not improved after five minutes. Follow local dispatch and the rescue plan; this interval never delays the initial emergency call. S177 S268 S287
 

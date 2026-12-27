@@ -398,6 +398,7 @@ def validate(root=ROOT):
 
 
 def validate_zip(path):
+    expected_paths = plugin_paths()
     require(Path(path).stat().st_size <= MAX_ARCHIVE_BYTES, 'Compressed archive exceeds project size limit')
     with zipfile.ZipFile(path) as z:
         names = z.namelist()
@@ -408,7 +409,7 @@ def validate_zip(path):
             p = PurePosixPath(i.filename)
             require(not p.is_absolute() and '..' not in p.parts and '\\' not in i.filename, 'Unsafe archive path')
             require(not stat.S_ISLNK(i.external_attr >> 16), 'Archive symlink')
-            allowed = i.filename in plugin_paths()
+            allowed = i.filename in expected_paths
             require(allowed, 'Unexpected archive member')
             require(i.filename in {'.codex-plugin/plugin.json','.claude-plugin/plugin.json'} or not any(part.startswith('.') for part in p.parts), 'Hidden archive member')
             text = z.read(i).decode('utf-8')
@@ -423,7 +424,7 @@ def validate_zip(path):
         check_manifest(manifest, set(names))
         skills = {p.split('/')[1] for p in names if p.startswith('skills/') and p.endswith('/SKILL.md')}
         require(skills == set(MAP), 'Wrong archive skills')
-        require(set(names) == plugin_paths(), 'Missing plugin archive member')
+        require(set(names) == expected_paths, 'Missing plugin archive member')
         require(z.testzip() is None, 'Corrupt archive')
 
 

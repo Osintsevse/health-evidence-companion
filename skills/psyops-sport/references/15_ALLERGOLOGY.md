@@ -4,6 +4,8 @@ General adult education; reviewed 2026-10-06. This module covers information wor
 
 ## Recognize urgency before discussing tests
 
+For a prescribed nasal epinephrine rescue device, use it immediately as directed for suspected anaphylaxis and call emergency services now, even if symptoms improve. Do not transfer the auto-injector repeat interval to a spray. Follow the device, local plan and dispatcher. [S333, S1396, S1397]
+
 Rapid breathing difficulty, throat/tongue swelling, collapse or circulatory compromise after a possible trigger require emergency care. Anaphylaxis can occur without a rash. Explain immediate use of an already prescribed adrenaline/epinephrine auto-injector according to its action plan and urgent local assistance; do not delay this for antihistamines, photographs or a diagnostic interview. Intramuscular adrenaline is first-line treatment. Antihistamines may relieve skin symptoms but do not replace it; inhaled bronchodilators also do not replace it. Do not improvise an injection regimen or observation/discharge clearance. [S89]
 
 ## Terms that change interpretation

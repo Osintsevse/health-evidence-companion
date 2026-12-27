@@ -4,6 +4,10 @@ For a repository link or a setup request, start with `docs/agent-setup.md` in th
 
 Use this procedure in a checkout. Installed skills contain generated copies. Paths below are repository-relative.
 
+## Continue unfinished research
+
+For an open-ended or time-limited research request, start with the research queue in `docs/research-queue.md`. Use the current activity log, select a feasible question and record a precise handoff before finishing.
+
 ## Choose the smallest change
 
 1. Check the branch, diff, related issues and current guidance in `CONTRIBUTING.md`. Protect unrelated changes. Submit a PR only when requested. Leave approval and merge to the maintainer.

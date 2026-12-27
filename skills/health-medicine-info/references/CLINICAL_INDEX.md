@@ -29,7 +29,7 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 
 | Module | Question families | Evidence records / routes / synthetic cases |
 |---|---|
-| [Lay emergencies and first aid](EMERGENCY.md) | stroke/TIA, chest symptoms, CPR/AED, choking, bleeding, anaphylaxis, poisoning, heat/cold, carbon monoxide alarm | 33 / 16 / 22 |
+| [Lay emergencies and first aid](EMERGENCY.md) | stroke/TIA, chest symptoms, CPR/AED, choking, bleeding, anaphylaxis, poisoning, heat/cold, carbon monoxide alarm | 36 / 16 / 22 |
 | [Medicine and therapy class navigation](MEDICINES.md) | classes/mechanisms, exact products, prescription review, errors, monitoring, new therapies, ALIMS patient reporting, inhaler dose counter | 45 / 12 / 17 |
 | [Nutrition and food-diary review](NUTRITION.md) | calories/macros, food labels, LDL/triglycerides, diabetes/renal diets, restricted intake | 19 / 11 / 12 |
 | [Anatomy, physiology and disease families](ANATOMY.md) | organ networks, disease mechanisms, sex/life stages, ancestry, measurement bias | 20 / 7 / 12 |
@@ -39,7 +39,7 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | [Tests, reports, history and risk tools](DIAGNOSTICS.md) | blood/urine/stool/semen, pathology, units/assays, critical results, risk scores, anamnesis | 28 / 14 / 16 |
 | [Local care and travel assistance](NAVIGATION.md) | current location, service capability, official directories, local language, insurance, medicines in transit | 19 / 9 / 14 |
 | [Ageing, function and rehabilitation](AGEING_REHAB.md) | frailty/falls, polypharmacy, urology, hair/nails, massage/devices, rehabilitation | 21 / 10 / 13 |
-| [Endometriosis, fertility and emerging evidence](ENDOMETRIOSIS.md) | pelvic pain, clinical diagnosis, imaging limits, hormonal/surgical choices, fertility, biomarkers | 28 / 9 / 12 |
+| [Endometriosis, fertility and emerging evidence](ENDOMETRIOSIS.md) | pelvic pain, clinical diagnosis, imaging limits, hormonal/surgical choices, fertility, biomarkers, endometrioma, chocolate cyst, deep endometriosis, adenomyosis, adenomyomectomy, endometrioma in pregnancy, ovarian reserve, AMH after cystectomy, endometriosis MRI, rectosigmoid endometriosis, ureteral endometriosis, incidental endometriosis, CA-125, ovarian cancer concern, EDELWEISS, linzagolix, relugolix, SPIRIT, PRE-EMPT, ESPriT1, endometriosis CBT, HaPPI, EndoFOD, endometriosis bloating | 42 / 20 / 38 |
 | [Learning resources and evidence architecture](ARCHITECTURE.md) | legal textbooks, curricula/CPD, repositories, AI research, decision cards, evaluation design | 25 / 10 / 12 |
 | [Under-five illness, urgent care and procedures](PEDIATRICS.md) | birth/newborn, young-infant fever, jaundice, reflux, croup/wheeze, seizures, dehydration/ORS, ear/urine/limb pain, medicine errors, batteries/magnets, pediatric tests and intervals, hip ultrasound and ossification, preverbal head injury, elemental iron, overlapping supplements, Direct bilirubin in early infancy, Possible nutritional rickets, Umbilical swelling in children | 48 / 20 / 27 |
 | [Well-child care, development and prevention under five](PEDIATRIC_CARE.md) | newborn contacts/screens/results, 2/4/6/9/12/15/18/24/30/36/48 month development, feeding/formula/solids, growth charts, safe sleep/activity/screens, teeth/hearing/vision, toileting, vaccines/catch-up navigation, local plans, Apgar score, birth asphyxia, neonatal encephalopathy, minute missing, newborn record, faltering weight, weight-for-length, hearing after screening, middle ear fluid, Russia preventive examinations, Haemoglobin and ferritin under five, Middle ear fluid and words, Incidental patent foramen ovale in children | 65 / 20 / 35 |
@@ -76,6 +76,11 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | [Choosing and practising yoga](YOGA.md) | yoga, class selection, modifications, chronic back pain, hot yoga | 7 / 1 / 7 |
 | [Building, changing and sustaining habits](HABITS.md) | habits, automaticity, cues, repetition, barriers, recovery from lapses | 9 / 1 / 8 |
 | [Harm reduction and dependence](HARMFUL_HABITS.md) | smoking, alcohol withdrawal, sedative dependence, gaming, gambling, lapse | 14 / 1 / 6 |
+| [Cervical dysplasia, histologic CIN 2 and follow-up](CERVICAL_PRECANCER.md) | cervical intraepithelial neoplasia, CIN 2, CIN2, CIN II, HSIL, cervical dysplasia, HPV, Pap smear, colposcopy, cervical biopsy, p16, LEEP, LLETZ, conization, endocervical curettage, excision margins, cervical surveillance, postpartum colposcopy, CIN and IUD, cervical excision and pregnancy, HPV vaccination after excision, test of cure, ASC-H, Pap HSIL, HPV self-collection, home HPV, cervical screening and immunosuppression | 36 / 12 / 34 |
+| [Atopic dermatitis, dyshidrotic eczema and recurrent hand disease](ECZEMA.md) | atopic dermatitis, atopic eczema, eczema herpeticum, dyshidrotic eczema, dyshidrosis, pompholyx, vesicular hand eczema, chronic hand eczema, hand and foot dermatitis, contact dermatitis, patch testing, eczema and food allergy, topical steroid withdrawal, dupilumab, delgocitinib, atopijski dermatitis, ekcem šaka | 53 / 16 / 48 |
+| [Biliary dyskinesia, gallbladder emptying and pain after surgery](BILIARY.md) | biliary dyskinesia, gallbladder ejection fraction, biliary pain, HIDA, Rome V, sphincter of Oddi, cholecystectomy, bile acid diarrhea, ERCP | 30 / 9 / 24 |
+| [Weed pollen allergy, ragweed and mugwort](WEED_POLLEN.md) | ragweed, mugwort, Ambrosia, Artemisia, weed pollen, pollen-food allergy, RAGWITEK, seasonal allergic rhinitis, sublingual immunotherapy | 39 / 8 / 28 |
+| [Autism, ADHD and co-occurrence in children and adults](NEURODEVELOPMENT.md) | autism spectrum disorder, autistic, ASD assessment, ADHD, attention deficit hyperactivity disorder, ADD inattentive presentation, AuDHD, developmental regression, early intervention, sensory overload, social communication, masking, camouflaging, executive functioning, attention at school, caregiver training, adult ADHD assessment, stimulant safety, methylphenidate, guanfacine, atomoxetine, centanafadine, prolonged-release melatonin, leucovorin, FOLR1 | 66 / 17 / 61 |
 
 Counts measure navigation/provenance records, not independent studies, medical completeness or a validated pass rate. Sources may overlap between topics. Reusable synthetic cases are fixtures; executed checks are reported separately.
 
@@ -164,10 +169,13 @@ Original targeted synthesis; actual section/abstract/indexed access, versions an
 
 ### Endometriosis, fertility and emerging evidence
 
-Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.
+Selected readings and subsequent scope corrections. Consult dated records in source-review.json, including unresolved trial discrepancies and access limits.
 
 - Targeted deep review, not a systematic review, universal cure, local-stock claim or personal prescription.
 - Selected trials/abstracts, regulatory differences and unresolved fertility/long-term/population evidence limits remain explicit.
+- Selected international guidance and studies with different populations, follow-up and endpoints. Confirm anatomy, current local guidance, product label and personal priorities with a clinician.
+- No individual diagnostic, fertility, cancer, procedural or medication decision. New symptoms and organ threats require assessment even with little pain or known disease.
+- Companion articles, corrections, registry entries, regulatory reports and overlapping reviews of the same data are not independent replications.
 
 ### Learning resources and evidence architecture
 
@@ -439,6 +447,44 @@ Reading scope and limitations are identified per source in source-review.json. C
 
 - Avoid unsupervised abrupt withdrawal, prescription changes or diagnosing by time spent.
 - Selected questions only. Recheck local guidance at use.
+
+### Cervical dysplasia, histologic CIN 2 and follow-up
+
+Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.
+
+- Selected US and England examples. No personal risk calculation, diagnosis, procedure selection or transplant of screening schedules to other jurisdictions.
+- Suspected invasion, glandular disease, immune compromise and recurrent lesions require separate specialist assessment. Confirm current national criteria and actual reports.
+
+### Atopic dermatitis, dyshidrotic eczema and recurrent hand disease
+
+Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.
+
+- Education and urgent navigation only. No diagnosis by image, personal dosing, self-directed treatment changes, allergy challenges or home patch tests.
+- Mixed chronic hand eczema studies cannot establish a vesicular-only effect or automatic eligibility for sole disease.
+- Confirm current regional product information and guidance. Serbian SmPC is a bibliographic pointer only. Current Russian guidance was not verified.
+- No efficacy conclusion for weed pollen immunotherapy as treatment of dermatitis.
+
+### Biliary dyskinesia, gallbladder emptying and pain after surgery
+
+Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.
+
+- Adult guidance with separate pediatric and pregnancy exceptions. No diagnostic criteria calculator, universal scan threshold or surgical clearance.
+- Distinguish the test protocol, treatment goals and country. Selected older and abstract-only evidence has explicit limits.
+
+### Weed pollen allergy, ragweed and mugwort
+
+Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.
+
+- Serbian exposure context, international evidence and product-specific US and EU examples. No live counts, diagnosis from tests, automatic exclusions or cross-product conversion.
+
+### Autism, ADHD and co-occurrence in children and adults
+
+Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.
+
+- Educational assessment preparation and accessible support. No diagnosis, protected questionnaires or score interpretation as a personal probability.
+- Selected national guidance, studies and product examples. Check current local pathways and labels. No treatment initiation, dosing, substitutions or withdrawal plans.
+- Evidence examples illustrate specific outcomes. Clinical trials, selected observational samples and regulatory indications have different limits.
+- Safety actions take priority over developmental assessment. Use local urgent services. No universal emergency contact, educational entitlement or medication availability.
 
 ## Review output
 

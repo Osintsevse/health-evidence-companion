@@ -8,8 +8,8 @@ from sync_references import MAP
 COMPACT_REGISTRIES = {
     'source-catalog.json', 'sources.json',
     'source-review.json', 'routes.json',
-    'psychology/sources.json', 'claim-review.json', 'search-aliases.json',
-    'navigation.json', 'terminology.json',
+    'psychology/sources.json', 'claim-review.json', 'numbered-claim-review.json',
+    'search-aliases.json', 'navigation.json', 'terminology.json',
 }
 
 

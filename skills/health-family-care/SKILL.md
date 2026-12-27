@@ -48,3 +48,5 @@ Check pediatric authorship and reuse rights even on official sites. Avoid A.D.A.
 Before medical research or contributions, check the [source-use policy](references/source-use-policy.json). Without verified AI permission, cite NICE only as a bibliographic pointer and use permitted independent evidence. Prior access, excerpts and mirrors confer no permission. Read [source attribution](references/medical-source-attribution.md) before publication.
 
 After routine use only, follow [release checks](references/release-check.md) if opted in and due. Skip urgent, sensitive and private record work.
+
+Separate [CIN 2, HPV testing and post-treatment surveillance](references/CERVICAL_PRECANCER.md) from pelvic pain. For children and adults with overlapping traits use [autism and ADHD](references/NEURODEVELOPMENT.md).

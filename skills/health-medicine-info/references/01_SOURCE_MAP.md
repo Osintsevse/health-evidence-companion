@@ -11413,3 +11413,1539 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Bound interpretation of isolated skeletal observations
 - Checked: 2026-12-27
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1501 - Perkins et al., 2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7147428/pdf/
+- Region: United States
+- Reading status: Read selected PDF text, management principles 5 and 9, F.1, I.1–I.4, J.1–J.3, K.1–K.4 and licence. Consult the later correction in the separate update.
+- Purpose: Separate grade, specimen, symptoms, pregnancy, age, excision, follow-up and special populations.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1502 - Perkins et al., 2019 ASCCP Risk-Based Management Consensus Guidelines: Updates Through 2023
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10755815/
+- Region: United States
+- Reading status: Read selected HTML, abstract, revised I.3 on CIN 2 observation and correction of figure 7. Cross-checked at https://pubmed.ncbi.nlm.nih.gov/38117563/ and inspected article licence.
+- Purpose: Separate criteria by testing method in observation and count the three post-treatment HPV tests or cotests correctly.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1503 - Massad et al., Colposcopy Standards: Guidelines for Endocervical Curettage at Colposcopy
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9770112/
+- Region: United States
+- Reading status: Read abstract methods and results, opening rationale and licence. Confirmed abstract and DOI at https://pubmed.ncbi.nlm.nih.gov/36222824/
+- Purpose: ECC when observation of CIN 2 is under consideration, exceptions and exclusion in pregnancy.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1504 - National Cancer Institute, HPV and Pap Test Results: Next Steps after an Abnormal Cervical Cancer Screening Test
+- URL: https://www.cancer.gov/types/cervical/screening/abnormal-hpv-pap-test-results
+- Region: United States
+- Reading status: Read HPV reactivation, cytology categories, colposcopy and biopsy, CIN grades, treatments and pregnancy paragraphs.
+- Purpose: Explain HPV detection, cytology, histology, biopsy and common procedures in plain language.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1505 - England cervical screening programme, chapter 4. Colposcopic diagnosis, treatment and follow up
+- URL: https://www.gov.uk/government/publications/cervical-screening-programme-and-colposcopy-management/3-colposcopic-diagnosis-treatment-and-follow-up
+- Region: England
+- Reading status: Read official HTML, §§4.1–4.2, selected material on hysterectomy and high-grade referrals, §4.7 and licence.
+- Purpose: Specific lesion extent, multidisciplinary review, six-monthly visits, treatment offer at 24 months and test of cure after treatment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1506 - England screening programme, Cervical screening: having a colposcopy
+- URL: https://www.gov.uk/government/publications/cervical-screening-colposcopy/cervical-screening-having-a-colposcopy
+- Region: England
+- Reading status: Read HTML on colposcopy, results, management of high-grade changes, follow-up and complications, pregnancy after treatment and licence.
+- Purpose: Explain LLETZ, the follow-up test and symptoms requiring reassessment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1507 - Tainio et al., Clinical course of untreated cervical intraepithelial neoplasia grade 2 under active surveillance: systematic review and meta-analysis
+- URL: https://www.bmj.com/content/360/bmj.k499
+- Region: International
+- Reading status: Read selected methods, participant and outcome definitions, 24-month results, age subgroups, default, heterogeneity, limitations, funding and licence.
+- Purpose: Separate pooled regression and progression estimates from invasive cancer and individual prognosis.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1508 - Lycke et al., Untreated cervical intraepithelial neoplasia grade 2 and subsequent risk of cervical cancer: population based cohort study
+- URL: https://www.bmj.com/content/383/bmj-2023-075925
+- Region: Denmark
+- Reading status: Read eligibility, weighting, model 1 and ancillary analyses, results around tables 1 and 3 and age strata, discussion of confounding, funding, disclosures and licence.
+- Purpose: Contrast long-term registry cancer estimates by initial strategy with short-term lesion regression.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1509 - Lycke et al., Preterm Birth Following Active Surveillance vs Loop Excision for Cervical Intraepithelial Neoplasia Grade 2
+- URL: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2816196
+- Region: Denmark
+- Reading status: Read table 2 preterm counts and estimates, delayed LEEP analysis, discussion, limitations, disclosures, funding and licence.
+- Purpose: Compare subsequent singleton births after two initial CIN 2 strategies. Separate delayed excision from the baseline decision.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1510 - National Cancer Institute, Human Papillomavirus (HPV) Vaccine
+- URL: https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-vaccine-fact-sheet
+- Region: United States
+- Reading status: Read sections on prior infection or abnormal results, screening after vaccination and reuse notice.
+- Purpose: Explain prophylaxis for other types, the absence of therapeutic clearance and continuing surveillance.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1511 - Wentzensen et al., Self-Collected Vaginal Specimens for HPV Testing: Recommendations From the Enduring Consensus Cervical Cancer Screening and Management Guidelines Committee
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11939108/
+- Region: United States
+- Reading status: Read abstract, recommendation 6 and its surveillance rationale, plus limitations. Checked journal notice in the linked-publication PDF.
+- Purpose: Clinician collection preferred for surveillance and CIII contingency if cervical sampling is impossible.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1512 - ASCCP Practice Advisory: Self Collection for Cervical Cancer Screening
+- URL: https://asccp.org/wp-content/uploads/2025/11/ASCCP-Practice-Advisory-Self-Collection-for-Cervical-Cancer-Screening-final-updated-10-2-25.pdf
+- Region: United States
+- Reading status: Read PDF opening sections on eligibility, sample differences, exclusions and follow-up logistics.
+- Purpose: US routine screening excludes surveillance and symptomatic patients from self-collection candidates.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1513 - East Kent Hospitals, Large Loop Excision Transformation Zone (LLETZ): aftercare advice
+- URL: https://leaflets.ekhuft.nhs.uk/large-loop-excision-transformation-zone-lletz-aftercare-advice/html/
+- Region: England
+- Reading status: Read HTML on bleeding, discharge, infection concern, out-of-hours emergency care, review date and copyright.
+- Purpose: Distinguish expected light losses, persistent or malodorous discharge and heavy bleeding after LLETZ.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1514 - ASCCP, Tips for Best Practices on Management of Abnormal Cervical Cancer Screening Tests in Pregnancy
+- URL: https://www.asccp.org/clinical-practice/practice-pearls/tips-for-best-practices-on-management-of-abnormal-cervical-cancer-screening-tests-in-pregnancy/
+- Region: United States
+- Reading status: Read practice pearl on pregnancy colposcopy, biopsy, surveillance intervals, indications for reassessment and postpartum evaluation.
+- Purpose: Distinguish directed biopsy from ECC and repeat colposcopy from initial assessment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1515 - ASCCP Statement on HPV Vaccination
+- URL: https://www.asccp.org/asccp-statement-on-hpv-vaccination-10-22-2025/
+- Region: United States
+- Reading status: Read dated society statement, adult shared decision-making and adjuvant vaccination paragraphs.
+- Purpose: Identify the recommendation to offer adjuvant vaccination to eligible previously unvaccinated individuals at treatment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1316 - Maiorano et al., Impact of HPV vaccine on CIN2+ recurrence after conization: a systematic review and meta-analysis of vaccination timing, valency and surgical margins
+- URL: https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1748972/full
+- Region: International
+- Reading status: Read abstract, eligibility, search, §3.5, design effects, risk of bias, safety limits, funding, disclosures and licence.
+- Purpose: Recurrent histologic CIN 2+ after excision versus treatment of current infection. Interpret mixed-design estimates cautiously.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1317 - Enduring Guidelines Committee, Re: Self-Collected Vaginal Specimens at Home for HPV Testing
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12994907/
+- Region: United States
+- Reading status: Read committee letter on device and assay combinations, Self-CERV limits, home extension, prior abnormal results, exclusions and follow-up process.
+- Purpose: Distinguish home collection with a validated combination from clinical eligibility. A surveillance exception needs clinician involvement.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1318 - Moscicki et al., Updated Review for Guidelines for Cervical Cancer Screening in Immunosuppressed Women Without HIV Infection
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11939099/pdf/
+- Region: United States
+- Reading status: Read PDF abstract, scope and exclusions, discussion of disease-modifying therapies and monoclonal antibodies, Table 1 notes, conclusions and licence.
+- Purpose: Separate established high-risk groups and uncertain agent-specific risks. Screening advice cannot determine management of a biopsy result.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1319 - England cervical screening programme, chapter 6. Screening and management of immunosuppressed individuals
+- URL: https://www.gov.uk/government/publications/cervical-screening-programme-and-colposcopy-management/5-screening-and-management-of-immunosuppressed-individuals
+- Region: England
+- Reading status: Read §§2.1–2.4 and 2.6 on transplants, multifocal disease, biologic therapy and HIV.
+- Purpose: Differentiate routine screening under biologic therapy from special local protocols and previous CIN follow-up.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1320 - England NHS cervical sample taker training, Topic 4. Equality of access to cervical screening
+- URL: https://www.gov.uk/government/publications/nhs-cervical-screening-cervical-sample-taker-training/4-equality-of-access-to-cervical-screening
+- Region: England
+- Reading status: Read access, disability, communication, trauma, pain and examination accommodation sections.
+- Purpose: Offer practical options with consent and discuss arrangements in advance.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1321 - England NHS cervical sample taker training, Topic 9. hrHPV self-testing
+- URL: https://www.gov.uk/government/publications/nhs-cervical-screening-cervical-sample-taker-training/topic-9-hrhpv-self-testing
+- Region: England
+- Reading status: Read opening scope, pathway for positive or unavailable results and follow-up.
+- Purpose: Distinguish outreach to eligible screening non-participants from management after CIN 2.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1322 - Thomassin-Naggara et al., ESUR consensus MRI for endometriosis: indications, reporting, and classifications
+- URL: https://link.springer.com/article/10.1007/s00330-025-11579-0
+- Region: European radiology society, international expert panel
+- Reading status: Publisher abstract and selected indications text, Statement 1. Version-of-record licence checked via Crossref and Europe PMC.
+- Purpose: Complementary MRI when symptoms and ultrasound disagree, TVUS is infeasible, before intervention or for persistent postoperative symptoms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1323 - Thomassin-Naggara et al., ESUR consensus MRI for endometriosis: protocol, lexicon, and compartment-based analysis
+- URL: https://link.springer.com/article/10.1007/s00330-025-11611-3
+- Region: European radiology society, international expert panel
+- Reading status: Publisher HTML unavailable. Licence verified. Read open full article XML https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12559084/fullTextXML selected protocol, Statements 3 and 8, lateral compartment, ureter reporting and information for surgeons.
+- Purpose: Adenomyosis versus outside-in uterine involvement, kidney coverage and actionable rectal and ureteral mapping details.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1324 - Younis and Taylor, The impact of ovarian endometrioma and endometriotic cystectomy on anti-Müllerian hormone, and antral follicle count: a contemporary critical appraisal of systematic reviews
+- URL: https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2024.1397279/full
+- Region: International evidence synthesis
+- Reading status: Publisher methods, critical assessment of included systematic reviews, discussion, conclusions, funding and licence.
+- Purpose: AMH versus antral follicle count after stripping cystectomy, bilateral and repeat procedures, uncertainties about size and untreated cysts.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1325 - Lin et al., The Value of Anti-Müllerian Hormone in the Prediction of Spontaneous Pregnancy: A Systematic Review and Meta-Analysis
+- URL: https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2021.695157/full
+- Region: International evidence synthesis
+- Reading status: Read publisher abstract, study selection and search through August 2020, diagnostic discrimination estimates, limitations, funding and licence.
+- Purpose: Distinguish ovarian reserve from prediction of spontaneous pregnancy using AMH alone.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1326 - ClinicalTrials.gov NCT04335591, EDELWEISS 6 extension. Study results
+- URL: https://clinicaltrials.gov/study/NCT04335591?tab=results
+- Region: US registry, multinational industry study
+- Reading status: https://clinicaltrials.gov/api/v2/studies/NCT04335591 statusModule, lead sponsor and resultsSection.outcomeMeasuresModule. Two primary outcomes at the end of Month 6–12 treatment. Group OG001 denominators and corresponding responder counts. Processing timestamp from https://clinicaltrials.gov/api/v2/version
+- Purpose: Cross-check observed counts against article and EMA percentages under the Month 3 meaningful-change definition. Numerators read from the registry, not inferred from rounded percentages.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1327 - National Cancer Institute, What Cancer Screening Tests Check for Cancer?
+- URL: https://www.cancer.gov/about-cancer/screening/screening-tests
+- Region: United States
+- Reading status: Public patient page, CA-125 test and Transvaginal ultrasound sections.
+- Purpose: Separate general screening from evaluation of a new ovarian mass or symptoms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1328 - Watrowski et al., Low-FODMAP Diet for Gastrointestinal Symptoms in Endometriosis: A Systematic Review
+- URL: https://www.mdpi.com/2072-6643/18/13/2164
+- Region: International evidence synthesis
+- Reading status: Read publisher §§3.3–3.4 and risk-of-bias and clinical discussion, plus selected methods, acceptability, feasibility, limitations, conclusions, conflicts and funding in licensed open XML PMC13364091.
+- Purpose: Selected gastrointestinal symptoms, the short controlled EndoFOD crossover experiment and cautions around restriction, reintroduction, nutritional burden and attrition.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1329 - Rabelo et al., Effects of a Low-FODMAP Diet on Symptoms and Quality of Life in Women With Endometriosis: A Systematic Review and Meta-Analysis
+- URL: https://doi.org/10.1111/jhn.70353
+- Region: International evidence synthesis
+- Reading status: Version-of-record CC BY confirmed via https://api.crossref.org/works/10.1111/jhn.70353 and article licence in https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13669521/fullTextXML. Selected abstract, quality assessment, pooled results, certainty, methodological limitations and disclosures.
+- Purpose: Differentiate pooled post-diet quality-of-life scores and evidence of an incremental effect over control.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1330 - Evans et al., Telehealth cognitive behavioural therapy improves health-related quality of life and pain in endometriosis: the Healing Pelvic Pain Intervention (HaPPI)
+- URL: https://academic.oup.com/hropen/article/2026/1/hoag006/8438650
+- Region: Australia
+- Reading status: Publisher abstract, design, participant flow, eligibility, outcomes and analysis, Tables 3–4 text and results, clinical importance discussion, funding and disclosures. Licence verified via Crossref and Europe PMC.
+- Purpose: Adjunctive therapist-led telehealth CBT versus emailed educational materials at eight weeks. Separate pain impact and self-rated global health from total score, attrition and lesion outcomes.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1331 - Correction to Evans et al., HaPPI randomized controlled trial
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13310949/
+- Region: Australia
+- Reading status: Read correction notice text including corrected yoga session duration and authors' statement about results.
+- Purpose: Record correction to session description and keep its scope distinct from CBT efficacy.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1332 - Whitaker et al., ESPriT1: the effectiveness of laparoscopic treatment of isolated superficial peritoneal endometriosis for managing chronic pelvic pain in women: a randomised controlled feasibility trial
+- URL: https://doi.org/10.1530/RAF-26-0043
+- Region: United Kingdom
+- Reading status: Publisher research letter, PDF pp. 1–3. Aim, primary endpoint, consent, randomisation and retention narrative, Figure 1 flow text, support and competing interests. https://raf.bioscientifica.com/downloadpdf/view/journals/raf/aop/RAF-26-0043/RAF-26-0043.pdf
+- Purpose: Differentiate feasibility of a blinded trial in isolated superficial disease from estimation of pain relief.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1333 - NHS, Heavy periods
+- URL: https://www.nhs.uk/conditions/heavy-periods/
+- Region: England
+- Reading status: Read symptom burden and possible causes, when to seek help and blood tests for anaemia.
+- Purpose: Separate heavy menstrual bleeding and anaemia assessment from bleeding between periods or after sex.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1334 - ClinicalTrials.gov NCT03992846, EDELWEISS 3 parent study. Participant flow
+- URL: https://clinicaltrials.gov/study/NCT03992846?tab=results
+- Region: US registry, multinational industry study
+- Reading status: https://clinicaltrials.gov/api/v2/studies/NCT03992846 protocolSection.statusModule and designModule enrollment, resultsSection.participantFlowModule recruitment and participant milestones through Month 6. Timestamp via https://clinicaltrials.gov/api/v2/version
+- Purpose: Compare randomized, started and completed groups with S737 and wording in the subsequent extension report.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1335 - Lee et al. 2023 Consensus Korean Diagnostic Criteria for Atopic Dermatitis
+- URL: https://anndermatol.org/DOIx.php?id=10.5021/ad.24.049
+- Region: South Korea
+- Reading status: Read abstract, Methods (literature review and panel), Discussion (diagnostic criteria and diagnostic aids, especially age distributions and IgE), funding, conflicts and licence.
+- Purpose: Clinical pattern across ages and differentiation of supporting findings from diagnostic evidence.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1336 - Ko et al. Consensus-Based Guidelines for the Treatment of Atopic Dermatitis in Korea (Part I)
+- URL: https://anndermatol.org/DOIx.php?id=10.5021/ad.24.153
+- Region: South Korea
+- Reading status: Read database search, Basic therapies §§1–4, Topical therapies §§1–2, systemic corticosteroid recommendation, Discussion, funding, conflicts and licence. Selected text only.
+- Purpose: Moisturising and cleansing, avoiding unsupported elimination, education, site-specific anti-inflammatory choices, wet wraps, prevention of relapses and long-term systemic steroid limits.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1337 - Children’s Health Queensland — Eczema, emergency management in children
+- URL: https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/eczema
+- Region: Australia
+- Reading status: Read introduction, history, clinical features of superimposed infections, investigations and ophthalmology, selected management (food, anti-inflammatory treatment, antihistamines and antimicrobial cautions), disposition and approval history.
+- Purpose: Suspected eczema herpeticum with or without fever, mimics and coinfection, urgent eye risk, paediatric impairment and referral.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1338 - Kim et al. 2020 Korean Consensus Guidelines for Diagnosis and Treatment of Chronic Hand Eczema
+- URL: https://anndermatol.org/DOIx.php?id=10.5021/ad.2021.33.4.351
+- Region: South Korea
+- Reading status: Read Introduction and Delphi process, Results and Discussion (Classification, Definitions, Diagnostic evaluation, Treatment through gloves and topical corticosteroids), notes and licence.
+- Purpose: Distinguish cause from morphology, examine feet, target fungal tests and delayed patch tests, check exposure relevance and glove ingredients.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1339 - England — Herpetic whitlow (whitlow finger)
+- URL: https://www.nhs.uk/conditions/herpetic-whitlow/
+- Region: UK
+- Reading status: Read symptoms, consultation, early treatment and steps to limit spread.
+- Purpose: Consider HSV with painful focal finger blisters and prompt review. Avoid draining or touching the eyes.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1340 - England — Herpes simplex eye infections
+- URL: https://www.nhs.uk/conditions/Herpes-simplex-eye-infections/
+- Region: UK
+- Reading status: Read symptoms, urgent assessment and eye referral under Treatment.
+- Purpose: Possible ocular HSV, eye involvement near lid blisters and same-day evaluation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1341 - MHRA — Topical corticosteroids and withdrawal reactions
+- URL: https://www.gov.uk/guidance/topical-corticosteroids-and-withdrawal-reactions
+- Region: UK
+- Reading status: Read key safety points, potency and body sites, safe use and considerations for children, recurrence and withdrawal after stopping.
+- Purpose: Distinguish ordinary relapse from possible topical steroid withdrawal, check prior instructions and contact prescriber.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1342 - Francis et al. ChildRen with Eczema, Antibiotic Management (CREAM) study
+- URL: https://www.ncbi.nlm.nih.gov/books/NBK348956/
+- Region: UK
+- Reading status: Read report abstract from objective to conclusions, funding and declared interests. Checked issue-specific rights separately.
+- Purpose: Additional oral flucloxacillin or topical fusidic acid versus placebo in children with eczema and suspected infection, adjusted symptom outcome at two weeks.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1343 - European Medicines Agency — Anzupgo, delgocitinib 20 mg/g cream, EU product information
+- URL: https://www.ema.europa.eu/en/documents/product-information/anzupgo-epar-product-information_en.pdf
+- Region: EU
+- Reading status: Read EPAR indication and revision. SmPC §§2, 4.1–4.6, 4.8, 5.1. DELTA 1/2 design, subtypes and Table 3, DELTA FORCE design and Table 5, DELTA TEEN design and Table 6, including rescue and missing data notes. Visually checked Table 6 on p. 12.
+- Purpose: Select eligible chronic hand eczema population and application site. Distinguish response at week 16 from a 12-week check for no improvement. Separate outcomes by age, severity and comparator.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1344 - MHRA — Oral retinoid medicines, pregnancy prevention educational materials
+- URL: https://www.gov.uk/drug-safety-update/oral-retinoid-medicines-revised-and-simplified-pregnancy-prevention-educational-materials-for-healthcare-professionals-and-women
+- Region: UK
+- Reading status: Read advice on teratogenic risk and review of prevention measures identifying alitretinoin and severe chronic hand eczema.
+- Purpose: Flag a distinct oral retinoid and pregnancy prevention requirement.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1345 - European Medicines Agency — Janus kinase inhibitors (JAKi), Article 20 referral
+- URL: https://www.ema.europa.eu/en/medicines/human/referrals/janus-kinase-inhibitors-jaki
+- Region: EU
+- Reading status: Read EMA measures, patient and professional information, scope in More about the medicines and procedure history.
+- Purpose: Regulator-level cautions for named systemic JAK inhibitors used in chronic inflammatory disorders, including AD. Confirm exact indication and risk group.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1346 - European Medicines Agency — Dupixent, dupilumab, EU product information
+- URL: https://www.ema.europa.eu/en/documents/product-information/dupixent-epar-product-information_en.pdf
+- Region: EU
+- Reading status: Read EPAR indication and revision. First SmPC §§4.1, 4.4–4.6 (eye, asthma, vaccines, pregnancy, lactation), selected 4.8 and 5.1 (AD-1539 Table 15 and AD-1924, pp. 26–29). Visually checked AD-1924 on p. 28.
+- Purpose: Age and severity in the EU systemic treatment indication. Atopic hand and foot trial itch and appearance outcomes, limits of subgroup inference and vaccine safety checks.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1347 - MHRA — Dupilumab (Dupixent), ocular adverse reactions and prompt management
+- URL: https://www.gov.uk/drug-safety-update/dupilumab-dupixentv-risk-of-ocular-adverse-reactions-and-need-for-prompt-management
+- Region: UK
+- Reading status: Read advice for clinicians and patients plus selected risk review of eye symptoms and keratitis.
+- Purpose: Prompt evaluation of new eye symptoms on dupilumab and urgent attention to pain or visual symptoms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1348 - Health and Safety Executive — Choosing the right gloves to protect skin
+- URL: https://www.hse.gov.uk/skin/employ/gloves.htm
+- Region: UK
+- Reading status: Read prevention hierarchy, wet work, handling chemicals, type and duration, wearer and task.
+- Purpose: Match protection to task, check safety data and compatibility, address sweat and fit without compromising safety.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1349 - Health and Safety Executive — Latex allergies in health and social care
+- URL: https://www.hse.gov.uk/healthservices/latex/
+- Region: UK
+- Reading status: Read natural rubber latex proteins and clinical patterns including irritation, delayed reactions to accelerators and immediate responses.
+- Purpose: Separate immediate latex protein allergy from delayed contact reactions and occlusion.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1350 - FDA — ANZUPGO (delgocitinib) cream, US prescribing information
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219155s005lbl.pdf
+- Region: United States
+- Reading status: Read highlights, §§1–3, selected 5–6, 8 and 14. Visually verified Tables 1–2 and notes on pp. 10, 12–13. Confirmed updated age via application metadata, newer than S-004.
+- Purpose: Current US age and eligibility, combination, infection and vaccine cautions. Adult response differences and adolescent Bayesian uncertainty.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1351 - ClinicalTrials.gov — DELTA TEEN (NCT05355818), LEO Pharma
+- URL: https://clinicaltrials.gov/study/NCT05355818
+- Region: Multinational
+- Reading status: Read registry via https://clinicaltrials.gov/api/v2/studies/NCT05355818 identification, sponsor, posted week 16 primary result, Bayesian method, imputation, adverse event groups.
+- Purpose: Verify denominator and relationship of observed responder fractions to the industry-sponsored trial analysis with information from adult studies.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1352 - Ridd et al. Comparison of lotions, creams, gels and ointments for the treatment of childhood eczema, the BEE RCT
+- URL: https://njl-admin.nihr.ac.uk/document/download/2044159
+- Region: UK
+- Reading status: Read report abstract (design, eligibility, allocation, masking, results and limitations), statistical analysis and missing data excerpts, selected tolerability discussion, interests and copyright.
+- Purpose: Emollient type for established childhood eczema. No clear average symptom winner, variation in acceptability.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1353 - Bradshaw et al. Emollient application from birth to prevent eczema in high-risk children, the BEEP RCT
+- URL: https://njl-admin.nihr.ac.uk/document/download/2045574
+- Region: UK
+- Reading status: Read report abstract (eligibility, intervention, masking, primary and infection outcomes, limitations), selected Disclosure of interests and licence.
+- Purpose: Primary prevention from birth in high-risk term infants. Two-year eczema outcome and infection rate in year one.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1354 - ClinicalTrials.gov — CASCADE infant emollient prevention trial (NCT03409367)
+- URL: https://clinicaltrials.gov/study/NCT03409367
+- Region: United States
+- Reading status: Read https://clinicaltrials.gov/api/v2/studies/NCT03409367 protocol, eligibility, sponsorship, masking, participant flow, posted primary and selected secondary and subgroup results. Checked API data timestamp.
+- Purpose: Community eczema prevention trial. Compare clinical records by age two with a secondary parent questionnaire and with high-risk populations elsewhere.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1355 - Yang and Zhang. Effect of emollients on skin barrier function in patients with atopic dermatitis, a systematic review and meta-analysis
+- URL: https://acta-apa.org/journals/acta-dermatovenerol-apa/papers/10.15570/actaapa.2026.33/actaapa.2026.33.pdf
+- Region: International
+- Reading status: Read abstract, search strategy, risk-of-bias assessment, study duration and pooled results for water loss, hydration and pH around Figures 3–5, and licence.
+- Purpose: Physiological outcomes and their distance from patient-centred outcomes.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1356 - Paller et al. Attentiveness and mental health in adolescents with moderate-to-severe atopic dermatitis without ADHD
+- URL: https://link.springer.com/article/10.1007/s00403-024-03210-x
+- Region: United States
+- Reading status: Verified publisher article licence. Read abstract, enrolment, primary attention result and correlations, limitations and sponsorship in CC BY text via https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11288989/fullTextXML
+- Purpose: Limits of inferring attention disorders from itch or sleep complaints and of ruling them out with a group average.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1357 - Teyhan, Galobardes and Henderson. Child Allergic Symptoms and Well-Being at School, Findings from ALSPAC, a UK Cohort Study
+- URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0135271
+- Region: UK
+- Reading status: Read abstract, comparison of reports and limitations in Discussion, funding, conflicts and licence.
+- Purpose: Ask about school experiences including bullying and well-being without inferring cause.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1358 - Gold Coast Health — All dermatological conditions
+- URL: https://www.goldcoast.health.qld.gov.au/referrals/conditions/all-dermatological-conditions
+- Region: Queensland, Australia
+- Reading status: Read adult Emergency Referrals and selected Minimum Referral Criteria.
+- Purpose: Adult emergency pathway for suspected eczema herpeticum and severe skin infection under immunosuppression. Functional impact supports referral.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1359 - NHS — Hydrocortisone for skin
+- URL: https://www.nhs.uk/medicines/hydrocortisone-for-skin/
+- Region: UK
+- Reading status: Read how to use, cautions on treatment site, withdrawal and young children, side effects and pregnancy and breastfeeding sections.
+- Purpose: Check exact skin product, age and site with clinician or pharmacist. Prevent direct infant exposure to residue on the breast.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1360 - MHRA — Emollients and burn risk with and without paraffin
+- URL: https://www.gov.uk/drug-safety-update/emollients-new-information-about-risk-of-severe-and-fatal-burns-with-paraffin-containing-and-paraffin-free-emollients
+- Region: UK
+- Reading status: Read warning, 2020 campaign note and advice for health professionals on all products and on washing.
+- Purpose: Fabrics with dried residue, washing limits and fire safety across formulations.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1361 - Ko et al. Consensus-Based Guidelines for the Treatment of Atopic Dermatitis in Korea (Part II)
+- URL: https://anndermatol.org/DOIx.php?id=10.5021/ad.24.154
+- Region: South Korea
+- Reading status: Read literature search, selected biologic recommendations (dupilumab, tralokinumab, additional therapy), JAK monitoring and switching, limitations on switching evidence, funding, conflicts and licence.
+- Purpose: Review systemic options after inadequate control, check monitoring requirements for oral JAK inhibitors and distinguish weak evidence for combinations from an approved regimen.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1362 - European Medicines Agency — Rinvoq, upadacitinib, EU product information
+- URL: https://www.ema.europa.eu/en/documents/product-information/rinvoq-epar-product-information_en.pdf
+- Region: EU
+- Reading status: Read EPAR indication and revision, selected SmPC §§4.2–4.4, 4.6 on contraindications, precautions, infection screening, monitoring, venous thromboembolism, pregnancy and lactation, and leaflet §2 warnings, p. 139.
+- Purpose: Oral JAK example. Discuss clot risk with combined hormonal contraception and surgery, urgent symptoms, infection precautions, combinations, pregnancy and lactation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1363 - ALIMS — Rinvoq, Serbian SmPC
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/000461474%202023%2059010%20007%20000%20515%20020%2004%20001.pdf
+- Region: Serbia
+- Reading status: Bibliographic pointer only. Product file identified, version locator §10 p. 60. Clinical content excluded after the provider terms check.
+- Purpose: Locate the Serbian product file for independent local verification.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1364 - Thyssen et al. Management of Ocular Manifestations of Atopic Dermatitis, Nordic consensus
+- URL: https://medicaljournalssweden.se/actadv/article/view/1784
+- Region: Nordic countries
+- Reading status: Verified publisher licence. Read selected methods, ocular manifestations and referral discussions, limitations and funding in licensed XML via https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9235002/fullTextXML
+- Purpose: Ocular surface and lid differential in AD and importance of discussing eye symptoms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1365 - Gallstones, symptoms and getting urgent help
+- URL: https://www.nhs.uk/conditions/gallstones/
+- Region: England
+- Reading status: Read symptoms, urgent advice and immediate action.
+- Purpose: Escalation for duration, severity, radiation with vomiting, jaundice and systemic illness during suspected gallstone attacks.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1368 - NIDDK, Endoscopic retrograde cholangiopancreatography (ERCP)
+- URL: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+- Region: US
+- Reading status: Read indications, diagnostic alternatives, pregnancy disclosure, risks and urgent post-procedure symptoms.
+- Purpose: Separate a therapeutic target from diagnostic evaluation. Explain complications and alternatives.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1369 - Krause and Chang, Rome V criteria for adults, what changed and why
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13653318/
+- Region: International adult framework, US reviewers
+- Reading status: Read the article PDF on PMC, section 9 on gallbladder and sphincter disorders, selected transition comments, publication data, licence and disclosures.
+- Purpose: The adult review describes a shift away from using ejection fraction as a supporting criterion and toward assessing persistent characteristic attacks and objective obstruction.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1370 - Tulchinsky et al., SNM Practice Guideline for Hepatobiliary Scintigraphy 4.0
+- URL: https://captions.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2010/Hepatobiliary_Scintigraphy_V4.0b.pdf
+- Region: US nuclear medicine
+- Reading status: Read history and preparation, interventions VI.E on gallbladder ejection fraction, interpretation of filling and reduced ejection, errors and report contents including short-infusion symptoms.
+- Purpose: Separate filling from emptying. Check fasting, medicines, illness, stimulus, administration time and protocol-specific reference.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1371 - Richmond, Biliary dyskinesia, controversies, diagnosis and management
+- URL: https://pubmed.ncbi.nlm.nih.gov/38959007/
+- Region: US review
+- Reading status: PubMed abstract only, Observations and Conclusions.
+- Purpose: Explains the rationale for discussing surgery in selected adults despite variation in test protocols, definitions and duration of follow-up.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1372 - Simon et al., Biliary dyskinesia in children and adolescents, a mini review
+- URL: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2020.00122/full
+- Region: Pediatric review, US
+- Reading status: Read symptom selection, cholescintigraphy, short and longer follow-up, nonrandomized comparisons, conflicts and licence.
+- Purpose: Distinguish short-term improvement from sustained resolution and compare common test thresholds with clinical outcomes in children.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1373 - Quach et al., Role of cholecystectomy in hyperkinetic biliary dyskinesia, systematic review and meta-analysis
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12169789/
+- Region: Adult literature review
+- Reading status: Read abstract, study types and reported outcomes including Williford, discussion of comparators, limitations, funding, conflicts and licence.
+- Purpose: Only one included study supplied nonoperative outcome data. Most reported improvement in selected surgical patients.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1374 - Elek et al., Clinical significance of hyperkinetic biliary dyskinesia on HIDA scan, systematic review and meta-analysis
+- URL: https://pubmed.ncbi.nlm.nih.gov/42912575/
+- Region: Surgical studies
+- Reading status: PubMed abstract only, eligibility, pooled resolution and improvement, pathology, heterogeneity and conclusions.
+- Purpose: Symptom resolution and any improvement in selected operated patients answer different questions. A histological comparison cannot establish surgery versus observation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1375 - Cotton et al., EPISOD randomized trial of endoscopic sphincterotomy after cholecystectomy
+- URL: https://pubmed.ncbi.nlm.nih.gov/24867013/
+- Region: US referral centers
+- Reading status: PubMed abstract design, interventions, primary outcome, results, pancreatitis and grant field. Public trial results checked separately.
+- Purpose: Sham-controlled randomized comparison of additional sphincterotomy after ERCP for selected unexplained pain after gallbladder removal.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1376 - Medical University of South Carolina, Evaluating Predictors and Interventions in Sphincter of Oddi Dysfunction, EPISOD registry results
+- URL: https://clinicaltrials.gov/api/v2/studies/NCT00688662
+- Region: US
+- Reading status: Read API v2 selected eligibility, sponsor, primary outcome measurements, logistic analysis and adverse event groups for pancreatitis.
+- Purpose: Verify arm order, denominators, risk difference, composite endpoint rules and pancreatic harms against the publication.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1377 - NIDDK, Dieting and gallstones
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/dieting
+- Region: US
+- Reading status: Read fast weight loss, prolonged intervals without food, crash diets and prevention.
+- Purpose: Rapid weight loss can increase stone risk. Check diet and bariatric history in the evaluation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1378 - American Health Packaging, ursodiol 300 mg capsules, prescribing information
+- URL: https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=URSODIOL&setid=9ae9412b-36d5-4634-8d5c-cc96110821c0
+- Region: US
+- Reading status: Read Indications and usage, Contraindications, Drug interactions and packaging.
+- Purpose: Selected stone dissolution or prevention settings differ from treating unexplained pain. Obstruction and cholangitis require other care.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1379 - CDC, Combined hormonal contraceptives, Appendix D
+- URL: https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html
+- Region: US
+- Reading status: Read combined method scope, category definitions in Box D1 and rows for endometriosis, cervical intraepithelial neoplasia and gallbladder disease.
+- Purpose: Distinguish current symptoms and treatment history for contraceptive eligibility. Risk assessments are condition and method specific.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1380 - Sadowski et al., Canadian Association of Gastroenterology clinical practice guideline on bile acid diarrhea
+- URL: https://academic.oup.com/jcag/article-pdf/3/1/e10/32091765/gwz038.pdf
+- Region: Canada
+- Reading status: Read introduction, risk and test statements 1–6, selected treatment discussion, statements 16–17 and disclosures.
+- Purpose: Consider prior cholecystectomy with chronic nonbloody diarrhea. Symptoms alone are insufficient. Test availability differs. Check medication interactions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1381 - Farrugia et al., Rates of bile acid diarrhoea after cholecystectomy, a multicentre audit
+- URL: https://link.springer.com/article/10.1007/s00268-021-06147-8
+- Region: UK
+- Reading status: Read publisher PDF abstract, methods, results, discussion on selection and treatment follow-up, funding and HTML licence.
+- Purpose: Contrast the number operated, the number tested and diagnoses among those selected for investigation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1382 - Ziessman et al., Sincalide-stimulated cholescintigraphy, multicenter infusion methodology and gallbladder ejection fraction reference study
+- URL: https://jnm.snmjournals.org/content/jnumed/51/2/277.full.pdf
+- Region: US
+- Reading status: Read publisher PDF, methods, randomized order, variation endpoint, abstract confidence intervals, results, discussion and grant statement.
+- Purpose: Healthy volunteer variation depended on infusion duration and readout time. Reference limits describe the specific protocol.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1383 - ALIMS, Ursofalk 250 mg hard capsules, Serbian regulatory document locator
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-03171-21-001.pdf
+- Region: Serbia
+- Reading status: Matched the public entry https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=451635 to the PDF. Checked identity, selected sections 4.1 to 4.8 and revision for navigation.
+- Purpose: Bibliographic pointer only. Check the exact current Serbian indication, gallbladder function restrictions and interactions with a clinician.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1384 - Agencija za zaštitu životne sredine — Alergeni polen
+- URL: https://sepa.gov.rs/polen/
+- Region: Serbia
+- Reading status: Read monitoring method, network coverage, seasonal ranges, list of pollen groups and links distinguishing observations and forecast.
+- Purpose: Locate Serbian measurements by place, week and taxon. Seasonal context for ragweed and other weeds.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1385 - Preda, Smolinska and Popescu — Diagnostic workup in IgE-mediated allergy to Asteraceae weed pollen and herbal medicine products in Europe
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11433692/
+- Region: Europe
+- Reading status: Read selected full text including introduction, plant products, molecular workup of ragweed and mugwort, funding, disclosures and article licence.
+- Purpose: Separate plants, exposure routes, primary sensitization signals and shared molecules. Guide targeted questions about foods and herbal products.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1386 - Min et al. — The KAAACI guidelines for sublingual immunotherapy
+- URL: https://e-aair.org/pdf/10.4168/aair.2024.16.1.9
+- Region: South Korea
+- Reading status: Read selected full text, particularly indications and contraindications around journal p. 12, publication notice and disclosures.
+- Purpose: Require clinically relevant sensitization. Discuss candidacy, uncontrolled asthma and the distinction between starting and established maintenance during pregnancy.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1387 - FDA — RAGWITEK, short ragweed pollen allergen extract, prescribing information
+- URL: https://www.fda.gov/media/88712/download
+- Region: United States
+- Reading status: Read box, sections 1–2, 4–6 and 14 in part. Visually verified trial tables 4–6 including analysis denominators, scales and footnotes on pp. 10–12.
+- Purpose: Ragweed tablet study populations, peak-season combined endpoints, uncertainty, administration and safety.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1388 - ALK — RAGWITEK Ambrosia artemisiifolia pollen tablet, US label and Medication Guide
+- URL: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70216cba-11b5-40fd-8656-9f27b24f7b60
+- Region: United States
+- Reading status: Read boxed warning, sections 1–5, adult adverse reactions in 6.1, selected pediatric outcomes in 14, Medication Guide on missed doses and restarting.
+- Purpose: Product-specific prerequisites, first dose, epinephrine, harms, contraindications, illness, interruptions, oral wounds and possible esophagitis.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1389 - Lou et al. — Artemisia annua sublingual immunotherapy for seasonal allergic rhinitis, a multicenter randomized trial
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7490724/
+- Region: China
+- Reading status: Read full-text PDF passages in Methods, participant flow and results including Tables 2, 4 and 5, funding, conflicts and licence. Text review, no independent extraction of plotted values.
+- Purpose: Selected adults, one season, species and formulation specificity, adjusted outcome versus reported group means, adverse events.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1390 - Beijing Tongren Hospital — Artemisia annua sublingual trial NCT03990272
+- URL: https://clinicaltrials.gov/study/NCT03990272
+- Region: China
+- Reading status: Read official structured record https://clinicaltrials.gov/api/v2/studies/NCT03990272 for sponsor, collaborator, dates, design, primary measure and results status.
+- Purpose: Compare timing, sponsorship and outcome definition against the Lou report of the same study.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1391 - ALIMS — Ragwizax, Serbian product record
+- URL: https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=496453
+- Region: Serbia
+- Reading status: Bibliographic pointer only. Checked national search by product and record, pack identity and link to SmPC. No label instructions imported.
+- Purpose: Locate the national record and verify the exact pack before a local question.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1392 - NHS — Hay fever
+- URL: https://www.nhs.uk/conditions/hay-fever/
+- Region: England
+- Reading status: Read symptoms, pollen and practical self-care sections.
+- Purpose: Practical measures such as changing clothes after outdoor exposure and reducing pollen entry.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1393 - CDC — How to safely rinse sinuses
+- URL: https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html
+- Region: United States
+- Reading status: Read nasal rinse water safety and risks of contaminated water.
+- Purpose: Safe water distinctions for nasal rinsing.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1394 - MHRA — Recommended use of some nasal decongestant sprays limited to five days by UK regulator
+- URL: https://www.gov.uk/government/news/recommended-use-of-some-nasal-decongestant-sprays-limited-to-five-days-by-uk-regulator
+- Region: United Kingdom
+- Reading status: Read public warning, affected ingredients, duration, rebound and transitional packaging.
+- Purpose: UK topical xylometazoline and oxymetazoline limit and advice for prolonged use.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1395 - MHRA — Eat, drink and be wary, stay safe this festive season
+- URL: https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season
+- Region: United Kingdom
+- Reading status: Read public advice on adrenaline auto-injectors, positioning and emergency services.
+- Purpose: UK emergency response and second auto-injector advice if unimproved.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1396 - FDA — neffy, epinephrine nasal spray
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214697Orig1s004lbl.pdf
+- Region: United States
+- Reading status: Read selected prescribing information including indication, weight-based eligibility, second spray timing, device and nostril in highlights and 2.1. Revision cross-checked on DailyMed.
+- Purpose: An example of US nasal epinephrine instructions for someone already prescribed this product.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1397 - European Medicines Agency — EURneffy, epinephrine nasal spray, EU product information
+- URL: https://www.ema.europa.eu/en/documents/product-information/eurneffy-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read selected SmPC sections 4.1–4.4, emergency help, device operation, second dose, age and weight. Cross-checked https://www.ema.europa.eu/en/medicines/human/EPAR/eurneffy .
+- Purpose: Show why intranasal adrenaline instructions must follow the exact product and country.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1398 - Ellis et al. — Focused allergic rhinitis practice parameter for Canada
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11311964/
+- Region: Canada
+- Reading status: Read selected full-text methods and conclusions on testing, nasal and oral treatment comparisons, route of immunotherapy, limitations, acknowledgements and disclosures.
+- Purpose: Skin prick or specific IgE in context. Compare treatment routes with different comparators and real-world constraints.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1399 - Kim et al. — Clinical manifestations and risk factors of anaphylaxis in pollen-food allergy syndrome
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6753338/
+- Region: South Korea
+- Reading status: Read selected full-text survey definitions, results including multivariable associations, limitations and funding.
+- Purpose: Systemic reactions in a selected sample, association with atopic dermatitis and ragweed sensitization. Illustrate limits of odds estimates.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1400 - Iovin et al. — Grass pollen sensitization and its overlap with ragweed in western Romania
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13804651/
+- Region: Romania
+- Reading status: Read selected full text on selection, exclusions, results and group definitions including Figure 1 counts, limitations, funding and disclosures.
+- Purpose: Grass and ragweed sensitization can overlap in a referred regional cohort.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1401 - Zbîrcea et al. — Relationship between IgE levels specific for ragweed pollen extract, Amb a 1 and cross-reactive allergen molecules
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9962666/
+- Region: Romania
+- Reading status: Read selected participant methods, quantitative serum comparisons and profilin inhibition findings around Tables 1 and 3, funding, disclosures and licence.
+- Purpose: Assay cut points and overlap among ragweed, grass, birch and mugwort molecules.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1402 - Santos et al. — EAACI guidelines on the management of IgE-mediated food allergy
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11724237/
+- Region: Europe
+- Reading status: Read article-specific open notice on first page. Selected full text on dietary avoidance, processing, continuing tolerated foods, evidence strength, funding and competing interests.
+- Purpose: Limit exclusions to implicated forms. Protect foods already tolerated and consider supervised clarification of uncertainty.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1403 - Duke and Chan — Pollen-food allergy syndrome, an overview
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13795164/
+- Region: Canada and international evidence
+- Reading status: Read selected full text on labile and stable allergens, diagnostic overlap with primary food allergy, risk factors, esophageal symptoms, management, evidence limits and disclosures.
+- Purpose: Clarify oral versus systemic symptoms, preparation, intake, cofactors, need for specialist review and uncertainty about pollen immunotherapy for food symptoms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1404 - NLM MedlinePlus — Allergy skin test
+- URL: https://medlineplus.gov/lab-tests/allergy-skin-test/
+- Region: United States
+- Reading status: Read test types, preparation and reasons for considering blood tests.
+- Purpose: Prior antihistamines or antidepressants and severe eczema at test sites. Distinguish contact patches.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1405 - Sousa-Pinto et al. — ARIA-EAACI 2024–2025 revision, Part I, intranasal treatments
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13040648/
+- Region: International
+- Reading status: Read article licence, GRADE methods, selected recommendations including decongestants and section 5.2.3 on fixed combinations versus nasal steroid, justification and disclosures.
+- Purpose: Separate comparison against no treatment from active control, seasonality, conditional preference and average effect.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1406 - Vieira et al. — ARIA-EAACI 2024–2025 revision, Part II, oral and ocular treatments
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13256267/
+- Region: International
+- Reading status: Read article licence, GRADE overview, selected oral, nasal and ocular comparisons, considerations for age and pregnancy, discussion and funding and conflict sections.
+- Purpose: Tradeoffs in nasal steroid, oral H1 and leukotriene therapy. Limited role for ocular antihistamine in seasonal disease.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1407 - NHS — Help for suicidal thoughts
+- URL: https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/
+- Region: England
+- Reading status: Read the section on imminent harm and emergency help.
+- Purpose: Immediate danger requires local emergency care.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1408 - National Institute of Mental Health — Autism Spectrum Disorder
+- URL: https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder
+- Region: US
+- Reading status: Read overview, signs and strengths, diagnosis in young children, older children and adults, interventions, medication and reprints.
+- Purpose: Developmental profile, assessment at different ages, individualized support and specific targets.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1409 - National Institute of Mental Health — ADHD in Adults: 4 Things to Know
+- URL: https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know
+- Region: US
+- Reading status: Read sections 1, 3 and 4 including childhood evidence, delayed recognition, support and reprints.
+- Purpose: ADHD presentations, functional impact, adult history and treatment discussion.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1410 - CDC — Clinical Care of ADHD in Children
+- URL: https://www.cdc.gov/adhd/hcp/clinical-care/index.html
+- Region: US
+- Reading status: Read duration and setting conditions, diagnosis and evaluation steps, age groups and treatment recommendations including school supports.
+- Purpose: US clinical overview of developmental fit, informants, alternatives, coexisting conditions, management and escalation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1411 - CDC — Diagnosing ADHD
+- URL: https://www.cdc.gov/adhd/diagnosis/
+- Region: US
+- Reading status: Read How is ADHD diagnosed, especially Diagnosing ADHD in children.
+- Purpose: Medical and sensory assessment, corroboration and conditions that mimic or accompany ADHD.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1412 - CDC — Behavior Therapy First for Young Children with ADHD
+- URL: https://www.cdc.gov/adhd/treatment/behavior-therapy-first-young-children.html
+- Region: US
+- Reading status: Read key points, Behavior therapy first and Behavior therapy first for young children.
+- Purpose: US emphasis on caregiver training in behavior management before medicine under six.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1413 - CDC — ADHD in the Classroom
+- URL: https://www.cdc.gov/adhd/treatment/classroom.html
+- Region: US
+- Reading status: Read key points, classroom management, organizational training, examples of accommodations and tips for classroom success.
+- Purpose: School strategies to discuss with learners and educators.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1414 - CDC — Treatment and Intervention for Autism Spectrum Disorder
+- URL: https://www.cdc.gov/autism/treatment/index.html
+- Region: US
+- Reading status: Read developmental, educational, pharmacological and psychological approaches.
+- Purpose: Communication options, visual supports, coexisting conditions and medication targets.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1415 - US FDA — Updating warnings to improve safe use of prescription stimulants used to treat ADHD and other conditions
+- URL: https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions
+- Region: US
+- Reading status: Read What is FDA doing, professional and patient actions, Facts about Prescription Stimulants, overdose and storage sections.
+- Purpose: Stimulant adverse effects, misuse risk, secure storage, no sharing and symptomatic overdose escalation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1416 - US FDA — Expanded labeling about weight loss risk under six with extended-release stimulants for ADHD
+- URL: https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended
+- Region: US
+- Reading status: Read safety concern, labeling action, formulation context, advice for parents and health professionals.
+- Purpose: Under-six exposure and weight safety signal, US indication limits and clinician review.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1417 - Young et al. — Guidance for identification and treatment of individuals with attention deficit/hyperactivity disorder and autism spectrum disorder based upon expert consensus
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7247165/pdf/
+- Region: UK
+- Reading status: Read PDF first page and licence, assessment (Table 1 and discussion of presentation, overlap, rating scales and risks), psychoeducation, transitions, pharmacological treatment, funding and competing interests.
+- Purpose: Coexisting profiles, avoiding double counting, compensation, culture, communication access, risk, transitions and treatment goals.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1418 - Adamou et al. — The adult ADHD assessment quality assurance standard
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11327143/pdf/
+- Region: UK
+- Reading status: Read PDF §3.1, functional, developmental and mental health history in §3.1.1, funding and disclosures. Licence also checked on the journal page.
+- Purpose: Persistence versus episodes, alternatives and real-world impairment. Limits of biomarkers, cognitive tasks and scans in adults.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1419 - Fuentes, Hervás, Howlin and ESCAP ASD Working Party — ESCAP practice guidance for autism
+- URL: https://link.springer.com/content/pdf/10.1007/s00787-020-01587-4.pdf
+- Region: Europe
+- Reading status: Read PDF sections on regression, physical and sensory assessment, behavioral assessment, adulthood, women and girls, diagnostic limits, interventions, communication, coexisting conditions, ethics and licence.
+- Purpose: Neurological indications, physical contributors to distress, adult developmental history, individualized communication and participation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1420 - Parsons et al. — A randomized controlled trial of a play-based, peer-mediated pragmatic language intervention for children with autism
+- URL: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.01960/full
+- Region: Australia
+- Reading status: Read abstract, participants, POM-2 assessment, randomization, analysis, between-group results and Table 3, limitations, acknowledgements, conflicts and licence.
+- Purpose: Ten-week pragmatic performance change against waiting in a selected school-age sample. Distinguish follow-up from the randomized comparison.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1421 - Lilja et al. — The effect of autistic traits on response to and side-effects of pharmacological ADHD treatment in children with ADHD
+- URL: https://link.springer.com/article/10.1186/s11689-022-09424-2
+- Region: Sweden
+- Reading status: Read design and sample, parent ratings, missing data, three-month results, limitations, funding and competing interests. Licence checked in journal PDF p. 1.
+- Purpose: Compare higher and lower autistic trait scores among children starting ADHD medication and distinguish these from confirmed dual diagnoses.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1422 - European Medicines Agency — Intuniv (guanfacine), EU product information
+- URL: https://www.ema.europa.eu/en/documents/product-information/intuniv-epar-product-information_en.pdf
+- Region: EU
+- Reading status: Read Annex I §§4.1, 4.2, 4.4 and §§8–10. Verified product information and update at https://www.ema.europa.eu/en/medicines/human/EPAR/intuniv.
+- Purpose: Specific pediatric indication, monitoring, sedation, swallowing whole, stopping precautions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1423 - National Institute of Mental Health — 5 Action Steps to Help Someone Having Thoughts of Suicide
+- URL: https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain
+- Region: US
+- Reading status: Read five action steps, safe connection and reprints.
+- Purpose: Direct questions on suicidal thoughts, plan and safety, connection to human support.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1424 - CDC — First Aid for Seizures
+- URL: https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html
+- Region: US
+- Reading status: Read timing, When to call for help and What to avoid.
+- Purpose: Emergency escalation examples for first seizures and difficulty waking.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1425 - Bezemer, Blijd-Hoogewys and Meek-Heekelaar — The Predictive Value of the AQ and the SRS-A in the Diagnosis of ASD in Adults in Clinical Practice
+- URL: https://link.springer.com/content/pdf/10.1007/s10803-020-04699-7.pdf
+- Region: Netherlands
+- Reading status: Read participants, procedure, analysis, classification comparison preceding Table 6, discussion of predictive values, funding and conflicts. Licence checked in article PDF p. 12.
+- Purpose: Adult referral sample. Discordant self-reports and the limits of a negative result.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1426 - European Medicines Agency — Slenyto (melatonin), EU product information
+- URL: https://www.ema.europa.eu/en/documents/product-information/slenyto-epar-product-information_en.pdf
+- Region: EU
+- Reading status: Read Annex I §§4.1–4.5 and §5.1, especially 13-week randomized results, open follow-up and ADHD subgroup. Checked listing date at https://www.ema.europa.eu/en/medicines/human/EPAR/slenyto.
+- Purpose: Indications by age and condition, sleep hygiene, daytime function, fluvoxamine and interpretation of the trial.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1427 - European Medicines Agency — Slenyto, public assessment report
+- URL: https://www.ema.europa.eu/en/documents/assessment-report/slenyto-epar-public-assessment-report_en.pdf
+- Region: EU
+- Reading status: Read applicant, sleep diary endpoint, randomized counts, efficacy tables pp. 43–48, especially multiple imputation and baseline observation carried forward analysis of total sleep time, and discussion of missing data.
+- Purpose: Placebo comparison, model-specific uncertainty and relation between repeated-measures and imputation estimates.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1428 - US FDA — Wellcovorin (leucovorin calcium) approval letter
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/018342Orig1s015ltr.pdf
+- Region: US
+- Reading status: Read first page new indication and electronic signature date.
+- Purpose: Exact scope of the US indication for cerebral folate transport deficiency with a confirmed FOLR1 variant.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1429 - US FDA — Wellcovorin, multidisciplinary review and evaluation
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/018342Orig1s015Unireview.pdf
+- Region: US
+- Reading status: Read recommended indication, §1.2 efficacy assessment, evidence and safety limitations, CFD Due to Folate Receptor Alpha Autoantibodies and labeling discussion.
+- Purpose: Rare genetic condition supported by case literature and mechanism. Distinguish autoantibody test from variant confirmation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1430 - US FDA — Questions and Answers on Unapproved Chelation Products
+- URL: https://www.fda.gov/drugs/medication-health-fraud/questions-and-answers-unapproved-chelation-products
+- Region: US
+- Reading status: Read introduction, Q1, risk discussion and Q5–6 including home tests.
+- Purpose: Risks of marketing unapproved chelation to autistic people and role of supervised treatment for selected poisonings.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1431 - World Health Organization — Global Advisory Committee on Vaccine Safety statement on vaccines and autism
+- URL: https://www.who.int/news/item/11-12-2025-statement-gacvs-vaccines-autism
+- Region: International
+- Reading status: Read opening conclusions and appraisal of vaccines and thiomersal evidence through August 2025.
+- Purpose: Address a claimed causal link, temporality and unequal study quality.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1432 - Institute of Mental Health, Belgrade — Autism screening, diagnosis and intervention guidance for children and adults, edited by M. Pejović Milovančević
+- URL: https://www.zdravlje.gov.rs/view_file.php?cache=sr&file_id=2696
+- Region: Serbia
+- Reading status: Read publication credits, early detection and developmental counseling referral around p. 42, support pending evaluation and opening of Diagnostic assessment, persistent concerns near p. 49.
+- Purpose: Serbian developmental counseling and early intervention options for children with persistent concerns.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1433 - Serbian ALIMS — Concerta prolonged-release methylphenidate tablets, summary of product characteristics
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-03917-21-001.pdf
+- Region: Serbia
+- Reading status: Read §§1–3, 4.1, selected 4.2 including pretreatment checks, monitoring and swallowing, and §§7–10.
+- Purpose: Serbian example of product-specific age, clinical oversight, administration and monitoring.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1434 - Strålin et al. — Cognitive behavioral therapy for ADHD predominantly inattentive presentation: randomized controlled trial of two psychological treatments
+- URL: https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1564506/full
+- Region: Sweden
+- Reading status: Read participants and allocation, interventions, primary outcomes, analysis, Tables 3 and 4 including model legend, limitations, funding and interests. Licence in PDF p. 1.
+- Purpose: Adult ADHD inattentive presentation. Distinguish the between-group estimate for self-rated behavioral activation from changes over time and a second primary outcome.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1435 - US FDA — SIMTRIYO (centanafadine) extended-release capsules, initial prescribing information
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218145s000lbl.pdf
+- Region: US
+- Reading status: Read Highlights, boxed warning, §§1, 5.1–5.2, 6.1, adult studies 3 and 4 with Table 8 in §14, §17 and Medication Guide.
+- Purpose: Product-specific class, pediatric age and weight limits, monitoring, suicide risk and misuse warnings. Distinguish adult trial formulation and short-term outcome.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1436 - US FDA — Strattera (atomoxetine) capsules, prescribing information
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s000lbl.pdf
+- Region: US
+- Reading status: Read Highlights, boxed warning, §§5.1–5.3, 7, 8.1 pregnancy risk summary and 12.3 for CYP2D6 interactions, and corresponding safety material in Medication Guide.
+- Purpose: Suicidal ideation warning and pooled counts, urgent assessment of possible liver injury, cardiovascular signs and interaction with fluoxetine. Uncertainty about pregnancy outcomes.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1437 - CDC — Autism Wandering Is an Emergency
+- URL: https://www.cdc.gov/priorities/autism/autism-wandering-and-elopement-is-an-emergency.html
+- Region: US
+- Reading status: Read Understanding wandering and elopement, Drowning is the leading safety risk, What families should do immediately and How the public can help.
+- Purpose: Immediate emergency response, nearby water, traffic and other hazards, communication needs, calm approach.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1438 - Ventura et al. — Methylphenidate in autism spectrum disorder: a long-term follow up naturalistic study
+- URL: https://www.mdpi.com/2077-0383/9/8/2566
+- Region: Italy
+- Reading status: Read §2 participants and procedures, results §3.2 for global improvement, adverse effects and discontinuations, follow-up duration, funding, disclosures and licence.
+- Purpose: Contrast treated groups with and without a clinical autism diagnosis and distinguish these from trait-screen groups.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1439 - Dunlop, Wu and Helms — Performance of the Adult ADHD Self-Report Scale-v1.1 in adults with major depressive disorder
+- URL: https://www.mdpi.com/2076-328X/8/4/37
+- Region: US
+- Reading status: Read participants, structured interviews and case definitions in §2, diagnostic performance in §3, false negative profiles, discussion, disclosures and licence.
+- Purpose: Selection and case definition affect screening accuracy. Discordance in both directions in a depressed outpatient sample.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1440 - Hull et al. — “Putting on My Best Normal”: Social camouflaging in adults with autism spectrum conditions
+- URL: https://link.springer.com/content/pdf/10.1007/s10803-017-3166-5.pdf
+- Region: International
+- Reading status: Read participants and procedure, themes about coping and effort, Strengths and Limitations, acknowledgments, conflicts and licence.
+- Purpose: Ask about hidden effort, personal goals and exhaustion across genders.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1441 - NHLBI — What Is Respiratory Failure?
+- URL: https://www.nhlbi.nih.gov/health/respiratory-failure
+- Region: US
+- Reading status: Read emergency advice at the beginning of the overview.
+- Purpose: Emergency help for sudden breathing trouble or blue lips.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1442 - Broughton et al. — Increased risk of provisional premenstrual dysphoric disorder among females with ADHD: cross-sectional survey study
+- URL: https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/increased-risk-of-provisional-premenstrual-dysphoric-disorder-pmdd-among-females-with-attentiondeficit-hyperactivity-disorder-adhd-crosssectional-survey-study/CD1DC6B31D4B009AB04F580C1189BC86
+- Region: UK
+- Reading status: Read participant recruitment and definitions, Results under ADHD and provisional PMDD, limitations, data availability, funding and licence.
+- Purpose: Selected online survey, provisional PMDD in self-reported clinical ADHD compared with the reference group.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1443 - de Jong et al. — Female-specific pharmacotherapy in ADHD: premenstrual adjustment of psychostimulant dosage
+- URL: https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2023.1306194/full
+- Region: Netherlands
+- Reading status: Read study overview, specialist setting and follow-up, discussion, §5 limitations, funding and conflicts. Licence in PDF p. 1.
+- Purpose: Small uncontrolled series describing premenstrual changes in attention and mood and clinician-supervised management.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1444 - Steward et al. — Autistic Experiences of Menstruation
+- URL: https://link.springer.com/content/pdf/10.1007/s10803-018-3664-0.pdf
+- Region: International
+- Reading status: Read survey, eligibility, sensory and regulation themes, limitations, funding, conflicts and licence.
+- Purpose: Menstruation and reported changes in sensory needs.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1445 - Gray and Durand — Experiences of dysmenorrhea and its treatment among allistic and autistic menstruators: a thematic analysis
+- URL: https://link.springer.com/content/pdf/10.1186/s12905-023-02370-8.pdf
+- Region: UK
+- Reading status: Read PDF pp. 1–5, including abstract findings, recruitment and sample characteristics, plus article licence.
+- Purpose: Qualitative accounts of period pain, sensory overload and disruption to daily activities.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1446 - Camacho et al. — Hyperkinetic biliary dyskinesia and outcomes after cholecystectomy
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11281832/
+- Region: US
+- Reading status: Selected full text including selection, chart endpoints, results, limitations and disclosure. Publisher PDF licence checked.
+- Purpose: Scan, operation and early follow-up denominators.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1447 - Bosley et al. — Biliary hyperkinesia in adolescents
+- URL: https://tgh.amegroups.org/article/view/6378/html
+- Region: US
+- Reading status: Read methods, results, follow-up, limitations, conflicts and open access statement.
+- Purpose: Early symptoms after surgery in adolescents.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1448 - Merck MK-3641-008 pediatric ragweed tablet trial NCT02478398
+- URL: https://clinicaltrials.gov/study/NCT02478398
+- Region: International trial registry
+- Reading status: Read sponsor, flow and primary outcome via API v2 studies/NCT02478398. Checked eligibility and adverse event population.
+- Purpose: Match peak-season denominators and observed endpoints to the US label.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1449 - ALK adult ragweed tablet trial NCT00783198
+- URL: https://clinicaltrials.gov/study/NCT00783198
+- Region: International trial registry
+- Reading status: Read sponsor, flow and primary outcome via API v2 studies/NCT00783198. Checked multiple arms and efficacy exclusions.
+- Purpose: Match peak-season denominators and observed endpoints to the US label.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1450 - ALK adult ragweed tablet trial NCT00770315
+- URL: https://clinicaltrials.gov/study/NCT00770315
+- Region: International trial registry
+- Reading status: Read sponsor, flow and primary outcome via API v2 studies/NCT00770315. Checked multiple arms and efficacy exclusions.
+- Purpose: Match peak-season denominators and observed endpoints to the US label.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1451 - FDA CBER — Statistical review of RAGWITEK in children
+- URL: https://www.fda.gov/media/147811/download
+- Region: US
+- Reading status: Read selected methods, primary results and multiple imputation, discontinuations, adverse event Table 5 and narrative.
+- Purpose: Distinguish analysis sets, sensitivity to missing scores and common versus serious harms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1452 - ALIMS — Ragwizax 9 x 10 product record
+- URL: https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=496452
+- Region: Serbia
+- Reading status: Bibliographic pointer only. Checked pack-specific locator, linked document identifier and reuse terms.
+- Purpose: Locate the exact pack.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1453 - FDA — Teal Wand, De Novo decision summary
+- URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240045.pdf
+- Region: United States
+- Reading status: Read intended use, special conditions, compatible assay and clinical study analysis around Table 3. Decision date verified in FDA De Novo record.
+- Purpose: Prescription vaginal collection, paired results, invalid self-samples and relative sensitivity in enriched cohort.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1454 - FDA — Roche cobas HPV on 5800/6800/8800, labeling
+- URL: https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190028S009C.pdf
+- Region: United States
+- Reading status: Read intended use, limitations including management after ablative or excisional therapy and pregnancy.
+- Purpose: Distinguish indications for the assay from a separate home collection device.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1455 - FDA — Roche cobas HPV, PMA supplement P190028S021
+- URL: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P190028S021
+- Region: United States
+- Reading status: Read approval order statement on specimen type, setting, routine screening and clinical history.
+- Purpose: Setting specified by this assay record compared with the separate collection device order.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1456 - FDA — Onclarity Self-Collection Kit, 510(k) decision summary
+- URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/K260184.pdf
+- Region: United States
+- Reading status: Read special conditions, specimen type, COR and Viper LT configurations, clinical enrollment and exclusions, transport timing. Verified decision date on FDA record.
+- Purpose: Identify home collection device and assay pair, specimen handling and limits of study population.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1457 - FDA — BD Onclarity HPV Assay, PMA supplement P160037S024
+- URL: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160037S024
+- Region: United States
+- Reading status: Read decision and approval order statement for collection settings and processing.
+- Purpose: Scope of regulatory change for vaginal specimens.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1458 - FDA — BD Onclarity HPV Assay, labeling
+- URL: https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160037S017C.pdf
+- Region: United States
+- Reading status: Read intended use and limitations including prior ablation or excision and pregnancy.
+- Purpose: Identify the evidence boundary of the earlier assay labeling.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1459 - Ostensson et al. — Self-sampling for high-risk human papillomavirus as a follow-up alternative after treatment of high-grade cervical intraepithelial neoplasia
+- URL: https://www.spandidos-publications.com/10.3892/ol.2021.12501?text=fulltext
+- Region: Sweden
+- Reading status: Read selected full text on enrollment and care-site collection, comparative samples, second-visit selection, biopsy results, limitations, materials, funding and conflicts.
+- Purpose: Post-conization surveillance, squamous versus glandular recurrences and verification bias.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1460 - Viviano et al. — HPV self-sampling in the follow-up of women after treatment of cervical intra-epithelial neoplasia
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8683961/
+- Region: Switzerland
+- Reading status: Read selected full-text trial description, agreement, nonattendance, section 3.5 on invalid samples, discussion, funding and disclosures.
+- Purpose: Feasibility and invalid home results at two visits after LLETZ.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1461 - Morgan et al. — Atopic dermatitis is associated with cervical high risk human papillomavirus infection
+- URL: https://pubmed.ncbi.nlm.nih.gov/26360236/
+- Region: Study population in indexed abstract
+- Reading status: Read PubMed abstract only, study selection, index HPV results, counts and adjusted association.
+- Purpose: Separate direction of case-control sampling from the probability of HPV among people with dermatitis.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1462 - Boersen et al. — Improving health-related quality of life in patients with endometriosis-related chronic pain, the COGENS trial
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13094018/
+- Region: Netherlands
+- Reading status: Read trial design and intervention, outcomes and model, participant flow, selected Table 6 comparisons at T2, limitations, funding and disclosures.
+- Purpose: Perioperative CBT and function compared with usual surgical care, including the distinction from pain relief.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1463 - ClinicalTrials.gov — COGENS, NCT04448366
+- URL: https://clinicaltrials.gov/study/NCT04448366
+- Region: Netherlands
+- Reading status: Read API /api/v2/studies/NCT04448366 protocol enrollment, study dates, primary measures and time frames.
+- Purpose: Check trial identity and planned quality-of-life outcomes against the report.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1464 - European Medicines Agency, CHMP — Anzupgo assessment report
+- URL: https://www.ema.europa.eu/en/documents/assessment-report/anzupgo-epar-public-assessment-report_en.pdf
+- Region: EU
+- Reading status: Read title, review and discussion of subgroups and study 1403, printed pp. 129–130, including time to loss and maintenance by main subtype.
+- Purpose: Distinguish pooled subgroup signals from effect modification and an open extension from randomized withdrawal.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1465 - LEO Pharma — DELTA 1 protocol with statistical plan, LP0133-1401
+- URL: https://cdn.clinicaltrials.gov/large-docs/11/NCT04871711/Prot_SAP_000.pdf
+- Region: Multinational
+- Reading status: Checked registry version and selected protocol text on main and additional diagnoses, Panel 10, sections 14.3.3–5 around PDF p. 106. Searched subtype and subgroup.
+- Purpose: Baseline assessments by main subtype in a pivotal hand eczema trial.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1466 - LEO Pharma — DELTA 2 protocol with statistical plan, LP0133-1402
+- URL: https://cdn.clinicaltrials.gov/large-docs/01/NCT04872101/Prot_SAP_000.pdf
+- Region: Multinational
+- Reading status: Checked registry and selected protocol text on classification including Panel 10 and baseline summaries in section 14.3.3 around PDF p. 102. Searched subtype and subgroup.
+- Purpose: Distinguish planned subtype description from interaction testing.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1467 - CASCADE — Statistical analysis plan, Lapidus and team
+- URL: https://cdn.clinicaltrials.gov/large-docs/67/NCT03409367/SAP_001.pdf
+- Region: US
+- Reading status: Read cover, primary estimation and missing outcome procedures, sections on sensitivity and safety analyses, especially pp. 22–23.
+- Purpose: Identify planned complete-case, imputation, extreme-case and tipping-point checks.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1468 - Czarnecka-Operacz and Silny — Specific immunotherapy in atopic dermatitis, four-year treatment in different age and airborne allergy type subgroups
+- URL: https://hrcak.srce.hr/file/131597
+- Region: Poland
+- Reading status: Read selected original report, open design, Methods including composition and self-selection on pp. 231–232, clinical comparison at 12 through 48 months and subgroup counts in the results. Checked PubMed metadata.
+- Purpose: Mixed grass and mugwort injections in a very small nonrandomized subgroup. Distinguish the separate blinded project.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1469 - Silny and Czarnecka-Operacz — Specific immunotherapy for atopic dermatitis, double-blind placebo-controlled study
+- URL: https://pubmed.ncbi.nlm.nih.gov/17405298/
+- Region: Poland
+- Reading status: Indexed abstract only. Checked authors, objective, duration, population and allergens in Europe PMC record MED 17405298.
+- Purpose: Separate the blinded mite or grass study from the open comparison including mugwort.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1470 - Bogacz-Piaszczyńska and Bożek — The effectiveness of allergen immunotherapy in adult patients with atopic dermatitis allergic to house dust mites
+- URL: https://www.mdpi.com/1648-9144/59/1/15
+- Region: Poland
+- Reading status: Read study design, eligibility, participant flow, section 2.10, Results including IsGA responder counts, safety, limitations, funding, conflicts and article licence.
+- Purpose: One-year outcome in a selected mite-sensitized sample. Independently computed two-sided Fisher exact p from the reported 13 responders and 7 others versus 4 and 10, conditioning on margins and summing probabilities no greater than observed.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1471 - US FDA — Ritalin, methylphenidate hydrochloride tablets
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/010187s094lbl.pdf
+- Region: US
+- Reading status: Read selected prescribing information, section 8.1 risk summary and clinical considerations.
+- Purpose: US label interpretation versus specific cardiac findings.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1472 - Huybrechts et al. — Association between methylphenidate and amphetamine use in pregnancy and risk of congenital malformations
+- URL: https://pubmed.ncbi.nlm.nih.gov/29238795/
+- Region: US and Nordic countries
+- Reading status: Indexed abstract only, design, first-trimester exposure, US and pooled results.
+- Purpose: Absolute crude frequencies versus adjusted cardiac risks.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1473 - Cohen et al. — Placental complications associated with psychostimulant use in pregnancy
+- URL: https://pubmed.ncbi.nlm.nih.gov/29112657/
+- Region: US
+- Reading status: Indexed abstract only, methods and results including the continuation comparison.
+- Purpose: Separate preterm birth beyond the 20-week exposure decision from early exposure comparisons.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1474 - Bang Madsen et al. — In utero exposure to methylphenidate, amphetamines and atomoxetine and offspring neurodevelopmental disorders
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12339372/
+- Region: Sweden
+- Reading status: Read licence and selected published full text at https://www.diva-portal.org/smash/get/diva2%3A2005794/FULLTEXT01.pdf including methods, results, Tables 2 and 3, funding and competing interests.
+- Purpose: Overall neurodevelopmental outcome by exposure and substance, with separate stratification by exposure onset.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1475 - Xu et al. — Psychostimulant continuation and postpartum mental health in pregnant people with ADHD
+- URL: https://pubmed.ncbi.nlm.nih.gov/41511017/
+- Region: US
+- Reading status: Indexed abstract only, methods, exposure and adjusted outcomes.
+- Purpose: Postpartum mental health admissions and limits of claims-based endpoints.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1476 - NHS — Premenstrual dysphoric disorder
+- URL: https://www.nhs.uk/conditions/pmdd-premenstrual-dysphoric-disorder/
+- Region: England
+- Reading status: Read symptom timing, mental health crisis advice and diary for assessment.
+- Purpose: Tracking over two or more cycles if feasible.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1477 - Eisenlohr-Moul et al. — Menstrual cycle exacerbation of ADHD symptoms in adults
+- URL: https://www.medrxiv.org/content/medrxiv/early/2026/11/11/2026.11.09.26367690.full.pdf
+- Region: US research group
+- Reading status: Read selected full text on eligibility, phase coding, missingness, analytic subsets, individual trajectories, PMDD comparison, medication moderation, limitations and disclosures.
+- Purpose: Compare group-level effects and individual cyclicity signals.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1478 - O’Nions et al. — Diagnosis of common health conditions among autistic adults in the UK
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11306212/
+- Region: UK
+- Reading status: Read selected full text on UK matched cohort, gynecological code groups, female-only analysis, incidence by intellectual disability status and disclosures.
+- Purpose: Interpret grouped gynecological diagnosis outcomes.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1479 - Casanova et al. — A cohort study comparing women with autism spectrum disorder with and without generalized joint hypermobility
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5867488/
+- Region: Online English-speaking sample
+- Reading status: Read selected methods on inclusion and online recruitment, Table 3 and discussion of reported conditions, support and conflict statement.
+- Purpose: Distinguish reported endometriosis from dysmenorrhea and recognize the within-autism comparator.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1480 - Public Health England — Population screening, reducing inequalities for people with a learning disability, autism or both
+- URL: https://www.gov.uk/government/publications/population-screening-supporting-people-with-learning-disabilities/population-screening-reducing-inequalities-for-people-with-a-learning-disability-autism-or-both
+- Region: England
+- Reading status: Read selected sections on accessible communication, prior visits, sensory adjustments and service barriers.
+- Purpose: Prepare access adjustments for autistic people.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1481 - NHS Cervical Screening Programme — Good practice guidance for sample takers
+- URL: https://www.gov.uk/government/publications/nhs-cervical-screening-programme-good-practice-guidance-for-sample-takers/nhs-cervical-screening-programme-good-practice-guidance-for-sample-takers
+- Region: England
+- Reading status: Read selected sections on self-testing follow-up and section 15.1 including consent, distress and preparation.
+- Purpose: Stop and revisit willingness and practical arrangements.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1482 - NHS Midlands and Lancashire — Implementing new ways of working to improve cancer screening for people with learning disabilities
+- URL: https://www.midlandsandlancashirecsu.nhs.uk/case-studies/implementing-new-ways-of-working-to-improve-cancer-screening-for-people-with-learning-disabilities/
+- Region: England
+- Reading status: Read two-year program context and pilot descriptions.
+- Purpose: Pre-appointment contact and visual orientation as practical examples.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1483 - Massachusetts General Hospital — Methylphenidate ER liquid formulation in adults with ASD and ADHD
+- URL: https://clinicaltrials.gov/study/NCT02096952
+- Region: US
+- Reading status: Read structured results at https://clinicaltrials.gov/api/v2/studies/NCT02096952 including sponsor, eligibility, design, participant flow, outcome denominators and adverse events.
+- Purpose: Adult single-group response and adverse event reporting.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1484 - Johansson et al. — Medications for ADHD in individuals with or without coexisting autism spectrum disorder
+- URL: https://jneurodevdisorders.biomedcentral.com/track/pdf/10.1186/s11689-020-09352-z
+- Region: Sweden
+- Reading status: Read selected register methods, analysis definitions, adult Table 2 comparisons, funding and conflicts.
+- Purpose: Separate dispensing patterns from tolerability and effectiveness.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1485 - Muit et al. Pharmacotherapy of ADHD in adults with autism spectrum disorder, J Atten Disord 2020, DOI 10.1177/1087054719866255
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6939322/
+- Region: Netherlands
+- Reading status: Read flow, effectiveness, side effects, Figure 2, Table 2 sleep row, limitations, funding and disclosures. No conflicts or funding declared.
+- Purpose: Treated comparison and selective adverse-effect denominators.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1486 - Beijing Tongren Hospital, Artemisia immunotherapy, NCT05318157, last update May 2022
+- URL: https://clinicaltrials.gov/study/NCT05318157
+- Region: China
+- Reading status: Read registry status, study dates, allocation, arms, outcomes, results flag and linked publication PMID 42006631.
+- Purpose: Distinguish design metadata from published methods.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1487 - Li et al. Initiation timing of Artemisia annua sublingual immunotherapy, World Allergy Organ J 2026, DOI 10.1016/j.waojou.2026.101381
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13091189/
+- Region: China
+- Reading status: Read methods, participant flow, combined score interaction model, limitations, registration, grants and disclosures. Public grants, no competing interests declared.
+- Purpose: Treatment timing, selection and reporting differences.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1488 - Beijing Tongren Hospital, sublingual immunotherapy and allergic rhinitis, NCT03649139, June 2019
+- URL: https://clinicaltrials.gov/study/NCT03649139
+- Region: China
+- Reading status: Read status, enrollment, intervention, placebo arm, primary endpoint and absence of posted results.
+- Purpose: Identify the separate week-16 comparison.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1489 - Srinivas et al. Attention-deficit hyperactivity disorder medication use in pregnancy and risk of miscarriage, Br J Psychiatry, online 2025, DOI 10.1192/bjp.2025.10467
+- URL: https://pubmed.ncbi.nlm.nih.gov/41199455/
+- Region: Norway
+- Reading status: PubMed abstract only. Read matched design, prescription definition, loss before 20 weeks, adjusted estimates and caveats.
+- Purpose: Distinguish odds ratios in a selected case-control sample from absolute miscarriage risk.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1490 - Bro et al. Adverse pregnancy outcomes after exposure to methylphenidate or atomoxetine during pregnancy, 2015, DOI 10.2147/clep.s72906
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/
+- Region: Denmark
+- Reading status: Read abstract methods, reference group, adjusted risk ratios and interpretation.
+- Purpose: Compare two groups against a common reference without ADHD or recorded exposure.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1491 - Baker et al. The Course of ADHD during Pregnancy, J Atten Disord 2022, DOI 10.1177/1087054720975864
+- URL: https://pubmed.ncbi.nlm.nih.gov/33307923/
+- Region: United States
+- Reading status: Read prospective design on PubMed and complete indexed abstract at https://europepmc.org/article/MED/33307923 including symptom, mood and family outcomes.
+- Purpose: Discuss maternal functioning alongside symptom scores.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1492 - Murdoch et al. Exploring Autistic People’s Experiences of and Attitudes Towards Cervical Screening, 2026, DOI 10.1177/13623613261439937
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/
+- Region: United Kingdom
+- Reading status: Read design, participant eligibility, measures, discussion, limitations and conclusion.
+- Purpose: Direct accounts of barriers and communication needs in cervical screening.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1493 - Oladipo et al. Preclinic appointment telephone contact and colposcopy attendance, 2007, DOI 10.1097/01.lgt.0000236970.35125.4b
+- URL: https://pubmed.ncbi.nlm.nih.gov/17194949/
+- Region: United Kingdom
+- Reading status: PubMed abstract only. Read 2003 Cornwall recruitment, assignment, contact and rescheduling procedure and attendance proportions.
+- Purpose: Illustrate direct colposcopy attendance outcomes with previsit telephone contact.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1494 - Nkfusai et al. Telephone reminders after treatment for cervical precancer in Cameroon, 2025, DOI 10.1016/j.gore.2025.101745
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/
+- Region: Cameroon
+- Reading status: Read abstract, Methods including Randomization, Intervention and Measures, participant flow around Figure 1 and adherence results at six months.
+- Purpose: Distinguish reachability, return after treatment and the population assigned to reminders.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
