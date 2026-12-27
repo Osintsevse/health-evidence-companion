@@ -4731,23 +4731,27 @@
       "triggers": [
         "New limp",
         "Non-weight-bearing",
-        "Hot/swollen joint"
+        "Hot/swollen joint",
+        "Possible nutritional rickets"
       ],
       "minimum_context": [
         "Onset/injury",
         "Fever and general condition",
         "Ability to bear weight without forcing",
-        "Location as described"
+        "Location as described",
+        "Age, current symptoms, exact report and specialist plan"
       ],
       "actions": [
         "Examine unexplained limp",
         "Support and avoid forcing limb",
-        "Explain selected imaging/specialist referral"
+        "Explain selected imaging/specialist referral",
+        "Keep acute loss of weight bearing urgent regardless of supplement history."
       ],
       "avoid": [
         "Growing-pains label for acute limp",
         "Forced walking/joint tests",
-        "Photo exclusion of infection/fracture"
+        "Photo exclusion of infection/fracture",
+        "Do not infer resolution from an omitted finding."
       ],
       "escalation": [
         "Emergency for inability to bear weight, sudden hip, knee or thigh pain, deformity, fever with illness, severe lower abdominal pain or worsening."
@@ -4755,7 +4759,8 @@
       "source_ids": [
         "S559",
         "S548",
-        "S565"
+        "S565",
+        "S1315"
       ]
     },
     {
@@ -5009,35 +5014,41 @@
       "triggers": [
         "Visible jaundice",
         "Reported neonatal bilirubin",
-        "Persistent yellowing"
+        "Persistent yellowing",
+        "Direct bilirubin in early infancy"
       ],
       "minimum_context": [
         "Age in hours/days",
         "Gestation at birth",
         "Measured bilirubin units/time/method",
         "Feeding/urine/stool/response",
-        "Actual follow-up plan"
+        "Actual follow-up plan",
+        "Age, current symptoms, exact report and specialist plan"
       ],
       "actions": [
         "Immediate assessment first24h",
         "Timely bilirubin measurement/professional review",
         "Persistent jaundice after2weeks: same-day clinical contact; prematurity context does not justify ignoring warning signs",
-        "Explain monitored phototherapy"
+        "Explain monitored phototherapy",
+        "Verify fraction and age before applying the AAP referral rule."
       ],
       "avoid": [
         "Adult bilirubin range",
         "Photo estimate/clearance",
         "Sunlight or household lamp",
         "Home treatment-threshold calculator",
-        "Wait timing despite pale stools/dark urine"
+        "Wait timing despite pale stools/dark urine",
+        "Do not infer resolution from an omitted finding."
       ],
       "escalation": [
-        "Emergency jaundice with poor feeding/response, abnormal breathing/temperature or first24h"
+        "Emergency jaundice with poor feeding/response, abnormal breathing/temperature or first24h",
+        "At the US routine 2-4 week visit, direct or conjugated bilirubin at least 1 mg/dL requires urgent pediatric gastroenterology contact. Never delay assessment of current danger signs."
       ],
       "source_ids": [
         "S566",
         "S632",
-        "S630"
+        "S630",
+        "S1311"
       ]
     },
     {
@@ -5260,31 +5271,37 @@
         "milk",
         "vegetarian toddler",
         "low-fat diet",
-        "supplements"
+        "supplements",
+        "Haemoglobin and ferritin under five"
       ],
       "minimum_context": [
         "12-23 versus 24-59 months",
         "representative intake",
         "growth concerns",
-        "known allergy/swallowing issue"
+        "known allergy/swallowing issue",
+        "Age, current symptoms, exact report and specialist plan"
       ],
       "actions": [
         "Prioritize adequate energy/fat and iron-rich foods.",
         "Check actual alternative-drink labels.",
-        "Offer calm structured meals/snacks and repeated low-pressure exposure."
+        "Offer calm structured meals/snacks and repeated low-pressure exposure.",
+        "Check age at sampling and inflammation separately from the lab flag."
       ],
       "avoid": [
         "Forced feeding",
         "Adult calorie deficit or keto",
         "Megavitamins",
-        "Precise energy target from incomplete diary"
+        "Precise energy target from incomplete diary",
+        "Do not infer resolution from an omitted finding."
       ],
       "escalation": [
         "Deteriorating intake, painful swallowing, recurrent choking or growth concern: clinical/dietetic support."
       ],
       "source_ids": [
         "S583",
-        "S584"
+        "S584",
+        "S1310",
+        "S100"
       ]
     },
     {
@@ -5424,27 +5441,31 @@
         "new squint",
         "failed preschool screen",
         "Normal emissions with ongoing concern",
-        "Middle ear effusion"
+        "Middle ear effusion",
+        "Middle ear fluid and words"
       ],
       "minimum_context": [
         "age",
         "setting and language examples",
         "hearing/vision concern",
         "prior screen and dates",
-        "Change over time, visual cues, ear symptoms and persistence"
+        "Change over time, visual cues, ear symptoms and persistence",
+        "Age, current symptoms, exact report and specialist plan"
       ],
       "actions": [
         "Passed newborn hearing screen does not exclude later difficulty.",
         "Ask for hearing assessment and relevant developmental support.",
         "Explain AAPOS preschool age bands and professional testing; localize programme.",
-        "Refer persistent concerns to pediatric audiology while pursuing language and developmental support."
+        "Refer persistent concerns to pediatric audiology while pursuing language and developmental support.",
+        "Check hearing concerns now and ask about specific skill loss."
       ],
       "avoid": [
         "Dismissal as disobedience",
         "Normal hearing/vision from video",
         "Home acuity score or patching prescription",
         "Repeated screening instead of assessment",
-        "Equating fluid with acute infection"
+        "Equating fluid with acute infection",
+        "Do not infer resolution from an omitted finding."
       ],
       "escalation": [
         "Failed screen or persistent concerns: professional assessment; sudden deterioration: acute pathway.",
@@ -5459,7 +5480,9 @@
         "S1305",
         "S474",
         "S557",
-        "S574"
+        "S574",
+        "S1313",
+        "S575"
       ]
     },
     {
@@ -6276,21 +6299,24 @@
         "pediatric neurosurgery follow-up",
         "Head growth percentile crossing",
         "Prior surgical decision",
-        "Normal pressure hydrocephalus label"
+        "Normal pressure hydrocephalus label",
+        "MRI preparation versus completion"
       ],
       "minimum_context": [
         "Dated head-growth measurements with chart and method",
         "Symptoms and developmental trajectory",
         "Radiology impression and image availability",
         "Family context and any existing specialist plan",
-        "Original decision, date, reviewed images and documented return plan"
+        "Original decision, date, reviewed images and documented return plan",
+        "Age, current symptoms, exact report and specialist plan"
       ],
       "actions": [
         "Identify what imaging and the clinical trajectory each show.",
         "Ask who reviews the findings, what would change the plan and when to recontact the treating team.",
         "Explain how the clinical question and ultrasound window affect the clinician's choice of modality.",
         "Separate direct, copied and estimated head measurements. Verify the time interval.",
-        "Distinguish proposed follow-up from the actual report."
+        "Distinguish proposed follow-up from the actual report.",
+        "Verify the signed result and follow facility-specific fasting instructions."
       ],
       "avoid": [
         "Assuming family or birth history establishes cause",
@@ -6298,7 +6324,8 @@
         "Universal scan interval, automatic MRI or procedure eligibility from a report",
         "Infant diagnosis from an adult symptom pattern",
         "A percentile rule as a specialist prognosis",
-        "An earlier decision against surgery as discharge"
+        "An earlier decision against surgery as discharge",
+        "Do not infer resolution from an omitted finding."
       ],
       "escalation": "Reassess verified head-growth acceleration or new symptoms despite earlier stable imaging. Suspected shunt complication follows urgent specialist or emergency guidance.",
       "source_ids": [
@@ -6310,7 +6337,9 @@
         "S1286",
         "S1287",
         "S1288",
-        "S941"
+        "S941",
+        "S1281",
+        "S1131"
       ]
     },
     {
@@ -7828,6 +7857,50 @@
       ]
     },
     {
+      "id": "pediatrics-acute.umbilical",
+      "title": "Umbilical swelling in children",
+      "triggers": [
+        "Umbilical swelling in children"
+      ],
+      "minimum_context": [
+        "Age, current symptoms, exact report and specialist plan"
+      ],
+      "actions": [
+        "Check for each emergency sign first. Ask about change in swelling, skin colour, pain, feeding, nausea, vomiting, stool and gas."
+      ],
+      "avoid": [
+        "Do not infer resolution from an omitted finding."
+      ],
+      "escalation": [
+        "Seek emergency care immediately for ANY one of these with an umbilical hernia: persistent severe abdominal pain, nausea, vomiting, inability to keep feeds down, increased swelling with skin colour change, inability to pass stool or inability to pass gas. Do not wait for multiple signs."
+      ],
+      "source_ids": [
+        "S1312"
+      ]
+    },
+    {
+      "id": "pediatrics-care.incidental-pfo",
+      "title": "Incidental patent foramen ovale in children",
+      "triggers": [
+        "Incidental patent foramen ovale in children"
+      ],
+      "minimum_context": [
+        "Age, current symptoms, exact report and specialist plan"
+      ],
+      "actions": [
+        "Verify isolated incidental anatomy and the cardiology plan."
+      ],
+      "avoid": [
+        "Do not apply isolated PFO advice to an atrial septal defect or other cardiac disease."
+      ],
+      "escalation": [
+        "Acute respiratory distress or sudden blue or grey lips require emergency care. Route current symptoms through emergency assessment without attributing them to an incidental finding."
+      ],
+      "source_ids": [
+        "S1314"
+      ]
+    },
+    {
       "id": "endometriosis.imaging_scope",
       "title": "Choose a question for further imaging and recognize organ risk",
       "triggers": [
@@ -8237,7 +8310,7 @@
       "source_ids": [
         "S1501",
         "S1503",
-        "S1314",
+        "S1514",
         "S368",
         "S967"
       ]
@@ -8270,9 +8343,9 @@
         "S1502",
         "S1505",
         "S1506",
-        "S1311",
-        "S1312",
-        "S1313",
+        "S1511",
+        "S1512",
+        "S1513",
         "S368"
       ]
     },
@@ -8298,8 +8371,8 @@
         "Keep specialist follow-up for high-grade disease and confirm current eligibility locally."
       ],
       "source_ids": [
-        "S1310",
-        "S1315",
+        "S1510",
+        "S1515",
         "S1316",
         "S1501"
       ]
@@ -8359,8 +8432,8 @@
       "source_ids": [
         "S1501",
         "S1502",
-        "S1311",
-        "S1312",
+        "S1511",
+        "S1512",
         "S1317",
         "S1318",
         "S1319",

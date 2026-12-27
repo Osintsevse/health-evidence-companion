@@ -13006,6 +13006,216 @@
       "review_sha256": "10caa32f0461efbe3e769c9e09afefe927967180c7a568c8199d041d57045354"
     },
     {
+      "claim_id": "pediatric-review.hb-age",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Haemoglobin and ferritin under five",
+      "passage_sha256": "0b8e19e6d402690047b90f5913ff5218fd3671391e17b1b8c78902c333fa426e",
+      "applicability": "Use the age at sampling and check adjustment conditions.",
+      "sources": [
+        {
+          "source_id": "medical:S1310",
+          "relation": "supports",
+          "version": "WHO 2024",
+          "location": "Table 2, children aged 6-23 and 24-59 months",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Selected tables only. No treatment or individual adjustment protocol.",
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "catalog_sha256": "5bff461d3ed9b996eb91c251853b1868f610e5ed0bfd8245717645a325e2e37c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "verified_location": "Table 2, children aged 6-23 and 24-59 months",
+          "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+          "focus_start": 112,
+          "focus_end": 200
+        }
+      ],
+      "section_sha256": "d7e715fb06979b1fac5286c81c5944fef1cfca08094244ca171adc93acd26112",
+      "focus_start": 112,
+      "focus_end": 200,
+      "review_sha256": "88d07e4830308b15cbeebfac471debca0945e614382f0dde61540913ba0d6ddc"
+    },
+    {
+      "claim_id": "pediatric-review.early-bile",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Direct bilirubin at the two to four week visit",
+      "passage_sha256": "139c7e589d2e66305bd3e92a53525b02418fdb36b1bbd5fd328cfec26c8cdadf",
+      "applicability": "United States early detection visit only.",
+      "sources": [
+        {
+          "source_id": "medical:S1311",
+          "relation": "supports",
+          "version": "AAP clinical report 2025, DOI 10.1542/peds.2024-070077",
+          "location": "Clinical decision flowchart, direct or conjugated bilirubin and referral",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Selected figure and notes. Not an algorithm for older infants or treatment of indirect hyperbilirubinaemia.",
+          "url": "https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2024-070077/1774919/pediatrics.2024070077.pdf",
+          "catalog_sha256": "4e70a75137ea0e68070d5ec2529cda37f928a702c44c8b3c1a03adcf503341fd",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2024-070077/1774919/pediatrics.2024070077.pdf",
+          "verified_location": "Clinical decision flowchart, direct or conjugated bilirubin and referral",
+          "terms_url": "https://publications.aap.org/pages/licensing-permissions",
+          "focus_start": 261,
+          "focus_end": 394
+        }
+      ],
+      "section_sha256": "c716e046c6f76813b87915d62d9419d7b1bce67efc7362595730b00d3700ed8e",
+      "focus_start": 261,
+      "focus_end": 394,
+      "review_sha256": "e8f66d2358c02009a46ad6e12cd21710d2d766a57fb14258af757da4c12c0d66"
+    },
+    {
+      "claim_id": "pediatric-review.umbilical-emergency",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Umbilical swelling in children",
+      "passage_sha256": "fd109af4f3e5262733af9351aa89b3a52e4facb1b914f69904c739680209ef56",
+      "applicability": "Suspected complication of umbilical hernia.",
+      "sources": [
+        {
+          "source_id": "medical:S1312",
+          "relation": "supports",
+          "version": "NHS public information",
+          "location": "Immediate action required for an umbilical hernia",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Not inguinal hernia or individual surgery timing.",
+          "url": "https://www.nhs.uk/conditions/umbilical-hernia/",
+          "catalog_sha256": "0c77320639fc58f0264dd699bf86f47d5cd76ce74ccb4b106b88035b76508a09",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.nhs.uk/conditions/umbilical-hernia/",
+          "verified_location": "Immediate action required for an umbilical hernia",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 0,
+          "focus_end": 200
+        }
+      ],
+      "section_sha256": "dbbc355ccea9aa04082177672ab5c956edec82a83b022a6adef99587c2bda286",
+      "focus_start": 0,
+      "focus_end": 200,
+      "review_sha256": "889f3792c3df4563174f99c2e83e5063db7648d696278af57a3a8254b4d1b970"
+    },
+    {
+      "claim_id": "pediatric-review.glue-concern",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Middle ear fluid and skills across visits",
+      "passage_sha256": "8f5c0d5cb9b918a40cdbc520938cfdf00c219b51bb1e0360b7d217e05e52e022",
+      "applicability": "Children with hearing concerns and possible effusion.",
+      "sources": [
+        {
+          "source_id": "medical:S1313",
+          "relation": "supports",
+          "version": "NHS public information",
+          "location": "Symptoms and when to seek assessment",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "UK patient information. Not a universal referral threshold.",
+          "url": "https://www.nhs.uk/conditions/glue-ear/",
+          "catalog_sha256": "c5f67249caa35f322247157cb7385e31a0da03aafdd5b325176195bbc3cd64b8",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://www.nhs.uk/conditions/glue-ear/",
+          "verified_location": "Symptoms and when to seek assessment",
+          "terms_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+          "focus_start": 51,
+          "focus_end": 92
+        }
+      ],
+      "section_sha256": "7cf298453a61501131e9fb3cd982e02dd80a7ce0b9174df21af3f12a508bf481",
+      "focus_start": 51,
+      "focus_end": 92,
+      "review_sha256": "44dcf1261560c1e3dd1ad3d4552dcfb3c21354f8dcee5c58e3c84af024a493e3"
+    },
+    {
+      "claim_id": "pediatric-review.isolated-pfo",
+      "topic_ids": [
+        "pediatrics-care"
+      ],
+      "module": "PEDIATRIC_CARE.md",
+      "heading": "Incidental patent foramen ovale in children",
+      "passage_sha256": "ba4b54729537d0dff09eb84325f1cd32ab0f0d3ecbdb7e912d511cb4eb4f48cc",
+      "applicability": "Narrative review. Excludes other cardiac disease.",
+      "sources": [
+        {
+          "source_id": "medical:S1314",
+          "relation": "supports",
+          "version": "Annals of Pediatric Cardiology 2022",
+          "location": "Isolated asymptomatic patent foramen ovale in children",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Narrative review. Sparse pediatric evidence. No adult intervention extrapolation.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9280096/",
+          "catalog_sha256": "29d7a64764b2c165a0f8123044e4c001c20036aab3b49c7687a23c05151e6e88",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9280096/",
+          "verified_location": "Isolated asymptomatic patent foramen ovale in children",
+          "terms_url": "https://pmc.ncbi.nlm.nih.gov/about/copyright/",
+          "focus_start": 0,
+          "focus_end": 142
+        }
+      ],
+      "section_sha256": "0f83dcb6b44fdcd9c1c275f0ca438c1286d67683bf9bf2a33c01f6557e50876c",
+      "focus_start": 0,
+      "focus_end": 142,
+      "review_sha256": "dbed48e86c7a9973fea1ba248209f82f97745734991b6c997b6625c91a1bface"
+    },
+    {
+      "claim_id": "pediatric-review.rickets-basis",
+      "topic_ids": [
+        "pediatrics-acute"
+      ],
+      "module": "PEDIATRICS.md",
+      "heading": "Nutritional rickets and skeletal observations",
+      "passage_sha256": "4d7925ec4dad802769c2fdaae3d7d4f9f6796bc48b9b45eeece8ddcdac5a8f72",
+      "applicability": "Nutritional rickets only.",
+      "sources": [
+        {
+          "source_id": "medical:S1315",
+          "relation": "supports",
+          "version": "2016 global consensus",
+          "location": "Section 1.1, definition and diagnosis",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Selected diagnostic statement. No dose or prevention schedule.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/",
+          "catalog_sha256": "0f45ed0048e99f413ad86f5ec88454d94af9e18448b99fce4a583783d8d2f9b3",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/",
+          "verified_location": "Section 1.1, definition and diagnosis",
+          "terms_url": "https://pmc.ncbi.nlm.nih.gov/about/copyright/",
+          "focus_start": 0,
+          "focus_end": 132
+        }
+      ],
+      "section_sha256": "5182c9cf74a0ec9fb2ebcb87a658b5b3f9d6e63d71ba73c42b584b4b2ff21027",
+      "focus_start": 0,
+      "focus_end": 132,
+      "review_sha256": "fb9b912262b789db9b73fd0eb3c7a19606111814350ce8c48b45bdeed19b40a4"
+    },
+    {
       "claim_id": "biliary.surgical-selection",
       "topic_ids": [
         "biliary"

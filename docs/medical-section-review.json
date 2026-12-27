@@ -4637,7 +4637,7 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "721f523922ee4513caef2e5ad4c48e75795cc1916f5967295cc388fb798c6c4c",
+      "content_sha256": "25f781cb6f50d76a8e338ac0a43305d5dd9f93f84c77713456f2d85479ae0884",
       "kind": "navigation",
       "assessment": "Maps topics, evidence records, routes and scenarios after adding the specialty chapters.",
       "remaining": "Counts indicate navigation coverage only. The target sources and populations still need review."
@@ -4749,7 +4749,7 @@
     {
       "section_id": "c5a59057295c5b00a9c94b39",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "1aeddaa9f127816f3a8b0f005f72bbf5d3d8300512553be6998d1572cc0c6b9a",
+      "content_sha256": "064c63c3d5edc5ace9cb724834282d86c39f128a7ab57bfbb00ee1102e405089",
       "kind": "navigation",
       "assessment": "Routes readers through under-five illness, urgent care and procedures in the updated module and topic map.",
       "remaining": "Check the target section and its source scope before applying the route."
@@ -4757,7 +4757,7 @@
     {
       "section_id": "cbd483bffd15901e4c9014cd",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "c1bd4c15f953cf7295c69ed65cfde2b3445759b6c64edd6c47188ccf4de833e6",
+      "content_sha256": "8597f106c72f18910d4b91d3fc6914c9c82fc6eaebe870cd798ecc2ec6156c38",
       "kind": "navigation",
       "assessment": "Routes readers through well-child care, development and prevention under five in the updated module and topic map.",
       "remaining": "Check the target section and its source scope before applying the route."
@@ -4773,7 +4773,7 @@
     {
       "section_id": "3fd4eaf1ddd691da37504f73",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "7a7838bcfec098ad9bec5891ceb7588de3c3dcb135a662fdff5e6e4811139dba",
+      "content_sha256": "cb95d34b0ecc6a89fee58ff715fab6d73e29e651e319ad3e7ce6bdee31fdeece",
       "kind": "navigation",
       "assessment": "Routes readers through cranial ultrasound and ventricular enlargement in young children in the updated module and topic map.",
       "remaining": "Check the target section and its source scope before applying the route."
@@ -9205,7 +9205,7 @@
     {
       "section_id": "7e4b0a1101526af265aa5e7e",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
-      "content_sha256": "ce78bfcc69ff8122f027e7b470430fa8e0cd27826ac434602df616701f082a75",
+      "content_sha256": "e7b1bb42a1fbc7d7f95e5418a61a27fb149c92676ef03b1682ffcd15898ba193",
       "kind": "bibliography",
       "assessment": "Records the scope of the follow-up sources for pediatrics.",
       "remaining": "Verify claim-level support separately from the reading notes."
@@ -9261,7 +9261,7 @@
     {
       "section_id": "ad745f157009b7dfe037f67a",
       "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "077105a54d1d6a8307c6ad1ba2469bceae2f125a5680e7111d433133e3ec9ace",
+      "content_sha256": "f39b167a520df158ffe9914f07fab2b0111035b9b0cc3fb48dd1817b3c346745",
       "kind": "bibliography",
       "assessment": "Records the scope of the follow-up sources for pediatric care.",
       "remaining": "Verify claim-level support separately from the reading notes."
@@ -9277,7 +9277,7 @@
     {
       "section_id": "99fa9d572de8ac4a314635dd",
       "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
-      "content_sha256": "45130a209e8495579a3cb5cd65d46a34c8eae560c5684537a61a4c1797bb0bb5",
+      "content_sha256": "9047f5f08165cf6447795a0c25a5f36d9cb16ab2e75600bc3dadf19c3ec20bc9",
       "kind": "bibliography",
       "assessment": "Records the scope of the follow-up sources for pediatric neurosonography.",
       "remaining": "Verify claim-level support separately from the reading notes."
@@ -9891,6 +9891,86 @@
       "remaining": "Check current symptoms, test context and the population covered by the source."
     },
     {
+      "section_id": "0b06ca1bcc8d6487c1ae8745",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "c716e046c6f76813b87915d62d9419d7b1bce67efc7362595730b00d3700ed8e",
+      "kind": "clinical",
+      "assessment": "Decision guidance for direct bilirubin at the two to four week visit.",
+      "remaining": "Routine US visit window only."
+    },
+    {
+      "section_id": "7821ebd64b9dfd4a69c8d560",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "dbbc355ccea9aa04082177672ab5c956edec82a83b022a6adef99587c2bda286",
+      "kind": "clinical",
+      "assessment": "Decision guidance for umbilical swelling in children.",
+      "remaining": "Does not cover groin swelling."
+    },
+    {
+      "section_id": "af2d45ecf6d1d3a03d1b5536",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "5182c9cf74a0ec9fb2ebcb87a658b5b3f9d6e63d71ba73c42b584b4b2ff21027",
+      "kind": "clinical",
+      "assessment": "Decision guidance for nutritional rickets and skeletal observations.",
+      "remaining": "No treatment or screening protocol."
+    },
+    {
+      "section_id": "6bd196ca37bc9a654a4e8804",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "b81bd5a6187a8fa8a04c5ec06e4adf5e8d5ef63b081082b3e22d0352bd73a8bc",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "d2eb5db5aa5f9940bf1bbdb9",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "d7e715fb06979b1fac5286c81c5944fef1cfca08094244ca171adc93acd26112",
+      "kind": "clinical",
+      "assessment": "Decision guidance for haemoglobin and ferritin under five.",
+      "remaining": "Age and inflammation limit interpretation."
+    },
+    {
+      "section_id": "9c178744984e44d0fb68c7b1",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "0f83dcb6b44fdcd9c1c275f0ca438c1286d67683bf9bf2a33c01f6557e50876c",
+      "kind": "clinical",
+      "assessment": "Decision guidance for incidental patent foramen ovale in children.",
+      "remaining": "Only isolated incidental findings in otherwise healthy children."
+    },
+    {
+      "section_id": "bd4fb6391fd832aa4f185dc4",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "7cf298453a61501131e9fb3cd982e02dd80a7ce0b9174df21af3f12a508bf481",
+      "kind": "clinical",
+      "assessment": "Decision guidance for middle ear fluid and skills across visits.",
+      "remaining": "No developmental screening score."
+    },
+    {
+      "section_id": "1bf9d01c3dafc1a273e156cb",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "4b759797c5b5a6c7614d7c9fd4d720c1397f99d715d46bd4370ab953cab0df27",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "4ee9382213b8f87561bdef6b",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "fd941fcca6057824b43323440ccd6ebcf25a2c621fe2d5c3713544b10835b209",
+      "kind": "clinical",
+      "assessment": "Decision guidance for mRI preparation versus a completed examination.",
+      "remaining": "No individual fasting or device clearance."
+    },
+    {
+      "section_id": "85923d0f1cab8aed1cc8d8ae",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "e8f46c836ed2fac44096eac0ed3cf68df849c803e4db8cf65844df9501b8acfa",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
       "section_id": "6b9e2a26c756cc7e463239b2",
       "canonical_module": "knowledge/clinical/BILIARY.md",
       "content_sha256": "276ee907eb5f721804df6d787dfd3ce2562122cf15a640483dfe0f8bac76de3d",
@@ -9981,7 +10061,7 @@
     {
       "section_id": "8bd21b770484066ed9372ae2",
       "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
-      "content_sha256": "e4d3a7c503bc1e2cdcbb6df1e85289af2baa1e5bd086bbfbb8b7e4f87ad309e3",
+      "content_sha256": "f46718d0c737e2b88fe29fc9c4208f570282bd4f0c1ec5c5c82ec2cce79a1c3e",
       "kind": "clinical",
       "assessment": "Separates HPV detection, cytology, tissue grade, p16 and suspected invasion.",
       "remaining": "The specimen and final pathology must be verified."
@@ -10013,7 +10093,7 @@
     {
       "section_id": "4409bc5957c1643ee37cb4f6",
       "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
-      "content_sha256": "6fc7ba0231804bb56dfcb52a9adda7e020f0f518a098b0b4c33840f9962bc146",
+      "content_sha256": "8c7ef2687cd204e616247bdaa865a21ece4209a339b7134e7a36790c335f41a1",
       "kind": "clinical",
       "assessment": "Separates pregnancy colposcopy, indicated biopsies and postpartum review.",
       "remaining": "Suspected invasion and acute pregnancy symptoms need expedited care."
@@ -10021,7 +10101,7 @@
     {
       "section_id": "64753c849bc77df6b7a5aa2b",
       "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
-      "content_sha256": "8ded09c357dfd59d80dc7e75e79314dcea06e01b76c2aeb7f45003977a8ea7fc",
+      "content_sha256": "0d72695e020dabaab69ead7cf191d301294137626624f6c504dff944d48ca689",
       "kind": "clinical",
       "assessment": "Separates immediate recovery, margins and country-specific surveillance after treatment.",
       "remaining": "Testing method, age and abnormal results can change follow-up."
@@ -10029,7 +10109,7 @@
     {
       "section_id": "5969ce035d60819ed798051c",
       "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
-      "content_sha256": "b7aa537ed25741ed9f3cdba31546ea7215c565d2aaa8bc7f24b25026d3b4bc27",
+      "content_sha256": "a8dd0db751f21a122e6bfa098913454dc29968e58a992490db97bb8b45fecd9c",
       "kind": "clinical",
       "assessment": "Distinguishes self-collection from diagnostic assessment and offers consent-based adjustments.",
       "remaining": "Monitoring after CIN 2 and actual immune exposure require specialist review."
@@ -10045,7 +10125,7 @@
     {
       "section_id": "72ce5502ce318094843504da",
       "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
-      "content_sha256": "2c3f57136033f9664a8360fa904c14e7f4d8245b0503ea3fe3728d21d8c5be67",
+      "content_sha256": "3f82244238041b45012217fae639bd45c262b2b2f2197757611f51caf3fad1dd",
       "kind": "clinical",
       "assessment": "Distinguishes prevention and possible post-excision benefit from clearance of infection.",
       "remaining": "Vaccine eligibility and optimal timing depend on current local advice and evidence."

@@ -4,7 +4,7 @@ Reviewed 2026-12-26. For questions about a cervix, cervical pathology, pregnancy
 
 ## CIN 2 on a report, HSIL on a Pap test or HPV detected
 
-**Act on symptoms first.** Uncontrolled bleeding or pelvic pain with faintness, heavy bleeding, shoulder-tip pain or breathlessness needs emergency help now. Possible pregnancy plus pelvic pain needs urgent assessment even if mild. Symptoms such as bleeding after sex or a suspicious cervix need diagnostic assessment even after a reassuring screen. A known cervical lesion or endometriosis does not settle the cause. S368 S1501 S1506 S1313
+**Act on symptoms first.** Uncontrolled bleeding or pelvic pain with faintness, heavy bleeding, shoulder-tip pain or breathlessness needs emergency help now. Possible pregnancy plus pelvic pain needs urgent assessment even if mild. Symptoms such as bleeding after sex or a suspicious cervix need diagnostic assessment even after a reassuring screen. A known cervical lesion or endometriosis does not settle the cause. S368 S1501 S1506 S1513
 
 **Read the specimen and exact conclusion.** Ask which report, on what date, from which site and whether it describes cells, a directed biopsy, the cervical canal or a specimen removed in treatment. Keep the original wording. Ask what happened next. S1504 S1501
 
@@ -43,13 +43,13 @@ In a Danish cohort restricted to 10,537 later singleton births after CIN 2, deli
 
 ## CIN 2 during pregnancy and postpartum
 
-Distinguish planning a future pregnancy from being pregnant now. In the US, arrange assessment with a colposcopist experienced in pregnancy. A clinically indicated directed biopsy is possible. ECC and endometrial biopsy are unacceptable during pregnancy. Suspected cancer needs urgent specialist evaluation and can justify diagnostic excision. Do not expedite treatment for CIN 2 itself during pregnancy. S1501 S1503 S1314
+Distinguish planning a future pregnancy from being pregnant now. In the US, arrange assessment with a colposcopist experienced in pregnancy. A clinically indicated directed biopsy is possible. ECC and endometrial biopsy are unacceptable during pregnancy. Suspected cancer needs urgent specialist evaluation and can justify diagnostic excision. Do not expedite treatment for CIN 2 itself during pregnancy. S1501 S1503 S1514
 
-For CIN 2 or CIN 3 diagnosed in pregnancy, US guidance favours surveillance with colposcopy and age-appropriate tests every 12–24 weeks. Specialist deferral of **repeat** colposcopy until after birth can be appropriate. Worsening appearance or concern for invasion calls for repeat biopsy. Arrange postpartum colposcopy no earlier than four weeks after delivery. A cervix with no visible lesion at that visit still needs full diagnostic assessment. Acute bleeding or pain requires its own maternity assessment without waiting for surveillance. S1501 S1314 S368 S967
+For CIN 2 or CIN 3 diagnosed in pregnancy, US guidance favours surveillance with colposcopy and age-appropriate tests every 12–24 weeks. Specialist deferral of **repeat** colposcopy until after birth can be appropriate. Worsening appearance or concern for invasion calls for repeat biopsy. Arrange postpartum colposcopy no earlier than four weeks after delivery. A cervix with no visible lesion at that visit still needs full diagnostic assessment. Acute bleeding or pain requires its own maternity assessment without waiting for surveillance. S1501 S1514 S368 S967
 
 ## After cervical treatment, clear or involved margins and the next HPV test
 
-**First separate recovery from surveillance.** Light bleeding or discharge can occur. Seek prompt clinical advice for persistent bleeding, foul-smelling discharge or ongoing abdominal pain. Heavy ongoing bleeding warrants immediate assessment, including emergency care out of hours. Uncontrolled bleeding or pelvic pain with faintness warrants emergency help now. Follow the clinic's specific discharge instructions. S1506 S1313 S368
+**First separate recovery from surveillance.** Light bleeding or discharge can occur. Seek prompt clinical advice for persistent bleeding, foul-smelling discharge or ongoing abdominal pain. Heavy ongoing bleeding warrants immediate assessment, including emergency care out of hours. Uncontrolled bleeding or pelvic pain with faintness warrants emergency help now. Follow the clinic's specific discharge instructions. S1506 S1513 S368
 
 **Get the final pathology.** Record the procedure and date, highest grade, margin sites, canal results and any glandular or invasive disease. Involved margins increase the likelihood of persistent or recurrent disease. They do not prove residual disease or automatically mandate another operation. Clear margins do not establish cure. Ask who reviews results, when follow-up is due and who to call if it is missed. S1501 S1505
 
@@ -58,15 +58,15 @@ For CIN 2 or CIN 3 diagnosed in pregnancy, US guidance favours surveillance with
 
 ## When a pelvic exam is difficult or a home HPV kit is offered
 
-Start by identifying the task. Routine screening of an asymptomatic person at average risk, evaluation of bleeding, observation of untreated CIN 2 and follow-up after treatment require different care. A self-collected vaginal sample can test for HPV. It cannot supply cervical cytology, show the lesion or replace a required colposcopy or biopsy. S1501 S1502 S1311 S1312
+Start by identifying the task. Routine screening of an asymptomatic person at average risk, evaluation of bleeding, observation of untreated CIN 2 and follow-up after treatment require different care. A self-collected vaginal sample can test for HPV. It cannot supply cervical cytology, show the lesion or replace a required colposcopy or biopsy. S1501 S1502 S1511 S1512
 
-**US guidance.** The October 2025 ASCCP routine screening advisory excludes people in surveillance. The Enduring Guidelines consensus and its 2026 home collection update prefer a clinician-collected cervical specimen for surveillance. If that cannot be obtained, a clinician may discuss whether self-collection is appropriate in an eligible person. Check the exact collection device, assay, setting and indication. Evidence in surveillance is limited. The home update does not extend this option to people with HIV or immunosuppression, pregnancy or abnormal bleeding. A negative commercial kit cannot independently cancel follow-up. S1311 S1312 S1317
+**US guidance.** The October 2025 ASCCP routine screening advisory excludes people in surveillance. The Enduring Guidelines consensus and its 2026 home collection update prefer a clinician-collected cervical specimen for surveillance. If that cannot be obtained, a clinician may discuss whether self-collection is appropriate in an eligible person. Check the exact collection device, assay, setting and indication. Evidence in surveillance is limited. The home update does not extend this option to people with HIV or immunosuppression, pregnancy or abnormal bleeding. A negative commercial kit cannot independently cancel follow-up. S1511 S1512 S1317
 
 **England.** The 2026 self-testing programme guidance describes outreach to eligible screening non-participants. A positive result requires a clinician-collected cervical sample. Keep the colposcopy team's plan for known CIN 2. S1321 S1505
 
 **Immune status.** Ask for the exact disease, medicines, duration and other immune risks. A US expert review supports increased screening in defined groups such as solid organ transplant recipients. For many individual disease-modifying treatments and monoclonal antibodies the evidence is limited and shared decisions matter. England's routine programme generally does not intensify screening for biologic therapy alone, with local protocols possible. Neither source establishes an HIV-equivalent schedule for every atopic dermatitis medicine. Confirm the specific exposure with the prescriber and cervical team. Do not stop treatment or downgrade follow-up of known precancer. S1318 S1319 S1501
 
-**Access.** Ask what would help. Discuss communication preferences, a support person, accessible positioning, a smaller speculum where suitable and an agreed stop signal. Pause for pain and respect withdrawal of consent. If a necessary visit cannot be completed, contact the service promptly to agree a supported alternative and name who will arrange follow-up. S1320 S1312
+**Access.** Ask what would help. Discuss communication preferences, a support person, accessible positioning, a smaller speculum where suitable and an agreed stop signal. Pause for pain and respect withdrawal of consent. If a necessary visit cannot be completed, contact the service promptly to agree a supported alternative and name who will arrange follow-up. S1320 S1512
 
 ## When cervical precancer and endometriosis coexist
 
@@ -80,9 +80,9 @@ Source for contraceptive eligibility is the CDC. Its material is available free 
 
 ## HPV vaccination after CIN 2 and claims about clearing HPV
 
-Preventive vaccination can protect against HPV types not yet acquired. It does not treat existing infection or remove a high-grade lesion. Vaccination cannot replace colposcopy, indicated treatment or follow-up. Check age, previous doses, pregnancy, immune status and local rules before discussing eligibility. S1310 S1501
+Preventive vaccination can protect against HPV types not yet acquired. It does not treat existing infection or remove a high-grade lesion. Vaccination cannot replace colposcopy, indicated treatment or follow-up. Check age, previous doses, pregnancy, immune status and local rules before discussing eligibility. S1510 S1501
 
-ASCCP's December 2025 statement supports offering vaccination at treatment to previously unvaccinated individuals with high-grade precancer. Maiorano et al. (2026) found fewer CIN 2+ recurrences following excision among vaccinated groups in a mixed-design synthesis. Thirteen of 17 studies were cohorts. Stronger designs showed smaller apparent benefits. Differences in uptake, follow-up and missing outcomes limit confidence in the size of benefit. Do not promise clearance, a specific reduction for an individual or an optimal timing from pooled results. S1315 S1316
+ASCCP's December 2025 statement supports offering vaccination at treatment to previously unvaccinated individuals with high-grade precancer. Maiorano et al. (2026) found fewer CIN 2+ recurrences following excision among vaccinated groups in a mixed-design synthesis. Thirteen of 17 studies were cohorts. Stronger designs showed smaller apparent benefits. Differences in uptake, follow-up and missing outcomes limit confidence in the size of benefit. Do not promise clearance, a specific reduction for an individual or an optimal timing from pooled results. S1515 S1316
 
 ## Can a US home HPV kit replace a visit after LEEP?
 

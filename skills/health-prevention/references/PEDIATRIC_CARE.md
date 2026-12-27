@@ -207,6 +207,22 @@ Use text observations first. Photos and recordings are optional and cannot repla
 
 Finish by checking whether the caregiver has a concrete next step: a safe texture change, a local appointment, a screening question or a small realistic routine adjustment. Reassess when new symptoms, loss of skills or worsening intake emerges. Record source check date separately from publication or page review date. These selected official pages support navigation; they are not a systematic review of all early-childhood interventions or a validated pediatric decision engine.
 
+### Haemoglobin and ferritin under five
+
+Use age at collection. Keep the original unit, sample method, lab interval, elevation and any prior adjustment. WHO 2024 defines anaemia below 105 g/L at 6-23 months and below 110 g/L at 24-59 months. Neither row applies before six months. Preserve the lab flag separately and check local guidance. S1310
+
+Haemoglobin alone cannot identify the cause. Ask about recent illness, inflammation markers from the same episode and supplementation before sampling. For apparently healthy children under five WHO uses ferritin below 12 micrograms/L for iron deficiency. With infection or inflammation a value below 30 micrograms/L may indicate deficiency (conditional, low certainty). Inflammation can mask depleted stores. If inflammation status is unknown, preserve uncertainty. Low stores can precede anaemia. Do not infer a course of treatment from either cutoff. S100 S1310
+
+### Incidental patent foramen ovale in children
+
+A pediatric review generally advises no dedicated treatment or follow-up for a healthy child with an incidental isolated patent foramen ovale. Pediatric evidence is limited. Verify the actual anatomy, associated disease, symptoms and specialist instructions before applying that conclusion. Keep atrial septal defect, murmur and other echo findings distinct. A later documented closure only addresses that finding. Silence in a subsequent report does not establish closure. Do not import adult closure criteria. S1314
+
+### Middle ear fluid and skills across visits
+
+Middle ear fluid often clears within three months. Seek assessment for hearing concerns now. Two episodes do not document continuous effusion. Track each ear, dates, examination and hearing test separately. A previous pass cannot dismiss new concerns. S1313 S557
+
+Ask for spontaneous examples in each language and what was once consistent but has stopped. Distinguish showing interest, requesting and responding without gestures. Around 18 months ask about attempts at words beyond parental names and a simple spoken request without pointing. By two years ask about combining words and using different gestures. Do not score a partial vocabulary list or apply the older milestone early. Seek timely developmental assessment for skill loss alongside hearing evaluation. S574 S575
+
 ## Source register
 
 - S572: [CDC Milestones by 1 Year](https://www.cdc.gov/act-early/milestones/1-year.html). HTML milestone domains and concern sections inspected; media and linked tools not read
@@ -269,3 +285,10 @@ Finish by checking whether the caregiver has a concrete next step: a safe textur
 - S1307: [Russian Ministry of Health, Order 1122n on national vaccination calendars and procedure](https://minjust.consultant.ru/files/29437). Registered scan pp. 3-5, 13-15. Annex 1 rows 8-11 and 19. Annex 3 paras 3-5, 7-8 and 12 including risk exceptions.
 - S1308: [Russian Ministry of Health, Order 677n amending Order 1122n](https://minjust.consultant.ru/files/50931). Both pages of registered amendment, commencement and items 1-3.
 - S1309: [Rospotrebnadzor, Republic of Ingushetia, Tuberculosis immunodiagnostics in children and adolescents](https://06.rospotrebnadzor.ru/node/11210). Mantoux purpose and frequency, BCG and risk groups.
+
+### Follow-up evidence reviewed 27 December 2026
+
+- S100: [WHO - Ferritin guideline, 2020](https://iris.who.int/bitstream/handle/10665/331505/9789240000124-eng.pdf). Executive summary recommendations 1.1-1.2 and age cutoffs in WHO ferritin brief https://cdn.who.int/media/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf
+- S1310: [WHO Guideline on haemoglobin cutoffs to define anaemia in individuals and populations](https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf). Tables 2-3, children aged 6-59 months
+- S1313: [NHS Glue ear](https://www.nhs.uk/conditions/glue-ear/). Symptoms, assessment and persistence
+- S1314: [Saharan et al. Patent foramen ovale in children: Unique pediatric challenges and lessons learned from adult literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC9280096/). Isolated asymptomatic PFO in children

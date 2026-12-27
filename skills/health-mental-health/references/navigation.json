@@ -1222,7 +1222,10 @@
         "hip ultrasound and ossification",
         "preverbal head injury",
         "elemental iron",
-        "overlapping supplements"
+        "overlapping supplements",
+        "Direct bilirubin in early infancy",
+        "Possible nutritional rickets",
+        "Umbilical swelling in children"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1275,7 +1278,10 @@
         "S1291",
         "S1292",
         "S1293",
-        "S1294"
+        "S1294",
+        "S1311",
+        "S1312",
+        "S1315"
       ],
       "route_ids": [
         "pediatrics-acute.pediatrics-acute-fever",
@@ -1296,7 +1302,8 @@
         "pediatrics-acute.pediatrics-acute-jaundice",
         "pediatrics-acute.pediatrics-acute-infant-feeds",
         "pediatrics-acute.pediatrics-acute-norms-tests",
-        "pediatrics-acute.hip-followup"
+        "pediatrics-acute.hip-followup",
+        "pediatrics-acute.umbilical"
       ],
       "evaluation_ids": [
         "pediatrics-acute.pediatrics-acute-eval-fever-number",
@@ -1322,14 +1329,20 @@
         "child-review.infant-hip",
         "child-review.limp",
         "child-review.head-feeding",
-        "child-review.head-return"
+        "child-review.head-return",
+        "child-review.pediatrics-acute-jaundice-check",
+        "child-review.pediatrics-acute-limp-check",
+        "child-review.umbilical-check"
       ],
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed.",
       "coverage_limits": [
         "Selected illness and lay-action pathways, not a neonatal hospital protocol or pediatric prescribing engine.",
         "Young-infant urgency, medicine labels, test intervals and follow-up need matching age and current local guidance.",
         "Button battery guidance uses the permitted US CPSC public safety page; the previous poison-center pointer is bibliographic history only.",
-        "Hip screening pathways depend on setting. No sonographic grading, poisoning calculation, home injury clearance or pediatric dose transfer."
+        "Hip screening pathways depend on setting. No sonographic grading, poisoning calculation, home injury clearance or pediatric dose transfer.",
+        "Direct bilirubin in early infancy: selected evidence only, confirm local practice.",
+        "Possible nutritional rickets: selected evidence only, confirm local practice.",
+        "Umbilical swelling in children: selected evidence only, confirm local practice."
       ],
       "bibliographic_source_ids": [
         "S562",
@@ -1366,7 +1379,10 @@
         "weight-for-length",
         "hearing after screening",
         "middle ear fluid",
-        "Russia preventive examinations"
+        "Russia preventive examinations",
+        "Haemoglobin and ferritin under five",
+        "Middle ear fluid and words",
+        "Incidental patent foramen ovale in children"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1435,7 +1451,11 @@
         "S1307",
         "S1308",
         "S108",
-        "S1309"
+        "S1309",
+        "S1310",
+        "S100",
+        "S1313",
+        "S1314"
       ],
       "route_ids": [
         "pediatrics-care.care-development",
@@ -1456,7 +1476,8 @@
         "pediatrics-care.care-safe-infant-sleep",
         "pediatrics-care.care-vaccine-planner",
         "pediatrics-care.care-infant-development",
-        "pediatrics-care.care-missed-result"
+        "pediatrics-care.care-missed-result",
+        "pediatrics-care.incidental-pfo"
       ],
       "evaluation_ids": [
         "pediatrics-care.care-eval-12-15",
@@ -1490,14 +1511,20 @@
         "child-review.language-sample",
         "child-review.russia-polio",
         "child-review.russia-exam",
-        "child-review.vaccine-proof"
+        "child-review.vaccine-proof",
+        "child-review.care-feeding-check",
+        "child-review.care-senses-check",
+        "child-review.incidental-pfo-check"
       ],
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed. Birth assessment opinion abstract, registry methods, a Dutch cohort and selected 2026 Queensland diagnostic guidance.",
       "coverage_limits": [
         "Original surveillance and planning aids, not a licensed questionnaire, diagnostic milestone score or universal appointment calendar.",
         "UK, US and selected Russian programme examples are jurisdiction-specific. Recheck amendments, Serbian schedules, exact products and catch-up requirements at use.",
         "Assessment requires comparable measurements and a clinical review. A dated schedule or screening benchmark does not establish individual eligibility or completion.",
-        "Historical Apgar readings and one school outcome illustrate record limits. No retrospective HIE grading or individual prediction."
+        "Historical Apgar readings and one school outcome illustrate record limits. No retrospective HIE grading or individual prediction.",
+        "Haemoglobin and ferritin under five: selected evidence only, confirm local practice.",
+        "Middle ear fluid and words: selected evidence only, confirm local practice.",
+        "Incidental patent foramen ovale in children: selected evidence only, confirm local practice."
       ]
     },
     {
@@ -1614,7 +1641,8 @@
         "nootropic for enlarged ventricles",
         "head circumference velocity",
         "normal pressure hydrocephalus in children",
-        "historical neurosurgical opinion"
+        "historical neurosurgical opinion",
+        "MRI preparation versus completion"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1651,7 +1679,9 @@
         "S1286",
         "S1287",
         "S458",
-        "S1288"
+        "S1288",
+        "S1281",
+        "S1131"
       ],
       "route_ids": [
         "pediatric-neurosonography.compare-reports",
@@ -1671,7 +1701,8 @@
         "pediatric-neurosonography.product-label-mismatch",
         "child-review.growth-record",
         "child-review.headache",
-        "child-review.followup"
+        "child-review.followup",
+        "child-review.follow-up-check"
       ],
       "reading_depth": "Original English synthesis from selected guideline sections, primary measurement and outcome reports, formulation-specific labeling and trial registry fields. Actual reading and rights recorded per source.",
       "coverage_limits": [
@@ -1679,7 +1710,8 @@
         "Prenatal, preterm neonatal and postoperative evidence stays in its clinical setting. Practice and access depend on the treating service.",
         "Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.",
         "Synthetic behavior checks and source review support maintainership. No clinical validation.",
-        "General primary-care screening performance cannot estimate risk during specialist follow-up."
+        "General primary-care screening performance cannot estimate risk during specialist follow-up.",
+        "MRI preparation versus completion: selected evidence only, confirm local practice."
       ]
     },
     {
@@ -3487,12 +3519,12 @@
         "S1507",
         "S1508",
         "S1509",
-        "S1310",
-        "S1311",
-        "S1312",
-        "S1313",
-        "S1314",
-        "S1315",
+        "S1510",
+        "S1511",
+        "S1512",
+        "S1513",
+        "S1514",
+        "S1515",
         "S1316",
         "S368",
         "S967",

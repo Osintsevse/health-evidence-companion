@@ -85,3 +85,4 @@ Completed targeted assessments are in the six clinical chapters. The following a
 - POL-3. NCT05318157 links to Li 2026 despite no posted tabular results. S1486-S1488 separate preference allocation, start timing and the week-16 trial. Seek replication by sensitization pattern and follow-up off treatment.
 - DEV-1 to DEV-3. S1474 has conflicting upper bounds, both intervals include one. Reopen for an authoritative correction. S1477 remains a preprint. S1485 adds a retrospective treated comparison. Seek prospective discontinuation reasons and daily function.
 - QA-3. Reconciled the registry with the 0.21.0 branch. Use S1501-S1509 for the added cervical records and S3602-S3603 for the shared gallstone pages. Keep clinical review and installed-version checks separate.
+- QA-3 follow-up. Preserve pediatric S1310-S1315 from main. The six previously proposed cervical references now use S1510-S1515. Check IDs against the current registry before comparing older drafts.

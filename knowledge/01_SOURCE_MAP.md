@@ -11366,6 +11366,54 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
 
+### S1310 - WHO Guideline on haemoglobin cutoffs to define anaemia in individuals and populations
+- URL: https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf
+- Region: International
+- Reading status: WHO 2024. Tables 2-3, children aged 6-59 months
+- Purpose: Age at blood draw and haemoglobin cutoffs
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1311 - AAP Guidance for the Primary Care Provider in Identifying Infants With Biliary Atresia by 2-4 Weeks of Life
+- URL: https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2024-070077/1774919/pediatrics.2024070077.pdf
+- Region: United States
+- Reading status: AAP clinical report 2025, DOI 10.1542/peds.2024-070077. Routine visit flowchart and footnotes
+- Purpose: Direct bilirubin at the two to four week visit
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1312 - NHS Umbilical hernia
+- URL: https://www.nhs.uk/conditions/umbilical-hernia/
+- Region: England
+- Reading status: NHS public information. Child treatment and immediate action sections
+- Purpose: Umbilical hernia recognition and escalation
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1313 - NHS Glue ear
+- URL: https://www.nhs.uk/conditions/glue-ear/
+- Region: England
+- Reading status: NHS public information. Symptoms, assessment and persistence
+- Purpose: Hearing concerns with middle-ear effusion
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1314 - Saharan et al. Patent foramen ovale in children: Unique pediatric challenges and lessons learned from adult literature
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9280096/
+- Region: International
+- Reading status: Annals of Pediatric Cardiology 2022. Isolated asymptomatic PFO in children
+- Purpose: Separate incidental isolated PFO from associated disease
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1315 - Munns et al. Global Consensus Recommendations on Prevention and Management of Nutritional Rickets
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/
+- Region: International
+- Reading status: 2016 global consensus. Section 1.1, diagnostic basis
+- Purpose: Bound interpretation of isolated skeletal observations
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
 ### S1501 - Perkins et al., 2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors
 - URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7147428/pdf/
 - Region: United States
@@ -11438,7 +11486,7 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
 
-### S1310 - National Cancer Institute, Human Papillomavirus (HPV) Vaccine
+### S1510 - National Cancer Institute, Human Papillomavirus (HPV) Vaccine
 - URL: https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-vaccine-fact-sheet
 - Region: United States
 - Reading status: Read sections on prior infection or abnormal results, screening after vaccination and reuse notice.
@@ -11446,7 +11494,7 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
 
-### S1311 - Wentzensen et al., Self-Collected Vaginal Specimens for HPV Testing: Recommendations From the Enduring Consensus Cervical Cancer Screening and Management Guidelines Committee
+### S1511 - Wentzensen et al., Self-Collected Vaginal Specimens for HPV Testing: Recommendations From the Enduring Consensus Cervical Cancer Screening and Management Guidelines Committee
 - URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11939108/
 - Region: United States
 - Reading status: Read abstract, recommendation 6 and its surveillance rationale, plus limitations. Checked journal notice in the linked-publication PDF.
@@ -11454,7 +11502,7 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
 
-### S1312 - ASCCP Practice Advisory: Self Collection for Cervical Cancer Screening
+### S1512 - ASCCP Practice Advisory: Self Collection for Cervical Cancer Screening
 - URL: https://asccp.org/wp-content/uploads/2025/11/ASCCP-Practice-Advisory-Self-Collection-for-Cervical-Cancer-Screening-final-updated-10-2-25.pdf
 - Region: United States
 - Reading status: Read PDF opening sections on eligibility, sample differences, exclusions and follow-up logistics.
@@ -11462,7 +11510,7 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
 
-### S1313 - East Kent Hospitals, Large Loop Excision Transformation Zone (LLETZ): aftercare advice
+### S1513 - East Kent Hospitals, Large Loop Excision Transformation Zone (LLETZ): aftercare advice
 - URL: https://leaflets.ekhuft.nhs.uk/large-loop-excision-transformation-zone-lletz-aftercare-advice/html/
 - Region: England
 - Reading status: Read HTML on bleeding, discharge, infection concern, out-of-hours emergency care, review date and copyright.
@@ -11470,7 +11518,7 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
 
-### S1314 - ASCCP, Tips for Best Practices on Management of Abnormal Cervical Cancer Screening Tests in Pregnancy
+### S1514 - ASCCP, Tips for Best Practices on Management of Abnormal Cervical Cancer Screening Tests in Pregnancy
 - URL: https://www.asccp.org/clinical-practice/practice-pearls/tips-for-best-practices-on-management-of-abnormal-cervical-cancer-screening-tests-in-pregnancy/
 - Region: United States
 - Reading status: Read practice pearl on pregnancy colposcopy, biopsy, surveillance intervals, indications for reassessment and postpartum evaluation.
@@ -11478,7 +11526,7 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
 
-### S1315 - ASCCP Statement on HPV Vaccination
+### S1515 - ASCCP Statement on HPV Vaccination
 - URL: https://www.asccp.org/asccp-statement-on-hpv-vaccination-10-22-2025/
 - Region: United States
 - Reading status: Read dated society statement, adult shared decision-making and adjuvant vaccination paragraphs.
