@@ -1244,7 +1244,9 @@
         "overlapping supplements",
         "Direct bilirubin in early infancy",
         "Possible nutritional rickets",
-        "Umbilical swelling in children"
+        "Umbilical swelling in children",
+        "Urine bag specimens and mixed growth",
+        "Fever medicines across caregivers"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1300,7 +1302,9 @@
         "S1294",
         "S1311",
         "S1312",
-        "S1315"
+        "S1315",
+        "S3611",
+        "S3612"
       ],
       "route_ids": [
         "pediatrics-acute.pediatrics-acute-fever",
@@ -1351,7 +1355,9 @@
         "child-review.head-return",
         "child-review.pediatrics-acute-jaundice-check",
         "child-review.pediatrics-acute-limp-check",
-        "child-review.umbilical-check"
+        "child-review.umbilical-check",
+        "child-review.urine_bag",
+        "child-review.fever_meds"
       ],
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed.",
       "coverage_limits": [
@@ -1361,7 +1367,9 @@
         "Hip screening pathways depend on setting. No sonographic grading, poisoning calculation, home injury clearance or pediatric dose transfer.",
         "Direct bilirubin in early infancy: selected evidence only, confirm local practice.",
         "Possible nutritional rickets: selected evidence only, confirm local practice.",
-        "Umbilical swelling in children: selected evidence only, confirm local practice."
+        "Umbilical swelling in children: selected evidence only, confirm local practice.",
+        "Urine bag specimens and mixed growth: selected evidence, no individual clearance.",
+        "Fever medicines across caregivers: selected evidence, no individual clearance."
       ],
       "bibliographic_source_ids": [
         "S562",
@@ -1401,7 +1409,10 @@
         "Russia preventive examinations",
         "Haemoglobin and ferritin under five",
         "Middle ear fluid and words",
-        "Incidental patent foramen ovale in children"
+        "Incidental patent foramen ovale in children",
+        "White pupil and eye alignment",
+        "Recurrent ear infections versus persistent fluid",
+        "Window falls and furniture tip-overs"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1474,7 +1485,10 @@
         "S1310",
         "S100",
         "S1313",
-        "S1314"
+        "S1314",
+        "S3609",
+        "S3610",
+        "S3613"
       ],
       "route_ids": [
         "pediatrics-care.care-development",
@@ -1533,7 +1547,10 @@
         "child-review.vaccine-proof",
         "child-review.care-feeding-check",
         "child-review.care-senses-check",
-        "child-review.incidental-pfo-check"
+        "child-review.incidental-pfo-check",
+        "child-review.white_pupil",
+        "child-review.ear_episodes",
+        "child-review.window_falls"
       ],
       "reading_depth": "Original targeted synthesis excluding sources with explicit unverified AI-use restrictions. Source-review.json records actual page/section/abstract/indexed access, versions, jurisdiction, rights and remaining limits. No full pediatric course or systematic review is claimed. Birth assessment opinion abstract, registry methods, a Dutch cohort and selected 2026 Queensland diagnostic guidance.",
       "coverage_limits": [
@@ -1543,7 +1560,10 @@
         "Historical Apgar readings and one school outcome illustrate record limits. No retrospective HIE grading or individual prediction.",
         "Haemoglobin and ferritin under five: selected evidence only, confirm local practice.",
         "Middle ear fluid and words: selected evidence only, confirm local practice.",
-        "Incidental patent foramen ovale in children: selected evidence only, confirm local practice."
+        "Incidental patent foramen ovale in children: selected evidence only, confirm local practice.",
+        "White pupil and eye alignment: selected evidence, no individual clearance.",
+        "Recurrent ear infections versus persistent fluid: selected evidence, no individual clearance.",
+        "Window falls and furniture tip-overs: selected evidence, no individual clearance."
       ]
     },
     {
@@ -1661,7 +1681,8 @@
         "head circumference velocity",
         "normal pressure hydrocephalus in children",
         "historical neurosurgical opinion",
-        "MRI preparation versus completion"
+        "MRI preparation versus completion",
+        "Rapid MRI and ventricular monitoring"
       ],
       "age_scope": {
         "minimum_months": 0,
@@ -1700,7 +1721,8 @@
         "S458",
         "S1288",
         "S1281",
-        "S1131"
+        "S1131",
+        "S3608"
       ],
       "route_ids": [
         "pediatric-neurosonography.compare-reports",
@@ -1721,7 +1743,8 @@
         "child-review.growth-record",
         "child-review.headache",
         "child-review.followup",
-        "child-review.follow-up-check"
+        "child-review.follow-up-check",
+        "child-review.fast_scan"
       ],
       "reading_depth": "Original English synthesis from selected guideline sections, primary measurement and outcome reports, formulation-specific labeling and trial registry fields. Actual reading and rights recorded per source.",
       "coverage_limits": [
@@ -1730,7 +1753,8 @@
         "Treatment proposals require age-, formulation-, diagnosis- and outcome-specific evidence. No individualized treatment or prognosis.",
         "Synthetic behavior checks and source review support maintainership. No clinical validation.",
         "General primary-care screening performance cannot estimate risk during specialist follow-up.",
-        "MRI preparation versus completion: selected evidence only, confirm local practice."
+        "MRI preparation versus completion: selected evidence only, confirm local practice.",
+        "Rapid MRI and ventricular monitoring: selected evidence, no individual clearance."
       ]
     },
     {

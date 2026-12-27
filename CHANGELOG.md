@@ -7,6 +7,8 @@
 
 ## 0.22.0 - Unreleased
 
+- Clarify six pediatric decisions involving ventricular monitoring, hearing, vision, urine sampling, fever medicines and home fall prevention.
+
 - Audit trial populations, follow-up and treatment uncertainty across reproductive care, eczema, pollen allergy, gallbladder disorders and neurodevelopment. Add decision-specific test cases and accessible examination planning.
 - Keep the full reading records in the linked JSON registry and maintain the source index. Validate ZIP members against one snapshot of the allowlist.
 - Expand endometriosis and add CIN 2, eczema, biliary disorders, weed pollen allergy, autism and ADHD. Distinguish country-specific products, overlapping symptoms and emergency escalation.

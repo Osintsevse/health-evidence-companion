@@ -96,6 +96,17 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(len([line for line in packed.splitlines() if b'"qualified_id"' in line]),
                          len(json.loads(raw)['records']))
 
+    def test_upload_maps_and_policy_keep_all_records(self):
+        from build_platforms import upload_bytes
+        for name in ('knowledge-search-map.json', 'source-use-policy.json'):
+            with self.subTest(name=name):
+                rel = Path('skills/health-explain/references') / name
+                raw = (self.root / rel).read_bytes()
+                packed = upload_bytes(self.root, rel)
+                self.assertLess(len(packed), len(raw))
+                self.assertEqual(json.loads(packed), json.loads(raw))
+                self.assertEqual((self.root / rel).read_bytes(), raw)
+
     def test_source_archive_matches_reviewed_manifest(self):
         report = build(self.root)
         with zipfile.ZipFile(self.root / 'dist' / f"health-evidence-companion-{report['version']}-source.zip") as archive:

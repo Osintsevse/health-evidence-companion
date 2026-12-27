@@ -4515,7 +4515,8 @@
       "id": "pediatrics-acute.pediatrics-acute-fever",
       "title": "Under-five fever with age-specific risk",
       "triggers": [
-        "Fever birth-59 months"
+        "Fever birth-59 months",
+        "Fever medicines across caregivers"
       ],
       "minimum_context": [
         "Exact chronological age",
@@ -4526,7 +4527,8 @@
         "Assess whole child and trajectory",
         "Suitable verified medicine only for distress",
         "Five days or more: prompt clinical review",
-        "Under3m >=38 C or 3-6m >=39 C: urgent age-specific assessment; latest UK NHS urgent-help page directs emergency care"
+        "Under3m >=38 C or 3-6m >=39 C: urgent age-specific assessment; latest UK NHS urgent-help page directs emergency care",
+        "Check hydration and reconcile ingredients, strength, amount and caregiver times before another dose."
       ],
       "avoid": [
         "Temperature-only triage",
@@ -4535,12 +4537,14 @@
         "Copied traffic-light score"
       ],
       "escalation": [
-        "Emergency for altered responsiveness, severe breathing, abnormal colour or concerning rash/neck symptoms"
+        "Emergency for altered responsiveness, severe breathing, abnormal colour or concerning rash/neck symptoms",
+        "Immediate professional advice for possible extra paracetamol even without symptoms."
       ],
       "source_ids": [
         "S548",
         "S565",
-        "S549"
+        "S549",
+        "S3612"
       ]
     },
     {
@@ -4716,7 +4720,8 @@
       "triggers": [
         "Dysuria/frequency",
         "New accidents",
-        "Fever with urinary/abdominal symptoms"
+        "Fever with urinary/abdominal symptoms",
+        "Urine bag specimens and mixed growth"
       ],
       "minimum_context": [
         "Age",
@@ -4728,7 +4733,8 @@
         "Prompt clinical assessment",
         "Explain targeted sample/testing",
         "Ask service about needed urine sample; deterioration must not wait for home collection",
-        "No self-ordered universal imaging package"
+        "No self-ordered universal imaging package",
+        "Check collection method and culture separately from the dipstick. Avoid diagnosis from a positive bag sample."
       ],
       "avoid": [
         "Adult pharmacy eligibility",
@@ -4738,10 +4744,12 @@
         "Broad panel"
       ],
       "escalation": [
-        "Emergency for systemic deterioration or painful inability to urinate"
+        "Emergency for systemic deterioration or painful inability to urinate",
+        "Do not delay assessment of an ill infant to collect urine."
       ],
       "source_ids": [
-        "S471"
+        "S471",
+        "S3611"
       ]
     },
     {
@@ -5461,7 +5469,9 @@
         "failed preschool screen",
         "Normal emissions with ongoing concern",
         "Middle ear effusion",
-        "Middle ear fluid and words"
+        "Middle ear fluid and words",
+        "White pupil and eye alignment",
+        "Recurrent ear infections versus persistent fluid"
       ],
       "minimum_context": [
         "age",
@@ -5476,7 +5486,9 @@
         "Ask for hearing assessment and relevant developmental support.",
         "Explain AAPOS preschool age bands and professional testing; localize programme.",
         "Refer persistent concerns to pediatric audiology while pursuing language and developmental support.",
-        "Check hearing concerns now and ask about specific skill loss."
+        "Check hearing concerns now and ask about specific skill loss.",
+        "Separate acuity, refraction and alignment. Check for a white pupil.",
+        "Track fluid separately per ear and distinguish missing examinations from resolution."
       ],
       "avoid": [
         "Dismissal as disobedience",
@@ -5488,7 +5500,9 @@
       ],
       "escalation": [
         "Failed screen or persistent concerns: professional assessment; sudden deterioration: acute pathway.",
-        "Immediate medical assessment for sudden hearing loss even if wax or fluid is suspected."
+        "Immediate medical assessment for sudden hearing loss even if wax or fluid is suspected.",
+        "Urgent eye assessment for a white pupillary reflection, including a photograph.",
+        "Seek assessment now for new hearing concerns regardless of elapsed time."
       ],
       "source_ids": [
         "S588",
@@ -5501,7 +5515,9 @@
         "S557",
         "S574",
         "S1313",
-        "S575"
+        "S575",
+        "S3609",
+        "S3610"
       ]
     },
     {
@@ -5547,7 +5563,8 @@
         "childproofing",
         "well-child visit",
         "vaccine catch-up",
-        "medical check-up panel"
+        "medical check-up panel",
+        "Window falls and furniture tip-overs"
       ],
       "minimum_context": [
         "country",
@@ -5558,7 +5575,8 @@
       "actions": [
         "Briefly address water, batteries/magnets, medicines, falls and burn hazards.",
         "Use actual national calendar/version and vaccination professional for reconciliation.",
-        "Prepare a focused appointment agenda; investigations need indication."
+        "Prepare a focused appointment agenda; investigations need indication.",
+        "Check guards, emergency escape and furniture anchoring. A screen alone is inadequate."
       ],
       "avoid": [
         "Universal US schedule",
@@ -5567,11 +5585,13 @@
         "Saving records without authorization"
       ],
       "escalation": [
-        "Actual ingestion/injury/drowning: acute pathway immediately."
+        "Actual ingestion/injury/drowning: acute pathway immediately.",
+        "Assess a current injury before discussing prevention."
       ],
       "source_ids": [
         "S592",
-        "S579"
+        "S579",
+        "S3613"
       ]
     },
     {
@@ -6319,7 +6339,8 @@
         "Head growth percentile crossing",
         "Prior surgical decision",
         "Normal pressure hydrocephalus label",
-        "MRI preparation versus completion"
+        "MRI preparation versus completion",
+        "Rapid MRI and ventricular monitoring"
       ],
       "minimum_context": [
         "Dated head-growth measurements with chart and method",
@@ -6335,7 +6356,8 @@
         "Explain how the clinical question and ultrasound window affect the clinician's choice of modality.",
         "Separate direct, copied and estimated head measurements. Verify the time interval.",
         "Distinguish proposed follow-up from the actual report.",
-        "Verify the signed result and follow facility-specific fasting instructions."
+        "Verify the signed result and follow facility-specific fasting instructions.",
+        "Separate initial diagnostic imaging from size surveillance. Confirm protocol scope and urgency."
       ],
       "avoid": [
         "Assuming family or birth history establishes cause",
@@ -6346,7 +6368,7 @@
         "An earlier decision against surgery as discharge",
         "Do not infer resolution from an omitted finding."
       ],
-      "escalation": "Reassess verified head-growth acceleration or new symptoms despite earlier stable imaging. Suspected shunt complication follows urgent specialist or emergency guidance.",
+      "escalation": "Reassess verified head-growth acceleration or new symptoms despite earlier stable imaging. Suspected shunt complication follows urgent specialist or emergency guidance. New impaired arousal or abrupt gait change with vomiting requires emergency assessment.",
       "source_ids": [
         "S616",
         "S634",
@@ -6358,7 +6380,9 @@
         "S1288",
         "S941",
         "S1281",
-        "S1131"
+        "S1131",
+        "S3608",
+        "S622"
       ]
     },
     {

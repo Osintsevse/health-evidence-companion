@@ -154,6 +154,16 @@ With an umbilical hernia seek emergency care for persistent severe abdominal pai
 
 The global consensus combines history, examination and biochemical assessment with radiographic confirmation of nutritional rickets. Ask about diet, calcium and vitamin D sources, pain and changes in limb shape or function. An unseen ossification centre or open fontanelle alone cannot establish rickets or justify a supplement increase. This does not call for routine radiographs. Acute refusal to bear weight follows the urgent limp pathway. S1315 S559
 
+### Urine bag specimens and mixed growth
+
+Separate the reason for testing, collection method, timing relative to antibiotics, dipstick, microscopy and culture. A positive urine bag specimen cannot confirm a pediatric UTI. Mixed growth may reflect contamination. A negative nitrite result alone cannot exclude infection. Ask the clinician whether a better collected specimen is needed. Preserve symptoms and clinical urgency. Never delay urgent care for home collection or count duplicate results as recurrent infection. S3611
+
+### Fever medicines across caregivers
+
+Address the child's condition first. For distress check local product suitability. Avoid ibuprofen in dehydration or chickenpox. Do not alternate ibuprofen and paracetamol without professional direction. Difficulty waking or breathing requires emergency help. S548
+
+Reconcile active ingredients across formulations, concentration, amount actually given, time and caregiver before another dose. Use the supplied measuring device. A possible extra paracetamol dose needs immediate professional advice. Do not wait for symptoms or calculate a safe dose from a volume alone. S3612
+
 ## Source register
 
 - S548: [High temperature (fever) in children](https://www.nhs.uk/symptoms/fever-in-children/). relevant_sections_opened_and_read
@@ -206,3 +216,8 @@ The global consensus combines history, examination and biochemical assessment wi
 - S1311: [AAP Guidance for the Primary Care Provider in Identifying Infants With Biliary Atresia by 2-4 Weeks of Life](https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2024-070077/1774919/pediatrics.2024070077.pdf). Routine visit flowchart and footnotes
 - S1312: [NHS Umbilical hernia](https://www.nhs.uk/conditions/umbilical-hernia/). Child treatment and immediate action sections
 - S1315: [Munns et al. Global Consensus Recommendations on Prevention and Management of Nutritional Rickets](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/). Section 1.1, diagnostic basis
+
+### Pediatric decision evidence, December 2026
+
+- S3611: [Children’s Health Queensland. Urinary tract infection – Emergency management in children](https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/urinary-tract-infection?pfstyle=wp). Urine sampling table, dipstick limitations, mixed growth
+- S3612: [NHS How and when to give paracetamol for children](https://www.nhs.uk/medicines/paracetamol-for-children/how-and-when-to-give-paracetamol-for-children/). Liquid measurement and extra dose advice

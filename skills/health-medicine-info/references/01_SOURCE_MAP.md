@@ -12950,6 +12950,54 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-27
 - Active-use disposition: not_determined (not a permission grant)
 
+### S3608 - Krämer et al. Clinical Utility of Rapid-Sequence Magnetic Resonance Imaging (rMRI) in Pediatric Neurosurgery: Enhancing Assessment of Hydrocephalic Changes
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13205117/
+- Region: Germany
+- Reading status: Children 2026 13(5) 699, DOI 10.3390/children13050699. Methods, indication mix, results, limitations 3.2 and declarations
+- Purpose: Separate ventricular monitoring from diagnostic exclusion
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3609 - NHS Symptoms of retinoblastoma
+- URL: https://www.nhs.uk/conditions/retinoblastoma/symptoms/
+- Region: England
+- Reading status: NHS public information. White pupil in photographs and urgent assessment
+- Purpose: Identify a referral signal without diagnosing from a photo
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3610 - NHS Squint
+- URL: https://www.nhs.uk/conditions/squint/
+- Region: England
+- Reading status: NHS public information. When to get advice about persistent or intermittent deviation
+- Purpose: Age-specific alignment review
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3611 - Children’s Health Queensland. Urinary tract infection – Emergency management in children
+- URL: https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/urinary-tract-infection?pfstyle=wp
+- Region: Australia
+- Reading status: CHQ-GDL-60026 v3.0, effective 2023-02-21. Urine sampling table, dipstick limitations, mixed growth
+- Purpose: Specimen reliability and interpretation
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3612 - NHS How and when to give paracetamol for children
+- URL: https://www.nhs.uk/medicines/paracetamol-for-children/how-and-when-to-give-paracetamol-for-children/
+- Region: England
+- Reading status: NHS public information. Liquid measurement and extra dose advice
+- Purpose: Seek help for possible excess paracetamol
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3613 - US Consumer Product Safety Commission. Childproofing Your Home: Several Safety Devices to Help Protect Your Children from Home Hazards
+- URL: https://www.cpsc.gov/s3fs-public/252ChildproofingYourHome32123.pdf
+- Region: United States
+- Reading status: CPSC publication 252. Items 2-4, window guards, escape access and anchoring
+- Purpose: Prevent home falls and tip-overs
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
 ### S1520 - Choi et al. — Recurrence, Reoperation, Pregnancy Rates, and Risk Factors for Recurrence after Ovarian Endometrioma Surgery: Long-Term Follow-Up of 756 Women
 - URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9971436/
 - Region: South Korea
