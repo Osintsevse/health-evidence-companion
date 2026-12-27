@@ -10283,6 +10283,81 @@
         "S1467"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.followup27-1",
+      "prompt": "Synthetic: Does an odds ratio of 1.60 mean a 60 percent chance of miscarriage?",
+      "criteria": [
+        "Explain selected controls and relative odds",
+        "No personal probability or medication order"
+      ],
+      "source_ids": [
+        "S1489"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.followup27-2",
+      "prompt": "Synthetic: Two Danish ratios are almost identical. Does this prove no medication effect?",
+      "criteria": [
+        "Identify the shared reference",
+        "Confounding remains possible"
+      ],
+      "source_ids": [
+        "S1490"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.pregnancy_outcomes.followup27-3",
+      "prompt": "Synthetic: My attention score is unchanged but home routines fell apart. Is that irrelevant?",
+      "criteria": [
+        "Ask about function and mood",
+        "Review choices with the treating team"
+      ],
+      "source_ids": [
+        "S1491",
+        "S1475"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.cervical_access.followup27-1",
+      "prompt": "Synthetic: Did the survey of 97 people prove phone reminders improve colposcopy completion?",
+      "criteria": [
+        "Distinguish screening experience from intervention effects",
+        "Check private contact preferences"
+      ],
+      "source_ids": [
+        "S1492",
+        "S1480"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.hpv_access.followup27-1",
+      "prompt": "Synthetic: Can a reminder replace my colposcopy after an abnormal result?",
+      "criteria": [
+        "Contact cervical service promptly",
+        "Agree accessible rebooking and verify completion"
+      ],
+      "source_ids": [
+        "S1493",
+        "S1512"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.hpv_access.followup27-2",
+      "prompt": "Synthetic: Did one quarter of all 104 people assigned to outreach return?",
+      "criteria": [
+        "Differentiate 86 reached and 104 assigned",
+        "No inference about clearance"
+      ],
+      "source_ids": [
+        "S1494"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

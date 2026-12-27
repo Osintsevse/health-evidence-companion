@@ -68,6 +68,14 @@ Start by identifying the task. Routine screening of an asymptomatic person at av
 
 **Access.** Ask what would help. Discuss communication preferences, a support person, accessible positioning, a smaller speculum where suitable and an agreed stop signal. Pause for pain and respect withdrawal of consent. If a necessary visit cannot be completed, contact the service promptly to agree a supported alternative and name who will arrange follow-up. S1320 S1512
 
+## Missed colposcopy and return after treatment
+
+Clarify what was missed and who will arrange the next clinical step. Contact the referring or cervical service promptly for an outstanding abnormal result. Agree a private contact method, whether messages may be left and a fallback if contact fails. Check whether the person needs help rebooking, arranging transport or agreeing exam adjustments. Confirm attendance, completion and receipt of results separately. A reminder alone cannot establish any of them. [S1320, S1512, S1493, S1494]
+
+A Cornwall colposcopy service compared telephone contact 12–24 hours before the appointment, including an offer to reschedule, with no such contact. The abstract reports 91% versus 69% attendance. The difference is about 22 percentage points. This single-service study does not isolate the effect of a reminder from rescheduling or establish a preferred format for autistic people. [S1493]
+
+A Cameroon screen-and-treat program studied a different problem. Participants had missed follow-up after treatment based on visual screening. After an initial ballot, serial-number parity determined assignment. Of 104 assigned to phone and text outreach, 18 could not be reached. At six months, 22 of 86 reached participants returned, compared with 6 of 99 controls. Counting all 18 as nonreturners would yield 22/104 (21.2%) instead of 22/86 (25.6%). This is a sensitivity calculation. Neither proportion establishes lesion clearance or a safe interval for surveillance after biopsy-confirmed CIN 2. [S1494]
+
 ## When cervical precancer and endometriosis coexist
 
 Separate prevention of pregnancy, management of pain or heavy bleeding and the cervical treatment plan. Ask which method or medicine is proposed, whether an intrauterine device (IUD) is already in place, whether pregnancy is possible and whether the cause of abnormal bleeding is known. S369 S1501 S1333

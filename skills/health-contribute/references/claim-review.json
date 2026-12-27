@@ -13599,6 +13599,216 @@
       "focus_start": 167,
       "focus_end": 321,
       "review_sha256": "4f92683dca35b9fedaf62b9c66b576bfe6d7ed738f7199891014624829cb02be"
+    },
+    {
+      "claim_id": "neurodevelopment.miscarriage-odds",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Miscarriage, medication changes and functioning during pregnancy",
+      "passage_sha256": "bd00787814e5f0b42d93c83e6c31b859348561b30476965773cfac989c11bfaf",
+      "applicability": "Norwegian register sample with ADHD.",
+      "sources": [
+        {
+          "source_id": "medical:S1489",
+          "relation": "supports",
+          "version": "Srinivas et al. Attention-deficit hyperactivity disorder medication use in pregnancy and risk of miscarriage, Br J Psychiatry, online 2025, DOI 10.1192/bjp.2025.10467",
+          "location": "Abstract, Methods and Results, any medication exposure",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "No full-text audit of time matching, disease severity or exposure windows. Dispensing may differ from use.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41199455/",
+          "catalog_sha256": "32abedec1f2c6edf4697ae8934655009ca9688bd115b5943ba7deabf0d946096",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/41199455/",
+          "verified_location": "Abstract, Methods and Results, any medication exposure",
+          "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+          "focus_start": 169,
+          "focus_end": 299
+        }
+      ],
+      "section_sha256": "b40d18f709e2e0bbc01fee579f88240aead09fc22319863ad8716c9ba048fac4",
+      "focus_start": 169,
+      "focus_end": 299,
+      "review_sha256": "a0c9ca281df2c07112e684afbd38197f740e9c2d06799227d41fbbf4a5551288"
+    },
+    {
+      "claim_id": "neurodevelopment.miscarriage-reference",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Miscarriage, medication changes and functioning during pregnancy",
+      "passage_sha256": "58f57e2cfc78ae5703b3b5038335fbb1ae91ff373531e5ee7ab074056ce47a07",
+      "applicability": "Danish cohort with a common reference.",
+      "sources": [
+        {
+          "source_id": "medical:S1490",
+          "relation": "supports",
+          "version": "Bro et al. Adverse pregnancy outcomes after exposure to methylphenidate or atomoxetine during pregnancy, 2015, DOI 10.2147/clep.s72906",
+          "location": "Abstract, Results, relative risks for spontaneous abortion",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "Combined exposures, small groups and a different pregnancy-loss definition. No head-to-head estimate.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/",
+          "catalog_sha256": "816ca7949d71b95a2008f669da5663639bf75c95e27165f91c63645deef86330",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/",
+          "verified_location": "Abstract, Results, relative risks for spontaneous abortion",
+          "terms_url": "https://europepmc.org/articles/PMC4317061",
+          "focus_start": 103,
+          "focus_end": 262
+        }
+      ],
+      "section_sha256": "b40d18f709e2e0bbc01fee579f88240aead09fc22319863ad8716c9ba048fac4",
+      "focus_start": 103,
+      "focus_end": 262,
+      "review_sha256": "a8e4a016572ff44e380ce0642547eb1d514f929451e2cb5b60238ed09f9a3f06"
+    },
+    {
+      "claim_id": "neurodevelopment.family-function",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Miscarriage, medication changes and functioning during pregnancy",
+      "passage_sha256": "98b21dc0ce614a06f4028a9b9c321f22850231f4e31bfe85229ebbdb2d14a664",
+      "applicability": "Small prospective observational study.",
+      "sources": [
+        {
+          "source_id": "medical:S1491",
+          "relation": "supports",
+          "version": "Baker et al. The Course of ADHD during Pregnancy, J Atten Disord 2022, DOI 10.1177/1087054720975864",
+          "location": "Europe PMC MED/33307923, abstract Methods and Results",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "Only 25 analyzed. No random assignment or confirmed treatment effect. Subgroup counts and attrition not verified.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33307923/",
+          "catalog_sha256": "f61e7271865d9e371e5de8b593c71fe197ea70bb617e0e1863877adc36b6bc08",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/33307923/",
+          "verified_location": "Europe PMC MED/33307923, abstract Methods and Results",
+          "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+          "focus_start": 26,
+          "focus_end": 281
+        }
+      ],
+      "section_sha256": "b40d18f709e2e0bbc01fee579f88240aead09fc22319863ad8716c9ba048fac4",
+      "focus_start": 26,
+      "focus_end": 281,
+      "review_sha256": "21f14d429af7da1e96680aae204402179a70bd3bbeff8523e6d791026aaac6eb"
+    },
+    {
+      "claim_id": "neurodevelopment.screening-experience",
+      "topic_ids": [
+        "neurodevelopment"
+      ],
+      "module": "NEURODEVELOPMENT.md",
+      "heading": "Accessible cervical appointments and ongoing consent",
+      "passage_sha256": "c6c3a19ebe338aaa78f6d87bde4735cc78969b952b02fb8e4d9ee02b7e2204b9",
+      "applicability": "Self-report by people living independently.",
+      "sources": [
+        {
+          "source_id": "medical:S1492",
+          "relation": "supports",
+          "version": "Murdoch et al. Exploring Autistic People’s Experiences of and Attitudes Towards Cervical Screening, 2026, DOI 10.1177/13623613261439937",
+          "location": "Design, Participants, Measures, Discussion",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Online cross-sectional self-report. Independent living and self-consent restrict applicability. No colposcopy intervention tested.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/",
+          "catalog_sha256": "21a5e2af89b060bdd0b0dad49ecc7e745fae52b08674cc9ef20f6067175baf82",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/",
+          "verified_location": "Design, Participants, Measures, Discussion",
+          "terms_url": "https://europepmc.org/articles/PMC13287507",
+          "focus_start": 0,
+          "focus_end": 187
+        }
+      ],
+      "section_sha256": "eb4e59354863c738261f43b7ca9c809a75ceb758bb80454999e8e9c812e3b96a",
+      "focus_start": 0,
+      "focus_end": 187,
+      "review_sha256": "7d9392967ddaf851ffee8d56ebd2fded6cd6db02cc7b9fa38314c10313b1e822"
+    },
+    {
+      "claim_id": "cervical-precancer.previsit-contact",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Missed colposcopy and return after treatment",
+      "passage_sha256": "baa595b964751b736be51b5409cc1a35e4cad4ab01ef06215f38d5274cf11309",
+      "applicability": "Cornwall colposcopy appointments.",
+      "sources": [
+        {
+          "source_id": "medical:S1493",
+          "relation": "supports",
+          "version": "Oladipo et al. Preclinic appointment telephone contact and colposcopy attendance, 2007, DOI 10.1097/01.lgt.0000236970.35125.4b",
+          "location": "Abstract, Materials and Methods and Results",
+          "checked_on": "2026-12-27",
+          "reading_depth": "abstract",
+          "limits": "Older single service. Arm sizes unavailable in the abstract. No autism subgroup or treatment outcome established.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17194949/",
+          "catalog_sha256": "23771ab29d7aac40a8baa3ee235910ef29c6055ceeba3d5a03aece72c9e2cf1b",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pubmed.ncbi.nlm.nih.gov/17194949/",
+          "verified_location": "Abstract, Materials and Methods and Results",
+          "terms_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+          "focus_start": 0,
+          "focus_end": 196
+        }
+      ],
+      "section_sha256": "a9e7ffbba8f9f15484a9ce96ed5855fd2bf0d10eac11632038479771644165f2",
+      "focus_start": 0,
+      "focus_end": 196,
+      "review_sha256": "ea6343d11ec4dd0d7a3eceabc36257a7b617798ee9863dbac0bd17a4cac7f1d7"
+    },
+    {
+      "claim_id": "cervical-precancer.outreach-loss",
+      "topic_ids": [
+        "cervical-precancer"
+      ],
+      "module": "CERVICAL_PRECANCER.md",
+      "heading": "Missed colposcopy and return after treatment",
+      "passage_sha256": "ae9ae12a35425a852b5c45445d476964cb3ffc7b06d7b9f1b718bc74828088b8",
+      "applicability": "Posttreatment outreach after visual screening.",
+      "sources": [
+        {
+          "source_id": "medical:S1494",
+          "relation": "supports",
+          "version": "Nkfusai et al. Telephone reminders after treatment for cervical precancer in Cameroon, 2025, DOI 10.1016/j.gore.2025.101745",
+          "location": "Randomization, Description of the study population and study arms, Figure 1, adherence results at six months",
+          "checked_on": "2026-12-27",
+          "reading_depth": "primary_sections",
+          "limits": "Screen-and-treat after positive visual testing. Allocation by serial number after a ballot, 18 unreachable, no autism-specific or CIN 2 histology comparison.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/",
+          "catalog_sha256": "66aad0c04ca5be69a3dc7e71d33650d0c77b14dbfe21949bc8ee517d7f640f42",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-27",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/",
+          "verified_location": "Randomization, Description of the study population and study arms, Figure 1, adherence results at six months",
+          "terms_url": "https://europepmc.org/articles/PMC12041788",
+          "focus_start": 211,
+          "focus_end": 366
+        }
+      ],
+      "section_sha256": "a9e7ffbba8f9f15484a9ce96ed5855fd2bf0d10eac11632038479771644165f2",
+      "focus_start": 211,
+      "focus_end": 366,
+      "review_sha256": "ea17e2570a0d121c3b365d1d8288fb454ac0daa0a8f59ed45f58c886a417ac8a"
     }
   ]
 }

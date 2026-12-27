@@ -4637,7 +4637,7 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "25f781cb6f50d76a8e338ac0a43305d5dd9f93f84c77713456f2d85479ae0884",
+      "content_sha256": "a5bd11a266c21e209c06041ff0f4693fbaa9ae0e8c1e764b8c645cc262ea7a35",
       "kind": "navigation",
       "assessment": "Maps topics, evidence records, routes and scenarios after adding the specialty chapters.",
       "remaining": "Counts indicate navigation coverage only. The target sources and populations still need review."
@@ -10637,7 +10637,7 @@
     {
       "section_id": "a09458b3af972046c6c96f80",
       "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
-      "content_sha256": "fab075b58fbfc23112405ed5d645045457f248de1222735c65b30861562f84b3",
+      "content_sha256": "0256783414592de6323786aaff9340bb6159a0452db781ed830c9012b7b433a2",
       "kind": "clinical",
       "assessment": "Distinguishes maternal and child outcomes across exposure windows and products.",
       "remaining": "Residual confounding, dispensing versus use and individual function limit transfer."
@@ -10661,7 +10661,7 @@
     {
       "section_id": "2ff6d770e46c47d7b01c0ab0",
       "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
-      "content_sha256": "948636f974a3186730ffa7db84f4631941c6d59c73ebc8995e4661e474196e9d",
+      "content_sha256": "eb4e59354863c738261f43b7ca9c809a75ceb758bb80454999e8e9c812e3b96a",
       "kind": "clinical",
       "assessment": "Connects sensory preferences, communication and ongoing consent to visit planning.",
       "remaining": "Personal preferences and local procedures require direct confirmation."
@@ -10705,6 +10705,22 @@
       "assessment": "Distinguishes reported treatment preference from registry allocation and separates timing from immunotherapy restart.",
       "remaining": "Registration inconsistencies, selective follow-up and timing equivalence remain unresolved.",
       "content_sha256": "1c1c8fe86a265fa683ff9674a723cf59b4d292549b68240e433bac98c69a91a8"
+    },
+    {
+      "section_id": "40a6a86ade3deb6eed893b92",
+      "canonical_module": "knowledge/clinical/CERVICAL_PRECANCER.md",
+      "content_sha256": "a9e7ffbba8f9f15484a9ce96ed5855fd2bf0d10eac11632038479771644165f2",
+      "kind": "clinical",
+      "assessment": "Separates previsit contact from delayed outreach and tracks who returned.",
+      "remaining": "No autism-specific comparison or clearance assessment."
+    },
+    {
+      "section_id": "fafb4a9dbc27509cbd547d1a",
+      "canonical_module": "knowledge/clinical/NEURODEVELOPMENT.md",
+      "content_sha256": "b40d18f709e2e0bbc01fee579f88240aead09fc22319863ad8716c9ba048fac4",
+      "kind": "clinical",
+      "assessment": "Contrasts loss definitions, reference groups, symptom ratings and functioning.",
+      "remaining": "Abstract-level estimates do not establish causation or an individual treatment choice."
     }
   ]
 }

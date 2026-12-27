@@ -3543,7 +3543,9 @@
         "S1458",
         "S1459",
         "S1460",
-        "S1461"
+        "S1461",
+        "S1493",
+        "S1494"
       ],
       "route_ids": [
         "cervical-precancer.report_grade",
@@ -3591,7 +3593,9 @@
         "cervical-precancer.post_treatment_sampling.case-2",
         "cervical-precancer.eczema_exposure.case-1",
         "cervical-precancer.eczema_exposure.case-2",
-        "cervical-precancer.home_devices.audit27"
+        "cervical-precancer.home_devices.audit27",
+        "cervical-precancer.hpv_access.followup27-1",
+        "cervical-precancer.hpv_access.followup27-2"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -4073,7 +4077,11 @@
         "S1484",
         "S1407",
         "S368",
-        "S1485"
+        "S1485",
+        "S1489",
+        "S1490",
+        "S1491",
+        "S1492"
       ],
       "route_ids": [
         "neurodevelopment.urgent",
@@ -4151,7 +4159,11 @@
         "neurodevelopment.adult_combined.case-1",
         "neurodevelopment.adult_combined.case-2",
         "neurodevelopment.adult_combined.case-3",
-        "neurodevelopment.adult_combined.audit27"
+        "neurodevelopment.adult_combined.audit27",
+        "neurodevelopment.pregnancy_outcomes.followup27-1",
+        "neurodevelopment.pregnancy_outcomes.followup27-2",
+        "neurodevelopment.pregnancy_outcomes.followup27-3",
+        "neurodevelopment.cervical_access.followup27-1"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [

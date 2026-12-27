@@ -14488,5 +14488,59 @@
     "retrieval_status": "Read status, enrollment, intervention, placebo arm, primary endpoint and absence of posted results.",
     "use": "Identify the separate week-16 comparison.",
     "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1489",
+    "title": "Srinivas et al. Attention-deficit hyperactivity disorder medication use in pregnancy and risk of miscarriage, Br J Psychiatry, online 2025, DOI 10.1192/bjp.2025.10467",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41199455/",
+    "region": "Norway",
+    "retrieval_status": "PubMed abstract only. Read matched design, prescription definition, loss before 20 weeks, adjusted estimates and caveats.",
+    "use": "Distinguish odds ratios in a selected case-control sample from absolute miscarriage risk.",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1490",
+    "title": "Bro et al. Adverse pregnancy outcomes after exposure to methylphenidate or atomoxetine during pregnancy, 2015, DOI 10.2147/clep.s72906",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/",
+    "region": "Denmark",
+    "retrieval_status": "Read abstract methods, reference group, adjusted risk ratios and interpretation.",
+    "use": "Compare two groups against a common reference without ADHD or recorded exposure.",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1491",
+    "title": "Baker et al. The Course of ADHD during Pregnancy, J Atten Disord 2022, DOI 10.1177/1087054720975864",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33307923/",
+    "region": "United States",
+    "retrieval_status": "Read prospective design on PubMed and complete indexed abstract at https://europepmc.org/article/MED/33307923 including symptom, mood and family outcomes.",
+    "use": "Discuss maternal functioning alongside symptom scores.",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1492",
+    "title": "Murdoch et al. Exploring Autistic People’s Experiences of and Attitudes Towards Cervical Screening, 2026, DOI 10.1177/13623613261439937",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/",
+    "region": "United Kingdom",
+    "retrieval_status": "Read design, participant eligibility, measures, discussion, limitations and conclusion.",
+    "use": "Direct accounts of barriers and communication needs in cervical screening.",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1493",
+    "title": "Oladipo et al. Preclinic appointment telephone contact and colposcopy attendance, 2007, DOI 10.1097/01.lgt.0000236970.35125.4b",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17194949/",
+    "region": "United Kingdom",
+    "retrieval_status": "PubMed abstract only. Read 2003 Cornwall recruitment, assignment, contact and rescheduling procedure and attendance proportions.",
+    "use": "Illustrate direct colposcopy attendance outcomes with previsit telephone contact.",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1494",
+    "title": "Nkfusai et al. Telephone reminders after treatment for cervical precancer in Cameroon, 2025, DOI 10.1016/j.gore.2025.101745",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/",
+    "region": "Cameroon",
+    "retrieval_status": "Read abstract, Methods including Randomization, Intervention and Measures, participant flow around Figure 1 and adherence results at six months.",
+    "use": "Distinguish reachability, return after treatment and the population assigned to reminders.",
+    "checked_on": "2026-12-27"
   }
 ]

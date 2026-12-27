@@ -21468,6 +21468,78 @@
       "checked_on": "2026-12-27",
       "retrieval_status": "Read status, enrollment, intervention, placebo arm, primary endpoint and absence of posted results.",
       "limitations": "No treatment effect can be inferred from completion status."
+    },
+    {
+      "topic": "neurodevelopment",
+      "local_key": "access27.neurodevelopment.s1489",
+      "source_id": "S1489",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41199455/",
+      "publication_version": "Srinivas et al. Attention-deficit hyperactivity disorder medication use in pregnancy and risk of miscarriage, Br J Psychiatry, online 2025, DOI 10.1192/bjp.2025.10467",
+      "checked_on": "2026-12-27",
+      "retrieval_status": "PubMed abstract only. Read matched design, prescription definition, loss before 20 weeks, adjusted estimates and caveats.",
+      "use": "Distinguish odds ratios in a selected case-control sample from absolute miscarriage risk.",
+      "limitations": "No full-text audit of time matching, disease severity or exposure windows. Dispensing may differ from use.",
+      "rights": "PubMed https://www.ncbi.nlm.nih.gov/home/about/policies/ . Abstract-level facts only. Publisher text and instruments excluded."
+    },
+    {
+      "topic": "neurodevelopment",
+      "local_key": "access27.neurodevelopment.s1490",
+      "source_id": "S1490",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/",
+      "publication_version": "Bro et al. Adverse pregnancy outcomes after exposure to methylphenidate or atomoxetine during pregnancy, 2015, DOI 10.2147/clep.s72906",
+      "checked_on": "2026-12-27",
+      "retrieval_status": "Read abstract methods, reference group, adjusted risk ratios and interpretation.",
+      "use": "Compare two groups against a common reference without ADHD or recorded exposure.",
+      "limitations": "Combined exposures, small groups and a different pregnancy-loss definition. No head-to-head estimate.",
+      "rights": "Europe PMC lists CC BY-NC for https://europepmc.org/articles/PMC4317061 . Original factual summary only, no reuse of article text or tables."
+    },
+    {
+      "topic": "neurodevelopment",
+      "local_key": "access27.neurodevelopment.s1491",
+      "source_id": "S1491",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33307923/",
+      "publication_version": "Baker et al. The Course of ADHD during Pregnancy, J Atten Disord 2022, DOI 10.1177/1087054720975864",
+      "checked_on": "2026-12-27",
+      "retrieval_status": "Read prospective design on PubMed and complete indexed abstract at https://europepmc.org/article/MED/33307923 including symptom, mood and family outcomes.",
+      "use": "Discuss maternal functioning alongside symptom scores.",
+      "limitations": "Only 25 analyzed. No random assignment or confirmed treatment effect. Subgroup counts and attrition not verified.",
+      "rights": "PubMed https://www.ncbi.nlm.nih.gov/home/about/policies/ . Abstract-level facts only. Publisher text and instruments excluded."
+    },
+    {
+      "topic": "neurodevelopment",
+      "local_key": "access27.neurodevelopment.s1492",
+      "source_id": "S1492",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/",
+      "publication_version": "Murdoch et al. Exploring Autistic People’s Experiences of and Attitudes Towards Cervical Screening, 2026, DOI 10.1177/13623613261439937",
+      "checked_on": "2026-12-27",
+      "retrieval_status": "Read design, participant eligibility, measures, discussion, limitations and conclusion.",
+      "use": "Direct accounts of barriers and communication needs in cervical screening.",
+      "limitations": "Online cross-sectional self-report. Independent living and self-consent restrict applicability. No colposcopy intervention tested.",
+      "rights": "Europe PMC lists CC BY for https://europepmc.org/articles/PMC13287507 . Original summary, no survey items or participant quotations."
+    },
+    {
+      "topic": "cervical-precancer",
+      "local_key": "access27.cervical-precancer.s1493",
+      "source_id": "S1493",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17194949/",
+      "publication_version": "Oladipo et al. Preclinic appointment telephone contact and colposcopy attendance, 2007, DOI 10.1097/01.lgt.0000236970.35125.4b",
+      "checked_on": "2026-12-27",
+      "retrieval_status": "PubMed abstract only. Read 2003 Cornwall recruitment, assignment, contact and rescheduling procedure and attendance proportions.",
+      "use": "Illustrate direct colposcopy attendance outcomes with previsit telephone contact.",
+      "limitations": "Older single service. Arm sizes unavailable in the abstract. No autism subgroup or treatment outcome established.",
+      "rights": "PubMed https://www.ncbi.nlm.nih.gov/home/about/policies/ . Abstract-level facts only. Publisher text and instruments excluded."
+    },
+    {
+      "topic": "cervical-precancer",
+      "local_key": "access27.cervical-precancer.s1494",
+      "source_id": "S1494",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/",
+      "publication_version": "Nkfusai et al. Telephone reminders after treatment for cervical precancer in Cameroon, 2025, DOI 10.1016/j.gore.2025.101745",
+      "checked_on": "2026-12-27",
+      "retrieval_status": "Read abstract, Methods including Randomization, Intervention and Measures, participant flow around Figure 1 and adherence results at six months.",
+      "use": "Distinguish reachability, return after treatment and the population assigned to reminders.",
+      "limitations": "Screen-and-treat after positive visual testing. Allocation by serial number after a ballot, 18 unreachable, no autism-specific or CIN 2 histology comparison.",
+      "rights": "Europe PMC lists CC BY-NC-ND for https://europepmc.org/articles/PMC12041788 . Original analysis of facts only. No article text, figures, tables or translated materials included."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

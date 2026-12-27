@@ -8411,7 +8411,8 @@
       "title": "Separate HPV self-collection and high-risk follow-up",
       "triggers": [
         "Home HPV kit, inability to tolerate a speculum",
-        "CIN 2 with immune treatment for atopic dermatitis"
+        "CIN 2 with immune treatment for atopic dermatitis",
+        "Missed colposcopy or overdue follow-up"
       ],
       "minimum_context": [
         "Symptoms, pregnancy, age, highest grade, observation or previous treatment, setting and test combination",
@@ -8420,11 +8421,14 @@
       "actions": [
         "Separate routine screening from diagnosis, observation and post-treatment surveillance. G01 G02 G11 G12",
         "Explain the limited US exception, exclusions and England outreach scope. G30 G34",
-        "Ask about access needs, plan consent and individualize immune review without cancelling follow-up. G31 G32 G33"
+        "Ask about access needs, plan consent and individualize immune review without cancelling follow-up. G31 G32 G33",
+        "Confirm rebooking and results separately",
+        "Check who could be reached and who returned"
       ],
       "avoid": [
         "Substituting a kit for a biopsy or colposcopy",
-        "Equating every biologic or topical eczema treatment with HIV or advising medication changes"
+        "Equating every biologic or topical eczema treatment with HIV or advising medication changes",
+        "Treating a reminder as completed care"
       ],
       "escalation": [
         "Prompt contact with the treating service for barriers, overdue follow-up or bleeding."
@@ -8438,7 +8442,9 @@
         "S1318",
         "S1319",
         "S1320",
-        "S1321"
+        "S1321",
+        "S1493",
+        "S1494"
       ]
     },
     {
@@ -10248,7 +10254,9 @@
       "triggers": [
         "Pregnancy on a stimulant",
         "Guanfacine before conception",
-        "Developmental safety"
+        "Developmental safety",
+        "Miscarriage odds after a prescription fill",
+        "Home function after changing medication"
       ],
       "minimum_context": [
         "Exact formulation and country",
@@ -10258,12 +10266,16 @@
       "actions": [
         "Compare outcomes separately",
         "Coordinate prescriber and pregnancy review",
-        "Distinguish crude and adjusted estimates"
+        "Distinguish crude and adjusted estimates",
+        "Check the comparison group and loss definition",
+        "Assess daily function separately from symptom ratings"
       ],
       "avoid": [
         "Personal risk from crude frequencies",
         "Abrupt guanfacine withdrawal",
-        "Class-wide reassurance"
+        "Class-wide reassurance",
+        "Causal blame for a loss",
+        "Treating sampled case frequency as baseline risk"
       ],
       "escalation": [
         "Prompt prescriber review for guanfacine exposure",
@@ -10277,7 +10289,10 @@
         "S1475",
         "S1422",
         "S368",
-        "S1407"
+        "S1407",
+        "S1489",
+        "S1490",
+        "S1491"
       ]
     },
     {
@@ -10350,7 +10365,8 @@
       "title": "Sensory access and consent during cervical appointments",
       "triggers": [
         "Distress during cervical screening",
-        "Unable to speak during pelvic examination"
+        "Unable to speak during pelvic examination",
+        "Screening communication and private reminders"
       ],
       "minimum_context": [
         "Purpose and follow-up obligations",
@@ -10360,12 +10376,14 @@
       "actions": [
         "Agree on pauses and stop signals",
         "Offer preparation and individualized adjustments",
-        "Arrange concrete follow-up if incomplete"
+        "Arrange concrete follow-up if incomplete",
+        "Confirm acceptable contact and stop signal"
       ],
       "avoid": [
         "Assuming incapacity",
         "Treating silence as consent",
-        "Claiming trial efficacy from service examples"
+        "Claiming trial efficacy from service examples",
+        "Generalizing screening reports to colposcopy completion"
       ],
       "escalation": [
         "Stop for unclear willingness or distress and review consent",
@@ -10375,7 +10393,8 @@
         "S1480",
         "S1481",
         "S1482",
-        "S1417"
+        "S1417",
+        "S1492"
       ]
     },
     {

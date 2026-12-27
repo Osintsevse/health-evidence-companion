@@ -86,3 +86,8 @@ Completed targeted assessments are in the six clinical chapters. The following a
 - DEV-1 to DEV-3. S1474 has conflicting upper bounds, both intervals include one. Reopen for an authoritative correction. S1477 remains a preprint. S1485 adds a retrospective treated comparison. Seek prospective discontinuation reasons and daily function.
 - QA-3. Reconciled the registry with the 0.21.0 branch. Use S1501-S1509 for the added cervical records and S3602-S3603 for the shared gallstone pages. Keep clinical review and installed-version checks separate.
 - QA-3 follow-up. Preserve pediatric S1310-S1315 from main. The six previously proposed cervical references now use S1510-S1515. Check IDs against the current registry before comparing older drafts.
+
+## Pregnancy and appointment access follow-up, 2026-12-27
+
+- DEV-1. S1489-S1491 add miscarriage and daily function. Compare the Norwegian ADHD-only sample with the Danish common reference, separating odds and risk. Verify gestational exposure time matching in a permitted full report and seek larger prospective data on function. The Swedish ADHD outcome belongs with S1474, not guanfacine.
+- CIN-2. S1492-S1494 distinguish autistic screening experience, colposcopy attendance and return after treatment. Check privacy and availability of rescheduling. Seek autism-specific comparative outcomes including procedure completion, consent, distress and result delivery.

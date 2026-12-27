@@ -12901,3 +12901,51 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Identify the separate week-16 comparison.
 - Checked: 2026-12-27
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1489 - Srinivas et al. Attention-deficit hyperactivity disorder medication use in pregnancy and risk of miscarriage, Br J Psychiatry, online 2025, DOI 10.1192/bjp.2025.10467
+- URL: https://pubmed.ncbi.nlm.nih.gov/41199455/
+- Region: Norway
+- Reading status: PubMed abstract only. Read matched design, prescription definition, loss before 20 weeks, adjusted estimates and caveats.
+- Purpose: Distinguish odds ratios in a selected case-control sample from absolute miscarriage risk.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1490 - Bro et al. Adverse pregnancy outcomes after exposure to methylphenidate or atomoxetine during pregnancy, 2015, DOI 10.2147/clep.s72906
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC4317061/
+- Region: Denmark
+- Reading status: Read abstract methods, reference group, adjusted risk ratios and interpretation.
+- Purpose: Compare two groups against a common reference without ADHD or recorded exposure.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1491 - Baker et al. The Course of ADHD during Pregnancy, J Atten Disord 2022, DOI 10.1177/1087054720975864
+- URL: https://pubmed.ncbi.nlm.nih.gov/33307923/
+- Region: United States
+- Reading status: Read prospective design on PubMed and complete indexed abstract at https://europepmc.org/article/MED/33307923 including symptom, mood and family outcomes.
+- Purpose: Discuss maternal functioning alongside symptom scores.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1492 - Murdoch et al. Exploring Autistic People’s Experiences of and Attitudes Towards Cervical Screening, 2026, DOI 10.1177/13623613261439937
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13287507/
+- Region: United Kingdom
+- Reading status: Read design, participant eligibility, measures, discussion, limitations and conclusion.
+- Purpose: Direct accounts of barriers and communication needs in cervical screening.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1493 - Oladipo et al. Preclinic appointment telephone contact and colposcopy attendance, 2007, DOI 10.1097/01.lgt.0000236970.35125.4b
+- URL: https://pubmed.ncbi.nlm.nih.gov/17194949/
+- Region: United Kingdom
+- Reading status: PubMed abstract only. Read 2003 Cornwall recruitment, assignment, contact and rescheduling procedure and attendance proportions.
+- Purpose: Illustrate direct colposcopy attendance outcomes with previsit telephone contact.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1494 - Nkfusai et al. Telephone reminders after treatment for cervical precancer in Cameroon, 2025, DOI 10.1016/j.gore.2025.101745
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12041788/
+- Region: Cameroon
+- Reading status: Read abstract, Methods including Randomization, Intervention and Measures, participant flow around Figure 1 and adherence results at six months.
+- Purpose: Distinguish reachability, return after treatment and the population assigned to reminders.
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
