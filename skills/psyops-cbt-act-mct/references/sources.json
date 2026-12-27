@@ -11779,5 +11779,59 @@
     "retrieval_status": "2026-02-12. Mantoux purpose and frequency, BCG and risk groups.",
     "use": "Distinguish screening from immunization.",
     "checked_on": "2026-12-26"
+  },
+  {
+    "id": "S1310",
+    "title": "WHO Guideline on haemoglobin cutoffs to define anaemia in individuals and populations",
+    "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+    "region": "International",
+    "retrieval_status": "WHO 2024. Tables 2-3, children aged 6-59 months",
+    "use": "Age at blood draw and haemoglobin cutoffs",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1311",
+    "title": "AAP Guidance for the Primary Care Provider in Identifying Infants With Biliary Atresia by 2-4 Weeks of Life",
+    "url": "https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2024-070077/1774919/pediatrics.2024070077.pdf",
+    "region": "United States",
+    "retrieval_status": "AAP clinical report 2025, DOI 10.1542/peds.2024-070077. Routine visit flowchart and footnotes",
+    "use": "Direct bilirubin at the two to four week visit",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1312",
+    "title": "NHS Umbilical hernia",
+    "url": "https://www.nhs.uk/conditions/umbilical-hernia/",
+    "region": "England",
+    "retrieval_status": "NHS public information. Child treatment and immediate action sections",
+    "use": "Umbilical hernia recognition and escalation",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1313",
+    "title": "NHS Glue ear",
+    "url": "https://www.nhs.uk/conditions/glue-ear/",
+    "region": "England",
+    "retrieval_status": "NHS public information. Symptoms, assessment and persistence",
+    "use": "Hearing concerns with middle-ear effusion",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1314",
+    "title": "Saharan et al. Patent foramen ovale in children: Unique pediatric challenges and lessons learned from adult literature",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9280096/",
+    "region": "International",
+    "retrieval_status": "Annals of Pediatric Cardiology 2022. Isolated asymptomatic PFO in children",
+    "use": "Separate incidental isolated PFO from associated disease",
+    "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1315",
+    "title": "Munns et al. Global Consensus Recommendations on Prevention and Management of Nutritional Rickets",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/",
+    "region": "International",
+    "retrieval_status": "2016 global consensus. Section 1.1, diagnostic basis",
+    "use": "Bound interpretation of isolated skeletal observations",
+    "checked_on": "2026-12-27"
   }
 ]

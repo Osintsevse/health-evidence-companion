@@ -4637,7 +4637,7 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "085d5833fc6f614ce3b81a72c63387fd61a0662ebe787ab51c6055936dbabef1",
+      "content_sha256": "7f7fdf383935bc589d091a6247c8ec295a8f01a3a830183b2cf5408c24747c1c",
       "kind": "navigation",
       "assessment": "Counts cases, routes and records by specialty.",
       "remaining": "Overlapping sources are not independent studies."
@@ -4749,7 +4749,7 @@
     {
       "section_id": "c5a59057295c5b00a9c94b39",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "ac8469a24a1e281fbfdadcfa6faaf2cf02d50d10c8c688bbda2e4929153def2b",
+      "content_sha256": "064c63c3d5edc5ace9cb724834282d86c39f128a7ab57bfbb00ee1102e405089",
       "kind": "navigation",
       "assessment": "Routes under-five illness and US battery guidance.",
       "remaining": "Young infants require age-specific protocols."
@@ -4757,7 +4757,7 @@
     {
       "section_id": "cbd483bffd15901e4c9014cd",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "fe0721ab7e18be2c38aaadbe303c142251af1417ff997961ea7b924e8a6c4df0",
+      "content_sha256": "3ba7943ed1adc8fa1bf4bfc64e968c6f0310f095d2424409ec0e9d79f40555ee",
       "kind": "navigation",
       "assessment": "Maps developmental surveillance and preventive visits.",
       "remaining": "Selected UK and US calendars require localization."
@@ -4773,7 +4773,7 @@
     {
       "section_id": "3fd4eaf1ddd691da37504f73",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "6ab5069208d2f9589d3654fe581a14d8b970156e9d09756ddffb836121affaba",
+      "content_sha256": "cb95d34b0ecc6a89fee58ff715fab6d73e29e651e319ad3e7ce6bdee31fdeece",
       "kind": "navigation",
       "assessment": "Separates postnatal, preterm and postoperative evidence.",
       "remaining": "No individualized intracranial pressure estimate follows."
@@ -7549,7 +7549,7 @@
     {
       "section_id": "59f7f005dae1c11dcbc17d9a",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
-      "content_sha256": "6fea20686b199b4cb06d9b7a121d45604c3e74776e254f4e6dfca3f541613f93",
+      "content_sha256": "051021db40d58bc5dfd9d92fcda7437c157b1f4db5cf300d4f32c440f0814b69",
       "kind": "clinical",
       "assessment": "Routes urinary symptoms, acute pain and refusal to walk.",
       "remaining": "Suspected acute testicular disease cannot wait for routine ultrasound."
@@ -7565,7 +7565,7 @@
     {
       "section_id": "26e59bc64c0a2dea25f9ed12",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
-      "content_sha256": "a28d456b01aafc67c9db9863cad2d43f87aa5bb56f75da9c64b78f262cb4a3fe",
+      "content_sha256": "6f2f0e8841e6c894002a93df25681a8643de42ac6fca710b0b4c968122489893",
       "kind": "clinical",
       "assessment": "Routes childhood exposures, burns, head injury and submersion.",
       "remaining": "Water rescue cannot require unsafe entry by an untrained bystander."
@@ -7581,7 +7581,7 @@
     {
       "section_id": "cb955890c4f2a59421e7786f",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
-      "content_sha256": "eea18372a19e9fd27d7c1405a54c49be3fb787cf363963e731ea3a3cda672f3a",
+      "content_sha256": "adddaa7ba8b9b25f9c0e27068fb2fda049b6d7c70f19ca2b001b176367c220ef",
       "kind": "bibliography",
       "assessment": "Registers selected sources for acute paediatric care.",
       "remaining": "Breastfeeding-related jaundice material has a limited clinical scope."
@@ -7701,7 +7701,7 @@
     {
       "section_id": "1110045950fb6916d2c5f08e",
       "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "fefaa804f1baa4fc68e2bc841a0afeeffafb3c843da03035f3c7462268af0735",
+      "content_sha256": "770d820e4ffc207c68c30f3be28b3782294cbad36c4af6b1ba49005e12813ec9",
       "kind": "workflow",
       "assessment": "Prepares vaccination questions and a blank professional planner.",
       "remaining": "Minimum intervals and eligibility require local verification."
@@ -7717,7 +7717,7 @@
     {
       "section_id": "a4c74e309794a5ad20429fc6",
       "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "79fccd8c5aab2a891e8ca4ef841e9ec2e71cff4e284ccad284715661b8598dba",
+      "content_sha256": "3e0ff4f3f9cc16326a4484334f8c5c4629c80a98366fc21c79ab7202bc829d4c",
       "kind": "bibliography",
       "assessment": "Lists selected official paediatric sources.",
       "remaining": "Reading milestone pages excludes linked instruments and media."
@@ -7733,7 +7733,7 @@
     {
       "section_id": "e35eff946ec18efa8c474070",
       "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
-      "content_sha256": "5c3e224c0e32736bbcd0c74dd706bfe03bff77d92d46c3a45cdbc27094fe08b5",
+      "content_sha256": "ddb63b1ec393b832be1802a842cffaa3ffd339c4e85f1a6fdbc92ef4a1b72ef0",
       "kind": "clinical",
       "assessment": "Prioritizes neurological and developmental change.",
       "remaining": "Earlier reassuring imaging cannot clear new symptoms."
@@ -7805,7 +7805,7 @@
     {
       "section_id": "d22f7924ba51c4d3c0727e8f",
       "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
-      "content_sha256": "0b0e2bf3d7868b1a73502d88d82f2233419dc0c45e9cca3bc64e73be7cbd7713",
+      "content_sha256": "7a417040e3f416ce19fcb59771a62cd8daadd9b502d73e2ff8c902cb1eedbb22",
       "kind": "bibliography",
       "assessment": "Registers ultrasound, hydrocephalus and head growth references.",
       "remaining": "Shared measurement sources are documented in the fontanel module."
@@ -9121,6 +9121,190 @@
       "kind": "bibliography",
       "assessment": "Records targeted sensory-health search and the excluded retracted cohort analysis.",
       "remaining": "CHOICE results and two trials have limited reading depth."
+    },
+    {
+      "section_id": "102d47e10e6101f12b86acdb",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "58336988f8622359560487ef7556404f1b87d393f50bd6906d2e70f49fc77639",
+      "kind": "clinical",
+      "assessment": "Decision guidance for infant hip ultrasound, Graf classification and ossification.",
+      "remaining": "Do not infer hip stability from ossification."
+    },
+    {
+      "section_id": "60174a85f1181f17f07d3f17",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "38fb7476e5ed8a8a9c1da417d8ec7118cf951a8548d91db32535cf6d90ae0d0b",
+      "kind": "clinical",
+      "assessment": "Decision guidance for reconciling drops, multivitamins and iron.",
+      "remaining": "No product-specific dosing."
+    },
+    {
+      "section_id": "544b7def5427690109363716",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "5f0bc581b83795b6b1f1f3500d996c7229dd98da893f70f6d46451c7ab3c5d4f",
+      "kind": "clinical",
+      "assessment": "Decision guidance for head injury before a child can describe symptoms.",
+      "remaining": "Does not clear a child for sport."
+    },
+    {
+      "section_id": "0b06ca1bcc8d6487c1ae8745",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "c716e046c6f76813b87915d62d9419d7b1bce67efc7362595730b00d3700ed8e",
+      "kind": "clinical",
+      "assessment": "Decision guidance for direct bilirubin at the two to four week visit.",
+      "remaining": "Routine US visit window only."
+    },
+    {
+      "section_id": "7821ebd64b9dfd4a69c8d560",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "dbbc355ccea9aa04082177672ab5c956edec82a83b022a6adef99587c2bda286",
+      "kind": "clinical",
+      "assessment": "Decision guidance for umbilical swelling in children.",
+      "remaining": "Does not cover groin swelling."
+    },
+    {
+      "section_id": "af2d45ecf6d1d3a03d1b5536",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "5182c9cf74a0ec9fb2ebcb87a658b5b3f9d6e63d71ba73c42b584b4b2ff21027",
+      "kind": "clinical",
+      "assessment": "Decision guidance for nutritional rickets and skeletal observations.",
+      "remaining": "No treatment or screening protocol."
+    },
+    {
+      "section_id": "7e4b0a1101526af265aa5e7e",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "e7b1bb42a1fbc7d7f95e5418a61a27fb149c92676ef03b1682ffcd15898ba193",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "6bd196ca37bc9a654a4e8804",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "b81bd5a6187a8fa8a04c5ec06e4adf5e8d5ef63b081082b3e22d0352bd73a8bc",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "651a443ecb39cb3f2def76c0",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "700c41bb7bb5aa15b4ca6b42f4eb58ddfa0619971070652dec3e9b9838980070",
+      "kind": "clinical",
+      "assessment": "Decision guidance for newborn hearing follow-up by ear.",
+      "remaining": "A screening pass is time limited."
+    },
+    {
+      "section_id": "a92cfa026e09c8a1a2422ebd",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "eb1ab64a6d86d939716a2a78aea081325c5e16c47b840bbc38f651e03835be25",
+      "kind": "clinical",
+      "assessment": "Decision guidance for faltering weight and prior undernutrition codes.",
+      "remaining": "Measurement method and clinical context still required."
+    },
+    {
+      "section_id": "8f0baa7cfaf99dae9acf20a2",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "277ebdb6066140bae3c24e1932dc6e11dae21df9d323cb24188a1c53064be34f",
+      "kind": "clinical",
+      "assessment": "Decision guidance for hearing and speech concerns after a passed screen.",
+      "remaining": "Cannot measure hearing from speech."
+    },
+    {
+      "section_id": "f102072f364d94bcf9b501ad",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "df4357f8d40dae832142f2711507db49fcd7ea88d7e5da15569ea48652c8f309",
+      "kind": "clinical",
+      "assessment": "Decision guidance for russia, toddler visits and vaccine records.",
+      "remaining": "Local amendments and product intervals must be checked."
+    },
+    {
+      "section_id": "d2eb5db5aa5f9940bf1bbdb9",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "d7e715fb06979b1fac5286c81c5944fef1cfca08094244ca171adc93acd26112",
+      "kind": "clinical",
+      "assessment": "Decision guidance for haemoglobin and ferritin under five.",
+      "remaining": "Age and inflammation limit interpretation."
+    },
+    {
+      "section_id": "9c178744984e44d0fb68c7b1",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "0f83dcb6b44fdcd9c1c275f0ca438c1286d67683bf9bf2a33c01f6557e50876c",
+      "kind": "clinical",
+      "assessment": "Decision guidance for incidental patent foramen ovale in children.",
+      "remaining": "Only isolated incidental findings in otherwise healthy children."
+    },
+    {
+      "section_id": "bd4fb6391fd832aa4f185dc4",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "7cf298453a61501131e9fb3cd982e02dd80a7ce0b9174df21af3f12a508bf481",
+      "kind": "clinical",
+      "assessment": "Decision guidance for middle ear fluid and skills across visits.",
+      "remaining": "No developmental screening score."
+    },
+    {
+      "section_id": "ad745f157009b7dfe037f67a",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "f39b167a520df158ffe9914f07fab2b0111035b9b0cc3fb48dd1817b3c346745",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "1bf9d01c3dafc1a273e156cb",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "4b759797c5b5a6c7614d7c9fd4d720c1397f99d715d46bd4370ab953cab0df27",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "8168c9f4be128358689d5ce1",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "99e80b417083ca25cf11c11f081fcce362ad79c9bdb63c167bd5f1ee3469aa67",
+      "kind": "clinical",
+      "assessment": "Decision guidance for reconcile head growth and prior decisions.",
+      "remaining": "No standalone pressure cutoff."
+    },
+    {
+      "section_id": "4ee9382213b8f87561bdef6b",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "fd941fcca6057824b43323440ccd6ebcf25a2c621fe2d5c3713544b10835b209",
+      "kind": "clinical",
+      "assessment": "Decision guidance for mRI preparation versus a completed examination.",
+      "remaining": "No individual fasting or device clearance."
+    },
+    {
+      "section_id": "99fa9d572de8ac4a314635dd",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "9047f5f08165cf6447795a0c25a5f36d9cb16ab2e75600bc3dadf19c3ec20bc9",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "85923d0f1cab8aed1cc8d8ae",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "e8f46c836ed2fac44096eac0ed3cf68df849c803e4db8cf65844df9501b8acfa",
+      "kind": "bibliography",
+      "assessment": "Lists scoped pediatric readings.",
+      "remaining": "Links do not establish full coverage."
+    },
+    {
+      "section_id": "c1a43dd2bd60fcd8a3770adb",
+      "canonical_module": "knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md",
+      "content_sha256": "0e50eb5e15c67682e4f2a4fce66117057b032ae231a5bdefe839acf1e387ce32",
+      "kind": "workflow",
+      "assessment": "Decision guidance for reconcile a batch against history.",
+      "remaining": "Coverage cannot prove clinical accuracy."
+    },
+    {
+      "section_id": "df0464380379a903f2205bd2",
+      "canonical_module": "knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md",
+      "content_sha256": "0b777e78a6e26ca9837a4c1224142ab6b5346d68f20e8b2d06efe051defa8cc6",
+      "kind": "workflow",
+      "assessment": "Decision guidance for optional local coverage check.",
+      "remaining": "Requires a scoped projection and authorized access."
     }
   ]
 }

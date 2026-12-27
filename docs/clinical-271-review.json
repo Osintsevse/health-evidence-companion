@@ -2720,7 +2720,7 @@
     },
     {
       "section_id": "59f7f005dae1c11dcbc17d9a",
-      "content_sha256": "6fea20686b199b4cb06d9b7a121d45604c3e74776e254f4e6dfca3f541613f93",
+      "content_sha256": "051021db40d58bc5dfd9d92fcda7437c157b1f4db5cf300d4f32c440f0814b69",
       "decision": "partial",
       "source_ids": [
         "medical:S559"
@@ -2768,7 +2768,7 @@
     },
     {
       "section_id": "e35eff946ec18efa8c474070",
-      "content_sha256": "5c3e224c0e32736bbcd0c74dd706bfe03bff77d92d46c3a45cdbc27094fe08b5",
+      "content_sha256": "ddb63b1ec393b832be1802a842cffaa3ffd339c4e85f1a6fdbc92ef4a1b72ef0",
       "decision": "partial",
       "source_ids": [
         "medical:S622"

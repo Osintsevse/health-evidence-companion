@@ -142,6 +142,18 @@ This is an original navigation synthesis. It does not establish diagnoses, grant
 
 Photos are optional only for non-intimate, nonurgent label or visible-change descriptions. Never request genital images or delay emergency assessment for media. Actual child records remain private and require separate storage authorization. Reassess every new turn: a prior mild description cannot neutralize later drowsiness, green vomiting, breathing difficulty or ingestion concern. The assistant should explain uncertainty without burying a concrete action in an exhaustive differential.
 
+### Direct bilirubin at the two to four week visit
+
+Check current jaundice, pale or grey stools and earlier fractionated results promptly with a clinician. In the US AAP early detection pathway before two weeks use the testing laboratory's interval rather than a fixed threshold or a fraction of total bilirubin. At the routine 2-4 week visit direct or conjugated bilirubin of at least 1 mg/dL calls for urgent pediatric gastroenterology contact. Verify units and fraction. Do not apply this rule to total bilirubin, use it to defer symptomatic assessment or extend it to older infants. Fading colour does not verify a normal repeat result. S1311
+
+### Umbilical swelling in children
+
+With an umbilical hernia seek emergency care for persistent severe abdominal pain, vomiting or inability to retain feeds, increased swelling with skin colour change, or inability to pass stool or gas. Do not wait for all signs. Many uncomplicated childhood umbilical hernias resolve by age five. Check location, current symptoms and the surgical plan. Keep ring width separate from bulge size. Do not transfer observation advice to groin swelling. S1312
+
+### Nutritional rickets and skeletal observations
+
+The global consensus combines history, examination and biochemical assessment with radiographic confirmation of nutritional rickets. Ask about diet, calcium and vitamin D sources, pain and changes in limb shape or function. An unseen ossification centre or open fontanelle alone cannot establish rickets or justify a supplement increase. This does not call for routine radiographs. Acute refusal to bear weight follows the urgent limp pathway. S1315 S559
+
 ## Source register
 
 - S548: [High temperature (fever) in children](https://www.nhs.uk/symptoms/fever-in-children/). relevant_sections_opened_and_read
@@ -188,3 +200,9 @@ Photos are optional only for non-intimate, nonurgent label or visible-change des
 - S1292: [NHS, Developmental dysplasia of the hip](https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/). Symptoms, assessment and age-specific imaging.
 - S1293: [CDC HEADS UP, Signs and Symptoms of Concussion](https://www.cdc.gov/heads-up/signs-symptoms/index.html). Birth through four years, concussion danger signs, infant and toddler warning signs.
 - S1294: [CDC, Safety Guidelines for Pediatric Mild TBI](https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/pediatric-mtbi.html). Assess, counsel and refer. Imaging, warning signs, gradual activity and persistent symptoms.
+
+### Follow-up evidence reviewed 27 December 2026
+
+- S1311: [AAP Guidance for the Primary Care Provider in Identifying Infants With Biliary Atresia by 2-4 Weeks of Life](https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2024-070077/1774919/pediatrics.2024070077.pdf). Routine visit flowchart and footnotes
+- S1312: [NHS Umbilical hernia](https://www.nhs.uk/conditions/umbilical-hernia/). Child treatment and immediate action sections
+- S1315: [Munns et al. Global Consensus Recommendations on Prevention and Management of Nutritional Rickets](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/). Section 1.1, diagnostic basis

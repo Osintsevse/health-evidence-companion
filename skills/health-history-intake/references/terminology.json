@@ -1331,6 +1331,62 @@
         "\u0440\u0435\u0431\u0451\u043d\u043e\u043a \u0443\u0434\u0430\u0440\u0438\u043b\u0441\u044f \u0433\u043e\u043b\u043e\u0432\u043e\u0439"
       ],
       "limits": "Discovery only. An impact alone does not establish or exclude brain injury."
+    },
+    {
+      "id": "pediatrics.umbilical",
+      "domain": "pediatrics",
+      "english": [
+        "umbilical swelling in children"
+      ],
+      "serbian_latin": [
+        "pup\u010dana kila kod deteta"
+      ],
+      "russian": [
+        "\u043f\u0443\u043f\u043e\u0447\u043d\u0430\u044f \u0433\u0440\u044b\u0436\u0430 \u0443 \u0440\u0435\u0431\u0451\u043d\u043a\u0430"
+      ],
+      "limits": "Discovery only. Confirm age, findings and current symptoms."
+    },
+    {
+      "id": "pediatrics.pfo",
+      "domain": "pediatrics",
+      "english": [
+        "incidental patent foramen ovale in children"
+      ],
+      "serbian_latin": [
+        "otvoren foramen ovale kod deteta"
+      ],
+      "russian": [
+        "\u043e\u0442\u043a\u0440\u044b\u0442\u043e\u0435 \u043e\u0432\u0430\u043b\u044c\u043d\u043e\u0435 \u043e\u043a\u043d\u043e \u0443 \u0440\u0435\u0431\u0451\u043d\u043a\u0430"
+      ],
+      "limits": "Discovery only. Confirm age, findings and current symptoms."
+    },
+    {
+      "id": "pediatrics.iron_stores",
+      "domain": "pediatrics",
+      "english": [
+        "haemoglobin and ferritin under five"
+      ],
+      "serbian_latin": [
+        "hemoglobin i feritin kod dece"
+      ],
+      "russian": [
+        "\u0433\u0435\u043c\u043e\u0433\u043b\u043e\u0431\u0438\u043d \u0438 \u0444\u0435\u0440\u0440\u0438\u0442\u0438\u043d \u0443 \u0434\u0435\u0442\u0435\u0439"
+      ],
+      "limits": "Discovery only. Confirm age, findings and current symptoms."
+    },
+    {
+      "id": "pediatrics.direct_bili",
+      "domain": "pediatrics",
+      "english": [
+        "direct bilirubin at the two to four week visit"
+      ],
+      "serbian_latin": [
+        "direktni bilirubin kod odoj\u010deta"
+      ],
+      "russian": [
+        "\u043f\u0440\u044f\u043c\u043e\u0439 \u0431\u0438\u043b\u0438\u0440\u0443\u0431\u0438\u043d \u043c\u043b\u0430\u0434\u0435\u043d\u0446\u0430"
+      ],
+      "limits": "Discovery only. Confirm age, findings and current symptoms."
     }
   ]
 }
