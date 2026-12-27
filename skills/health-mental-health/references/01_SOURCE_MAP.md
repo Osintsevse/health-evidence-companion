@@ -11365,3 +11365,51 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Distinguish screening from immunization.
 - Checked: 2026-12-26
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1310 - WHO Guideline on haemoglobin cutoffs to define anaemia in individuals and populations
+- URL: https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf
+- Region: International
+- Reading status: WHO 2024. Tables 2-3, children aged 6-59 months
+- Purpose: Age at blood draw and haemoglobin cutoffs
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1311 - AAP Guidance for the Primary Care Provider in Identifying Infants With Biliary Atresia by 2-4 Weeks of Life
+- URL: https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2024-070077/1774919/pediatrics.2024070077.pdf
+- Region: United States
+- Reading status: AAP clinical report 2025, DOI 10.1542/peds.2024-070077. Routine visit flowchart and footnotes
+- Purpose: Direct bilirubin at the two to four week visit
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1312 - NHS Umbilical hernia
+- URL: https://www.nhs.uk/conditions/umbilical-hernia/
+- Region: England
+- Reading status: NHS public information. Child treatment and immediate action sections
+- Purpose: Umbilical hernia recognition and escalation
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1313 - NHS Glue ear
+- URL: https://www.nhs.uk/conditions/glue-ear/
+- Region: England
+- Reading status: NHS public information. Symptoms, assessment and persistence
+- Purpose: Hearing concerns with middle-ear effusion
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1314 - Saharan et al. Patent foramen ovale in children: Unique pediatric challenges and lessons learned from adult literature
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9280096/
+- Region: International
+- Reading status: Annals of Pediatric Cardiology 2022. Isolated asymptomatic PFO in children
+- Purpose: Separate incidental isolated PFO from associated disease
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1315 - Munns et al. Global Consensus Recommendations on Prevention and Management of Nutritional Rickets
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/
+- Region: International
+- Reading status: 2016 global consensus. Section 1.1, diagnostic basis
+- Purpose: Bound interpretation of isolated skeletal observations
+- Checked: 2026-12-27
+- Active-use disposition: not_determined (not a permission grant)

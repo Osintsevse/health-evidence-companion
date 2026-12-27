@@ -12,6 +12,7 @@
 - List follow-up windows separately from visit confirmations. Audit and recreate missing reader notes without replacing existing ones.
 
 - Clarify pediatric follow-up for growth, hearing, infant hip reports, head measurements, head injury and supplement exposure. Distinguish Russian preventive examinations from immunization visits.
+- Distinguish pediatric lab thresholds, symptom escalation and imaging preparation from completed follow-up.
 - Audit past intake against originals and source-linked history. Add an optional in-memory coverage check for authorized private projections.
 
 ## 0.19.0 - 2026-12-22

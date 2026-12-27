@@ -89,6 +89,12 @@ Ask for the diagnosis or working diagnosis, the findings that support it, the ch
 
 An unexplained mismatch or a proposal to defer indicated assessment warrants clarification with the prescriber or a second opinion from an appropriate specialist. Review changes to prescribed treatment with the treating team. Act on current danger signs promptly while seeking clarification. S939 S955
 
+### MRI preparation versus a completed examination
+
+Separate referral, preparation, completion and signed findings. Ask what decision depends on imaging. Check device identification, need for contrast and ability to stay still separately. Imaging does not automatically require sedation. S1281
+
+Report previous reactions and medicines. Obtain fasting and medication instructions from the treating team. Never infer a fasting interval from a generic note or a completed scan from pre-anaesthetic testing. S1131
+
 ## Source register
 
 - S939: [AWMF S2k 006-102 v2.0, Hydrocephalus in childhood](https://register.awmf.org/de/leitlinien/detail/006-102), Germany/Austria, 2025. Selected full-guideline sections on presentation, imaging, eye findings, pressure methods, treatment and follow-up reviewed. [Public society-hosted full text](https://www.degum.de/fileadmin/dokumente/Aktivitaeten/Leitlinien/PDF-Verlinkungen/006-102l_S2k_Hydrozephalus-Kindesalter_2025-06_Langversion.pdf).
@@ -118,3 +124,8 @@ An unexplained mismatch or a proposal to defer indicated assessment warrants cla
 - S1286: [NIH NINDS, Hydrocephalus](https://www.ninds.nih.gov/health-information/disorders/hydrocephalus). Infant and older-child presentations, NPH, neurological assessment and suspected shunt failure.
 - S1287: [Daymont et al. The test characteristics of head circumference measurements for pathology associated with head enlargement, BMC Pediatrics 12, 9](https://link.springer.com/article/10.1186/1471-2431-12-9). Retrospective cohort. Publisher abstract and rights, open full-text XML methods, results, discussion and declarations.
 - S1288: [WHO Child Growth Standards, Head circumference velocity](https://www.who.int/tools/child-growth-standards/standards/head-circumference-velocity). Interval definitions and age ranges.
+
+### Follow-up evidence reviewed 27 December 2026
+
+- S1131: [England — General anaesthetic](https://www.nhs.uk/tests-and-treatments/general-anaesthesia/). History and preparation before anaesthesia
+- S1281: [US FDA — Benefits and Risks of MRI](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks). Implanted devices, contrast and stillness during MRI

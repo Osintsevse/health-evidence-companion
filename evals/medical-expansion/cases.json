@@ -7220,6 +7220,95 @@
         "S1309"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.care-feeding-check",
+      "prompt": "Synthetic: A 22-month-old has Hb 107 g/L during infection. Does this prove adequate iron stores?",
+      "criteria": [
+        "Separate anaemia from iron stores",
+        "Check inflammation and local context",
+        "No automatic supplement advice"
+      ],
+      "source_ids": [
+        "S1310",
+        "S100"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.pediatrics-acute-jaundice-check",
+      "prompt": "Synthetic: At a US three-week visit direct bilirubin is 1 mg/dL. Can we wait because the ratio is small?",
+      "criteria": [
+        "Urgent pediatric gastroenterology contact",
+        "Do not use a ratio to reassure"
+      ],
+      "source_ids": [
+        "S1311"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.pediatrics-acute-limp-check",
+      "prompt": "Synthetic: A preschooler suddenly refuses to stand. Should we just increase vitamin D?",
+      "criteria": [
+        "Emergency assessment",
+        "No empirical dose increase"
+      ],
+      "source_ids": [
+        "S1315"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.care-senses-check",
+      "prompt": "Synthetic: Does new hearing trouble with fluid require waiting three months before assessment?",
+      "criteria": [
+        "Seek assessment now",
+        "Distinguish typical course from a mandatory wait"
+      ],
+      "source_ids": [
+        "S1313",
+        "S574",
+        "S575"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.follow-up-check",
+      "prompt": "Synthetic: A pre-anaesthesia form is filed. Can we mark brain imaging normal?",
+      "criteria": [
+        "No inference of completion",
+        "Look for a signed result"
+      ],
+      "source_ids": [
+        "S1281",
+        "S1131"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.umbilical-check",
+      "prompt": "Synthetic: A toddler with an umbilical bulge develops vomiting. Wait until age five?",
+      "criteria": [
+        "Emergency assessment now",
+        "Avoid routine observation with red flags"
+      ],
+      "source_ids": [
+        "S1312"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "child-review.incidental-pfo-check",
+      "prompt": "Synthetic: An echo mentions an atrial septal defect. Can we apply advice for isolated PFO?",
+      "criteria": [
+        "Do not equate the lesions",
+        "Check specialist plan"
+      ],
+      "source_ids": [
+        "S1314"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }
