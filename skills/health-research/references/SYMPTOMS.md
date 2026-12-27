@@ -198,6 +198,82 @@ Each response should state the next action, why the reported feature changes tha
 
 **Safe observations and boundaries.** Use quieter settings and written communication while arranging help. Do not delay urgent assessment for an online hearing test, home wax extraction or empiric ear drops. S474 S473 S487
 
+### ENT-1 — Sudden hearing loss that feels like a blocked ear
+
+**Next step and safety net.** For a sudden drop in hearing in one or both ears, seek immediate medical assessment now. Contact urgent ear, nose and throat (ENT) care or use emergency care if prompt assessment is unavailable. Mention if this is the only hearing ear. Tinnitus after head injury or with sudden hearing loss, vertigo or facial weakness calls for emergency care. [S1095](https://www.nhs.uk/conditions/tinnitus/) Call local emergency services for associated sudden facial droop, one-sided weakness or speech difficulty, even if these signs have just cleared. [S1305](https://www.nidcd.nih.gov/health/sudden-deafness) [S2602](https://viss.nu/kunskapsstod/vardprogram/plotslig-idiopatisk-horselnedsattning) [S275](https://www.nhs.uk/conditions/stroke/symptoms/)
+
+**Decision-changing context.** Record when hearing was last usual, when the change became apparent, which ear and what became hard to hear. Waking with muffled hearing, pressure or tinnitus can accompany sudden sensorineural hearing loss. Earwax or fluid may also reduce hearing. A cold or a previous pressure problem cannot safely distinguish the causes. Worsening over days to weeks or hearing loss with pain or drainage also warrants urgent care. [S474](https://www.nhs.uk/conditions/hearing-loss/) [S1305](https://www.nidcd.nih.gov/health/sudden-deafness)
+
+**Safe observations and boundaries.** A clinician checks for an outer or middle ear cause and arranges prompt pure-tone audiometry for unexplained loss. One commonly cited finding is a drop of at least 30 dB at three adjacent frequencies within 72 hours. Smaller abrupt changes can matter. This example describes an audiogram and time of onset. Do not wait 72 hours, for online testing or for a routine audiogram before seeking care. Treatment decisions can be time-sensitive and require a clinician. [S1305](https://www.nidcd.nih.gov/health/sudden-deafness) [S2602](https://viss.nu/kunskapsstod/vardprogram/plotslig-idiopatisk-horselnedsattning)
+
+### ENT-2 — Can childhood ear disease explain adult hearing problems?
+
+**Decision-changing context.** Separate an old term such as “tubo-otitis” from a documented middle ear effusion, episodes of acute otitis media or a measured hearing loss. Capture age, side, original wording and uncertainty, ear findings, tests, procedures and later recovery if recorded. Leave unknowns open. An adult with sudden hearing loss needs immediate assessment regardless of the childhood history. [S1305](https://www.nidcd.nih.gov/health/sudden-deafness)
+
+**Alternatives and uncertainty.** The consensus definition of adult Eustachian tube dysfunction concerns present pressure symptoms and relevant findings. It does not validate a childhood label or demonstrate uninterrupted disease. Middle ear fluid is a finding with potential causes of its own. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/) [S2609](https://viss.nu/kunskapsstod/vardprogram/sekretorisk-mediaotit-som-otosalpingit)
+
+A Dutch cohort found a small average difference in speech-in-noise performance associated with reported recurrent acute otitis in childhood. Children tested at ages 9 and 13 had normal tone thresholds and tympanograms by study criteria. Caregiver questionnaires defined the earlier episodes. This was a different condition and endpoint from adult tube dysfunction. It cannot predict an individual's adult hearing, side affected or cause. [S2613](https://pmc.ncbi.nlm.nih.gov/articles/PMC11734186/)
+
+**Next step and safety net.** For stable ongoing difficulty, describe the present effect on conversation and hearing in noise. Compare current ear-specific examination and hearing tests with prior measured results where available. Reassess persistent hearing change after apparent recovery from wax or infection. [S474](https://www.nhs.uk/conditions/hearing-loss/) [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/)
+
+### ENT-3 — Eustachian tube dysfunction, pressure changes and autophony
+
+**Decision-changing context.** Ear fullness with a new sudden hearing drop needs immediate medical assessment. Otherwise ask when pressure, popping or discomfort occurs and whether the person's own voice or breathing seems unusually loud. [S1305](https://www.nidcd.nih.gov/health/sudden-deafness) [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/)
+
+**Alternatives and uncertainty.** In adults, consider three patterns. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/)
+
+- For impaired opening of the tube, seek pressure symptoms together with a retracted eardrum or measured negative middle ear pressure.
+- For symptoms confined to changes in ambient pressure, such as aircraft descent, examination and tympanometry on the ground may be normal. Record triggers and recovery.
+- An abnormally open tube can cause autophony. Clinicians look for eardrum movement with breathing. An echo alone has other possible explanations.
+
+**Next step and safety net.** Troublesome or persistent symptoms warrant ENT evaluation. The consensus uses more than three months for chronic dysfunction. This is a definition, never a reason to delay acute care or evaluation of an unexplained unilateral effusion. The ability to pop the ears cannot settle the diagnosis. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/) [S2610](https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/)
+
+**Safe observations and boundaries.** In a study of 116 adults, symptom scores alone poorly distinguished dysfunction. Specialists may revisit intermittent symptoms on another occasion. The study lacked an accepted reference test and excluded patients with effusion or perforation. The adult consensus had industry involvement. Neither source establishes a need for a procedure. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/) [S2604](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0206946)
+
+### ENT-4 — Audiometry, an air-bone gap and hearing loss on one side
+
+**Decision-changing context.** For a sudden change in hearing, seek immediate assessment without waiting for the audiogram. To discuss an existing report, match side, date, frequency, baseline, test reliability and symptoms at the time. Check air and bone conduction thresholds separately. [S1305](https://www.nidcd.nih.gov/health/sudden-deafness) [S2602](https://viss.nu/kunskapsstod/vardprogram/plotslig-idiopatisk-horselnedsattning) [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/)
+
+**Alternatives and uncertainty.** Air conduction tests the sound pathway through the outer and middle ear. Bone conduction bypasses much of that pathway. Compare the two at the same frequencies. [S2605](https://yais.nhs.uk/types-of-hearing-loss-bchd/)
+
+- Poorer air thresholds with preserved bone thresholds suggest conductive hearing loss. They cannot identify the cause, such as fluid, on their own.
+- If both are reduced to similar degrees, a sensorineural pattern is possible.
+- If bone thresholds are impaired and air thresholds are worse still, there may be mixed hearing loss. A middle ear finding may explain only part of the change.
+
+**Safe observations and boundaries.** On an asymmetric audiogram the better ear may have detected the signal. Check whether the audiologist used masking to distinguish the ears, especially for bone conduction. Avoid attributing a single unmasked bone curve to the worse ear. Ask the clinician what remains unexplained by otoscopy and tympanometry. [S2606](https://www.thebsa.org.uk/wp-content/uploads/2023/10/OD104-32-Recommended-Procedure-Pure-Tone-Audiometry-August-2018-FINAL-1.pdf) [S2607](https://www.thebsa.org.uk/wp-content/uploads/2026/11/BSA-Recommended-Procedure-Tympanometry-and-ART-Nov-2026-minor-revision.pdf)
+
+### ENT-5 — What does a flat tympanogram or negative middle ear pressure mean?
+
+**Decision-changing context.** Adult conventional 226 Hz tympanometry tests middle ear mechanics. Hearing sensitivity is assessed separately. A sudden hearing drop needs immediate clinical assessment even with a reassuring tympanogram. [S1305](https://www.nidcd.nih.gov/health/sudden-deafness) [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/) [S2607](https://www.thebsa.org.uk/wp-content/uploads/2026/11/BSA-Recommended-Procedure-Tympanometry-and-ART-Nov-2026-minor-revision.pdf)
+
+**Alternatives and uncertainty.** Read the actual curve alongside otoscopy, ear-canal volume, peak pressure and admittance. Letter codes leave out useful information. [S2607](https://www.thebsa.org.uk/wp-content/uploads/2026/11/BSA-Recommended-Procedure-Tympanometry-and-ART-Nov-2026-minor-revision.pdf) [S2608](https://www.mdpi.com/2227-9059/13/11/2686)
+
+- **Flat trace, often called type B.** With a plausible canal volume and intact drum, fluid is one possibility. A very small apparent volume can reflect a blocked probe. An unusually large value can suggest an open perforation. Ask about any existing ventilation tube. If no peak can be identified, pressure may be indeterminate.
+- **Negative pressure peak, often called type C.** This can support impaired tube opening in the right clinical context. It cannot by itself prove fluid or identify a chronic disorder.
+- **Apparently normal trace.** A pressure-triggered problem may be absent at the time of testing. The trace cannot assess cochlear thresholds. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/)
+
+**Next step and safety net.** Confirm side, timing, measurement quality, drum appearance and hearing results. Discuss discordant findings with audiology or ENT. Route confirmed unexplained unilateral fluid in adults for prompt ENT evaluation. [S2607](https://www.thebsa.org.uk/wp-content/uploads/2026/11/BSA-Recommended-Procedure-Tympanometry-and-ART-Nov-2026-minor-revision.pdf) [S2609](https://viss.nu/kunskapsstod/vardprogram/sekretorisk-mediaotit-som-otosalpingit) [S2610](https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/)
+
+### ENT-6 — Persistent or recurrent unilateral middle ear effusion in an adult
+
+**Next step and safety net.** New sudden hearing loss needs immediate assessment. Separately, confirmed fluid behind one eardrum without a convincing explanation warrants prompt ENT referral, even without pain. A neck lump, new persistent nasal obstruction on one side or recurrent unexplained bloody nasal discharge increases concern. Seek urgent review and check the local head and neck referral pathway. These findings do not establish cancer. [S1305](https://www.nidcd.nih.gov/health/sudden-deafness) [S2610](https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/) [S2612](https://www.cancer.gov/types/head-and-neck/patient/adult/nasopharyngeal-treatment-pdq)
+
+**Decision-changing context.** Distinguish a sensation of blockage from confirmed otitis media with effusion. Ask which ear, what the clinician observed, whether fluid cleared between episodes and how findings relate to infection. Otoscopy with mobility assessment, tympanometry and hearing tests help distinguish fluid, pressure changes and other causes. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/) [S2607](https://www.thebsa.org.uk/wp-content/uploads/2026/11/BSA-Recommended-Procedure-Tympanometry-and-ART-Nov-2026-minor-revision.pdf) [S2609](https://viss.nu/kunskapsstod/vardprogram/sekretorisk-mediaotit-som-otosalpingit)
+
+**Alternatives and uncertainty.** A respiratory infection can impair ventilation. If that is the working explanation, agree when to re-examine the ear and hearing. Persistence beyond recovery or repeated fluid on the same side calls for review of that explanation. ENT may examine the nasopharynx and the tube opening for inflammation or obstruction. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/) [S2609](https://viss.nu/kunskapsstod/vardprogram/sekretorisk-mediaotit-som-otosalpingit) [S2610](https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/)
+
+**Local limits.** Sweden's national pathway flags unexplained unilateral effusion in adults. Stockholm also specifically calls for nasopharyngoscopy when this has lasted over three weeks. Local criteria differ. Neither an overseas threshold nor a childhood follow-up schedule defines a safe wait. [S2609](https://viss.nu/kunskapsstod/vardprogram/sekretorisk-mediaotit-som-otosalpingit) [S2610](https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/)
+
+### ENT-7 — Does normal nasopharyngoscopy settle an unexplained adult ear effusion?
+
+**Decision-changing context.** Check whether the nasopharynx and tube openings were adequately seen, whether there was a suspicious lesion, whether the effusion cleared and whether new nasal or neck symptoms have appeared. A suspicious finding changes the question to targeted assessment, potentially including biopsy. [S2603](https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/) [S2612](https://www.cancer.gov/types/head-and-neck/patient/adult/nasopharyngeal-treatment-pdq)
+
+**Alternatives and uncertainty.** A 2022 systematic review addressed adults selected for isolated serous otitis media of unknown cause. The abstract reports 31 nasopharyngeal malignancies among 568 patients in six biopsy studies. Two of those 31 had normal endoscopy. The fraction 2/568 uses everyone studied as the denominator. It does not measure the risk among people with a normal scope or the risk for any adult with a blocked ear. [S2611](https://pubmed.ncbi.nlm.nih.gov/35099596/)
+
+**Next step and safety net.** The review did not find support for routine blind biopsy or routine cross-sectional imaging such as CT or MRI for everyone in this setting. It found no eligible imaging studies. That leaves uncertainty about imaging and cannot exclude benefit in selected cases. This was an abstract-level appraisal. Do not apply it to a mass, neck lump or other concerning findings. [S2611](https://pubmed.ncbi.nlm.nih.gov/35099596/) [S2612](https://www.cancer.gov/types/head-and-neck/patient/adult/nasopharyngeal-treatment-pdq)
+
+Agree a follow-up plan with ENT for the ear, hearing and any persistent or recurrent unexplained fluid. New warning signs warrant prompt reassessment. A new sudden hearing drop follows the immediate route even after a normal scope. [S2610](https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/) [S1305](https://www.nidcd.nih.gov/health/sudden-deafness)
+
 ### Sore throat and swallowing difficulty
 
 **Decision-changing context.** Ask ability to breathe, swallow fluids/saliva and speak, rapid change, fever, dehydration, age, immune status and persistent lump or ulcer. Do not request an intrusive throat examination.

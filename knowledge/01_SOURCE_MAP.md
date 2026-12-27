@@ -10302,6 +10302,878 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Checked: 2026-12-22
 - Active-use disposition: not_determined (not a permission grant)
 
+### S2101 - Global Initiative for Asthma — Global Strategy for Asthma Management and Prevention, May 2026
+- URL: https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
+- Region: International
+- Reading status: Read selected adult passages in chapter 1, printed pp. 28–29 and 32–37, including Boxes 1-2 and 1-4, and severe features in Box 9-4. The full report was not reviewed.
+- Purpose: Adult variability, treatment context, diagnostic limits of provocation, biomarkers, cough and pregnancy exceptions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2102 - Albuquerque et al. — New spirometry recommendations from the Brazilian Thoracic Association, 2024 update
+- URL: https://www.scielo.br/j/jbpneu/a/83VrJwhFpKGNVnPgjpgJxvK/?format=html&lang=en&ilang=en
+- Region: Brazil
+- Reading status: Read English technical sections on repeatability, usable parameters, lower limits, FEV1/FVC and post-bronchodilator variation. No complete grading table, appendices or full corpus review.
+- Purpose: Distinguish test quality, obstruction and valid response measures. Check changes in effort and exhalation time.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2103 - NHLBI — 2020 Focused Updates to the Asthma Management Guidelines, Clinician’s Guide
+- URL: https://www.nhlbi.nih.gov/sites/default/files/publications/Asthma%20Clinicians%20Guide%20508_02-03-21.pdf
+- Region: United States
+- Reading status: Read the federal clinician guide, printed pp. 8–9, FeNO in diagnosis and management. The full evidence report and journal reprint were not used.
+- Purpose: Conditional diagnostic adjunct and limits on inferring control or exacerbation severity. Adult application only here.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2104 - Shin et al. — Anticipating undiagnosed asthma in symptomatic adults with normal pre- and post-bronchodilator spirometry
+- URL: https://link.springer.com/article/10.1186/s12890-023-02806-9
+- Region: Canada
+- Reading status: Read selected full-text sections in the article and PMC PDF (PMC10709915), including Study participants, Outcomes, Study population, Factors associated with asthma, limitations, funding and disclosures. Supplemental data not reviewed.
+- Purpose: Demonstrate residual uncertainty after negative spirometry and why a diagnostic yield cannot be assigned to an individual.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2105 - CDC/NIOSH — Diagnosing Work-related Asthma
+- URL: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html
+- Region: United States
+- Reading status: Read work history, symptom timing, temporary time away, serial peak flow, bronchoprovocation and FeNO sections of the professional overview.
+- Purpose: Distinguish intermittent or delayed workplace effects from a routine asthma diary. Separate trigger suspicion from attribution.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2106 - ALIMS — Alvokast 10 mg film-coated tablets, Serbian patient leaflet 515-01-03134-21-001
+- URL: https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-03134-21-001.pdf
+- Region: Serbia
+- Reading status: Read warnings and excipients in section 2, duplication in section 3, serious reactions and other sleep effects in section 4, and product identifiers in section 6.
+- Purpose: Montelukast duplication, excipient-specific caution and timely response to changes in mood or behaviour.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2107 - ALIMS — Galitifen 1 mg/5 mL oral syrup, Serbian patient leaflet 515-01-05129-19-001
+- URL: https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-05129-19-001.pdf
+- Region: Serbia
+- Reading status: Read interactions and driving in section 2, the measuring device in section 3, storage in section 5, ingredients, pack details and approval in section 6.
+- Purpose: Oral ketotifen, post-opening storage, checking the dose unit, driving impairment and concomitant medicine review.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2108 - CDC/NIOSH — Spirometry Quality Assurance. Common Errors and Their Impact on Test Results
+- URL: https://www.cdc.gov/niosh/docs/2012-116/pdfs/2012-116.pdf
+- Region: United States
+- Reading status: Read p. 3 rights statement, pp. 6 and 9 on test quality, and pp. 15–17 on submaximal effort and cough in the first second.
+- Purpose: Explain first-second cough and repeatability as separate quality checks.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2109 - Where to get urgent help for mental health — England
+- URL: https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/
+- Region: England
+- Reading status: Read the immediate action section for a life-threatening situation or inability to maintain safety. Local contact numbers and service eligibility are outside scope.
+- Purpose: Emergency escalation when safety cannot be maintained during possible neuropsychiatric reactions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2110 - MHRA — Montelukast, reminder of the risk of neuropsychiatric reactions
+- URL: https://www.gov.uk/drug-safety-update/montelukast-reminder-of-the-risk-of-neuropsychiatric-reactions
+- Region: United Kingdom
+- Reading status: Read advice to professionals, advice to patients and caregivers, the review of warnings and reporting fields.
+- Purpose: Immediate assessment of new or worsening sleep, mood or behaviour changes. Distinguish UK patient and clinician instructions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2201 - Ellender et al. Australasian Sleep Association 2024 guidelines for sleep studies in adults
+- URL: https://doi.org/10.1093/sleep/zsae107
+- Region: Australia and New Zealand, adults in sleep services
+- Reading status: Sleep, October 2024, 47(10), zsae107. Read the consensus scope, tables 1 and 3, attended reporting, Ambulatory/Unattended Diagnostic Sleep Studies (patient evaluation points 3–9) and the type 3 limitations and reporting sections.
+- Purpose: Interpreting AHI, REI and oxygen dips, suitability of portable tests, review of technical quality and next steps when suspicion persists.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2202 - Palombini et al. 2024 Position Statement on the Use of Different Diagnostic Methods for Sleep Disorders in Adults – Brazilian Sleep Association
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11651843/
+- Region: Brazil, adults undergoing investigation for suspected sleep disorders
+- Reading status: Sleep Sci 17 (2024), e476–e492. Online 2024-12-17. DOI 10.1055/s-0044-1800887. Read the scope and methods, type 3 limitations and recommendations 3.2–3.4 including the note qualifying the repeat polysomnography recommendation.
+- Purpose: Differentiate a limited home test from a full polysomnogram and discuss repeating the latter only when clinical suspicion remains sufficiently high.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2203 - Ministry of Health, Republic of Serbia. National good clinical practice guide on noninvasive mechanical ventilation in acute care and long-term home use
+- URL: https://www.zdravlje.gov.rs/extfile/sr/472121/Vodic%20NIV%20mart2026%20v4.pdf
+- Region: Serbia, adults with suspected obesity hypoventilation or COPD and suspected obstructive sleep apnea
+- Reading status: Belgrade, 2026, edited by Ivan Čekerevac, ISBN 978-86-82424-18-5. Inspected the Serbian title and publication pages, §5.1.1–5.1.2 (p. 38) and the text before recommendation 10.1 (p. 65).
+- Purpose: Separate suspected obesity hypoventilation from uncomplicated nocturnal obstruction. Identify the roles of awake blood gases and formal sleep testing in the two populations.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2204 - Carrie et al. Effectiveness of septoplasty compared to medical management in adults with obstruction associated with a deviated nasal septum: the NAIROS RCT
+- URL: https://doi.org/10.3310/MVFR4028
+- Region: United Kingdom, adults with symptomatic septal deviation referred to 17 NHS hospitals
+- Reading status: NIHR Journals Library, Health Technology Assessment 28(10), March 2024. ISRCTN16168569. Read the report abstract, eligibility, primary analysis and sensitivity analyses, the table 10 discussion of turbinate surgery, table 13 on complications, and discussion of postoperative bleeding. Report PDF https://njl-admin.nihr.ac.uk/document/download/2044903. Registry outcome field checked separately.
+- Purpose: Quantify patient-reported sinonasal benefit at six months and bleeding readmissions using different denominators. Distinguish the randomized comparison from optional turbinate surgery and apnea control.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2205 - Park et al. Clinical Practice Guideline: Clinical Efficacy of Nasal Surgery in the Treatment of Obstructive Sleep Apnea
+- URL: https://e-ceo.org/upload/pdf/ceo-2022-01361.pdf
+- Region: Republic of Korea, adults with diagnosed obstructive sleep apnea and nasal obstruction
+- Reading status: Clin Exp Otorhinolaryngol 16(3), August 2023, pp. 201–216. DOI 10.21053/ceo.2022.01361. Inspected the target population and the statement profiles and supporting discussion on respiratory disturbances, PAP pressure and usage time, and follow-up (statements 6 and 8–10, pp. 209–212).
+- Purpose: Separate effects on nasal symptoms, residual apnea, pressure needs and duration of PAP use. Plan objective reassessment after recovery.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2206 - Schoustra et al. The Role of Isolated Nasal Surgery in Obstructive Sleep Apnea Therapy—A Systematic Review
+- URL: https://www.mdpi.com/2076-3425/12/11/1446
+- Region: International adult studies of diagnosed apnea. Isolated nasal surgery only
+- Reading status: Brain Sciences 12(11), 1446, 2022-10-26. DOI 10.3390/brainsci12111446. Read §§2.1–2.4, 3.1–3.5, 4–5 and disclosures. Search through 2022-06-20. Of 21 studies, only one was randomized. The AHI analysis pooled 18 studies.
+- Purpose: Interpret differences between perceived sleepiness and measured respiratory events after isolated nasal surgery, including heterogeneity and co-treatment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2207 - US Food and Drug Administration. Samsung Sleep Apnea Feature v2.0, 510(k) K261011
+- URL: https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261011.pdf
+- Region: United States, on-demand assessment in adults aged 18 or older without a previous sleep apnea diagnosis
+- Reading status: Substantial equivalence decision 2026-07-20, K261011. Read FDA decision, Indications for Use on PDF p. 4, manufacturer Clinical Testing table 2 on PDF p. 11 and the scope of planned modifications.
+- Purpose: Distinguish a specified version’s valid-data window and assessment from a continuous alarm. Differentiate study design, populations and reference standards across products.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2208 - Rhee et al. Breaking social media fads and uncovering the safety and efficacy of mouth taping in patients with mouth breathing, sleep disordered breathing, or obstructive sleep apnea: A systematic review
+- URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323643
+- Region: International studies on oral occlusion during sleep, adult decision context
+- Reading status: PLOS ONE 20(5), e0323643, 2025-05-21. DOI 10.1371/journal.pone.0323643. Read search methods, study characteristics and exclusions, primary outcomes, quality appraisal, risk discussion, conclusion and disclosures. Search ended in February 2024.
+- Purpose: Assess the applicability of mouth-closure studies when nasal airflow is impaired. Distinguish theoretical safety concerns from a measured complication rate.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2301 - European Society of Cardiology — HeartScore FAQ on SCORE2 and SCORE2-OP
+- URL: https://www.heartscore.org/en_GB/faq
+- Region: Europe including Serbia
+- Reading status: Read FAQ 1, 2, 10, 11 and 15 on outcome, variables, Serbia’s regional band, standard population, age and prior disease. No calculator operation or guideline extraction.
+- Purpose: Identify the ordinary European primary prevention tools, clinician population and regional context.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2302 - American Heart Association — PREVENT equations, clinician frequently asked questions
+- URL: https://professional.heart.org/-/media/PHD-Files/Guidelines-and-Statements/PREVENT/PREVENT-FAQs-FINAL.pdf
+- Region: US
+- Reading status: Read the answers on outcomes, comparison to PCE, guideline use, selected adults aged 30–59, high 30-year risk and incomplete or out-of-range data. No personal data entered.
+- Purpose: Check model purpose, population, horizon, missing inputs and distinction between general and lipid-specific prevention questions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2303 - VA/DoD — Clinical Practice Guideline on Lipid Management for Cardiovascular Disease Risk Reduction
+- URL: https://www.healthquality.va.gov/guidelines/CD/lipids/Lipids-CPG_2025-Guideline_final_20260106.pdf
+- Region: US, VA/DoD
+- Reading status: Read scope, recommendations 1–7, selected discussion of prediction models, marker reclassification and uncertainty in Lp(a) assessment. No full evidence or drug review.
+- Purpose: Compare US guidance on severe LDL-C elevation, scope of risk estimates, additional markers and uncertain benefit of broad testing.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2304 - Solnica et al. — 2024 Polish laboratory guidance on testing for lipid metabolism disorders
+- URL: https://www.archivesofmedicalscience.com/pdf-186191-109380?filename=109380.pdf
+- Region: Poland
+- Reading status: Read pre-analytical factors, fasting and retesting recommendations, LDL-C methods and alerts for severe dyslipidaemia. No review of all specialized assays.
+- Purpose: Assess comparability, recent illness, timing and analytical limits in a lipid record.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2305 - CDC — About Familial Hypercholesterolemia
+- URL: https://www.cdc.gov/heart-disease-family-history/about/about-familial-hypercholesterolemia.html
+- Region: US
+- Reading status: Read signs, LDL-C and family clues, exam limitations, inherited causes, testing and implications for relatives.
+- Purpose: Explain suspicion versus confirmation of familial hypercholesterolaemia and clinical genetics referral.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2306 - NHLBI — Blood Cholesterol, Causes and Risk Factors
+- URL: https://www.nhlbi.nih.gov/health/blood-cholesterol/causes
+- Region: US
+- Reading status: Read lifestyle, genes, health conditions and medicines influencing the lipid profile.
+- Purpose: Ask about plausible contributors and timing before ascribing a laboratory pattern to one cause.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2307 - Won et al. for KSoLA — 2024 KSoLA Consensus on Secondary Dyslipidemia
+- URL: https://e-jla.org/pdf/10.12997/jla.2024.13.3.215
+- Region: South Korea
+- Reading status: Read sections on hypothyroidism, nephrotic syndrome, selected tests for secondary causes, diabetes and medications including anabolic steroids.
+- Purpose: Distinguish plausible secondary contributors to LDL-C or mixed lipid changes and clarify which existing results may be informative.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2308 - Kronenberg et al. — European Atherosclerosis Society consensus on lipoprotein(a), atherosclerotic disease and aortic stenosis
+- URL: https://eas-society.org/wp-content/uploads/2024/01/ehac361.pdf
+- Region: Europe
+- Reading status: Read Lp(a) testing and measurement sections, including repeat testing, isoform and assay issues, units, interim thresholds and LDL-C correction.
+- Purpose: Explain a first adult measurement and preserve assay-specific Lp(a) interpretation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2309 - NHLBI — Stroke, Causes and Risk Factors
+- URL: https://www.nhlbi.nih.gov/health/stroke/causes
+- Region: US
+- Reading status: Read ischemic and hemorrhagic mechanisms, embolism, atrial fibrillation, shared risk factors and family history.
+- Purpose: Clarify family reports of stroke, uncertain mechanisms and common prevention factors.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2310 - CDC — About Lipoprotein (a)
+- URL: https://www.cdc.gov/heart-disease-family-history/about/about-lipoprotein-a.html
+- Region: US
+- Reading status: Read overview, personal and family risk context, testing separately from routine cholesterol tests and look at other risk factors.
+- Purpose: Check whether Lp(a) was actually measured and differentiate its implications from LDL-C.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2311 - CDC NCHS — NHANES, LDL cholesterol and triglycerides, TRIGLY_L
+- URL: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TRIGLY_L.htm
+- Region: US
+- Reading status: Read data processing and editing, unit factors, fasting methods and differences in LDL-C estimation at elevated triglycerides.
+- Purpose: Check unit arithmetic and explain the limits of older LDL-C calculations.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2312 - NHLBI — Heart-Healthy Living, Understand Your Risk for Heart Disease
+- URL: https://www.nhlbi.nih.gov/health/heart-healthy-living/risks
+- Region: US
+- Reading status: Read family risk examples and modifiable versus fixed risks.
+- Purpose: Explain why the relative and age at diagnosis matter in a family account of early heart disease.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2313 - Ministry of Health of the Republic of Serbia — notice about preventive cardiovascular assessment in the Caravan of Health campaign
+- URL: https://www.zdravlje.gov.rs/vest/479659
+- Region: Serbia
+- Reading status: Direct ministry HTML checked for issuer, date, event context, use of SCORE2 in a Serbian campaign and licensing footer. Web search led to the notice, direct HTTPS verified the primary page.
+- Purpose: Confirm a public example of local SCORE2 use in 2026.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2401 - Queensland Health and Royal Flying Doctor Service (Queensland Section), Primary Clinical Care Manual, testicular and scrotal pain
+- URL: https://www.health.qld.gov.au/__data/assets/pdf_file/0022/1447051/PCCM_full.pdf
+- Region: Australia, Queensland
+- Reading status: 12th edition, 2025. Update log through 2026-07-21 checked. Read pp. 210–211, adult/child section on presentation and immediate assessment. No relevant amendment identified at https://www.health.qld.gov.au/__data/assets/pdf_file/0027/1459440/PCCM_updates.pdf
+- Purpose: Urgency, episodic pain after spontaneous untwisting, limitations of individual signs and urine findings.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2402 - Frimley Health NHS Foundation Trust, Testicular Torsion
+- URL: https://guidelines.fhft.nhs.uk/Urology-Surgical-Testicular_Torsion
+- Region: England, UK
+- Reading status: Version 1, issued 2024-05-22, review due 2027-04-16. Read opening guidance, previous episodes, imaging limitations, alternate diagnosis and Treatment, including Scrotal Exploration.
+- Purpose: Distinguish emergency surgical assessment from adjunct tests. Clarify what an operation note can establish.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2403 - Western Australia Department of Health, Penile, scrotal and testicular abnormalities Referral Access Criteria
+- URL: https://www.scgh.health.wa.gov.au/sitecore/content/Corporate/Articles/N_R/Referral-Access-Criteria/Penile-Scrotal-and-Testicular-abnormalities
+- Region: Australia, Western Australia
+- Reading status: Last reviewed 2025-05-18. Read adult urology scope, emergency indications, outpatient referral criteria and indicative category 2.
+- Purpose: Separate suspected acute torsion from subsequent specialist assessment of a history of recurrent episodes with complete relief.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2404 - CDC, STI Treatment Guidelines, Epididymitis
+- URL: https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm
+- Region: US
+- Reading status: 2021 guidance, page reviewed 2021-07-22. Read Diagnostic Considerations, sudden unilateral pain, clinical uncertainty, ultrasound and partial torsion.
+- Purpose: Explain why possible infection or a scan compatible with epididymitis may still require emergency surgical review.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2405 - Hegarty PK et al., Bilateral orchidopexy for intermittent testicular torsion, BJUI Compass
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11557262/
+- Region: Ireland
+- Reading status: 2024-09-20, doi 10.1002/bco2.439. Read introduction, methods, results including Table 1, discussion and limitations. Prospective consecutive elective cohort, 2015–2023.
+- Purpose: Clinical pattern, imaging between episodes, joint and testicular mobility, pain and organ outcomes, wound infections.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2406 - van Welie M et al., Recurrent testicular torsion post orchidopexy, a systematic review, ANZ Journal of Surgery
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9543734/
+- Region: International reports
+- Reading status: 2022-03-07, doi 10.1111/ans.17592. Read abstract, review definition, October 2021 search, results and discussion. 14 case reports and 12 case series involving 46 patients.
+- Purpose: Reported torsion after an earlier operation, including years later. Keep acute suspicion open on either side.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2501 - Uter et al. — European Society of Contact Dermatitis guideline for diagnostic patch testing, 2026 update
+- URL: https://pure.amsterdamumc.nl/ws/portalfiles/portal/218881859/European-society-of-contact-dermatitis-guideline-for-diagnostic-patch-testingrecommendations-on-best-practice-update-2.pdf
+- Region: Europe
+- Reading status: Read selected original author material in sections 2.1–2.2, 3.2, 4.4–4.5, 7.1–7.5, 8.1 and 9.2.4–9.2.5 on mechanism, readings, relevance, occupational materials, uncertainty and immunosuppression. No complete testing manual or appendices reviewed.
+- Purpose: Match patch findings to the test protocol, clinical exposure and time course. Identify pitfalls of metal reactions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2502 - SmartPractice Denmark ApS — T.R.U.E. TEST prescribing information, DailyMed display
+- URL: https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2f082b68-dc74-418a-9e6f-b3c285b41d44&type=display
+- Region: US
+- Reading status: Read sections 2.3–2.4 on timing and evaluation, 5.1 for immediate reactions and 11 on specific nickel and cobalt salts. Compared §§2.3–2.4 in the FDA-hosted label.
+- Purpose: Bounded example of a commercial test's reading schedule, doubtful or irritant categories and interference.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2503 - Russian Society of Dermatovenereologists and Cosmetologists — contact dermatitis
+- URL: https://www.rodv.ru/upload/iblock/4c6/u3x1d0422rgf0899blxpie4zdicfsuob.pdf
+- Region: Russia
+- Reading status: Read pp. 8–9, 15–18 and appendix G1 (transliterated) on exposures, clinical overlap, patch tests, suspected fungal infection and interpretation of local symbols.
+- Purpose: Distinguish an irritant, doubtful or untested finding from a delayed positive result, using the matching legend.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2504 - Russian Society of Dermatovenereologists and Cosmetologists — eczema, Russian Ministry of Health registry
+- URL: https://apicr.minzdrav.gov.ru/api.ashx?id=246_3&op=GetClinrecPdf
+- Region: Russia
+- Reading status: Read title, developer and sections 1.4–1.6 on classification, microbial eczema, vesicular and adjacent forms. Cross-checked the society list of registry entries.
+- Purpose: Explain the breadth of a historical diagnostic term and keep it separate from documented microbiology.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2505 - Russian Society of Dermatovenereologists and Cosmetologists — dermatophytosis
+- URL: https://www.rodv.ru/upload/iblock/dcf/ojrvvjj5kplowmrd1qjq1moe292o44cj.pdf
+- Region: Russia
+- Reading status: Read clinical patterns of hand and foot disease, pp. 26–28, and microscopy of skin and nail samples, p. 32. Checked society listing and document scope.
+- Purpose: Include unilateral palmar scale, interdigital or vesicular foot disease and the role of laboratory assessment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2506 - EuroGuiDerm — Guideline on Atopic Eczema
+- URL: https://www.guidelines.edf.one/files/euroguiderm-guideline-on-atopic-eczema.pdf
+- Region: Europe
+- Reading status: Read sections 4.1–4.2, clinician consensus and discussion on colonisation, overlap with a flare, use of swabs and urgency of disseminated herpes simplex.
+- Purpose: Separate colonisation from clinical infection and flag possible eczema herpeticum.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2507 - Kim et al. — 2020 Korean consensus guidelines for diagnosis and treatment of chronic hand eczema
+- URL: https://pc.anndermatol.org/DOIx.php?id=10.5021%2Fad.2021.33.4.351
+- Region: South Korea
+- Reading status: Read classification and definitions, history and examination including feet, microbiological and patch testing, and differential diagnosis.
+- Purpose: Separate vesicular morphology from underlying causes. Consider overlapping or reactive patterns and site-specific examination.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2508 - Health and Safety Executive — Choosing the right gloves to protect skin
+- URL: https://www.hse.gov.uk/mvr/topics/gloves.htm
+- Region: Great Britain
+- Reading status: Read wet work, selecting protection for particular substances, supplier information, sweat and glove considerations.
+- Purpose: Discuss contact reduction, work-related irritants and the limits of one glove material.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2509 - MHRA — Adrenaline auto-injectors, guidance and resources for safe use
+- URL: https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-aais-new-guidance-and-resources-for-safe-use
+- Region: UK
+- Reading status: Read patient and carer advice on signs of anaphylaxis, immediate action, positioning and emergency assistance. The earlier 2021 item identifies this as its replacement.
+- Purpose: Route sudden airway or circulatory symptoms safely before discussing patch testing.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2510 - NHS — Herpes simplex eye infections
+- URL: https://www.nhs.uk/conditions/herpes-simplex-eye-infections/
+- Region: England
+- Reading status: Read urgent and immediate help sections concerning painful or red eye, visual change and photophobia.
+- Purpose: Recognize eye symptoms requiring urgent or emergency care when infection is suspected.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2602 - Region Stockholm, Viss, Plötslig idiopatisk hörselnedsättning
+- URL: https://viss.nu/kunskapsstod/vardprogram/plotslig-idiopatisk-horselnedsattning
+- Region: Sweden, Stockholm
+- Reading status: Updated October 2023. Read scope, Vårdnivå och remissrutiner, referral information and Utredning, including exceptions to the outpatient route.
+- Purpose: Keep isolated sudden loss separate from neurological emergencies. Do not postpone referral for an audiogram. Flag acute loss in the only hearing ear.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2603 - Schilder et al., Eustachian tube dysfunction, international consensus on definitions and diagnosis
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC4600223/
+- Region: International expert panel, Amsterdam
+- Reading status: Published online 2015-09-07, doi 10.1111/coa.12475. Read remit, definitions, subtypes, clinical history, examination, differential diagnoses, research needs and funding disclosure.
+- Purpose: Adult pressure symptoms, dilatory, pressure-triggered and patulous patterns, limits of manoeuvres and chronicity. Distinguish effusion from a proposed mechanism.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2604 - Smith ME et al., Eustachian tube dysfunction, diagnostic accuracy study and proposed diagnostic pathway
+- URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0206946
+- Region: England, Cambridge
+- Reading status: Published 2018-11-08, doi 10.1371/journal.pone.0206946. Read abstract, selection and exclusion criteria, panel diagnosis, 116-participant results, discussion of intermittency and repeat testing, and funding.
+- Purpose: Symptoms and questionnaires have limited diagnostic specificity. Intermittent problems may need assessment at a different time.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2605 - Yorkshire Auditory Implant Service, Types of Hearing Loss
+- URL: https://yais.nhs.uk/types-of-hearing-loss-bchd/
+- Region: England, UK
+- Reading status: Live NHS service page checked 2026-12-26, publication date unavailable. Read hearing threshold comparisons for conductive, sensorineural and mixed patterns. No linked videos or device materials used.
+- Purpose: Explain air and bone threshold patterns in plain language.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2606 - British Society of Audiology, Pure-tone air-conduction and bone-conduction threshold audiometry with and without masking
+- URL: https://www.thebsa.org.uk/wp-content/uploads/2023/10/OD104-32-Recommended-Procedure-Pure-Tone-Audiometry-August-2018-FINAL-1.pdf
+- Region: UK
+- Reading status: OD104-32, August 2018. Review due 2023. Still listed under BSA Current Guidance on 2026-12-26. Read sections 7 and 8.1–8.2 on ear specificity, cross-hearing and masking. Current listing checked at https://www.thebsa.org.uk/guidance-and-resources/current-guidance/?resource=recommended-procedures
+- Purpose: Identify when a bone threshold may represent the better cochlea and ask for ear-specific masked information.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2607 - British Society of Audiology, Tympanometry and Acoustic Reflex Thresholds
+- URL: https://www.thebsa.org.uk/wp-content/uploads/2026/11/BSA-Recommended-Procedure-Tympanometry-and-ART-Nov-2026-minor-revision.pdf
+- Region: UK
+- Reading status: February 2024, minor amendments through November 2026. Read scope, section 8 on prior tubes and section 11.1 for 226 Hz tympanometry, including 11.1.2–11.1.4 and reporting cautions. Checked the current BSA listing.
+- Purpose: Integrate peak, pressure, admittance, ear-canal volume and examination. Explain ambiguity of a flat trace or negative pressure.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2608 - Kim, Eustachian Tube Dysfunction in Hearing Loss, Biomedicines
+- URL: https://www.mdpi.com/2227-9059/13/11/2686
+- Region: International literature
+- Reading status: Published 2025-10-31, doi 10.3390/biomedicines13112686. Read scope and section 4.3 on conventional testing, specifically nomenclature for tympanometric curves.
+- Purpose: Translate commonly encountered type B and C wording into descriptions for discussion with audiology.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2609 - Region Stockholm, Viss, Sekretorisk mediaotit (SOM), otosalpingit
+- URL: https://viss.nu/kunskapsstod/vardprogram/sekretorisk-mediaotit-som-otosalpingit
+- Region: Sweden, Stockholm
+- Reading status: Updated January 2026. Read adult referral details, examination, investigations and differential diagnoses, including suspected sudden loss and nasopharyngeal disease.
+- Purpose: Verify effusion by ear examination and discuss nasopharyngoscopy when unilateral fluid remains unexplained.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2610 - Regionala cancercentrum i samverkan, Standardiserat vårdförlopp huvud- och halscancer
+- URL: https://kunskapsbanken.cancercentrum.se/diagnoser/huvud-och-halscancer/vardforlopp/
+- Region: Sweden, national referral pathway
+- Reading status: Correction log through 2026-05-04. Coding appendix updated 2026-12-03. Read adult Misstanke, Filterfunktion, Välgrundad misstanke and referral time definitions.
+- Purpose: Distinguish urgent referral for unexplained unilateral effusion and other warning features from diagnosis after ENT assessment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2611 - Rohde M et al., Systematic review of nasopharyngeal malignancy assessment in adults with isolated serous otitis media
+- URL: https://pubmed.ncbi.nlm.nih.gov/35099596/
+- Region: Denmark-led review of selected adult studies
+- Reading status: July 2022 issue, doi 10.1007/s00405-022-07279-w. Read indexed PubMed abstract only. Purpose, methods, six eligible biopsy studies, endoscopy findings and absence of eligible imaging studies.
+- Purpose: Interpret study denominators, uncertainty after normal endoscopy and limits of evidence for routine blind biopsy or imaging.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2612 - National Cancer Institute, Nasopharyngeal Cancer Treatment, adult patient information
+- URL: https://www.cancer.gov/types/head-and-neck/patient/adult/nasopharyngeal-treatment-pdq
+- Region: US
+- Reading status: Updated 2025-05-12. Read signs and symptoms, diagnostic evaluation including nasopharyngoscopy with biopsy, and permissions section.
+- Purpose: Explain why symptoms or a suspicious lesion can change specialist investigation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2613 - Reijers et al., Childhood otitis media and speech-in-noise testing at ages 9 and 13, Generation R
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11734186/
+- Region: Netherlands, Rotterdam
+- Reading status: Published 2025-01-15, doi 10.1002/lio2.70077. Read abstract, sections 2.1–2.5 on cohort selection, hearing and symptom definitions, discussion and section 5 limitations.
+- Purpose: Show how the diagnosis, age and measured outcome constrain inference from an early ear history.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2701 - Medicines and Medical Devices Agency of Serbia (ALIMS). Medicines for human use, national open data catalogue
+- URL: https://data.gov.rs/sr/datasets/lekovi-za-upotrebu-u-khumanoj-meditsini/
+- Region: Serbia, register navigation only
+- Reading status: Serbian open data portal, ALIMS dataset 643f9fc2cfdc050fd6c4b7cb. Portal showed 2026-10-20 as latest resource change. Read publisher, licence, scope, timestamps and human medicines register resource listing. Direct API lookup was unavailable.
+- Purpose: Locate the Serbian register for product verification and distinguish it from current product instructions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2702 - US Food and Drug Administration. Some Medicines and Driving Don’t Mix
+- URL: https://www.fda.gov/consumers/consumer-updates/some-medicines-and-driving-dont-mix
+- Region: United States, drivers and machinery users
+- Reading status: FDA Consumer Update, revision date not visible in retrieved article. Read the opening safety advice, medicine classes, sleeping medicines, allergy medicines and prevention of impaired driving.
+- Purpose: Explain why perceived alertness can miss impairment, including with some antihistamines, and check alcohol and sleep products.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2703 - ANSM. ZADITEN 1 mg/5 mL oral solution, product information and leaflet
+- URL: https://base-donnees-publique.medicaments.gouv.fr/medicament/60067562/extrait
+- Region: France, oral ketotifen for allergic rhinoconjunctivitis, adult scope
+- Reading status: ANSM, CIS 60067562, professional and patient information updated 2025-12-31. Read product identity, SmPC §§1–3, 4.1, selected passages of 4.2–4.5 and 4.7–4.9, 6.3–6.5, and patient leaflet §§2, 4–6 on combinations, driving and storage.
+- Purpose: Identify a French oral ketotifen solution. Distinguish listed contraindications from additive effects and shelf life from a specified time after opening.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2704 - ANSM. ZALERG 0.25 mg/mL eye drops, multidose solution, product information and leaflet
+- URL: https://base-donnees-publique.medicaments.gouv.fr/medicament/64382274/extrait
+- Region: France, multidose ophthalmic ketotifen
+- Reading status: ANSM, CIS 64382274, professional and patient information updated 2024-03-19. Read product identity, SmPC §§6.3–6.5 and leaflet §§5–6 for the multidose bottle.
+- Purpose: Identify the first-opening period and the printed expiry for the specific 5 mL multidose eye drops.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2705 - ANSM. MONOKETO 0.25 mg/mL eye drops, single-dose containers, product information and leaflet
+- URL: https://base-donnees-publique.medicaments.gouv.fr/medicament/67015785/extrait
+- Region: France, single-dose ophthalmic ketotifen
+- Reading status: ANSM, CIS 67015785, professional and patient information updated 2023-12-07. Read identity, SmPC §§1–2, the handling passage in 4.2, interaction warning in 4.5, §§6.3–6.5 and leaflet §5.
+- Purpose: Distinguish opening the sachet from opening one single-dose unit. Keep the temperature, original carton and printed expiry conditions together.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2706 - ANSM. SINGULAIR 10 mg film-coated tablet, product information and leaflet
+- URL: https://base-donnees-publique.medicaments.gouv.fr/medicament/69863646/extrait
+- Region: France, montelukast film-coated tablet for people aged 15 years and older
+- Reading status: ANSM, CIS 69863646, professional and patient information updated 2026-01-05. Read product identity, SmPC §§4.1–4.2, acute asthma and neuropsychiatric warnings in 4.4, driving in 4.7 and leaflet §§1–2 and 4.
+- Purpose: Check the indication and age for this strength, distinguish maintenance from rescue, and resolve the professional instruction and patient wording on new neuropsychiatric symptoms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2707 - Sanofi-aventis US. AMBIEN CR, zolpidem tartrate extended-release tablets, US prescribing information
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021774s021s025s028lbl.pdf
+- Region: United States, adult extended-release product and selected label-reported oral interaction studies
+- Reading status: Sanofi-aventis US, revised 2022-02, FDA reference 4942373. Read FDA-hosted prescribing information §§4, 5.1–5.2, 7.1, 12.3 and 17 on driving, complex sleep behaviors and selected interaction studies. Cross-checked the same revision on DailyMed, listing updated 2025-04-15, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=404c858c-89ac-4c9d-8a96-8702a28e6e76.
+- Purpose: Compare next-day risk with unusual activities during partial sleep. Distinguish measured zolpidem exposure from observed performance in separate interaction studies.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2708 - US Food and Drug Administration. Certain Prescription Insomnia Medicines, boxed warning on serious injuries from complex sleep behaviors
+- URL: https://www.fda.gov/safety/medical-product-safety-information/certain-prescription-insomnia-medicines-new-boxed-warning-due-risk-serious-injuries-caused
+- Region: United States, adults using the three named sleep medicines
+- Reading status: FDA safety alert posted 2019-04-30. Read the issue, named products, adult indication, patient action and professional prescribing restriction.
+- Purpose: Respond immediately to complex sleep behaviors on zolpidem, zaleplon or eszopiclone.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2709 - US Food and Drug Administration. FDA warns about several safety issues with opioid pain medicines and requires label changes
+- URL: https://www.fda.gov/media/96472/download
+- Region: United States, opioid pain medicines with serotonergic agents
+- Reading status: FDA Drug Safety Communication, 2016-03-22, document 96472. Read the serotonin syndrome sections of the announcement and patient and professional advice, examined the medicine lists and the exclusions in the serotonin syndrome data summary.
+- Purpose: Recognize concerning symptoms after an opioid is added to a serotonergic medicine and interpret the limits of selected event counts.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2710 - US Food and Drug Administration. FDA warns about serious problems with high doses of the allergy medicine diphenhydramine (Benadryl)
+- URL: https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl
+- Region: United States, possible excess diphenhydramine
+- Reading status: FDA Drug Safety Communication, 2020-09-24. Read overdose warning, advice to check all nonprescription product labels, emergency signs and combination products.
+- Purpose: Check for duplicate diphenhydramine in different US products. Recognize severe toxicity and seek immediate care.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2801 - National Institute of Diabetes and Digestive and Kidney Diseases — Malrotation
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/malrotation
+- Region: United States, all ages
+- Reading status: NIDDK public information, reviewed August 2019. Read definition, timing, complications, age-specific symptoms, diagnosis and possible surgical steps.
+- Purpose: Distinguish developmental anatomy from volvulus and from the operation performed.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2802 - ten Broek et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO), 2017 WSES update
+- URL: https://link.springer.com/article/10.1186/s13017-018-0185-2
+- Region: International, emergency surgical services
+- Reading status: World Journal of Emergency Surgery 13, 24, 19 June 2018, doi:10.1186/s13017-018-0185-2. Read Approach to the patient with ASBO, history, examination, laboratory tests, plain radiographs, water-soluble contrast, CT, special situations and initial management.
+- Purpose: Early passage of stool, incomplete obstruction, imaging limits and circumstances requiring immediate surgical assessment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2803 - Yang et al. Identification and treatment of intestinal malrotation with midgut volvulus in childhood, a multicenter retrospective study
+- URL: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2024.1390856/full
+- Region: China, paediatric surgical services
+- Reading status: Frontiers in Pediatrics, 2024, doi:10.3389/fped.2024.1390856. Read methods, presenting signs, results for early reoperation, discussion of vomiting and limitations.
+- Purpose: Different causes of early reoperation after repair, including recurrent twisting and adhesive obstruction.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2804 - Gowell et al. Water-soluble contrast agents in adhesional small bowel obstruction, meta-analysis and PRECIS-2 assessment of trials
+- URL: https://academic.oup.com/bjsopen/article/9/3/zraf049/8127693
+- Region: International, adult surgical admissions
+- Reading status: BJS Open 9(3), 2025, zraf049, doi:10.1093/bjsopen/zraf049. Read publisher PDF https://academic.oup.com/bjsopen/article-pdf/9/3/zraf049/63133847/zraf049.pdf pages 1–3 including abstract, design, trial selection and bias. Searches updated July 2024.
+- Purpose: Distinguish predicting resolution from reducing the need for operation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2805 - van den Beukel et al. Elective adhesiolysis for chronic abdominal pain reduces long-term risk of adhesive small bowel obstruction
+- URL: https://link.springer.com/article/10.1186/s13017-023-00477-9
+- Region: Netherlands, tertiary referral centre
+- Reading status: World Journal of Emergency Surgery, 2023, doi:10.1186/s13017-023-00477-9. Read abstract, referral setting, eligibility, treatment selection, outcomes and complications via https://wjes.biomedcentral.com/articles/10.1186/s13017-023-00477-9.
+- Purpose: Separate readmissions from persistent pain and harms in decisions about elective adhesiolysis.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2901 - Weedon et al. — Use of SNP chips to detect rare pathogenic variants, retrospective population-based diagnostic evaluation
+- URL: https://www.bmj.com/content/372/bmj.n214.full.pdf
+- Region: UK
+- Reading status: Read introduction on clustering, UK Biobank study design, Table 1, frequency-stratified results, limitations, policy implications and disclosures in the publisher PDF. Checked the licence correction separately.
+- Purpose: Explain the drop in rare-call agreement with exome sequencing despite high specificity and good performance at common sites.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2902 - Mizrahi-Man et al. — Novel genotyping algorithms for rare variants, retrospective evaluation of UK Biobank Axiom array data
+- URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0277680
+- Region: UK
+- Reading status: Read performance definitions, rare-call reanalysis around Figure 4 and Table 1, non-responsive probes, sequencing quality sensitivity analysis, discussion, funding and competing interests.
+- Purpose: Contrast pre- and post-filtering mean per-site positive predictive values. A shift to no-call changes the denominator. A poorly responsive probe can miss a real signal.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2903 - NCBI ClinVar — Representation of classifications in ClinVar
+- URL: https://www.ncbi.nlm.nih.gov/clinvar/docs/clinsig/
+- Region: International
+- Reading status: Read overview of VCV and RCV aggregation, precedence of submitted classifications, germline and somatic differences and the classification terminology history.
+- Purpose: Check the condition-specific assertion and submission history behind an aggregate label. Expert review can take precedence over dissenting submissions.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2904 - Genome Reference Consortium — Human Genome Overview, pseudoautosomal regions
+- URL: https://www.ncbi.nlm.nih.gov/grc/human
+- Region: International
+- Reading status: Compared X and Y pseudoautosomal region tables for both assemblies and checked the associated release headings.
+- Purpose: Verify PAR1 and PAR2 boundaries against the declared assembly and chromosome before reasoning about ploidy.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2905 - Chang and Vattikuti — PLINK 2.0 data management, X chromosome PAR and haploid call conventions
+- URL: https://www.cog-genomics.org/plink/2.0/data
+- Region: International
+- Reading status: Read the notes on invalid haploid calls, X chromosome pseudo-autosomal representation, export conventions, strand inconsistencies and ambiguous reference assignment.
+- Purpose: Identify a PAR import mismatch as one cause of an apparent haploid error. Verify strand orientation and preserve discrepancies pending review.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2906 - NHGRI — Karyotype, Talking Glossary of Genomic and Genetic Terms
+- URL: https://www.genome.gov/genetics-glossary/Karyotype
+- Region: US
+- Reading status: Read the definition concerning chromosome complement, number and structure.
+- Purpose: Distinguish the question answered by a karyotype assessment from the interpretation of one marker.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2907 - NHGRI — Direct-to-Consumer Genetic Testing FAQ for Healthcare Professionals
+- URL: https://www.genome.gov/For-Health-Professionals/Provider-Genomics-Education-Resources/Healthcare-Provider-Direct-to-Consumer-Genetic-Testing-FAQ
+- Region: US
+- Reading status: Read the limitations, clinic-based genetic testing, genetics referral, pharmacogenomics resources, raw data, third-party interpretation and privacy sections.
+- Purpose: Use clinical confirmation for potentially actionable third-party findings. Distinguish assessment driven by symptoms or family history from checking one reported site. Keep identifiable genotype data private.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2908 - MedlinePlus Genetics — What are the different types of genetic tests?
+- URL: https://medlineplus.gov/genetics/understanding/testing/types/
+- Region: US
+- Reading status: Read the clinical question, targeted variant testing, panel, chromosomal and biochemical test descriptions.
+- Purpose: Ask which changes each test can measure. Contrast locus confirmation with investigating an unexplained phenotype and with chromosome or enzyme studies.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2909 - FDA — Table of Pharmacogenetic Associations, scope and evidence limits
+- URL: https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations
+- Region: US
+- Reading status: Read the introductory evidence limits, therapeutic management scope, prescribing information guidance and revision history.
+- Purpose: Separate pharmacokinetic evidence from clinical outcomes, prescribing recommendations and the decision to test.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2910 - FDA — 510(k) decision summary K221885, Personal Genome Service Pharmacogenetic Reports
+- URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/K221885.pdf
+- Region: US
+- Reading status: Read the FDA decision record and decision summary, special conditions for use on pages 3–4, including the separate groups of warnings and limits on interpretive information.
+- Purpose: Illustrate why confirmation requirements depend on the exact report and the interpretability of the result, even within one product. Report information alone cannot select treatment.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2911 - Silva et al. — Brazilian Society of Nephrology consensus recommendations for Fabry disease, diagnostic confirmation
+- URL: https://www.scielo.br/j/jbn/a/DdR6QyxDmXK9XfnCtKNLBVP/?lang=en
+- Region: Brazil
+- Reading status: Read definition, rationale, consensus methods, diagnostic confirmation, interpretation challenges, family screening and disclosures.
+- Purpose: Explain why a low screening enzyme result requires verification and normal enzyme or biomarker levels can miss disease. Relate molecular classification to clinical context.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S2912 - Duro et al. — Diagnosis of Fabry disease using alpha-galactosidase A activity or lysoGb3 in blood, retrospective cohort
+- URL: https://www.mdpi.com/1422-0067/25/10/5158
+- Region: Italy
+- Reading status: Read cohort selection and aggregate results in section 2, Tables 1–3, selected discussion and conclusion, funding and disclosures.
+- Purpose: Show why normal blood enzyme activity can occur among women in a clinically selected genetic cohort. Use the biomarker result only qualitatively.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3201 - CDC — Measles vaccine recommendations
+- URL: https://www.cdc.gov/measles/hcp/vaccine-considerations/
+- Region: United States
+- Reading status: CDC provider page, updated 10 December 2026. Read presumptive evidence, adult risk contexts and post-exposure prophylaxis.
+- Purpose: US evidence categories and time-sensitive referral.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3202 - CDC — Varicella vaccine recommendations
+- URL: https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/
+- Region: United States
+- Reading status: CDC provider page, 15 July 2024. Read evidence of immunity, verification of history, post-exposure vaccination and contraindications.
+- Purpose: Clinician verification, serology limitations and prompt referral.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3203 - CDC — Clinical testing guidance for tuberculosis, tuberculin skin test
+- URL: https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html
+- Region: United States
+- Reading status: CDC clinical guidance, 31 January 2025. Read BCG, boosting, prior positives, interpretation of induration, risk stratification and next steps.
+- Purpose: Distinguish Mantoux readings from administration of vaccine and diagnosis of TB disease.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3204 - CDC — Clinical testing guidance for tuberculosis, interferon gamma release assay
+- URL: https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html
+- Region: United States
+- Reading status: CDC clinical guidance, 9 May 2024. Read test advantages and timing, indications, prior positive results, qualitative categories, false negatives and next steps.
+- Purpose: Explain the BCG distinction, window after exposure and limits of a negative test.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3205 - CDC — Immunizations, immigrant and refugee health
+- URL: https://www.cdc.gov/immigrant-refugee-health/hcp/domestic-guidance/immunizations.html
+- Region: United States, refugee domestic screening
+- Reading status: CDC domestic screening guidance, 10 December 2026. Read evaluating vaccination records, foreign-language names, documentation, age and intervals.
+- Purpose: Use original dates, intervals, products and components during record reconciliation.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3206 - Microgen — ADS-M reduced-antigen diphtheria and tetanus toxoids
+- URL: https://microgen.ru/catalog/anatoksiny-toksiny/anatoksin-difteriyno-stolbnyachnyy-ochishchennyy-adsorbirovannyy-s-umenshennym-soderzhaniem-antigeno/
+- Region: Russian Federation
+- Reading status: Online manufacturer catalogue, undated page as retrieved. Read displayed product title, active components and indications.
+- Purpose: Russian product terminology, two toxoids.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3207 - Microgen — AKDS adsorbed pertussis, diphtheria and tetanus vaccine
+- URL: https://microgen.ru/catalog/vaktsiny/vaktsina-koklyushno-difteriyno-stolbnyachnaya-adsorbirovannaya/
+- Region: Russian Federation
+- Reading status: Online manufacturer catalogue, undated page as retrieved. Read displayed product title, composition and indications.
+- Purpose: Russian product terminology including the pertussis component.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3208 - CDC — Measles, what to do if you get sick or exposed
+- URL: https://www.cdc.gov/measles/if-sick-exposed/
+- Region: United States
+- Reading status: CDC public guidance, 9 December 2026. Read suspected illness, emergency warning signs, advance notice and action after exposure.
+- Purpose: Avoid exposing others or delaying emergency care.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3301 - CDC — Laboratory testing in domestic refugee guidance, eosinophilia
+- URL: https://www.cdc.gov/immigrant-refugee-health/hcp/domestic-guidance/laboratory-testing.html
+- Region: United States, domestic refugee screening
+- Reading status: Page reviewed 7 December 2026, content updated 30 January 2025. Read Eosinophilia in the differential count discussion.
+- Purpose: Absolute count versus percentage and calculation from the same blood count.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3302 - Schwartz and Fulkerson — An approach to the evaluation of persistent hypereosinophilia in pediatric patients
+- URL: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2018.01944/full
+- Region: Paediatrics, US authors
+- Reading status: Frontiers in Immunology, 2018, doi:10.3389/fimmu.2018.01944. Read definitions, age effects, atopy, history, factors suppressing counts, examination and indications for investigation.
+- Purpose: Age-specific ranges, prior measurements and modifiers of temporal patterns.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3303 - Caminati et al. Managing patients with hypereosinophilic syndrome, a statement from SIAAIC
+- URL: https://www.mdpi.com/2073-4409/13/14/1180
+- Region: Italian Society of Allergy, Asthma and Clinical Immunology
+- Reading status: Cells 13(14), 1180, 2024, doi:10.3390/cells13141180. Read definition of eosinophilia, evolution of the persistence interval, distinction from syndrome, timing by clinical status and severe visceral involvement.
+- Purpose: Interpret repeat absolute counts, tissue disease and the role of symptoms.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3304 - French guidelines for the etiological workup of eosinophilia and the management of hypereosinophilic syndromes
+- URL: https://link.springer.com/article/10.1186/s13023-023-02696-4
+- Region: France, specialty guidance
+- Reading status: Orphanet Journal of Rare Diseases, 2023, doi:10.1186/s13023-023-02696-4. Read definitions, first-line assessment, drug chronology, atopy, parasites, emergency and organ-threatening situations.
+- Purpose: Action by symptoms and associated findings. Avoid severity inference from count alone.
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3401 - Committee Opinion No. 644: The Apgar Score
+- URL: https://pubmed.ncbi.nlm.nih.gov/26393460/
+- Region: United States
+- Reading status: ACOG Committee Opinion 644, October 2015. Indexed abstract text on scope and resuscitation context reviewed. Direct full publication not assessed
+- Purpose: Interpretation limits of a reported score
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3402 - Jeganathan et al. — Factors associated with recovery from 1 minute Apgar score <4 in live, singleton, term births
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5385027/pdf/
+- Region: Malaysia
+- Reading status: BMC Pregnancy and Childbirth 2017, 17:110. PDF abstract and methods on recording, sampling and the study endpoint reviewed
+- Purpose: Different observation times and selected registry population
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3403 - Queensland Clinical Guidelines — Hypoxic ischaemic encephalopathy (HIE)
+- URL: https://www.health.qld.gov.au/__data/assets/pdf_file/0014/140162/g-hie.pdf
+- Region: Australia
+- Reading status: Queensland Health MN26.11-V13-R31, November 2026. Selected pp. 2 and 9–12, diagnostic considerations, differential and investigations. Development history and search dates checked in the accompanying supplement at https://www.health.qld.gov.au/__data/assets/pdf_file/0022/140188/s-hie.pdf
+- Purpose: Clinical context and urgency of professional evaluation
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3404 - Anema et al. — The 5-min Apgar score and primary school performance: a Dutch nationwide cohort study
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12553574/pdf/
+- Region: Netherlands
+- Reading status: European Journal of Pediatrics 2025, 184:714. PDF abstract, population and outcome definitions, linked records, discussion and limitations read
+- Purpose: Educational outcomes as population associations with uncertainty
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3601 - Lucius et al. — Ultrasound of the Gallbladder: an update on measurements, reference values, variants and frequent pathologies
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12193774/pdf/
+- Region: International
+- Reading status: Life 2025, 15:941. PDF methods, eligibility and anatomic variation discussion around Figure 17 reviewed
+- Purpose: Keep a gallbladder shape descriptor separate from obstruction or symptom causation
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3602 - NIDDK — Symptoms & Causes of Gallstones
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes
+- Region: United States
+- Reading status: Reviewed November 2017. Symptoms, silent stones, urgent features and mimics read
+- Purpose: Escalation for upper abdominal symptoms and biliary complications
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3603 - NIDDK — Diagnosis of Gallstones
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/diagnosis
+- Region: United States
+- Reading status: Reviewed November 2017. Laboratory and imaging paragraphs read
+- Purpose: Purpose and limitations of tests for suspected stones
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3604 - NIDDK — Diagnosis of Irritable Bowel Syndrome
+- URL: https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/diagnosis
+- Region: United States
+- Reading status: Reviewed November 2017. History, examination, family history, warning signs and differential testing read
+- Purpose: Persistent symptoms and features warranting reconsideration
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3605 - Rome Foundation — Rome V: A Global Framework for Disorders of Gut–Brain Interaction
+- URL: https://theromefoundation.org/rome-v-a-global-framework-for-disorders-of-gut-brain-interaction/
+- Region: International
+- Reading status: Rome V public overview accessed December 2026. Public release summary on edition differences, clinical versus research use and IBS terminology
+- Purpose: Check edition and intended setting of a prior label
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3606 - CDC — About C. diff
+- URL: https://www.cdc.gov/c-diff/about/index.html
+- Region: United States
+- Reading status: 13 May 2026. Symptoms, complications, risks and when to seek care read
+- Purpose: New diarrhea during or after an antibiotic
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
+### S3607 - CDC — Clinical Testing and Diagnosis for C. diff Infection
+- URL: https://www.cdc.gov/c-diff/hcp/diagnosis-testing/index.html
+- Region: United States
+- Reading status: 6 March 2024. Molecular assays, toxin testing and sample handling sections read
+- Purpose: Limits of detection and test interpretation
+- Checked: 2026-12-26
+- Active-use disposition: not_determined (not a permission grant)
+
 ### S1286 - NIH NINDS, Hydrocephalus
 - URL: https://www.ninds.nih.gov/health-information/disorders/hydrocephalus
 - Region: United States

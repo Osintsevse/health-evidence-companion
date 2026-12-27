@@ -13,10 +13,10 @@
     {
       "section_id": "7b48d28bd11d5f31d3e220ce",
       "canonical_module": "knowledge/00_INDEX.md",
-      "content_sha256": "4e12053a6885ed1b24ce66495c716f7c9d127f31f8f80c2b0ea53e6c2311bce8",
+      "content_sha256": "8ffbf472e89bba427bba50e7c52b91abd1a79f0dfd2424ab0e35301edc6f28f2",
       "kind": "navigation",
-      "assessment": "Maps the first twenty modules and distinguishes discovery lists from primary clinical evidence.",
-      "remaining": "Source IDs and blank forms do not support a medical conclusion."
+      "assessment": "Routes readers through contents in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "2f75b6598b075f7de2bff716",
@@ -29,10 +29,10 @@
     {
       "section_id": "92fa0b145a94ac548e64723f",
       "canonical_module": "knowledge/00_INDEX.md",
-      "content_sha256": "f6ed9f6751f198c2bcc2640ae32c5f694add82cbdcba3310a31585d792fc94c5",
+      "content_sha256": "ec12cff45d27ad01fcdf85aa4734c6c0f5ae8a01f2d9f06a33e90c5e7e5ae426",
       "kind": "navigation",
-      "assessment": "Routes prevention, genetics and specialty questions to modules 25–34.",
-      "remaining": "The linked reading index does not establish completed training."
+      "assessment": "Routes readers through expanded routes in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "e99a5f2da312969069aa98e0",
@@ -4637,10 +4637,10 @@
     {
       "section_id": "c3e1c27008255729bb2a6fd2",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "7f7fdf383935bc589d091a6247c8ec295a8f01a3a830183b2cf5408c24747c1c",
+      "content_sha256": "2174865f4c360580249ae28e3a85a654679075c462a8572a9a3cd3279478852b",
       "kind": "navigation",
-      "assessment": "Counts cases, routes and records by specialty.",
-      "remaining": "Overlapping sources are not independent studies."
+      "assessment": "Routes readers through topic, evidence and coverage map in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "6f2855fc0e331ac05067c5bf",
@@ -4701,10 +4701,10 @@
     {
       "section_id": "de69a3a75cfde6994bc46a94",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "25c712c62dc6754e39e8e46f1fe720ab1e19c1adb34e1d0bc6bd8c5310d3252f",
+      "content_sha256": "c268d2942bf4497752a8061ddd6e4d0b66893ff2b080333e8c4b40e2d79b35f7",
       "kind": "navigation",
-      "assessment": "Maps representative symptom entry points.",
-      "remaining": "Normal home observations cannot clear evolving danger signs."
+      "assessment": "Routes readers through symptom and specialty entry cards in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "78719c12a8d748513b6bf36f",
@@ -4751,16 +4751,16 @@
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
       "content_sha256": "064c63c3d5edc5ace9cb724834282d86c39f128a7ab57bfbb00ee1102e405089",
       "kind": "navigation",
-      "assessment": "Routes under-five illness and US battery guidance.",
-      "remaining": "Young infants require age-specific protocols."
+      "assessment": "Routes readers through under-five illness, urgent care and procedures in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "cbd483bffd15901e4c9014cd",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "3ba7943ed1adc8fa1bf4bfc64e968c6f0310f095d2424409ec0e9d79f40555ee",
+      "content_sha256": "8597f106c72f18910d4b91d3fc6914c9c82fc6eaebe870cd798ecc2ec6156c38",
       "kind": "navigation",
-      "assessment": "Maps developmental surveillance and preventive visits.",
-      "remaining": "Selected UK and US calendars require localization."
+      "assessment": "Routes readers through well-child care, development and prevention under five in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "2417f4f2cac3706fa11995f0",
@@ -4775,16 +4775,16 @@
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
       "content_sha256": "cb95d34b0ecc6a89fee58ff715fab6d73e29e651e319ad3e7ce6bdee31fdeece",
       "kind": "navigation",
-      "assessment": "Separates postnatal, preterm and postoperative evidence.",
-      "remaining": "No individualized intracranial pressure estimate follows."
+      "assessment": "Routes readers through cranial ultrasound and ventricular enlargement in young children in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "eb0187d7f660f6b709f844cd",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "4050d697d1426109d021e359bb4b08c87bfc72141f660d49ca5c690ef84da4e7",
+      "content_sha256": "2cbfeec3cb478492af25bdb3e5ced2e0f6636564485230fea2ee0f57361c4c02",
       "kind": "navigation",
-      "assessment": "Routes adult urinary and scrotal symptoms.",
-      "remaining": "Symptoms cannot verify uncomplicated cystitis."
+      "assessment": "Routes readers through adult urology in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "942627bb72b803507222099f",
@@ -4813,10 +4813,10 @@
     {
       "section_id": "841ac26668197e43f6da5804",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "bf1ab7003094c12492fd9d7f44f71fc8a2be8baa1cf0e356978506572b92749d",
+      "content_sha256": "20e136f166b6960885bbf354c242942b03eeb4c74c82458db5d9dbd90f6bdd3f",
       "kind": "navigation",
-      "assessment": "Maps apnea, insomnia and daytime sleepiness.",
-      "remaining": "Device usage alone cannot establish control."
+      "assessment": "Routes readers through sleep health and daytime alertness in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "6a47a7c27a4b661c3677172d",
@@ -4861,10 +4861,10 @@
     {
       "section_id": "08c7b80aaa92ed684a34f4f9",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "2225d0f8ab0851738b90e3d9d38dfc406c0ec4424d0366775c68003cf20eb2db",
+      "content_sha256": "74a2de30059faaae0e0fde2ee8f7153ce2924352f09cff62ba6dea38f8fac9ed",
       "kind": "navigation",
-      "assessment": "Maps ingredient duplication and drug interactions.",
-      "remaining": "A negative lookup cannot establish safety."
+      "assessment": "Routes readers through checking medicine combinations in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "de567b8952d766e3e7547832",
@@ -4925,10 +4925,10 @@
     {
       "section_id": "5741492f131767cdfa2f8c03",
       "canonical_module": "knowledge/clinical/CLINICAL_INDEX.md",
-      "content_sha256": "0f40134c4500c8524bb4a34c06e91552a787c4fac49302a7e234f367913ecded",
+      "content_sha256": "be6a44ccedcaf24683a5e3cc4166138c07da91dac8ccdd73dffc123dda6b2154",
       "kind": "navigation",
-      "assessment": "Routes organ-removal aftercare by procedure.",
-      "remaining": "No universally suitable diet or timetable."
+      "assessment": "Routes readers through life after organ removal in the updated module and topic map.",
+      "remaining": "Check the target section and its source scope before applying the route."
     },
     {
       "section_id": "8f57aec354a66602d9cff08a",
@@ -7551,7 +7551,7 @@
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
       "content_sha256": "051021db40d58bc5dfd9d92fcda7437c157b1f4db5cf300d4f32c440f0814b69",
       "kind": "clinical",
-      "assessment": "Routes urinary symptoms, acute pain and refusal to walk.",
+      "assessment": "Separates uncomplicated limping from acute inability to bear weight and other emergency signs.",
       "remaining": "Suspected acute testicular disease cannot wait for routine ultrasound."
     },
     {
@@ -7567,7 +7567,7 @@
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
       "content_sha256": "6f2f0e8841e6c894002a93df25681a8643de42ac6fca710b0b4c968122489893",
       "kind": "clinical",
-      "assessment": "Routes childhood exposures, burns, head injury and submersion.",
+      "assessment": "Distinguishes urgent injury and exposure responses from prevention and follow-up.",
       "remaining": "Water rescue cannot require unsafe entry by an untrained bystander."
     },
     {
@@ -7583,8 +7583,8 @@
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
       "content_sha256": "adddaa7ba8b9b25f9c0e27068fb2fda049b6d7c70f19ca2b001b176367c220ef",
       "kind": "bibliography",
-      "assessment": "Registers selected sources for acute paediatric care.",
-      "remaining": "Breastfeeding-related jaundice material has a limited clinical scope."
+      "assessment": "Lists the sources used in the revised pediatrics module.",
+      "remaining": "The register identifies works. Check the specific reading record and claim locator."
     },
     {
       "section_id": "53b1d2845d08941a7d15ec5d",
@@ -7703,7 +7703,7 @@
       "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
       "content_sha256": "770d820e4ffc207c68c30f3be28b3782294cbad36c4af6b1ba49005e12813ec9",
       "kind": "workflow",
-      "assessment": "Prepares vaccination questions and a blank professional planner.",
+      "assessment": "Separates preventive visits, vaccine documentation and individual schedule review.",
       "remaining": "Minimum intervals and eligibility require local verification."
     },
     {
@@ -7719,8 +7719,8 @@
       "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
       "content_sha256": "3e0ff4f3f9cc16326a4484334f8c5c4629c80a98366fc21c79ab7202bc829d4c",
       "kind": "bibliography",
-      "assessment": "Lists selected official paediatric sources.",
-      "remaining": "Reading milestone pages excludes linked instruments and media."
+      "assessment": "Lists the sources used in the revised pediatric care module.",
+      "remaining": "The register identifies works. Check the specific reading record and claim locator."
     },
     {
       "section_id": "afc0c8d7e3e747ba194c65ca",
@@ -7735,7 +7735,7 @@
       "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
       "content_sha256": "ddb63b1ec393b832be1802a842cffaa3ffd339c4e85f1a6fdbc92ef4a1b72ef0",
       "kind": "clinical",
-      "assessment": "Prioritizes neurological and developmental change.",
+      "assessment": "Prioritizes current neurological changes over previous imaging or head measurements.",
       "remaining": "Earlier reassuring imaging cannot clear new symptoms."
     },
     {
@@ -7807,8 +7807,8 @@
       "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
       "content_sha256": "7a417040e3f416ce19fcb59771a62cd8daadd9b502d73e2ff8c902cb1eedbb22",
       "kind": "bibliography",
-      "assessment": "Registers ultrasound, hydrocephalus and head growth references.",
-      "remaining": "Shared measurement sources are documented in the fontanel module."
+      "assessment": "Lists the sources used in the revised pediatric neurosonography module.",
+      "remaining": "The register identifies works. Check the specific reading record and claim locator."
     },
     {
       "section_id": "458ede6eaf49466a6e8ae365",
@@ -9123,28 +9123,772 @@
       "remaining": "CHOICE results and two trials have limited reading depth."
     },
     {
+      "section_id": "edd7ae09d8e228578d10b6d0",
+      "canonical_module": "knowledge/clinical/SYMPTOMS.md",
+      "content_sha256": "a8df91b5dee3d1189cfe1f8dc6ac4e592e77ba4db4e7e1f19edf2f8d729d9bcd",
+      "kind": "clinical",
+      "assessment": "Examines the question “Sudden hearing loss that feels like a blocked ear”",
+      "remaining": "Check onset, laterality, examination findings and the applicable referral pathway."
+    },
+    {
+      "section_id": "6c053114d1bc850951a8fe1d",
+      "canonical_module": "knowledge/clinical/SYMPTOMS.md",
+      "content_sha256": "d572429a7e13a7371bd7e999336e9825cc270cf228923702373b3c3bc40a0ff2",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can childhood ear disease explain adult hearing problems?”",
+      "remaining": "Check onset, laterality, examination findings and the applicable referral pathway."
+    },
+    {
+      "section_id": "85d18751b4b8c99796d4c992",
+      "canonical_module": "knowledge/clinical/SYMPTOMS.md",
+      "content_sha256": "80c04e8f5add7c8454f4dbead408791c00f97c74ae2643bf6be5ae5326912018",
+      "kind": "clinical",
+      "assessment": "Examines the question “Eustachian tube dysfunction, pressure changes and autophony”",
+      "remaining": "Check onset, laterality, examination findings and the applicable referral pathway."
+    },
+    {
+      "section_id": "a2587715b742d8dd0bfce3b6",
+      "canonical_module": "knowledge/clinical/SYMPTOMS.md",
+      "content_sha256": "ad0a8a254bd7f21c104c53698696fef238de7e37dd31d77ef26218c971906477",
+      "kind": "clinical",
+      "assessment": "Examines the question “Audiometry, an air-bone gap and hearing loss on one side”",
+      "remaining": "Check onset, laterality, examination findings and the applicable referral pathway."
+    },
+    {
+      "section_id": "e45243d9dd4774c5b117df85",
+      "canonical_module": "knowledge/clinical/SYMPTOMS.md",
+      "content_sha256": "d96e1b5c4d56cb17f0fc97b1a56e82889f83b4d10a6fc3050d62c89540231048",
+      "kind": "clinical",
+      "assessment": "Examines the question “What does a flat tympanogram or negative middle ear pressure mean?”",
+      "remaining": "Check onset, laterality, examination findings and the applicable referral pathway."
+    },
+    {
+      "section_id": "bddb411b8a8f06e467b00694",
+      "canonical_module": "knowledge/clinical/SYMPTOMS.md",
+      "content_sha256": "b07de324ecdcdd79ed4cb87cc73504c8546f924d516830b35d36a6a15afa05ab",
+      "kind": "clinical",
+      "assessment": "Examines the question “Persistent or recurrent unilateral middle ear effusion in an adult”",
+      "remaining": "Check onset, laterality, examination findings and the applicable referral pathway."
+    },
+    {
+      "section_id": "7d1a3f9441154969f9a3fae0",
+      "canonical_module": "knowledge/clinical/SYMPTOMS.md",
+      "content_sha256": "902fef17f22e32467645dbbef647cea9e1641d714cdfb69ce7b750b7bbc8f60f",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does normal nasopharyngoscopy settle an unexplained adult ear effusion?”",
+      "remaining": "Check onset, laterality, examination findings and the applicable referral pathway."
+    },
+    {
       "section_id": "102d47e10e6101f12b86acdb",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
       "content_sha256": "58336988f8622359560487ef7556404f1b87d393f50bd6906d2e70f49fc77639",
       "kind": "clinical",
-      "assessment": "Decision guidance for infant hip ultrasound, Graf classification and ossification.",
-      "remaining": "Do not infer hip stability from ossification."
+      "assessment": "Addresses infant hip ultrasound, Graf classification and ossification.",
+      "remaining": "Check the child’s age, current symptoms, exposure and local emergency pathway."
     },
     {
       "section_id": "60174a85f1181f17f07d3f17",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
       "content_sha256": "38fb7476e5ed8a8a9c1da417d8ec7118cf951a8548d91db32535cf6d90ae0d0b",
       "kind": "clinical",
-      "assessment": "Decision guidance for reconciling drops, multivitamins and iron.",
-      "remaining": "No product-specific dosing."
+      "assessment": "Addresses reconciling drops, multivitamins and iron.",
+      "remaining": "Check the child’s age, current symptoms, exposure and local emergency pathway."
     },
     {
       "section_id": "544b7def5427690109363716",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
       "content_sha256": "5f0bc581b83795b6b1f1f3500d996c7229dd98da893f70f6d46451c7ab3c5d4f",
       "kind": "clinical",
-      "assessment": "Decision guidance for head injury before a child can describe symptoms.",
-      "remaining": "Does not clear a child for sport."
+      "assessment": "Addresses head injury before a child can describe symptoms.",
+      "remaining": "Check the child’s age, current symptoms, exposure and local emergency pathway."
+    },
+    {
+      "section_id": "7e4b0a1101526af265aa5e7e",
+      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
+      "content_sha256": "e7b1bb42a1fbc7d7f95e5418a61a27fb149c92676ef03b1682ffcd15898ba193",
+      "kind": "bibliography",
+      "assessment": "Records the scope of the follow-up sources for pediatrics.",
+      "remaining": "Verify claim-level support separately from the reading notes."
+    },
+    {
+      "section_id": "e8243f3330de6096cc27a2c9",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "ae0a8f987377bbe58fe1a96523f510327fad63143240ba25fd10513aaf987190",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can an Apgar score without a minute settle a question about birth asphyxia?”",
+      "remaining": "Check score timing and the distinction between a historical observation and an individual prediction."
+    },
+    {
+      "section_id": "4c16f37ead8ef23bc9f6b5b4",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "e707a1cee7981f919ce41d8951e5f1513ddece6677ac1de58213dc4bbf21886e",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can a five-minute Apgar score predict later learning difficulties?”",
+      "remaining": "Check score timing and the distinction between a historical observation and an individual prediction."
+    },
+    {
+      "section_id": "63fbb17208da0a6da545dfce",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "700c41bb7bb5aa15b4ca6b42f4eb58ddfa0619971070652dec3e9b9838980070",
+      "kind": "clinical",
+      "assessment": "Addresses newborn hearing follow-up by ear.",
+      "remaining": "Check age, timing, measurement method and the applicable local follow-up programme."
+    },
+    {
+      "section_id": "a92cfa026e09c8a1a2422ebd",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "eb1ab64a6d86d939716a2a78aea081325c5e16c47b840bbc38f651e03835be25",
+      "kind": "clinical",
+      "assessment": "Addresses faltering weight and prior undernutrition codes.",
+      "remaining": "Check age, timing, measurement method and the applicable local follow-up programme."
+    },
+    {
+      "section_id": "8f0baa7cfaf99dae9acf20a2",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "277ebdb6066140bae3c24e1932dc6e11dae21df9d323cb24188a1c53064be34f",
+      "kind": "clinical",
+      "assessment": "Addresses hearing and speech concerns after a passed screen.",
+      "remaining": "Check age, timing, measurement method and the applicable local follow-up programme."
+    },
+    {
+      "section_id": "f102072f364d94bcf9b501ad",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "df4357f8d40dae832142f2711507db49fcd7ea88d7e5da15569ea48652c8f309",
+      "kind": "clinical",
+      "assessment": "Addresses russia, toddler visits and vaccine records.",
+      "remaining": "Check age, timing, measurement method and the applicable local follow-up programme."
+    },
+    {
+      "section_id": "ad745f157009b7dfe037f67a",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
+      "content_sha256": "f39b167a520df158ffe9914f07fab2b0111035b9b0cc3fb48dd1817b3c346745",
+      "kind": "bibliography",
+      "assessment": "Records the scope of the follow-up sources for pediatric care.",
+      "remaining": "Verify claim-level support separately from the reading notes."
+    },
+    {
+      "section_id": "8168c9f4be128358689d5ce1",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "99e80b417083ca25cf11c11f081fcce362ad79c9bdb63c167bd5f1ee3469aa67",
+      "kind": "clinical",
+      "assessment": "Addresses reconcile head growth and prior decisions.",
+      "remaining": "Check serial measurements, age and the original imaging report alongside current symptoms."
+    },
+    {
+      "section_id": "99fa9d572de8ac4a314635dd",
+      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
+      "content_sha256": "9047f5f08165cf6447795a0c25a5f36d9cb16ab2e75600bc3dadf19c3ec20bc9",
+      "kind": "bibliography",
+      "assessment": "Records the scope of the follow-up sources for pediatric neurosonography.",
+      "remaining": "Verify claim-level support separately from the reading notes."
+    },
+    {
+      "section_id": "6d8a908c85edba8107baf3e8",
+      "canonical_module": "knowledge/clinical/UROLOGY.md",
+      "content_sha256": "b76a4c0a7a7d05abb3ca78f7912a2e7d4b8a778926b76d4605a0e3d982020edb",
+      "kind": "clinical",
+      "assessment": "Examines the question “What if sudden severe testicular pain just went away on its own?”",
+      "remaining": "Separate acute assessment from elective follow-up. Check the population and outcome of each cited study."
+    },
+    {
+      "section_id": "0bf4b8734e990701536f18f0",
+      "canonical_module": "knowledge/clinical/UROLOGY.md",
+      "content_sha256": "6fc64e5aed1fef7d2c038cae18be48ff099f759f350c5ed57e3b87516ab150fb",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does a normal scrotal ultrasound between attacks exclude intermittent testicular torsion?”",
+      "remaining": "Separate acute assessment from elective follow-up. Check the population and outcome of each cited study."
+    },
+    {
+      "section_id": "88b458fea28b493dd0b77a40",
+      "canonical_module": "knowledge/clinical/UROLOGY.md",
+      "content_sha256": "91fde1318ef5a8a54d8ce06a31c53dd247bd188374878278a6997e6d1cf1114a",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does testicular hypermobility or a horizontal lie establish intermittent torsion?”",
+      "remaining": "Separate acute assessment from elective follow-up. Check the population and outcome of each cited study."
+    },
+    {
+      "section_id": "75dd01e4245e3afdb534da98",
+      "canonical_module": "knowledge/clinical/UROLOGY.md",
+      "content_sha256": "4664714ef81965d81756ab3409cf0e6435d8acde8d7ce4121dff59855aeb6401",
+      "kind": "clinical",
+      "assessment": "Examines the question “What can elective bilateral orchidopexy achieve for suspected intermittent torsion?”",
+      "remaining": "Separate acute assessment from elective follow-up. Check the population and outcome of each cited study."
+    },
+    {
+      "section_id": "ad5a0f7f8f03c31b2dd934cf",
+      "canonical_module": "knowledge/clinical/UROLOGY.md",
+      "content_sha256": "7e262f1bbc3d858c1cd092d52e9e1f2fc05072f4ea23b08f6c9fa1ddca0e9da2",
+      "kind": "clinical",
+      "assessment": "Examines the question “Is recurrent testicular torsion possible after orchidopexy or earlier scrotal exploration?”",
+      "remaining": "Separate acute assessment from elective follow-up. Check the population and outcome of each cited study."
+    },
+    {
+      "section_id": "628b9d849853f401ee3dda8d",
+      "canonical_module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "content_sha256": "4f6ef031710ce10bbf751a6e1c149c49174d33e7169cf0475645ec4438c2b1b4",
+      "kind": "clinical",
+      "assessment": "Examines the question “Why can AHI, REI and ODI disagree on a sleep study?”",
+      "remaining": "Check test method, measured outcome and whether the evidence applies to the presenting symptoms."
+    },
+    {
+      "section_id": "c414b2d6e7496d6a92cb8e74",
+      "canonical_module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "content_sha256": "ddfaf781333af3925f9d3ed7b361fbe0b55a8819da1e4e91632565606e31efef",
+      "kind": "clinical",
+      "assessment": "Examines the question “Breathing pauses after a negative home test or negative polysomnography. When should testing be repeated?”",
+      "remaining": "Check test method, measured outcome and whether the evidence applies to the presenting symptoms."
+    },
+    {
+      "section_id": "145f4e7127d73d192963f7c7",
+      "canonical_module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "content_sha256": "8b9626006a78080dc4abf486e4e7168bf3735869e51838b160e5e2ff9d41bade",
+      "kind": "clinical",
+      "assessment": "Examines the question “When does snoring require a separate evaluation for hypoventilation?”",
+      "remaining": "Check test method, measured outcome and whether the evidence applies to the presenting symptoms."
+    },
+    {
+      "section_id": "e86822aa713346e094b8a5ff",
+      "canonical_module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "content_sha256": "533c450972f66ed57840e9b978889bbd8cbeca1ac1217bc28cbbcb489834011f",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can septoplasty help nasal obstruction, and what would it prove about sleep apnea?”",
+      "remaining": "Check test method, measured outcome and whether the evidence applies to the presenting symptoms."
+    },
+    {
+      "section_id": "4dbd7837b289579180823c16",
+      "canonical_module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "content_sha256": "5f054acbff291d65dbe20e77626f8e6461f1c6b31eb18d713fced78a6078262c",
+      "kind": "clinical",
+      "assessment": "Examines the question “If snoring improves after nasal surgery, can positive airway pressure be stopped?”",
+      "remaining": "Check test method, measured outcome and whether the evidence applies to the presenting symptoms."
+    },
+    {
+      "section_id": "801b9e47237d65a89686c6d9",
+      "canonical_module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "content_sha256": "368c3c7227c947ade57e7019f0f9acc9c8d53dd3a6372637cacd89dbfd43c8c8",
+      "kind": "clinical",
+      "assessment": "Examines the question “What does a missing sleep apnea alert on a watch or ring mean?”",
+      "remaining": "Check test method, measured outcome and whether the evidence applies to the presenting symptoms."
+    },
+    {
+      "section_id": "0c7a38cc9880c73e803053ab",
+      "canonical_module": "knowledge/clinical/SLEEP_HEALTH.md",
+      "content_sha256": "ed6db1780ecf01a123bc6b97fe17a47e3db7b26dbd4d8fdebab6d299f0496938",
+      "kind": "clinical",
+      "assessment": "Examines the question “Is mouth taping a safe response to snoring with a blocked nose?”",
+      "remaining": "Check test method, measured outcome and whether the evidence applies to the presenting symptoms."
+    },
+    {
+      "section_id": "9f1e59530ac33674458c5d6f",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "7f44a293ecdfe65e254fbb2f3a455bae8353d5dfc480d5bb75780c0c6eb25026",
+      "kind": "clinical",
+      "assessment": "Examines the question “How should an adult check a new allergy prescription against the packages at home?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "7ad7dc25a1dc949f425a8c57",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "a1530c0cea1446fe2f489f6258cd1961897b5b1dc53b34214a82c9dc921c2497",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can an antihistamine impair driving even without sleepiness?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "614680dfee6bf9b51dc2059b",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "1fecb1f90ba9f4d193b146eb1cd0159b2b39a0e6f28981f24c848123986688ba",
+      "kind": "clinical",
+      "assessment": "Examines the question “Which oral ketotifen warnings require a check before combining medicines?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "6616d93ffacac55561aa97ed",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "9511cffd7027163349337f4f2cd27eb50a582ba27c9e44792ef17c0b6882ea12",
+      "kind": "clinical",
+      "assessment": "Examines the question “How long do ketotifen products last after opening a bottle, sachet or single-dose container?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "faec1900ef6da43550f66843",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "4acf15904fb5f7d64d1f963ed9648017ef0109509bfdd245b1de9abc03bf21f5",
+      "kind": "clinical",
+      "assessment": "Examines the question “What changes if nightmares or mood changes begin on montelukast?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "453adc59610d972eee60334e",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "32d59328eac6b8766af9ca3ad28eba0b0d8baa305f83b1661e9e7e839b302597",
+      "kind": "clinical",
+      "assessment": "Examines the question “How should adults review psychotropic polypharmacy when several medicines can cause sedation?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "2a18e57d44b90c7d1741e5ec",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "d36c703ba5952a297bb55ee51435ddf07e0dd2be98d8dc4a96ddcbea1b8874af",
+      "kind": "clinical",
+      "assessment": "Examines the question “How does next-day driving risk differ from sleepwalking or sleep driving after zolpidem?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "c0492ea61bd1f556209904cd",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "14405dc2fcb552896690e566f873db4bedc226a48a316cd6026fbc6e4c5de38f",
+      "kind": "clinical",
+      "assessment": "Examines the question “Do zolpidem interaction studies predict sedation with other psychiatric medicines?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "4b0930fc764eae051dbbd983",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "e84467787d256cd81d5bce4d0f9f82cec5fbf093e7883e62e6dbf9aa544e4299",
+      "kind": "clinical",
+      "assessment": "Examines the question “When can agitation and muscle twitching after an opioid and an antidepressant signal serotonin toxicity?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "3fa03bfff793fd188f9e67d8",
+      "canonical_module": "knowledge/clinical/DRUG_INTERACTIONS.md",
+      "content_sha256": "356a7d1839582e39ff1eb987d3018137ac24ce536b379680364b62c52b2d552a",
+      "kind": "clinical",
+      "assessment": "Examines the question “What if an adult took diphenhydramine twice by mistake, even without symptoms?”",
+      "remaining": "Check the current local label, formulation, timing and actual exposure before applying a warning."
+    },
+    {
+      "section_id": "d8ff7de556e1ea410674ab1c",
+      "canonical_module": "knowledge/clinical/AFTER_SURGERY.md",
+      "content_sha256": "838eb4acb710f1ac357c3d97f2d9cadae1d746770f63fe53d09044ac02b60625",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can an old malrotation diagnosis identify a Ladd procedure?”",
+      "remaining": "Check the actual procedure, present symptoms and whether the cited population matches the question."
+    },
+    {
+      "section_id": "6e10e64cd9a05f9bc3541ed2",
+      "canonical_module": "knowledge/clinical/AFTER_SURGERY.md",
+      "content_sha256": "02f299b0aaa8fb37cb0aa1559fa2699c6ec65c19291abab62062a425aa073723",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can volvulus or adhesive small bowel obstruction recur years after childhood abdominal surgery?”",
+      "remaining": "Check the actual procedure, present symptoms and whether the cited population matches the question."
+    },
+    {
+      "section_id": "80b881cb612b1bf1cfd520c2",
+      "canonical_module": "knowledge/clinical/AFTER_SURGERY.md",
+      "content_sha256": "ca598c111b7444a83bb68fb9144082b9f0712b3313a4606a42f1f3f333c0e211",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can passing stool or having diarrhoea rule out partial bowel obstruction?”",
+      "remaining": "Check the actual procedure, present symptoms and whether the cited population matches the question."
+    },
+    {
+      "section_id": "1a505773e30c686e797f626c",
+      "canonical_module": "knowledge/clinical/AFTER_SURGERY.md",
+      "content_sha256": "2a44dbd417a20d1ce0921ca7486ab14062989114b9fedaa905d4c006c098d0d3",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can CT, a normal X-ray or a past contrast study exclude bowel obstruction or adhesions?”",
+      "remaining": "Check the actual procedure, present symptoms and whether the cited population matches the question."
+    },
+    {
+      "section_id": "34fde43d6ab0c643209e34e7",
+      "canonical_module": "knowledge/clinical/AFTER_SURGERY.md",
+      "content_sha256": "0994f520a2453f58adea1980298195765d351046af13d96b53511978d729ef89",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does water-soluble contrast itself treat adhesive obstruction?”",
+      "remaining": "Check the actual procedure, present symptoms and whether the cited population matches the question."
+    },
+    {
+      "section_id": "ab404b81f87e744bfe5e459d",
+      "canonical_module": "knowledge/clinical/AFTER_SURGERY.md",
+      "content_sha256": "cc7e7e764314e0d0bbdd158299cd6677c87e4d1e3dcf14b7ea9a244a5a18a83c",
+      "kind": "clinical",
+      "assessment": "Examines the question “Would elective adhesiolysis prevent further admissions or relieve chronic pain?”",
+      "remaining": "Check the actual procedure, present symptoms and whether the cited population matches the question."
+    },
+    {
+      "section_id": "45c6201fb4eb804285fb4a48",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "57b5d31a252428116465cdb38053951a4daf7b6422216656d751888c0d57a041",
+      "kind": "clinical",
+      "assessment": "Addresses normal spirometry with suspected asthma in adults.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "dca64bb7f6962a97cf7f2659",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "79a36fa542ef932226f20d6dfed3b4e1c05fee8378f4184b4eeaa8d1cd993b46",
+      "kind": "clinical",
+      "assessment": "Addresses spirometry quality, FEV1 and FVC.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "69034abd422f961bc0f513e0",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "60c2d563725ca8c4955566ca6026ff78388dbb54ea311a54d634246529251fb0",
+      "kind": "clinical",
+      "assessment": "Addresses bronchodilator response from baseline versus percent predicted.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "42c5164dfc250540a91995c1",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "8927d41c0ff19c4db427152bdd17f41049f3f20b292f743295dd6c2b41c4b099",
+      "kind": "clinical",
+      "assessment": "Addresses peak flow diary and work-related asthma.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "6fc8059ef49693d130cfc49e",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "792c2b4f225af0cb9fe577106403e88ab2450f1d78d13504c606a5cccfcedf31",
+      "kind": "clinical",
+      "assessment": "Addresses cough, allergic rhinitis, FeNO and eosinophils.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "0385aecfcbe53d4dbac47026",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "7160f8ff59d18a6c2e9fe7fadf39327e18ce4bc65b4a505f149bb6c1c7776bde",
+      "kind": "clinical",
+      "assessment": "Addresses methacholine challenge after normal spirometry.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "0f5a7d38f7cfa99faaa64501",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "aaccdc8e5ceacbe6483428d2226298f42fe6547a732d9c8a9868dde69477986b",
+      "kind": "clinical",
+      "assessment": "Addresses galitifen oral ketotifen after opening and driving.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "42311a4f46874466bf86686c",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "90d4a5728ab7461c9e2b0b12f8503eb3888a441e59ec8f3f13cb3e8efedb4f2f",
+      "kind": "clinical",
+      "assessment": "Addresses alvokast, duplicate montelukast and excipient allergy.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "324a98e5fd03ec407295c8df",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "f76b19a6b6ac1c38f61bbc40f4fd522c54c82cd76158aacf70c43372f21d73a3",
+      "kind": "clinical",
+      "assessment": "Addresses montelukast, nightmares and changes in mood or behaviour.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "d739bc46f3034d86ed6df263",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "1d3d407be902b237b327024e80131da94c77bceeac141943fdc6cbb195c654ea",
+      "kind": "clinical",
+      "assessment": "Addresses patch tests for delayed contact allergy and immediate hives.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "e67790f156afae83add812fc",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "ee8e469f6f931878360a174557a5bf0f104ffcfaee7ec41895e978c6799b071d",
+      "kind": "clinical",
+      "assessment": "Addresses patch test readings at 48, 72, 96 hours and day 7.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "bf2074a6d97e2dcf305f9ecb",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "e3fa8774ba068df2affd9965a6c5385576f986de9df4ea1c3b9705fce04ddb0f",
+      "kind": "clinical",
+      "assessment": "Addresses patch grade symbols, doubtful reactions and metal irritation.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "cef3b1dbd2a5c14604f0014a",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "6495090fe5841c4ffaabaa98e9d9042bc80045415ab057371ba76eedc1f6fcbc",
+      "kind": "clinical",
+      "assessment": "Addresses nickel and cobalt patch tests and clinical relevance.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "0f70988212da4ff24505542e",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "c30fe606dc34a54816db40153b86f385e77f02aba48e2b45af58effbbfb74327",
+      "kind": "clinical",
+      "assessment": "Addresses wet work and glove exposures in hand dermatitis.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "8d0ce431fee14868578d0e08",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "e7efb8ac7174602d7e57c8ba80d01f9db9c2fd03e41fcf420594d23eb690c186",
+      "kind": "clinical",
+      "assessment": "Addresses pompholyx on palms, dyshidrotic eczema and atopic dermatitis.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "b9217920a227db3f0327ac82",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "d3989e2be6f8182b15a9f42fffdbc70d8136f349369a6a585799a71e31b9a646",
+      "kind": "clinical",
+      "assessment": "Addresses tinea of hands or feet and the role of skin scrapings.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "7b2203ed173e7260254593f4",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "cf78bc1a496f2b366338e7cc719f6be7b0487ffb20d67b6e110e88504ccb73c0",
+      "kind": "clinical",
+      "assessment": "Addresses microbial eczema in historical records and bacterial colonisation.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "3fc23cb23162f38706bd1b6d",
+      "canonical_module": "knowledge/15_ALLERGOLOGY.md",
+      "content_sha256": "fb10ad50c290ee19e6fac1de89128bb5a588204130ce4750f236fc88bd08147c",
+      "kind": "clinical",
+      "assessment": "Addresses eczema with fever, cellulitis, eczema herpeticum and eye emergencies.",
+      "remaining": "Check the testing method or exact product, timing, clinical context and limits of the cited evidence."
+    },
+    {
+      "section_id": "11c6d15e23ae3a9814d5cd3d",
+      "canonical_module": "knowledge/16_LABORATORY_LITERACY.md",
+      "content_sha256": "e6380ab569774447709d4abe2dde415132ae5ed7aea5705f3f2398778ae3d4ba",
+      "kind": "method",
+      "assessment": "Examines the question “Why can eosinophil percentage and absolute count disagree?”",
+      "remaining": "Check age, units, absolute counts and current symptoms before interpreting a reported value."
+    },
+    {
+      "section_id": "dbd3ffb3cee41fdb81ca2431",
+      "canonical_module": "knowledge/16_LABORATORY_LITERACY.md",
+      "content_sha256": "82c1cacc8ef2779be21701caa947f39b09bb51674acd7e3e17940747124a3dff",
+      "kind": "clinical",
+      "assessment": "Examines the question “Can one blood count establish persistent eosinophilia or hypereosinophilia in childhood?”",
+      "remaining": "Check age, units, absolute counts and current symptoms before interpreting a reported value."
+    },
+    {
+      "section_id": "e1acf906146de0204eec66b8",
+      "canonical_module": "knowledge/16_LABORATORY_LITERACY.md",
+      "content_sha256": "7662c3ec33aa911f760261d625a33861555e6add1812ab698912085f23cbcdb7",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does eosinophilia identify allergy, a drug reaction or parasites?”",
+      "remaining": "Check age, units, absolute counts and current symptoms before interpreting a reported value."
+    },
+    {
+      "section_id": "5ac775aec24a9d92538f40fd",
+      "canonical_module": "knowledge/17_VACCINATION.md",
+      "content_sha256": "2a4fdadf2e6d0e3c4b586cf17b29105e84a7e9ecee6a9a409644781e1736e0e9",
+      "kind": "clinical",
+      "assessment": "Examines the question “How should old immunization cards and conflicting vaccine names be reconciled?”",
+      "remaining": "Check the original record, current jurisdiction, product and indication before drawing conclusions."
+    },
+    {
+      "section_id": "9947e71df49e5da6399121e5",
+      "canonical_module": "knowledge/17_VACCINATION.md",
+      "content_sha256": "d4588460e7d7818054e2da704b5350114b8a59606e89d8d3f1dcd6d79ecc66a3",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does an adult history of measles count as proof of immunity for vaccination in Serbia?”",
+      "remaining": "Check the original record, current jurisdiction, product and indication before drawing conclusions."
+    },
+    {
+      "section_id": "635e8e21c24b8e6d71a95f00",
+      "canonical_module": "knowledge/17_VACCINATION.md",
+      "content_sha256": "620f453b85a0de14a81fbbca1ed1ca890f0d3e58fb843d3802c219134fd29344",
+      "kind": "clinical",
+      "assessment": "Examines the question “How is a chickenpox or varicella history verified?”",
+      "remaining": "Check the original record, current jurisdiction, product and indication before drawing conclusions."
+    },
+    {
+      "section_id": "dd8b4e68783aadb99bd1b0ff",
+      "canonical_module": "knowledge/17_VACCINATION.md",
+      "content_sha256": "0832834c36e1053f89723cc1b788bb0c1eeecd23d87dc512be89d51f67b5c1f8",
+      "kind": "clinical",
+      "assessment": "Examines the question “What changes after a recent measles exposure or varicella exposure?”",
+      "remaining": "Check the original record, current jurisdiction, product and indication before drawing conclusions."
+    },
+    {
+      "section_id": "9930718bf04b10a929ece5a5",
+      "canonical_module": "knowledge/17_VACCINATION.md",
+      "content_sha256": "60fa4339f13875d9913e388087e268341010567f2fd3afdc6b4a2a085280e8f4",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does a Mantoux result after BCG mean TB disease?”",
+      "remaining": "Check the original record, current jurisdiction, product and indication before drawing conclusions."
+    },
+    {
+      "section_id": "c1a43dd2bd60fcd8a3770adb",
+      "canonical_module": "knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md",
+      "content_sha256": "0e50eb5e15c67682e4f2a4fce66117057b032ae231a5bdefe839acf1e387ce32",
+      "kind": "workflow",
+      "assessment": "Addresses reconcile a batch against history.",
+      "remaining": "Verify authorization, the original document and the selected archive before any reconciliation."
+    },
+    {
+      "section_id": "df0464380379a903f2205bd2",
+      "canonical_module": "knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md",
+      "content_sha256": "0b777e78a6e26ca9837a4c1224142ab6b5346d68f20e8b2d06efe051defa8cc6",
+      "kind": "workflow",
+      "assessment": "Addresses optional local coverage check.",
+      "remaining": "Verify authorization, the original document and the selected archive before any reconciliation."
+    },
+    {
+      "section_id": "0c817022f857959eeab13ba8",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "5a9ecd886c5088f6ef4dc39aa3ffd8ff5dadd382e962de391e5f5ff24abf2d9e",
+      "kind": "clinical",
+      "assessment": "Addresses persistent high LDL cholesterol in young adults.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "04725c26f8fa8f31ff50bcdf",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "199eb9bb3b4b43f4ca336b5de952056737e3c7012a29de6c9a687d610adae6f8",
+      "kind": "clinical",
+      "assessment": "Addresses repeat lipid panel, fasting and LDL units.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "0f71aee025116ee7331c0fc3",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "0893179444cf12af18f7528cfff415a4f76f7148032f1f5b511bea9a604c1e60",
+      "kind": "clinical",
+      "assessment": "Addresses secondary causes of elevated LDL and mixed dyslipidaemia.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "a3f9c9738ae19492a6986ce4",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "c3de9988591656ba39d7991e32560ccd261bdabf5442476126d25e82955d8a58",
+      "kind": "clinical",
+      "assessment": "Addresses familial hypercholesterolaemia and LDL around 190 mg/dL.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "ac42e5607835231a60ffe8cf",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "fd7ad68cd39adb98f015429803ce8605059a0cd61f4ada8569e71d1a67cdab53",
+      "kind": "clinical",
+      "assessment": "Addresses family history of a first heart attack or stroke.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "571f320175bf08bff2c6d528",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "e0ca84df7dda06c429dca7e48f70279141da687255dd53b7971efce32d46f92b",
+      "kind": "clinical",
+      "assessment": "Addresses serbia and SCORE2 age limits in Europe.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "d7226ab3de07819460a770dc",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "72ed7b97e40ffc0f9f551c8abc04029d165245b27a82b36eef721a54f56fe807",
+      "kind": "clinical",
+      "assessment": "Addresses uS PREVENT and lipid decisions by age and ASCVD risk.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "3bc2c8d8058c9a1472718bd2",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "18f4171f961dc9c1b08aaaf0e8296bbf12d5243e4c26fbbf3a057a65fcbd5cfa",
+      "kind": "clinical",
+      "assessment": "Addresses lipoprotein(a) testing and repeat Lp(a) measurements.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "4b97613205e9c027daa4aba3",
+      "canonical_module": "knowledge/29_PREVENTION_NUTRITION_AND_SHARED_DECISIONS.md",
+      "content_sha256": "37853b098667d10485a5d2b1062cc9eaaeab77fa7fd1a52c9b32815b724fa662",
+      "kind": "clinical",
+      "assessment": "Addresses home and office blood pressure before risk estimation.",
+      "remaining": "Check measurement conditions, age and the population used to develop the risk estimate."
+    },
+    {
+      "section_id": "ad7cd6e63270894e264f84fc",
+      "canonical_module": "knowledge/34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "content_sha256": "396ce94aae5b565edca83377cc44b762675841aa780eec1e80b0a12e7eb67f10",
+      "kind": "clinical",
+      "assessment": "Addresses rare variant calls on a consumer SNP chip and false positives.",
+      "remaining": "Check assay limitations, original variant identity and independent clinical confirmation."
+    },
+    {
+      "section_id": "e427c2e853104949019d926e",
+      "canonical_module": "knowledge/34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "content_sha256": "7c00c77e2795653630d41d32ec64c94909f7beb7e2300b9d285250fe3b1342ce",
+      "kind": "clinical",
+      "assessment": "Addresses sNP array errors, strand mismatch and missing calls.",
+      "remaining": "Check assay limitations, original variant identity and independent clinical confirmation."
+    },
+    {
+      "section_id": "4a653e3e0cab5ed88bb34ae8",
+      "canonical_module": "knowledge/34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "content_sha256": "4115f78713ea0c31920753197faae931230b28b34f01b4d3ed9e57ec12a952f4",
+      "kind": "clinical",
+      "assessment": "Addresses chromosome X, pseudoautosomal regions and unexpected heterozygosity.",
+      "remaining": "Check assay limitations, original variant identity and independent clinical confirmation."
+    },
+    {
+      "section_id": "d65fc386a0f16191705a5b18",
+      "canonical_module": "knowledge/34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "content_sha256": "31ceb781c0a904c66d842e6a6e18ed0a4f3dfb8f8c54d0963cb8d336deafcc83",
+      "kind": "clinical",
+      "assessment": "Addresses clinVar pathogenic classification and an unconfirmed genotype.",
+      "remaining": "Check assay limitations, original variant identity and independent clinical confirmation."
+    },
+    {
+      "section_id": "b73e6d9aa667e024925d9660",
+      "canonical_module": "knowledge/34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "content_sha256": "65bf4a2c6f50bf6e80e8f38f985ff2a056691911e88d583192b333b4b3063b2f",
+      "kind": "clinical",
+      "assessment": "Addresses clinical confirmation after a consumer DNA test and questions for a genetic counselor.",
+      "remaining": "Check assay limitations, original variant identity and independent clinical confirmation."
+    },
+    {
+      "section_id": "533575fa2b17262d63037dcf",
+      "canonical_module": "knowledge/34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "content_sha256": "b3c1f298e36cc08a5b737350b813f465b7c63dbcb99e0d603827f290c0ff595d",
+      "kind": "clinical",
+      "assessment": "Addresses consumer pharmacogenomics reports and medication decisions.",
+      "remaining": "Check assay limitations, original variant identity and independent clinical confirmation."
+    },
+    {
+      "section_id": "1347be615369026b21f17693",
+      "canonical_module": "knowledge/34_GENETIC_ANNOTATION_AND_INTERPRETATION.md",
+      "content_sha256": "afaed1b1e7d0ae329126e74cecd1c6c8324ee1c17c5a7b139afa8d479b9b1c55",
+      "kind": "clinical",
+      "assessment": "Addresses fabry disease, GLA, alpha-galactosidase A and lyso-Gb3.",
+      "remaining": "Check assay limitations, original variant identity and independent clinical confirmation."
+    },
+    {
+      "section_id": "72546a124743f9f63fbed470",
+      "canonical_module": "knowledge/60_DIGESTION_AND_FOOD_TOLERANCE.md",
+      "content_sha256": "c4740d888a08b4d9fd5ba22ebf550b90e45d8a4017b767e9eaad712cdd02accd",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does an ultrasound report of a folded gallbladder explain symptoms or show poor bile flow?”",
+      "remaining": "Check current symptoms, test context and the population covered by the source."
+    },
+    {
+      "section_id": "771798cb70e8c96680621996",
+      "canonical_module": "knowledge/60_DIGESTION_AND_FOOD_TOLERANCE.md",
+      "content_sha256": "3fc37c8e8d4f5937ffc1b9573b1873ff8f0cb5d22c7b6c181c960bb6d34fb6ba",
+      "kind": "clinical",
+      "assessment": "Examines the question “When does right upper abdominal pain after eating need urgent assessment?”",
+      "remaining": "Check current symptoms, test context and the population covered by the source."
+    },
+    {
+      "section_id": "bd072d7e5a1bec956067b780",
+      "canonical_module": "knowledge/60_DIGESTION_AND_FOOD_TOLERANCE.md",
+      "content_sha256": "49ea28c453cde4a02f998b8549211c00f0a9dd8a2689f2213c8f5d9dcc25f761",
+      "kind": "clinical",
+      "assessment": "Examines the question “Does an earlier irritable bowel syndrome diagnosis settle new abdominal pain or changed stools?”",
+      "remaining": "Check current symptoms, test context and the population covered by the source."
+    },
+    {
+      "section_id": "ff567a7ed2f266b2e3c758a0",
+      "canonical_module": "knowledge/60_DIGESTION_AND_FOOD_TOLERANCE.md",
+      "content_sha256": "4a6217b30ebca11f47713cb251ca02801318d2fe457516e0e1d262e87e9b59ba",
+      "kind": "clinical",
+      "assessment": "Examines the question “What changes with abdominal pain or diarrhea after antibiotics and a positive C. difficile PCR?”",
+      "remaining": "Check current symptoms, test context and the population covered by the source."
     },
     {
       "section_id": "0b06ca1bcc8d6487c1ae8745",
@@ -9171,52 +9915,12 @@
       "remaining": "No treatment or screening protocol."
     },
     {
-      "section_id": "7e4b0a1101526af265aa5e7e",
-      "canonical_module": "knowledge/clinical/PEDIATRICS.md",
-      "content_sha256": "e7b1bb42a1fbc7d7f95e5418a61a27fb149c92676ef03b1682ffcd15898ba193",
-      "kind": "bibliography",
-      "assessment": "Lists scoped pediatric readings.",
-      "remaining": "Links do not establish full coverage."
-    },
-    {
       "section_id": "6bd196ca37bc9a654a4e8804",
       "canonical_module": "knowledge/clinical/PEDIATRICS.md",
       "content_sha256": "b81bd5a6187a8fa8a04c5ec06e4adf5e8d5ef63b081082b3e22d0352bd73a8bc",
       "kind": "bibliography",
       "assessment": "Lists scoped pediatric readings.",
       "remaining": "Links do not establish full coverage."
-    },
-    {
-      "section_id": "651a443ecb39cb3f2def76c0",
-      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "700c41bb7bb5aa15b4ca6b42f4eb58ddfa0619971070652dec3e9b9838980070",
-      "kind": "clinical",
-      "assessment": "Decision guidance for newborn hearing follow-up by ear.",
-      "remaining": "A screening pass is time limited."
-    },
-    {
-      "section_id": "a92cfa026e09c8a1a2422ebd",
-      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "eb1ab64a6d86d939716a2a78aea081325c5e16c47b840bbc38f651e03835be25",
-      "kind": "clinical",
-      "assessment": "Decision guidance for faltering weight and prior undernutrition codes.",
-      "remaining": "Measurement method and clinical context still required."
-    },
-    {
-      "section_id": "8f0baa7cfaf99dae9acf20a2",
-      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "277ebdb6066140bae3c24e1932dc6e11dae21df9d323cb24188a1c53064be34f",
-      "kind": "clinical",
-      "assessment": "Decision guidance for hearing and speech concerns after a passed screen.",
-      "remaining": "Cannot measure hearing from speech."
-    },
-    {
-      "section_id": "f102072f364d94bcf9b501ad",
-      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "df4357f8d40dae832142f2711507db49fcd7ea88d7e5da15569ea48652c8f309",
-      "kind": "clinical",
-      "assessment": "Decision guidance for russia, toddler visits and vaccine records.",
-      "remaining": "Local amendments and product intervals must be checked."
     },
     {
       "section_id": "d2eb5db5aa5f9940bf1bbdb9",
@@ -9243,28 +9947,12 @@
       "remaining": "No developmental screening score."
     },
     {
-      "section_id": "ad745f157009b7dfe037f67a",
-      "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
-      "content_sha256": "f39b167a520df158ffe9914f07fab2b0111035b9b0cc3fb48dd1817b3c346745",
-      "kind": "bibliography",
-      "assessment": "Lists scoped pediatric readings.",
-      "remaining": "Links do not establish full coverage."
-    },
-    {
       "section_id": "1bf9d01c3dafc1a273e156cb",
       "canonical_module": "knowledge/clinical/PEDIATRIC_CARE.md",
       "content_sha256": "4b759797c5b5a6c7614d7c9fd4d720c1397f99d715d46bd4370ab953cab0df27",
       "kind": "bibliography",
       "assessment": "Lists scoped pediatric readings.",
       "remaining": "Links do not establish full coverage."
-    },
-    {
-      "section_id": "8168c9f4be128358689d5ce1",
-      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
-      "content_sha256": "99e80b417083ca25cf11c11f081fcce362ad79c9bdb63c167bd5f1ee3469aa67",
-      "kind": "clinical",
-      "assessment": "Decision guidance for reconcile head growth and prior decisions.",
-      "remaining": "No standalone pressure cutoff."
     },
     {
       "section_id": "4ee9382213b8f87561bdef6b",
@@ -9275,36 +9963,12 @@
       "remaining": "No individual fasting or device clearance."
     },
     {
-      "section_id": "99fa9d572de8ac4a314635dd",
-      "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
-      "content_sha256": "9047f5f08165cf6447795a0c25a5f36d9cb16ab2e75600bc3dadf19c3ec20bc9",
-      "kind": "bibliography",
-      "assessment": "Lists scoped pediatric readings.",
-      "remaining": "Links do not establish full coverage."
-    },
-    {
       "section_id": "85923d0f1cab8aed1cc8d8ae",
       "canonical_module": "knowledge/clinical/PEDIATRIC_NEUROSONOGRAPHY.md",
       "content_sha256": "e8f46c836ed2fac44096eac0ed3cf68df849c803e4db8cf65844df9501b8acfa",
       "kind": "bibliography",
       "assessment": "Lists scoped pediatric readings.",
       "remaining": "Links do not establish full coverage."
-    },
-    {
-      "section_id": "c1a43dd2bd60fcd8a3770adb",
-      "canonical_module": "knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md",
-      "content_sha256": "0e50eb5e15c67682e4f2a4fce66117057b032ae231a5bdefe839acf1e387ce32",
-      "kind": "workflow",
-      "assessment": "Decision guidance for reconcile a batch against history.",
-      "remaining": "Coverage cannot prove clinical accuracy."
-    },
-    {
-      "section_id": "df0464380379a903f2205bd2",
-      "canonical_module": "knowledge/20_PRIVATE_DOCUMENT_IMPORT_AND_HISTORY.md",
-      "content_sha256": "0b777e78a6e26ca9837a4c1224142ab6b5346d68f20e8b2d06efe051defa8cc6",
-      "kind": "workflow",
-      "assessment": "Decision guidance for optional local coverage check.",
-      "remaining": "Requires a scoped projection and authorized access."
     }
   ]
 }
