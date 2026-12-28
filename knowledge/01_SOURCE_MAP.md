@@ -13597,3 +13597,67 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-12. Balloon complications.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1635 - Pokushalov et al. Fibre blend trial in adults selected by genetic variants (2024), doi 10.3390/nu16040557
+- URL: https://www.mdpi.com/2072-6643/16/4/557
+- Region: Adults aged 40–60, selected trial
+- Reading status: Read Sections 2.1–2.4, 3.1–3.4, Tables 2, 4–5, funding and disclosures.
+- Purpose: WM-13. Check weight, hunger and adverse-event denominators.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1636 - EU Regulation 432/2012, consolidated 20 August 2025, glucomannan claim
+- URL: https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20
+- Region: European Union
+- Reading status: Read Indexed official annex row on glucomannan. Direct reopening failed.
+- Purpose: WM-13. Check claim conditions and choking warning.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1637 - FDA. Concerns about unapproved GLP-1 drugs used for weight loss, reports through 31 October 2026
+- URL: https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss
+- Region: United States
+- Reading status: Read Fraudulent products, dosing concerns, salt forms and adverse-event reports.
+- Purpose: WM-13. Identify compounded product risks.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1638 - FDA. Counterfeit Ozempic in the US drug supply chain, 5 December 2025 update
+- URL: https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-consumers-not-use-counterfeit-ozempic-semaglutide-found-us-drug-supply-chain
+- Region: United States
+- Reading status: Read Recommendations and ongoing investigation, December update.
+- Purpose: WM-13. Check limits of lot-number verification.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1639 - EMA and HMA. Warning about illegal medicines sold in the EU, 3 September 2025
+- URL: https://www.ema.europa.eu/en/news/warning-about-sharp-rise-illegal-medicines-sold-eu
+- Region: European Union
+- Reading status: Read Warning signs and retailer checks.
+- Purpose: WM-13. Identify false endorsements and check the EU retailer register.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1640 - Rodriguez et al. Discontinuation and reinitiation of GLP-1 receptor agonists (2025)
+- URL: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2829779
+- Region: United States
+- Reading status: Read Methods, Outcomes, Figure 1, Table 2, Reinitiation and limitations.
+- Purpose: WM-14. Compare dispensing gaps and subsequent fills.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1641 - Murugadoss et al. Weight trajectories after last tirzepatide or semaglutide prescription (2026), doi 10.1093/biomethods/bpag020
+- URL: https://doi.org/10.1093/biomethods/bpag020
+- Region: United States
+- Reading status: Read Methods, Figures 2–4, Tables 1–2, Discussion, funding and conflicts.
+- Purpose: WM-14. Check weight after a recorded prescription gap.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1642 - Milani et al. Real-world semaglutide in obesity cohort (2026), doi 10.3389/fendo.2026.1819337
+- URL: https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1819337/full
+- Region: Italy
+- Reading status: Read Sections 2.1–2.2, 4.1–4.2, 4.6, Figure 1, Table 1 and Discussion.
+- Purpose: WM-14. Check treatment persistence, missing measurements and weight outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

@@ -304,7 +304,7 @@ Agree a follow-up plan with ENT for the ear, hearing and any persistent or recur
 
 **Safe observations and boundaries.** Stop contact-lens wear; avoid rubbing. Do not prescribe steroid, anaesthetic or leftover antibiotic drops, test pupils or reassure from a clear-looking image. S478
 
-### Vision loss, flashes and floaters
+### Sudden vision loss, flashes and floaters
 
 **Decision-changing context.** Ask sudden versus longstanding, one/both eyes, loss or blurring, curtain/shadow, first/new/increasing floaters, pain, injury or recent eye surgery. Timing matters even if symptoms improve.
 

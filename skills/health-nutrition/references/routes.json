@@ -10923,6 +10923,89 @@
         "S1633",
         "S1634"
       ]
+    },
+    {
+      "id": "nutrition.fibre-claims",
+      "title": "Fibre supplements and appetite claims",
+      "triggers": [
+        "Glucomannan",
+        "Psyllium",
+        "Inulin"
+      ],
+      "minimum_context": [
+        "Product, swallowing difficulty, nutritional context and outcome"
+      ],
+      "actions": [
+        "Identify the mixture and distinguish regulatory wording from observed effects"
+      ],
+      "avoid": [
+        "Attributing the effect to one ingredient",
+        "Treating a labelling condition as an individual dose"
+      ],
+      "escalation": [
+        "Clinical review for swallowing difficulty or serious gastrointestinal symptoms"
+      ],
+      "source_ids": [
+        "S1635",
+        "S1636"
+      ]
+    },
+    {
+      "id": "medicines.product-authenticity",
+      "title": "Compounded products and counterfeit GLP-1 medicines",
+      "triggers": [
+        "Unapproved product",
+        "Authenticity",
+        "Online seller",
+        "Compound dosing error"
+      ],
+      "minimum_context": [
+        "Current symptoms, product, source and jurisdiction"
+      ],
+      "actions": [
+        "Check the regulator and licensed pharmacy",
+        "Distinguish reports from denominated outcomes"
+      ],
+      "avoid": [
+        "Authenticating by photo or lot alone",
+        "Calculating incidence from reports"
+      ],
+      "escalation": [
+        "Emergency assessment for suspected poisoning or severe reaction",
+        "Pharmacist review for product identity"
+      ],
+      "source_ids": [
+        "S1637",
+        "S1638",
+        "S1639"
+      ]
+    },
+    {
+      "id": "medicines.treatment-interruption",
+      "title": "Weight after the last recorded prescription",
+      "triggers": [
+        "Treatment gaps",
+        "Discontinuation",
+        "Reinitiation"
+      ],
+      "minimum_context": [
+        "Actual use, new prescriptions, follow-up and weight baseline"
+      ],
+      "actions": [
+        "Separate dispensing, reported cessation and measured weight"
+      ],
+      "avoid": [
+        "Inferring durable benefit from absent prescriptions",
+        "Prescribing a restart"
+      ],
+      "escalation": [
+        "Prescriber review of treatment interruptions and access"
+      ],
+      "source_ids": [
+        "S1640",
+        "S1641",
+        "S1642"
+      ]
     }
   ]
 }

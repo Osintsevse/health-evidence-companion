@@ -15271,5 +15271,77 @@
     "retrieval_status": "Read Reports of Problems and scope of the update.",
     "use": "WM-12. Balloon complications.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1635",
+    "title": "Pokushalov et al. Fibre blend trial in adults selected by genetic variants (2024), doi 10.3390/nu16040557",
+    "url": "https://www.mdpi.com/2072-6643/16/4/557",
+    "region": "Adults aged 40–60, selected trial",
+    "retrieval_status": "Read Sections 2.1–2.4, 3.1–3.4, Tables 2, 4–5, funding and disclosures.",
+    "use": "WM-13. Check weight, hunger and adverse-event denominators.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1636",
+    "title": "EU Regulation 432/2012, consolidated 20 August 2025, glucomannan claim",
+    "url": "https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20",
+    "region": "European Union",
+    "retrieval_status": "Read Indexed official annex row on glucomannan. Direct reopening failed.",
+    "use": "WM-13. Check claim conditions and choking warning.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1637",
+    "title": "FDA. Concerns about unapproved GLP-1 drugs used for weight loss, reports through 31 October 2026",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+    "region": "United States",
+    "retrieval_status": "Read Fraudulent products, dosing concerns, salt forms and adverse-event reports.",
+    "use": "WM-13. Identify compounded product risks.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1638",
+    "title": "FDA. Counterfeit Ozempic in the US drug supply chain, 5 December 2025 update",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-consumers-not-use-counterfeit-ozempic-semaglutide-found-us-drug-supply-chain",
+    "region": "United States",
+    "retrieval_status": "Read Recommendations and ongoing investigation, December update.",
+    "use": "WM-13. Check limits of lot-number verification.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1639",
+    "title": "EMA and HMA. Warning about illegal medicines sold in the EU, 3 September 2025",
+    "url": "https://www.ema.europa.eu/en/news/warning-about-sharp-rise-illegal-medicines-sold-eu",
+    "region": "European Union",
+    "retrieval_status": "Read Warning signs and retailer checks.",
+    "use": "WM-13. Identify false endorsements and check the EU retailer register.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1640",
+    "title": "Rodriguez et al. Discontinuation and reinitiation of GLP-1 receptor agonists (2025)",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2829779",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Outcomes, Figure 1, Table 2, Reinitiation and limitations.",
+    "use": "WM-14. Compare dispensing gaps and subsequent fills.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1641",
+    "title": "Murugadoss et al. Weight trajectories after last tirzepatide or semaglutide prescription (2026), doi 10.1093/biomethods/bpag020",
+    "url": "https://doi.org/10.1093/biomethods/bpag020",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figures 2–4, Tables 1–2, Discussion, funding and conflicts.",
+    "use": "WM-14. Check weight after a recorded prescription gap.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1642",
+    "title": "Milani et al. Real-world semaglutide in obesity cohort (2026), doi 10.3389/fendo.2026.1819337",
+    "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1819337/full",
+    "region": "Italy",
+    "retrieval_status": "Read Sections 2.1–2.2, 4.1–4.2, 4.6, Figure 1, Table 1 and Discussion.",
+    "use": "WM-14. Check treatment persistence, missing measurements and weight outcomes.",
+    "checked_on": "2026-12-28"
   }
 ]

@@ -134,6 +134,14 @@ Check absolute strength, ability to perform tasks and the method used to estimat
 - **Home strength training.** In a 12-week pilot with 39 of 48 adults completing follow-up, adding training to dietary support improved grip by 2.82 kg (95% CI 0.05–5.58) and 30-second chair rises by 4.42 repetitions (2.35–6.49). The between-group difference in fat-free mass was −0.21 kg (−1.45 to 1.04). Bioimpedance and ultrasound were used. [S1626]
 - **Longer follow-up.** In a separate diet and exercise study, 180 of 239 completed the programme and 98 returned at three years. Of those 98, 32 maintained at least 5% weight loss. The complete-case analysis found no significant group-by-time interaction for weight or DXA fat-free mass. Attrition and inconsistent reporting limit interpretation. These trials do not establish maintenance after stopping semaglutide or tirzepatide. [S1627]
 
+## Glucomannan, psyllium and inulin for appetite and weight
+
+A trial randomised 112 adults with selected genetic variants. Both groups received nutrition and activity support. At day 180, mean changes were −7.3% with a three-fibre blend versus −2.4% with placebo. At least 5% weight loss was reported in 42/71 and 9/34. The post-breakfast hunger difference was −9.2 scale points. The mixture prevents attribution to an individual fibre. S.Lab provided the product. [S1635]
+
+Table 2 lists 105 participants despite the stated intention-to-treat approach. The reported p value below 0.01 for at least 10% loss cannot be reproduced with an unadjusted comparison of 15/71 and 3/34. This does not reconstruct the adjusted analysis. Adverse events were reported by 74.6% of the active group, mainly gastrointestinal. Table 5 lists 9/71 as 9.9% for moderate flatulence, although the fraction is 12.7%. [S1635]
+
+The EU glucomannan claim has defined labelling conditions within an energy-restricted diet and a choking warning for difficulty swallowing or insufficient liquid. Check the current label with a pharmacist. A regulated claim does not quantify an individual benefit. [S1636]
+
 ## Allergy, intolerance and restrictive eating
 
 Food allergy and intolerance are distinct; symptoms and timing overlap, so a chat description cannot prove either. Allergy can involve hives, swelling, breathing difficulty or circulatory symptoms; intolerance commonly involves digestive symptoms and is not an immune allergy. A symptom diary can support assessment, but symptom-free ingestion once does not clear a suspected allergen for home challenge. Follow a specialist allergy plan and the exact prescribed emergency product. Suspected anaphylaxis requires emergency help immediately; do not ask for a photo or conduct calorie analysis first. S333 S334

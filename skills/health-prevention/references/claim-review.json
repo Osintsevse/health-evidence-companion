@@ -2885,10 +2885,10 @@
           "focus_end": 471
         }
       ],
-      "section_sha256": "d8156901775d48777fa949642eaf464beeb7d0a8910486fa488487dd46148764",
+      "section_sha256": "bd1c041389d08ce8e6dfb602ad4c4b2a4c5a45a63843a29e87250da55b3577e5",
       "focus_start": 376,
       "focus_end": 471,
-      "review_sha256": "7d2ef01643a79b9ecaba1cd989cd7bd7e08459839de00b290d1cfdc5bfbfc001"
+      "review_sha256": "9a1874b0fe95ec58b4282695b49dbf4f179d651152b9fd926baf6bffb0e45c7d"
     },
     {
       "claim_id": "emergency.anaphylaxis-repeat-five-minutes",
@@ -8881,7 +8881,7 @@
         "symptoms"
       ],
       "module": "SYMPTOMS.md",
-      "heading": "Vision loss, flashes and floaters",
+      "heading": "Sudden vision loss, flashes and floaters",
       "passage_sha256": "39e195d2e738583910bfd2754586e350a40b7d5e8f6b12af6a55d70c685e5f65",
       "applicability": "England urgent eye-care route applies to new or changing visual symptoms. A chat or photograph cannot exclude a retinal tear.",
       "sources": [
@@ -8905,10 +8905,10 @@
           "focus_end": 173
         }
       ],
-      "section_sha256": "d61cfc145a1b92089d76573a9ce2df125fbeee3ee31e9f739dd4c76a5a28c356",
+      "section_sha256": "69f6cbaa262bd917bac3a08cebad170b6737dd0fa1f2467c4f21d7d24445fe59",
       "focus_start": 30,
       "focus_end": 173,
-      "review_sha256": "ee74f5086bd690f31a4e833976556cedabeaf10af1f6ba30cf788a34171c8cd5"
+      "review_sha256": "f1908c22174634efd7298fb87aff4be02f117c7271f16518b274cb0013b0b2e1"
     },
     {
       "claim_id": "medical-review.minor-cut-rinse-and-cover",

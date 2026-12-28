@@ -22680,6 +22680,102 @@
       "use": "WM-10 and WM-11. Check populations and life-stage restrictions.",
       "limitations": "Product-specific evidence. No cross-form extrapolation.",
       "rights": "Public regulatory or protocol document. Factual summary and link only. No republication assumed."
+    },
+    {
+      "topic": "nutrition",
+      "local_key": "wm28.nutrition.s1635",
+      "source_id": "S1635",
+      "url": "https://www.mdpi.com/2072-6643/16/4/557",
+      "publication_version": "Pokushalov et al. Fibre blend trial in adults selected by genetic variants (2024), doi 10.3390/nu16040557",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Sections 2.1–2.4, 3.1–3.4, Tables 2, 4–5, funding and disclosures.",
+      "use": "WM-13. Check weight, hunger and adverse-event denominators.",
+      "limitations": "Three fibres, selected group, inconsistent counts. S.Lab supplied the mixture.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "nutrition",
+      "local_key": "wm28.nutrition.s1636",
+      "source_id": "S1636",
+      "url": "https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20",
+      "publication_version": "EU Regulation 432/2012, consolidated 20 August 2025, glucomannan claim",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Indexed official annex row on glucomannan. Direct reopening failed.",
+      "use": "WM-13. Check claim conditions and choking warning.",
+      "limitations": "Labelling conditions only, not a personal dose or effect estimate.",
+      "rights": "Regulatory document. Factual summary and link only. No republication assumed."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1637",
+      "source_id": "S1637",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "publication_version": "FDA. Concerns about unapproved GLP-1 drugs used for weight loss, reports through 31 October 2026",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Fraudulent products, dosing concerns, salt forms and adverse-event reports.",
+      "use": "WM-13. Identify compounded product risks.",
+      "limitations": "Spontaneous reports without exposure denominators.",
+      "rights": "Regulatory document. Factual summary and link only. No republication assumed."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1638",
+      "source_id": "S1638",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-consumers-not-use-counterfeit-ozempic-semaglutide-found-us-drug-supply-chain",
+      "publication_version": "FDA. Counterfeit Ozempic in the US drug supply chain, 5 December 2025 update",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Recommendations and ongoing investigation, December update.",
+      "use": "WM-13. Check limits of lot-number verification.",
+      "limitations": "Lot-specific alert, not a general authentication method.",
+      "rights": "Regulatory document. Factual summary and link only. No republication assumed."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1639",
+      "source_id": "S1639",
+      "url": "https://www.ema.europa.eu/en/news/warning-about-sharp-rise-illegal-medicines-sold-eu",
+      "publication_version": "EMA and HMA. Warning about illegal medicines sold in the EU, 3 September 2025",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Warning signs and retailer checks.",
+      "use": "WM-13. Identify false endorsements and check the EU retailer register.",
+      "limitations": "The EU mechanism does not establish Serbian registration.",
+      "rights": "EMA legal notice https://www.ema.europa.eu/en/about-us/about-website/legal-notice . Original factual summary only."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1640",
+      "source_id": "S1640",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2829779",
+      "publication_version": "Rodriguez et al. Discontinuation and reinitiation of GLP-1 receptor agonists (2025)",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Methods, Outcomes, Figure 1, Table 2, Reinitiation and limitations.",
+      "use": "WM-14. Compare dispensing gaps and subsequent fills.",
+      "limitations": "Selected follow-up, censoring and dispensing proxy. Several authors affiliated with Truveta.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1641",
+      "source_id": "S1641",
+      "url": "https://doi.org/10.1093/biomethods/bpag020",
+      "publication_version": "Murugadoss et al. Weight trajectories after last tirzepatide or semaglutide prescription (2026), doi 10.1093/biomethods/bpag020",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Methods, Figures 2–4, Tables 1–2, Discussion, funding and conflicts.",
+      "use": "WM-14. Check weight after a recorded prescription gap.",
+      "limitations": "Selected patients, uncertain cessation and contradictory counts. Authors disclosed ties to nference.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1642",
+      "source_id": "S1642",
+      "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1819337/full",
+      "publication_version": "Milani et al. Real-world semaglutide in obesity cohort (2026), doi 10.3389/fendo.2026.1819337",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Sections 2.1–2.2, 4.1–4.2, 4.6, Figure 1, Table 1 and Discussion.",
+      "use": "WM-14. Check treatment persistence, missing measurements and weight outcomes.",
+      "limitations": "Discontinuers excluded from efficacy analysis. Reported interval excludes estimate. No funding declared.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

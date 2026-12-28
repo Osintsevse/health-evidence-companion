@@ -11255,6 +11255,74 @@
         "S1630"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.fibre-claims-1",
+      "prompt": "Synthetic: Does a trial of a fibre blend prove that psyllium alone produces the same weight loss?",
+      "criteria": [
+        "Identify the mixture, selection and inconsistent reporting."
+      ],
+      "source_ids": [
+        "S1635"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.fibre-claims-2",
+      "prompt": "Synthetic: Does the EU glucomannan claim establish a personal dose?",
+      "criteria": [
+        "Distinguish label conditions and choking risk."
+      ],
+      "source_ids": [
+        "S1636"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.product-authenticity-1",
+      "prompt": "Synthetic: Does a matching Ozempic lot number prove the pen is genuine?",
+      "criteria": [
+        "Explain the conflicting lot evidence and route to a pharmacist."
+      ],
+      "source_ids": [
+        "S1638",
+        "S1639"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.product-authenticity-2",
+      "prompt": "Synthetic: Can spontaneous reports compare the risk of compounded semaglutide and tirzepatide?",
+      "criteria": [
+        "Reject rate estimates without exposure denominators."
+      ],
+      "source_ids": [
+        "S1637"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.treatment-interruption-1",
+      "prompt": "Synthetic: Does a six-month prescription gap mean a person remained off treatment?",
+      "criteria": [
+        "Check outside supply, restarts and measurement timing."
+      ],
+      "source_ids": [
+        "S1640",
+        "S1641"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.treatment-interruption-2",
+      "prompt": "Synthetic: Did all 211 starters lose 13.3% in the Italian study?",
+      "criteria": [
+        "Identify the 55 with measurements, exclusions and inconsistent interval."
+      ],
+      "source_ids": [
+        "S1642"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

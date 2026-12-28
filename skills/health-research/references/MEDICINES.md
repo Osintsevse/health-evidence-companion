@@ -282,7 +282,7 @@ These adult trial regimens included diet and activity support. The two open-labe
 - **SURPASS-2.** In 1,879 adults with type 2 diabetes on metformin, the 40-week comparator was semaglutide 1 mg. For tirzepatide 5, 10 and 15 mg and semaglutide, EMA reports −7.8, −10.3, −12.4 and −6.2 kg on treatment without rescue. FDA reports −7.6, −9.3, −11.2 and −5.7 kg. The US footnote describes imputation, but its missingness percentages concern HbA1c. The weight discrepancy needs separate verification. [S1608, S1609]
 - **Placebo comparisons.** At week 72, tirzepatide 15 mg versus placebo yielded −20.9% versus −3.1% in SURMOUNT-1 and −14.7% versus −3.2% in SURMOUNT-2. These were separate trials. The latter excluded insulin and injectable GLP-1 receptor agonist users. [S1610]
 
-## Sudden vision loss during semaglutide treatment
+## Semaglutide and sudden vision loss: NAION and diabetic retinopathy
 
 **Seek immediate emergency assessment for sudden vision loss or a new field defect, even without pain.** Do not wait for a routine visit or assume a drug reaction. Stroke and other emergencies require prompt evaluation. Suspected non-arteritic anterior ischaemic optic neuropathy (NAION) requires urgent ophthalmological review. [S1048, S1594, S1613]
 
@@ -320,6 +320,22 @@ Compare the intervention, follow-up and baseline. Ask the specialist team about 
 - **SLEEVEPASS.** At ten years, 190 of 228 remaining participants had laboratory testing, but only 58 had ferritin data. Low ferritin occurred in 4/29 after sleeve and 12/29 after bypass. Per-protocol counts were 3/20 and 12/37. Anaemia occurred in 15/98 and 15/91. Missing measurements and sensitivity to analysis population limit the comparison. [S1631]
 - **Endoscopic sleeve gastroplasty.** In MERIT, 85 and 124 were assigned to the procedure with support or support alone. At week 52, measurements were available for 68 and 89. Mean total weight loss was 13.86% versus 0.76%. At week 104, 59 treated participants averaged 12.20% loss without a concurrent comparator. Serious procedure or device events affected 11/150 treated patients including crossovers. The FDA summary and tables disagree on some worst-case imputation counts. [S1632]
 - **Temporary balloon.** ORBERA analysis groups numbered 125 and 130. Mean loss at removal was 10.2% versus 3.3%, and six months later 7.6% versus 3.1%. Of 160 treated patients including additional safety cases, 30 underwent early removal, eight for serious intolerance. FDA reports of perforation, pancreatitis and spontaneous hyperinflation cannot establish incidence. Severe pain or persistent vomiting after a procedure requires urgent assessment. [S1633, S1634]
+
+## Compounded GLP-1 products, counterfeit Ozempic and online sellers
+
+Distinguish a pharmacy-prepared product, a counterfeit and an authorised product. Check the exact product and dispensing source with a licensed pharmacist. A lot number or photograph cannot confirm authenticity. The US December 2025 alert found PAR1229 on genuine and counterfeit packs. The six event reports for that lot concerned genuine product. Do not extrapolate to other lots or countries. [S1638]
+
+FDA describes measurement errors, hospitalisations, false pharmacy attribution and semaglutide salts that differ from the authorised ingredient. By 31 October 2026, FDA had received more than 1,150 reports for compounded semaglutide and more than 900 for compounded tirzepatide. Reports lack denominators and may be incomplete. They cannot establish incidence, causality or relative safety. Seek urgent help for possible overdose or severe symptoms. [S1637]
+
+EMA and HMA warn about false endorsements. In the EU, check that the common logo links to the seller's entry in the national register. A logo alone is insufficient. Verify the local authority outside the EU. [S1639]
+
+## Treatment interruption and weight after the last prescription
+
+A dispensing gap, a last recorded prescription and confirmed cessation are different events. Ask about later treatment, access, side effects and follow-up. These data cannot establish lasting weight maintenance after verified withdrawal without other therapy.
+
+- **Dispensing gaps.** Among 125,474 US adults starting injectable semaglutide, liraglutide or tirzepatide, a gap of at least 60 days defined discontinuation. One-year estimates were 46.5% with type 2 diabetes and 64.8% without it. Of 81,919 discontinuers, 41,792 met follow-up criteria for reinitiation. In that subset, the estimated probability of filling any eligible drug within a year was 47.3% and 36.3%. A new prescription could be for a different medicine. [S1640]
+- **Last prescription.** After at least six months without a new recorded prescription, 33.0% of 2,567 semaglutide patients and 27.6% of 1,615 tirzepatide patients had gained at least 2%. Baseline could fall within 90 days either side of the last prescription. In 300 reviewed charts, 119 had documented cessation. There were also 21 restarts or switches and four instances of outside supply. The narrative gives 61/141 tirzepatide discontinuations, while Table 2 supports 51/141. The groups differed in diabetes prevalence. [S1641]
+- **Persistence.** In two Italian centres, 103 of 211 semaglutide starters without diabetes were classified as discontinuing in year one, including people lost to follow-up. The reported 13.3% weight loss at 9–15 months refers to 55 people with measurements. The published interval excludes the point estimate. Discontinuers were excluded from efficacy analyses. [S1642]
 
 ## Source register
 
