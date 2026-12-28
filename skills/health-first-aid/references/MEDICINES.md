@@ -359,6 +359,14 @@ Tell the procedural and anaesthesia teams about the medicine, last use, recent c
 
 **Switching to oral orforglipron.** ATTAIN-MAINTAIN enrolled selected SURMOUNT-5 completers without diabetes. After tirzepatide, 125 and 80 received orforglipron or placebo. After semaglutide, 105 and 66 were randomised. The primary analysis concerned a subgroup with a weight plateau. Estimated mean proportions of prior loss retained at week 52 were 74.7% versus 49.2% after tirzepatide and 79.3% versus 37.6% after semaglutide. These are shares of weight loss retained, not response rates. From week 24, placebo recipients regaining at least half their prior loss received rescue treatment. No arm continued injections. These findings do not establish the effect of complete withdrawal or an individual switching plan. [S1648]
 
+## Oral semaglutide: Rybelsus, Ozempic and Wegovy tablets
+
+Check the country, brand, formulation, strength, imprint and prescription together. A similar pack colour or the same milligram number cannot establish interchangeability. In particular, a 25 mg tablet may have a different indication depending on the product. [S1595, S1597, S1598, S1650]
+
+- **Serbia.** The May 2022 Rybelsus document lists 3, 7 and 14 mg tablets for adults with inadequately controlled type 2 diabetes. It covers three strengths, although the linked permit identifies the 7 mg pack. Current registration of newer formulations and stock remain unverified. [S1649]
+- **European Union.** The April 2026 Rybelsus information lists 1.5, 4, 9, 25 and 50 mg for type 2 diabetes. The August 2025 safety notice documents three specific bioequivalent pairs for a more bioavailable formulation. The two highest strengths have no counterpart in that table. Combining tablets or confusing formulations can cause excess exposure. [S1650, S1651]
+- **United States.** The December 2026 FDA letter added a 25 mg Ozempic maintenance strength and records the manufacturer's discontinuation of distribution of the earlier Rybelsus formulation. The US tablet label has specific transition rules and excludes milligram-for-milligram substitution. No transition table authorises transfer to Wegovy. Ask the pharmacist or prescriber to reconcile any unexpected change before use. [S1597, S1652]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

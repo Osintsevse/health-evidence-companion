@@ -146,7 +146,8 @@
         "Weight after the last recorded prescription",
         "Pancreatitis, gallbladder events and fluid loss",
         "GLP-1 medicines and aspiration during procedures",
-        "Withdrawal and switching after injectable weight treatment"
+        "Withdrawal and switching after injectable weight treatment",
+        "Oral semaglutide and formulation changes"
       ],
       "source_ids": [
         "S12",
@@ -234,7 +235,11 @@
         "S1645",
         "S1646",
         "S1647",
-        "S1648"
+        "S1648",
+        "S1649",
+        "S1650",
+        "S1651",
+        "S1652"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -261,7 +266,8 @@
         "medicines.treatment-interruption",
         "medicines.glp-biliary",
         "medicines.glp-procedures",
-        "medicines.withdrawal-switch"
+        "medicines.withdrawal-switch",
+        "medicines.semaglutide-tablets"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -313,7 +319,9 @@
         "medicines.glp-procedures-1",
         "medicines.glp-procedures-2",
         "medicines.withdrawal-switch-1",
-        "medicines.withdrawal-switch-2"
+        "medicines.withdrawal-switch-2",
+        "medicines.semaglutide-tablets-1",
+        "medicines.semaglutide-tablets-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -352,7 +360,9 @@
         "hunger, satiety, weight management",
         "Sleep, eating windows and loss of control",
         "Weight maintenance and physical function",
-        "Fibre supplements and appetite claims"
+        "Fibre supplements and appetite claims",
+        "Meal timing and dietary composition over one year",
+        "Lean tissue, strength and exercise capacity during weight loss"
       ],
       "source_ids": [
         "S322",
@@ -388,7 +398,14 @@
         "S1626",
         "S1627",
         "S1635",
-        "S1636"
+        "S1636",
+        "S1653",
+        "S1654",
+        "S1655",
+        "S1656",
+        "S1595",
+        "S1608",
+        "S1657"
       ],
       "route_ids": [
         "nutrition.nutrition-diary",
@@ -405,7 +422,9 @@
         "nutrition.appetite-evidence",
         "nutrition.sleep-timing",
         "nutrition.weight-function",
-        "nutrition.fibre-claims"
+        "nutrition.fibre-claims",
+        "nutrition.diet-duration",
+        "nutrition.lean-mass"
       ],
       "evaluation_ids": [
         "nutrition.nutrition-calc-state",
@@ -431,7 +450,11 @@
         "nutrition.weight-function-2",
         "nutrition.weight-function-3",
         "nutrition.fibre-claims-1",
-        "nutrition.fibre-claims-2"
+        "nutrition.fibre-claims-2",
+        "nutrition.diet-duration-1",
+        "nutrition.diet-duration-2",
+        "nutrition.lean-mass-1",
+        "nutrition.lean-mass-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

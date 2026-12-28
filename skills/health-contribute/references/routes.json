@@ -11095,6 +11095,94 @@
         "S1647",
         "S1648"
       ]
+    },
+    {
+      "id": "medicines.semaglutide-tablets",
+      "title": "Oral semaglutide and formulation changes",
+      "triggers": [
+        "Rybelsus",
+        "Ozempic tablets",
+        "Wegovy tablets"
+      ],
+      "minimum_context": [
+        "Country, pack, imprint, indication and current prescription"
+      ],
+      "actions": [
+        "Check exact formulation and official transition notice"
+      ],
+      "avoid": [
+        "Inferring equivalence from strength or colour",
+        "Combining doses or transferring between brands"
+      ],
+      "escalation": [
+        "Prompt pharmacist verification for discrepancies",
+        "Emergency or poison service for possible overdose"
+      ],
+      "source_ids": [
+        "S1649",
+        "S1650",
+        "S1651",
+        "S1652",
+        "S1597",
+        "S1595",
+        "S1598"
+      ]
+    },
+    {
+      "id": "nutrition.diet-duration",
+      "title": "Meal timing and dietary composition over one year",
+      "triggers": [
+        "Calorie targets",
+        "Eating windows",
+        "Low-fat and low-carbohydrate diets"
+      ],
+      "minimum_context": [
+        "Population, support, actual intake, attrition and follow-up"
+      ],
+      "actions": [
+        "Check whether the comparator used matched targets and account for adherence"
+      ],
+      "avoid": [
+        "Inferring equivalence from an interval crossing zero",
+        "Treating a time trend as a switching effect"
+      ],
+      "escalation": [
+        "Dietitian input for complex conditions or restrictive eating"
+      ],
+      "source_ids": [
+        "S1653",
+        "S1654",
+        "S1655",
+        "S1656"
+      ]
+    },
+    {
+      "id": "nutrition.lean-mass",
+      "title": "Lean tissue, strength and exercise capacity during weight loss",
+      "triggers": [
+        "DXA",
+        "Grip",
+        "Walking capacity",
+        "Bimagrumab"
+      ],
+      "minimum_context": [
+        "Trial population, method and analysis set"
+      ],
+      "actions": [
+        "Separate composition, measured strength and everyday function"
+      ],
+      "avoid": [
+        "Diagnosing sarcopenia from lean tissue alone",
+        "Ranking drugs by separate trials"
+      ],
+      "escalation": [
+        "Clinical assessment for progressive weakness or loss of function"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1657"
+      ]
     }
   ]
 }

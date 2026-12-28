@@ -15397,5 +15397,86 @@
     "retrieval_status": "Read Results, Figure 1, Tables 1–2, Methods, rescue therapy, funding and disclosures.",
     "use": "WM-18. Weight retained after switching, subgroup and rescue assumptions.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1649",
+    "title": "ALIMS Rybelsus, oral semaglutide, May 2022",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-02195-21-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read Sections 1–3, 4.1–4.2, 5.2 and 8–10.",
+    "use": "WM-19. Identify older formulations and local presentation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1650",
+    "title": "EMA Rybelsus product information, 22 April 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 1–3, 4.1–4.2 and 5.1.",
+    "use": "WM-19. Compare strengths and authorised use.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1651",
+    "title": "EMA Rybelsus medication error warning, 1 August 2025",
+    "url": "https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-rybelsus-oral-semaglutide-risk-medication-error-due-introduction-new-formulation-increased-bioavailability_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read pp. 1–2, formulation table and warning.",
+    "use": "WM-19. Check bioavailability and transition hazards.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1652",
+    "title": "FDA. Ozempic tablets approval letter, 2 December 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032%2C%20213051Orig1s035ltr.pdf",
+    "region": "United States",
+    "retrieval_status": "Read p. 1 and signature page.",
+    "use": "WM-19. Check the additional strength and distribution change.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1653",
+    "title": "Wei et al. TREATY-FLD (2023), doi 10.1001/jamanetworkopen.2023.3513",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2023.3513",
+    "region": "China",
+    "retrieval_status": "Read Methods, Figure 1, Table 2 and Weight Loss and Body Fat.",
+    "use": "WM-20. Compare early and usual eating windows under matched calorie targets.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1654",
+    "title": "Lin et al. Time-restricted eating and calorie restriction (2025), doi 10.3390/nu17071130",
+    "url": "https://www.mdpi.com/2072-6643/17/7/1130",
+    "region": "United States",
+    "retrieval_status": "Read Sections 2.2, 2.4.3, 3.1–3.4, Figure 1 and Table 2.",
+    "use": "WM-20. Separate the direct comparison from changes versus control.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1655",
+    "title": "Hu et al. Low-carbohydrate versus low-fat diets (2015), doi 10.3390/nu7097978",
+    "url": "https://www.mdpi.com/2072-6643/7/9/7978",
+    "region": "United States",
+    "retrieval_status": "Read Sections 2.2–2.4 and 3.1, Tables 2 and A1.",
+    "use": "WM-20. Compare adjusted weight change and intake.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1656",
+    "title": "Landry et al. Diet switching (2024), doi 10.1038/s41598-024-60547-z",
+    "url": "https://www.nature.com/articles/s41598-024-60547-z.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Figures 1 and 3, pp. 2–4, Historical Control and Statistical Analysis.",
+    "use": "WM-20. Check trajectories after diet switching.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1657",
+    "title": "Heymsfield et al. BELIEVE (2026), doi 10.1038/s41591-026-04204-0",
+    "url": "https://www.nature.com/articles/s41591-026-04204-0.pdf",
+    "region": "Multicentre adult trial",
+    "retrieval_status": "Read Figure 2d, Table 2, Grip strength, Extended Data Table 1, Methods and disclosures.",
+    "use": "WM-21. Separate lean tissue and measured strength.",
+    "checked_on": "2026-12-28"
   }
 ]

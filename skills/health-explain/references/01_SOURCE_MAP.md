@@ -13709,3 +13709,75 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-18. Weight retained after switching, subgroup and rescue assumptions.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1649 - ALIMS Rybelsus, oral semaglutide, May 2022
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-02195-21-001.pdf
+- Region: Serbia
+- Reading status: Read Sections 1–3, 4.1–4.2, 5.2 and 8–10.
+- Purpose: WM-19. Identify older formulations and local presentation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1650 - EMA Rybelsus product information, 22 April 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 1–3, 4.1–4.2 and 5.1.
+- Purpose: WM-19. Compare strengths and authorised use.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1651 - EMA Rybelsus medication error warning, 1 August 2025
+- URL: https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-rybelsus-oral-semaglutide-risk-medication-error-due-introduction-new-formulation-increased-bioavailability_en.pdf
+- Region: European Union
+- Reading status: Read pp. 1–2, formulation table and warning.
+- Purpose: WM-19. Check bioavailability and transition hazards.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1652 - FDA. Ozempic tablets approval letter, 2 December 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032%2C%20213051Orig1s035ltr.pdf
+- Region: United States
+- Reading status: Read p. 1 and signature page.
+- Purpose: WM-19. Check the additional strength and distribution change.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1653 - Wei et al. TREATY-FLD (2023), doi 10.1001/jamanetworkopen.2023.3513
+- URL: https://doi.org/10.1001/jamanetworkopen.2023.3513
+- Region: China
+- Reading status: Read Methods, Figure 1, Table 2 and Weight Loss and Body Fat.
+- Purpose: WM-20. Compare early and usual eating windows under matched calorie targets.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1654 - Lin et al. Time-restricted eating and calorie restriction (2025), doi 10.3390/nu17071130
+- URL: https://www.mdpi.com/2072-6643/17/7/1130
+- Region: United States
+- Reading status: Read Sections 2.2, 2.4.3, 3.1–3.4, Figure 1 and Table 2.
+- Purpose: WM-20. Separate the direct comparison from changes versus control.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1655 - Hu et al. Low-carbohydrate versus low-fat diets (2015), doi 10.3390/nu7097978
+- URL: https://www.mdpi.com/2072-6643/7/9/7978
+- Region: United States
+- Reading status: Read Sections 2.2–2.4 and 3.1, Tables 2 and A1.
+- Purpose: WM-20. Compare adjusted weight change and intake.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1656 - Landry et al. Diet switching (2024), doi 10.1038/s41598-024-60547-z
+- URL: https://www.nature.com/articles/s41598-024-60547-z.pdf
+- Region: United States
+- Reading status: Read Figures 1 and 3, pp. 2–4, Historical Control and Statistical Analysis.
+- Purpose: WM-20. Check trajectories after diet switching.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1657 - Heymsfield et al. BELIEVE (2026), doi 10.1038/s41591-026-04204-0
+- URL: https://www.nature.com/articles/s41591-026-04204-0.pdf
+- Region: Multicentre adult trial
+- Reading status: Read Figure 2d, Table 2, Grip strength, Extended Data Table 1, Methods and disclosures.
+- Purpose: WM-21. Separate lean tissue and measured strength.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

@@ -11394,6 +11394,78 @@
         "S1648"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.semaglutide-tablets-1",
+      "prompt": "Synthetic: Does the new Rybelsus pack contain a lower dose because the medicine is weaker?",
+      "criteria": [
+        "Check country and documented bioavailability change.",
+        "Reject self-directed conversion."
+      ],
+      "source_ids": [
+        "S1650",
+        "S1651"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.semaglutide-tablets-2",
+      "prompt": "Synthetic: Are all 25 mg semaglutide tablets interchangeable?",
+      "criteria": [
+        "Separate brand, country, formulation and indication."
+      ],
+      "source_ids": [
+        "S1597",
+        "S1595",
+        "S1598",
+        "S1650"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.diet-duration-1",
+      "prompt": "Synthetic: Did early eating prove more weight loss with matched calorie targets?",
+      "criteria": [
+        "Identify the secondary outcome and the confidence interval."
+      ],
+      "source_ids": [
+        "S1653"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.diet-duration-2",
+      "prompt": "Synthetic: Does changing diets restart weight loss at a plateau?",
+      "criteria": [
+        "Identify the lack of a continuing comparator."
+      ],
+      "source_ids": [
+        "S1656"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.lean-mass-1",
+      "prompt": "Synthetic: Does less lean mass loss in BELIEVE prove greater strength?",
+      "criteria": [
+        "Separate exploratory grip and body-composition estimates."
+      ],
+      "source_ids": [
+        "S1657"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.lean-mass-2",
+      "prompt": "Synthetic: Can the walking tests be used to rank semaglutide and tirzepatide?",
+      "criteria": [
+        "Separate trial populations, endpoints and comparisons."
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

@@ -70,9 +70,9 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-16 | Pancreatitis, gallbladder events and fluid loss | Distinguish patient proportions, person-time and spontaneous reports. Check prior disease and product-specific warnings. [Preliminary review · 2026-12-28](#wm-16--preliminary-review) |
 | WM-17 | GLP-1 medicines before procedures | Separate ultrasound findings, procedure cancellation, documented aspiration and postoperative pneumonia. Check local protocols. [Preliminary review · 2026-12-28](#wm-17--preliminary-review) |
 | WM-18 | Maintenance after withdrawal or switching | Compare randomised withdrawal and oral replacement, rescue therapy and missing outcome assumptions. [Preliminary review · 2026-12-28](#wm-18--preliminary-review) |
-| WM-19 | Oral semaglutide formulations | Verify Rybelsus and Ozempic tablet changes by market and errors at transitions. |
-| WM-20 | Longer dietary comparisons | Compare defined eating windows and nutrient composition under equivalent support. Check sustained effects after counselling ends. |
-| WM-21 | Lean tissue and physical function | Separate DXA, muscle imaging, strength and function. Check selected subgroups and exploratory outcomes. |
+| WM-19 | Oral semaglutide formulations | Verify Rybelsus and Ozempic tablet changes by market and errors at transitions. [Preliminary review · 2026-12-28](#wm-19--preliminary-review) |
+| WM-20 | Longer dietary comparisons | Compare defined eating windows and nutrient composition under equivalent support. Check sustained effects after counselling ends. [Preliminary review · 2026-12-28](#wm-20--preliminary-review) |
+| WM-21 | Lean tissue and physical function | Separate DXA, muscle imaging, strength and function. Check selected subgroups and exploratory outcomes. [Preliminary review · 2026-12-28](#wm-21--preliminary-review) |
 | WM-22 | Safety and interactions beyond the initial review | Check thyroid warnings, mental health, hypoglycaemia with other treatment and oral drug absorption. |
 | WM-23 | Weight-related conditions | Compare results for sleep apnoea, heart failure, fatty liver disease, osteoarthritis and reproductive symptoms. |
 | WM-24 | Weight outcomes with medical and behavioural support | Investigate psychological support, treatment adherence, distress, eating disorders and weight stigma. |
@@ -251,3 +251,17 @@ S1598, S1610 and S1644–S1646 distinguish retained food, interrupted endoscopy,
 ### WM-18 · Preliminary review
 
 S1595, S1608 and S1647–S1648 compare withdrawal with continued support and oral substitution. Verify outcomes before rescue treatment, seek evidence on restarting the original drug and distinguish plateau subgroup estimates from all randomised participants.
+
+## Oral formulations, dietary trials and muscle function, 2026-12-28
+
+### WM-19 · Preliminary review
+
+S1649–S1652 and S1597 distinguish the Serbian documentation, EU formulation changes and US distribution. Verify current Serbian registration and prescribing information. Test unexpected strength changes and look-alike packages without assuming interchangeable doses.
+
+### WM-20 · Preliminary review
+
+S1653–S1656 compare timing, calorie targets and diet composition. Seek parallel trials randomising participants at a plateau to switch or continue with equivalent support. Verify follow-up after counselling ends, measured intake and hunger.
+
+### WM-21 · Preliminary review
+
+S1595, S1608 and S1657 distinguish lean tissue, grip and walking capacity. Check controlled withdrawal data, strength at older ages, absolute muscle volume, falls and daily function. Seek evidence from participants with low initial strength.

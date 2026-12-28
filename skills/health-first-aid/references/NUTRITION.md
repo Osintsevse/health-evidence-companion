@@ -142,6 +142,23 @@ Table 2 lists 105 participants despite the stated intention-to-treat approach. T
 
 The EU glucomannan claim has defined labelling conditions within an energy-restricted diet and a choking warning for difficulty swallowing or insufficient liquid. Check the current label with a pharmacist. A regulated claim does not quantify an individual benefit. [S1636]
 
+## Eating windows, low carbohydrate diets and weight loss at one year
+
+Check whether the comparison matched calorie targets, provided food or relied on reported intake. The following trials do not establish durability after support ends.
+
+- **TREATY-FLD.** In 88 adults with obesity and fatty liver disease, both groups received the same sex-specific calorie targets and counselling. At one year, weight changes were −8.4 kg with early eating and −7.8 kg with usual timing, difference −0.6 kg (95% CI −3.3 to 2.2). Liver fat was the primary endpoint. Completion differed (34/45 versus 40/43). The interval does not establish equivalence. [S1653]
+- **Eating window versus calorie counting.** A Chicago secondary analysis of 90 adults compared a time window with daily calorie restriction. The year-end difference was +0.81 kg (95% CI −3.07 to 4.69). The two negative estimates reported elsewhere in the table compare each strategy with control. Intake was not matched. [S1654]
+- **Diet composition.** In 148 adults, Hu et al. reported model estimates of −5.3 and −1.8 kg with lower-carbohydrate and lower-fat diets at one year. Table A1 gives a difference of −3.5 kg (95% CI −5.6 to −1.4). The narrative gives 1.5 kg of loss for the lower-fat group. Protein intake differed as well. Only 103 supplied dietary recalls at that time. [S1655]
+- **Switching diets.** Landry et al. randomised diet order. Figure 1 shows 61 randomised, while the abstract says 42. The month 6–9 percentage change compared with months 3–6 differed by +0.9 percentage points (95% CI −0.1 to 1.9). Both groups switched. Without a group continuing its diet, the study cannot establish an effect of switching at a plateau. [S1656]
+
+## Lean mass, grip strength and walking capacity during weight loss
+
+**Body composition.** DXA and MRI assess tissue composition. In STEP 1, STEP UP and SURMOUNT-1, regulatory summaries describe larger reductions in fat than lean mass. They do not quantify muscle strength. A change in total lean tissue cannot establish sarcopenia. [S1595, S1608]
+
+**BELIEVE.** In this phase 2 study of 507 adults, 377 completed week 48. Semaglutide was open-label. With semaglutide 2.4 mg alone versus the combination with bimagrumab 30 mg/kg, appendicular lean mass changes were −7.9% and −2.1%. Estimated grip changes were +2.2 and +2.3 kg. Grip was exploratory. The body-composition analysis used imputed values, while the grip model excluded observations after some intercurrent events. Less lean tissue loss does not establish a strength advantage. The extension had no ongoing placebo group. [S1657]
+
+**Walking capacity.** In obesity with heart failure and preserved ejection fraction, the estimated differences versus placebo at week 52 in six-minute walking distance were +20.3 m in STEP-HFpEF, +14.3 m in STEP-HFpEF-DM and +30.3 m in SUMMIT. These are separate trials. A change in walking capacity does not identify a muscle mechanism or establish a drug ranking. [S1595, Table 12] [S1608, Table 15]
+
 ## Allergy, intolerance and restrictive eating
 
 Food allergy and intolerance are distinct; symptoms and timing overlap, so a chat description cannot prove either. Allergy can involve hives, swelling, breathing difficulty or circulatory symptoms; intolerance commonly involves digestive symptoms and is not an immune allergy. A symptom diary can support assessment, but symptom-free ingestion once does not clear a suspected allergen for home challenge. Follow a specialist allergy plan and the exact prescribed emergency product. Suspected anaphylaxis requires emergency help immediately; do not ask for a photo or conduct calorie analysis first. S333 S334
