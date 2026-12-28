@@ -430,6 +430,15 @@ Alcohol withdrawal can be dangerous. If shaking, hallucinations, confusion or se
 
 NCT07559500 describes a planned tirzepatide study. The July 2026 registry snapshot contained no results. [S1702]
 
+## Oral GLP-1 medicines for weight loss: orforglipron, Wegovy and investigational agents
+
+**Product identity.** December 2026 US and EU Foundayo documents cover orforglipron for adult weight management and type 2 diabetes. The EU specifies weight and comorbidity criteria and limits diabetes monotherapy to situations where metformin is inappropriate. Both labels allow use with or without food. Oral Wegovy has separate fasting instructions. Verify the local formulation and label. [S1703, S1704, S1595, S1598]
+
+- **ATTAIN-1 and ATTAIN-2.** Investigational 6, 12 and 36 mg capsules correspond to 5.5, 9 and 17.2 mg tablets. This is not milligram-for-milligram interchangeability. At week 72, FDA estimates in 3,127 adults without type 2 diabetes were −7.4%, −8.3% and −11.1% versus −2.1% with placebo. EU estimates were −7.5%, −8.4% and −11.2% versus −2.1%. In 1,613 adults with type 2 diabetes, both report −5.1%, −7.0% and −9.6% versus −2.5%. FDA used modified multiple imputation. Gastrointestinal events led to discontinuation in 3%, 6% and 6% versus 0.7% in the US summary and 3.7%, 6.3% and 6.8% versus 0.6% in the EU summary. The differences need verification. [S1703, S1704]
+- **ACHIEVE-3.** In 1,698 adults with type 2 diabetes taking metformin, the open-label comparison at week 52 included orforglipron capsules and oral semaglutide. Weight changed by −8.2% versus −5.3% for the highest regimens, an estimated difference of −2.8 percentage points (95% CI −3.9 to −1.8). The semaglutide comparator was 14 mg. This does not establish superiority over Wegovy 25 mg for obesity. [S1704, Table 8]
+- **OASIS 4.** In 307 adults without type 2 diabetes, oral semaglutide 25 mg versus placebo yielded −13.6% versus −2.4% at 64 weeks in the US summary and −13.6% versus −2.2% in the EU summary. Different populations, follow-up and analysis assumptions prevent a direct comparison with ATTAIN. [S1595, S1598]
+- **Investigational aleniglipron.** In the 230-participant phase 2b ACCESS study, placebo-adjusted changes at 36 weeks were −8.2, −9.8 and −11.3 percentage points across three arms. The correction changed the highest-dose figure label from −12.1% to −12.7%, while the text still gives −12.1%. Keep the within-arm discrepancy separate from the placebo-adjusted estimates. [S1705, S1706]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

@@ -11595,6 +11595,37 @@
         "S1701",
         "S1702"
       ]
+    },
+    {
+      "id": "medicines.oral-incretins",
+      "title": "Oral incretin treatments and investigational agents",
+      "triggers": [
+        "Foundayo",
+        "Orforglipron",
+        "OASIS 4",
+        "Aleniglipron"
+      ],
+      "minimum_context": [
+        "Country, indication, treatment form and trial population"
+      ],
+      "actions": [
+        "Verify product label and distinguish direct from indirect comparisons"
+      ],
+      "avoid": [
+        "Milligram-for-milligram switching",
+        "Inferring approval from a trial"
+      ],
+      "escalation": [
+        "Pharmacist or prescriber review for treatment decisions"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1703",
+        "S1704",
+        "S1705",
+        "S1706"
+      ]
     }
   ]
 }

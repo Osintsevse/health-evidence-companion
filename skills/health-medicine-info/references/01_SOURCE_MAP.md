@@ -14141,3 +14141,35 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-33. Track planned endpoints and recruitment.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1703 - FDA Foundayo, orforglipron tablets, December 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s008lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1–2, 5.3, 6.1 and 14.1, Table 7 and notes.
+- Purpose: WM-34. Check indications, tolerability and treatment estimates.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1704 - European Commission. Foundayo product information, EU/1/26/2084, 14 December 2026
+- URL: https://ec.europa.eu/health/documents/community-register/2026/20261214171390/anx_171390_en.pdf
+- Region: European Union
+- Reading status: Read Annex I, sections 4.1–4.2, 4.8, 5.1–5.2 and Tables 3–5 and 8.
+- Purpose: WM-34. Compare formulation and trial populations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1705 - ACCESS. Aleniglipron phase 2b trial (2026), doi 10.1038/s41591-026-04476-6
+- URL: https://www.nature.com/articles/s41591-026-04476-6.pdf
+- Region: Adults without diabetes
+- Reading status: Read Methods, Results, Figure 3, Table 2 and funding.
+- Purpose: WM-34. Check the placebo-adjusted outcome separately from the within-arm result.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1706 - ACCESS publisher correction, 24 June 2026, doi 10.1038/s41591-026-04532-1
+- URL: https://www.nature.com/articles/s41591-026-04532-1
+- Region: Adults without diabetes
+- Reading status: Read Correction to Figures 3b and 4.
+- Purpose: WM-34. Check the revised figure against the text.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

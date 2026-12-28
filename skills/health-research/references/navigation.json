@@ -154,7 +154,8 @@
         "Measured weight regain and projections",
         "Phentermine, topiramate and setmelanotide",
         "PCOS, weight and reproductive outcomes",
-        "Alcohol craving and GLP-1 research"
+        "Alcohol craving and GLP-1 research",
+        "Oral incretin treatments and investigational agents"
       ],
       "source_ids": [
         "S12",
@@ -274,7 +275,11 @@
         "S1699",
         "S1700",
         "S1701",
-        "S1702"
+        "S1702",
+        "S1703",
+        "S1704",
+        "S1705",
+        "S1706"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -309,7 +314,8 @@
         "medicines.regain-projections",
         "medicines.phentermine-and-setmelanotide",
         "medicines.pcos-weight",
-        "medicines.alcohol-research"
+        "medicines.alcohol-research",
+        "medicines.oral-incretins"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -377,7 +383,10 @@
         "medicines.pcos-weight-1",
         "medicines.pcos-weight-2",
         "medicines.alcohol-research-1",
-        "medicines.alcohol-research-2"
+        "medicines.alcohol-research-2",
+        "medicines.oral-incretins-1",
+        "medicines.oral-incretins-2",
+        "medicines.oral-incretins-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

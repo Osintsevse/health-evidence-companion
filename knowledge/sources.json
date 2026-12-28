@@ -15883,5 +15883,41 @@
     "retrieval_status": "Read Design, Eligibility and Outcomes.",
     "use": "WM-33. Track planned endpoints and recruitment.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1703",
+    "title": "FDA Foundayo, orforglipron tablets, December 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s008lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1–2, 5.3, 6.1 and 14.1, Table 7 and notes.",
+    "use": "WM-34. Check indications, tolerability and treatment estimates.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1704",
+    "title": "European Commission. Foundayo product information, EU/1/26/2084, 14 December 2026",
+    "url": "https://ec.europa.eu/health/documents/community-register/2026/20261214171390/anx_171390_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Annex I, sections 4.1–4.2, 4.8, 5.1–5.2 and Tables 3–5 and 8.",
+    "use": "WM-34. Compare formulation and trial populations.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1705",
+    "title": "ACCESS. Aleniglipron phase 2b trial (2026), doi 10.1038/s41591-026-04476-6",
+    "url": "https://www.nature.com/articles/s41591-026-04476-6.pdf",
+    "region": "Adults without diabetes",
+    "retrieval_status": "Read Methods, Results, Figure 3, Table 2 and funding.",
+    "use": "WM-34. Check the placebo-adjusted outcome separately from the within-arm result.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1706",
+    "title": "ACCESS publisher correction, 24 June 2026, doi 10.1038/s41591-026-04532-1",
+    "url": "https://www.nature.com/articles/s41591-026-04532-1",
+    "region": "Adults without diabetes",
+    "retrieval_status": "Read Correction to Figures 3b and 4.",
+    "use": "WM-34. Check the revised figure against the text.",
+    "checked_on": "2026-12-28"
   }
 ]

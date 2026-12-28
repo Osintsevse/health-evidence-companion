@@ -11815,6 +11815,42 @@
         "S1702"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.oral-incretins-1",
+      "prompt": "Synthetic: Does ACHIEVE-3 prove that Foundayo outperforms oral Wegovy for obesity?",
+      "criteria": [
+        "Identify diabetes population, comparator and follow-up."
+      ],
+      "source_ids": [
+        "S1704",
+        "S1595"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.oral-incretins-2",
+      "prompt": "Synthetic: Can I use the investigated capsule strengths to select a tablet dose?",
+      "criteria": [
+        "Reject independent conversion and check registered form."
+      ],
+      "source_ids": [
+        "S1703",
+        "S1704"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.oral-incretins-3",
+      "prompt": "Synthetic: Does an ACCESS trial result establish approval of aleniglipron?",
+      "criteria": [
+        "Distinguish investigational evidence, outcomes and corrected figure."
+      ],
+      "source_ids": [
+        "S1705",
+        "S1706"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

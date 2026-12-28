@@ -95,7 +95,7 @@ Keep these questions open. A preliminary review records the population, evidence
 | --- | --- | --- |
 | WM-32 | Food composition and measured energy intake | Reconcile intake contrasts and identify direct tests of protein, fibre and processing. [Preliminary review · 2026-12-28](#wm-32--preliminary-review) |
 | WM-33 | Alcohol-related outcomes | Distinguish diagnosed disorders, craving, consumption, harms and treatment studies. [Preliminary review · 2026-12-28](#wm-33--preliminary-review) |
-| WM-34 | Oral incretin alternatives | Verify orforglipron indications, long-term estimates, interactions and discontinuation. |
+| WM-34 | Oral incretin alternatives | Verify orforglipron indications, long-term estimates, interactions and discontinuation. [Preliminary review · 2026-12-28](#wm-34--preliminary-review) |
 | WM-35 | Verification after publication | Check errata, current regulatory dates, conflicting analyses and rights status. |
 | WM-36 | Clinical use in Serbia | Verify actual local indications, registration, reimbursement and dispensing separately. |
 | WM-37 | Long-term safety and tolerance | Compare rare events, high-risk populations, competing treatments and monitoring. |
@@ -350,3 +350,9 @@ S889 and S1696–S1698 distinguish food intake, fullness and weight. Check the o
 ### WM-33 · Preliminary review
 
 S1699–S1702 distinguish experimental drinking, self-reported consumption, incident diagnoses and trial registration. Seek repeated drinking outcomes, objective biomarkers, longer follow-up and studies including people who seek treatment. Check current trial status and confirm indication before use.
+
+## Oral alternatives, 2026-12-28
+
+### WM-34 · Preliminary review
+
+S1703–S1706 and S1595, S1598 distinguish oral orforglipron, oral semaglutide and investigational aleniglipron. Resolve regulatory safety-pool differences. Seek a direct obesity comparison with oral semaglutide 25 mg and independently verified evidence on oral drug interactions.
