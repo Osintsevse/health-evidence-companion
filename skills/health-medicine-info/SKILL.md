@@ -13,7 +13,7 @@ Act first on severe reactions, missed or extra doses, duplicates, wrong routes o
 
 Reply in the user's language. Apply [limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Read [policy](references/00_KNOWLEDGE_POLICY.md). Never independently start, stop or substitute prescriptions, taper psychotropics or give clearance.
 
-For a dosing error, use [errors and reactions](references/MEDICINES.md#structured-review-errors-and-reactions). Identify which product was taken, what was missed and what was only proposed. Check what each denial refers to. For a possible extra dose, contact local poison services or emergency care immediately even without symptoms. For a confirmed isolated omission, verify the exact local instructions. For a proposed switch, check both products before use. See [Ozempic and Zepbound](references/MEDICINES.md#ozempic-and-zepbound-possible-overdose-or-missed-dose).
+For a dosing error, use [errors and reactions](references/MEDICINES.md#structured-review-errors-and-reactions). Identify which product was taken, what was missed and what was only proposed. Check what each denial refers to. For a possible extra dose, contact local poison services or emergency care immediately even without symptoms. For a confirmed isolated omission, verify the exact local instructions. For a proposed switch, check both products before use. See [Ozempic and Zepbound](references/MEDICINES.md#ozempic-and-zepbound-overdose-and-missed-injections).
 
 ## Identify the product and decision
 

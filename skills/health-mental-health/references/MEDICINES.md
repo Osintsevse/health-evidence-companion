@@ -367,7 +367,7 @@ Tell the procedural and anaesthesia teams about the medicine, last use, recent c
 
 **Switching to oral orforglipron.** ATTAIN-MAINTAIN enrolled selected SURMOUNT-5 completers without diabetes. After tirzepatide, 125 and 80 received orforglipron or placebo. After semaglutide, 105 and 66 were randomised. The primary analysis concerned a subgroup with a weight plateau. Estimated mean proportions of prior loss retained at week 52 were 74.7% versus 49.2% after tirzepatide and 79.3% versus 37.6% after semaglutide. These are shares of weight loss retained, not response rates. From week 24, placebo recipients regaining at least half their prior loss received rescue treatment. No arm continued injections. These findings do not establish the effect of complete withdrawal or an individual switching plan. [S1648]
 
-## Ozempic and Zepbound: possible overdose or missed dose
+## Ozempic and Zepbound: overdose and missed injections
 
 **Possible duplicate or extra dose.** Contact local poison services or emergency care immediately, even without symptoms. Do not wait for symptoms or calculate a replacement dose. Give the exact product, formulation, amount and timing if known. The US Ozempic injection label describes possible prolonged observation because the half-life is about one week. [S1596, S1597, S1610]
 

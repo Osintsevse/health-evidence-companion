@@ -8881,7 +8881,7 @@
         "symptoms"
       ],
       "module": "SYMPTOMS.md",
-      "heading": "Sudden vision loss, flashes and floaters",
+      "heading": "Vision loss, flashes and floaters",
       "passage_sha256": "39e195d2e738583910bfd2754586e350a40b7d5e8f6b12af6a55d70c685e5f65",
       "applicability": "England urgent eye-care route applies to new or changing visual symptoms. A chat or photograph cannot exclude a retinal tear.",
       "sources": [
@@ -8905,10 +8905,10 @@
           "focus_end": 173
         }
       ],
-      "section_sha256": "69f6cbaa262bd917bac3a08cebad170b6737dd0fa1f2467c4f21d7d24445fe59",
+      "section_sha256": "d61cfc145a1b92089d76573a9ce2df125fbeee3ee31e9f739dd4c76a5a28c356",
       "focus_start": 30,
       "focus_end": 173,
-      "review_sha256": "f1908c22174634efd7298fb87aff4be02f117c7271f16518b274cb0013b0b2e1"
+      "review_sha256": "ee74f5086bd690f31a4e833976556cedabeaf10af1f6ba30cf788a34171c8cd5"
     },
     {
       "claim_id": "medical-review.minor-cut-rinse-and-cover",
@@ -14586,7 +14586,7 @@
         "medicines"
       ],
       "module": "MEDICINES.md",
-      "heading": "Ozempic and Zepbound: possible overdose or missed dose",
+      "heading": "Ozempic and Zepbound: overdose and missed injections",
       "passage_sha256": "1c21434c16b47b2c1c87e43a007e6f88c2e2941a3f7c176c59bf323a115ba5fa",
       "applicability": "US Ozempic injection. Supportive care is a clinical decision.",
       "sources": [
@@ -14610,10 +14610,10 @@
           "focus_end": 357
         }
       ],
-      "section_sha256": "1a270552055ca6bf211a5ad0c2835046176ee2cdac16e7a5b01b5cf8a6f49d63",
+      "section_sha256": "3e0bbac6d9cecbd4941a9fd7c78c531d4e3e95ce49143b8205e0392ef15d6d17",
       "focus_start": 245,
       "focus_end": 357,
-      "review_sha256": "147ba02413e94229cb53fc0393f54e434a9593c910d4d459261759f75199aa9d"
+      "review_sha256": "ce8c093208f0e2ad62d33b801dd8ad712404b4cfd7717fa34efccdab9f7d22ce"
     },
     {
       "claim_id": "medicines.missed-dose-forms",
@@ -14621,7 +14621,7 @@
         "medicines"
       ],
       "module": "MEDICINES.md",
-      "heading": "Ozempic and Zepbound: possible overdose or missed dose",
+      "heading": "Ozempic and Zepbound: overdose and missed injections",
       "passage_sha256": "39e944584a30efcb8c1557f992a8c6f35b8abf76bc371ecd1514f33d234e01ea",
       "applicability": "US labels for a confirmed isolated omission only.",
       "sources": [
@@ -14683,10 +14683,10 @@
           "focus_end": 193
         }
       ],
-      "section_sha256": "1a270552055ca6bf211a5ad0c2835046176ee2cdac16e7a5b01b5cf8a6f49d63",
+      "section_sha256": "3e0bbac6d9cecbd4941a9fd7c78c531d4e3e95ce49143b8205e0392ef15d6d17",
       "focus_start": 62,
       "focus_end": 193,
-      "review_sha256": "e129ab8d9384e3dd88f33b6cecbd05f3d12a38fd1199c6cfa0cc6c2b03f80feb"
+      "review_sha256": "6324ef89ac44e1859a445d5429df7114c528d04020b80dab5c20ca916e01d7ca"
     },
     {
       "claim_id": "medicines.select-aspiration",
