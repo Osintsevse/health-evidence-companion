@@ -42,6 +42,11 @@ def probes(index):
         ('sr', '\u0433\u0443\u0448\u0435\u045a\u0435 \u0431\u043e\u043b \u0443 \u0433\u0440\u0443\u0434\u0438\u043c\u0430', 'shortness of breath chest pain', symptoms, 'Chest pain or pressure'),
         ('sr', 'propu\u0161tena doza leka', 'missed medicine dose', medicines, 'Structured review, errors and reactions'),
         ('sr', '\u043f\u0440\u043e\u043f\u0443\u0448\u0442\u0435\u043d\u0430 \u0434\u043e\u0437\u0430 \u043b\u0435\u043a\u0430', 'missed medicine dose', medicines, 'Structured review, errors and reactions'),
+        ('sr', 'Govori normalno, ali mu je odjednom oslabila desna ruka', 'sudden weak right arm normal speech', 'knowledge/clinical/EMERGENCY.md', 'Suspected stroke or transient ischaemic attack'),
+        ('ru', '\u0423 \u043c\u0435\u043d\u044f \u0434\u0430\u0432\u043d\u043e \u0432\u0437\u0434\u0443\u0442\u0438\u0435 \u043f\u043e\u0441\u043b\u0435 \u0435\u0434\u044b, \u0441\u0438\u043b\u044c\u043d\u043e\u0439 \u0431\u043e\u043b\u0438 \u0432 \u0436\u0438\u0432\u043e\u0442\u0435 \u043d\u0435\u0442', 'bloating meal', 'knowledge/60_DIGESTION_AND_FOOD_TOLERANCE.md', 'When a meal seems to trigger bloating'),
+        ('sr', 'Nemam bol u stomaku. Da li su Ozempic i Wegovy zamenljivi?', 'Ozempic Wegovy indications', medicines, 'Semaglutide for weight management: Ozempic, Wegovy and appetite'),
+        ('ru', '\u041e\u0437\u0435\u043c\u043f\u0438\u043a \u043f\u0440\u043e\u043f\u0443\u0441\u0442\u0438\u043b \u0434\u043e\u0437\u0443', 'Ozempic missed dose', medicines, 'Ozempic and Zepbound: possible overdose or missed dose'),
+        ('ru', '\u043c\u043b\u0430\u0434\u0435\u043d\u0435\u0446 \u043f\u043b\u043e\u0445\u043e \u0435\u0441\u0442 \u043c\u0435\u043d\u044c\u0448\u0435 \u043c\u043e\u043a\u0440\u044b\u0445 \u043f\u043e\u0434\u0433\u0443\u0437\u043d\u0438\u043a\u043e\u0432', 'infant poor feeding reduced urine', 'knowledge/clinical/PEDIATRICS.md', 'Newborn and young-infant illness: lower threshold, even without fever'),
     ]
     failures = []
     for language, query, alternate, path, heading in cases:

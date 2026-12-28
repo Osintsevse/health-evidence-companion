@@ -46,6 +46,10 @@ python -X utf8 scripts/knowledge_search.py status
 
 For a broad or non-English query, add up to two short English alternatives with `search ORIGINAL_QUERY --alternate-query "focused English query"`. Keep the population, setting, comparison and negation. Never insert an assumed diagnosis. The host supplies the translations. The helper combines ranks by reciprocal rank fusion.
 
+Choose search terms from the question that remains after triage. Keep the complete message for interpretation. For longstanding bloating after meals with severe pain explicitly denied, try `bloating meal`. For a product comparison, search the brands and formulation. In a mixed message, check each concern separately. Never use a negative symptom as affirmative evidence or ignore a new symptom because a different symptom was denied.
+
+If the first result is a clinic directory or an unrelated symptom, read the matched terms and try a focused query. For sudden weakness in one arm with normal speech, give emergency actions first. For later verification, search `sudden weak right arm normal speech` and read the stroke section. A heading about sudden vision loss may also contain advice for stable symptoms. Check the timing in the passage.
+
 The default in-memory index lasts one call. For repeated searches, use a disposable cache outside the notes and installed skills.
 
 ```text

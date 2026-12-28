@@ -15,7 +15,7 @@
         "Age category when it changes care"
       ],
       "actions": [
-        "Lead with 3–5 actions, approximately 60–120 words as editorial target",
+        "Lead with 3\u20135 actions, approximately 60\u2013120 words as editorial target",
         "Call local emergency service now; give location first; speakerphone",
         "Scene safety, appropriate immediate first aid, observe changes",
         "Live dispatcher overrides generic sequence; clarify inability/conflict"
@@ -107,7 +107,7 @@
       "actions": [
         "Call on speakerphone immediately",
         "Brief breathing assessment, max 10 seconds",
-        "Chest compressions 100–120/min, 5–6 cm; recoil",
+        "Chest compressions 100\u2013120/min, 5\u20136 cm; recoil",
         "30:2 if trained/able, otherwise continuous compressions",
         "AED prompts and dispatcher; keep clear for analysis/shock"
       ],
@@ -138,7 +138,7 @@
         "Call and start CPR with breaths if able",
         "ERC/RCUK 2025: five initial breaths; 15:2 paediatric trained, otherwise 30:2",
         "AHA 2025: compressions first, lone lay 30 compressions with breaths",
-        "Depth one-third chest; child ~5 cm, infant ~4 cm; 100–120/min",
+        "Depth one-third chest; child ~5 cm, infant ~4 cm; 100\u2013120/min",
         "AHA infant technique heel of hand or two-thumb encircling; AED pediatric settings if available"
       ],
       "avoid": [
@@ -340,8 +340,8 @@
         "Prescribed diabetes/rescue plan"
       ],
       "actions": [
-        "Awake safe swallow: fast glucose; adult 15–20 g under standard plan",
-        "Recheck 10–15min, repeat under plan; help if no improvement",
+        "Awake safe swallow: fast glucose; adult 15\u201320 g under standard plan",
+        "Recheck 10\u201315min, repeat under plan; help if no improvement",
         "Unsafe swallow: emergency, no oral intake; airway/CPR",
         "Trained prescribed glucagon actual device",
         "Child amount belongs to individual plan"
@@ -11751,6 +11751,348 @@
         "S1715",
         "S1716",
         "S1717"
+      ]
+    },
+    {
+      "id": "chronic.mash-fibrosis",
+      "title": "Semaglutide in MASH and compensated cirrhosis",
+      "triggers": [
+        "MASH biopsy response",
+        "Semaglutide for cirrhosis"
+      ],
+      "minimum_context": [
+        "Fibrosis stage and liver function",
+        "Product and jurisdiction"
+      ],
+      "actions": [
+        "Distinguish the 72-week biopsy and planned 240-week clinical outcomes",
+        "Refer advanced disease to the liver team"
+      ],
+      "avoid": [
+        "Transferring F2\u2013F3 results to F4",
+        "Claiming survival benefit from biopsy change"
+      ],
+      "escalation": [
+        "Urgent assessment for suspected decompensation"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1718",
+        "S1719",
+        "S1720"
+      ]
+    },
+    {
+      "id": "chronic.dialysis-weight",
+      "title": "Semaglutide and weight outcomes on dialysis",
+      "triggers": [
+        "Kidney disease without diabetes",
+        "Weight management or transplant listing on dialysis"
+      ],
+      "minimum_context": [
+        "Diabetes status, kidney function, dialysis and volume status",
+        "Weight definition and nutrition"
+      ],
+      "actions": [
+        "Distinguish albuminuria, dialysis initiation, dry weight and listing",
+        "Check label and involve renal team"
+      ],
+      "avoid": [
+        "Inferring benefit from pharmacokinetics or selected continuers"
+      ],
+      "escalation": [
+        "Prompt care for persistent vomiting or dehydration"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1596",
+        "S1598",
+        "S1608",
+        "S1610",
+        "S1721",
+        "S1722",
+        "S1723",
+        "S1724"
+      ]
+    },
+    {
+      "id": "medicines.naion-comparators",
+      "title": "NAION coding and comparator effects",
+      "triggers": [
+        "Excess risk of NAION on semaglutide",
+        "Differences among observational estimates"
+      ],
+      "minimum_context": [
+        "Symptoms now, diabetes and comparator",
+        "Case definition and denominator"
+      ],
+      "actions": [
+        "Triage sudden vision loss first",
+        "Check coding and distinguish absolute rates from weighted proportions"
+      ],
+      "avoid": [
+        "Converting variable follow-up into annual risk",
+        "Transferring diabetes estimates to a different population"
+      ],
+      "escalation": [
+        "Emergency assessment for abrupt loss of sight"
+      ],
+      "source_ids": [
+        "S275",
+        "S1613",
+        "S1725",
+        "S1726"
+      ]
+    },
+    {
+      "id": "nutrition.appetite-maintenance",
+      "title": "Appetite measures during weight maintenance",
+      "triggers": [
+        "Appetite after weight loss",
+        "Fasting hormones or control of eating"
+      ],
+      "minimum_context": [
+        "Measurement, time and population",
+        "Ongoing intervention or withdrawal"
+      ],
+      "actions": [
+        "Separate subjective ratings from behaviour and observed intake",
+        "Assess attrition and selection"
+      ],
+      "avoid": [
+        "Treating a questionnaire as evidence of a disorder or measured calories"
+      ],
+      "escalation": [
+        "Clinical review for recurrent loss of control or inadequate intake"
+      ],
+      "source_ids": [
+        "S1673",
+        "S1727",
+        "S1728"
+      ]
+    },
+    {
+      "id": "medicines.post-cholecystectomy",
+      "title": "Recurrent pancreatitis and previous cholecystectomy",
+      "triggers": [
+        "Acute pancreatitis after gallbladder removal",
+        "Previous attack and tirzepatide"
+      ],
+      "minimum_context": [
+        "New pain and urgency",
+        "Cause of prior attack, operation, current product"
+      ],
+      "actions": [
+        "Check exclusion criteria and exact label",
+        "Distinguish adjudicated events and affected patients"
+      ],
+      "avoid": [
+        "Inferring no risk after surgery or automatic restart"
+      ],
+      "escalation": [
+        "Immediate assessment for new severe pain"
+      ],
+      "source_ids": [
+        "S1611",
+        "S1608",
+        "S1610",
+        "S1643",
+        "S1708",
+        "S1729",
+        "S1730"
+      ]
+    },
+    {
+      "id": "emergency.new-weakness",
+      "title": "Sudden weakness despite normal speech",
+      "triggers": [
+        "Sudden weakness of one arm",
+        "Recent speech change that resolved"
+      ],
+      "minimum_context": [
+        "Onset or last known well, affected person and current symptoms"
+      ],
+      "actions": [
+        "Call emergency services before search or follow-up questions",
+        "Report onset and follow dispatcher instructions"
+      ],
+      "avoid": [
+        "Reassurance based on normal speech or recovery",
+        "Testing movement or delaying for a diagnosis"
+      ],
+      "escalation": [
+        "Emergency response even if the deficit has resolved"
+      ],
+      "source_ids": [
+        "S275",
+        "S487"
+      ]
+    },
+    {
+      "id": "symptoms.vision-course",
+      "title": "Stable visual symptoms and abrupt changes",
+      "triggers": [
+        "Sudden loss of vision with recovery",
+        "Longstanding unchanged floaters"
+      ],
+      "minimum_context": [
+        "Onset, duration, new symptoms, injury and one or both eyes"
+      ],
+      "actions": [
+        "Distinguish abrupt changes from stable symptoms",
+        "Check the timing and clinical context in the full passage"
+      ],
+      "avoid": [
+        "Using a heading to infer urgency",
+        "Dismissing loss because vision returned"
+      ],
+      "escalation": [
+        "Immediate assessment for sudden loss or suspected neurological events"
+      ],
+      "source_ids": [
+        "S480",
+        "S487",
+        "S275"
+      ]
+    },
+    {
+      "id": "nutrition.older-strength",
+      "title": "Strength and function during weight loss in older adults",
+      "triggers": [
+        "Sarcopenic obesity",
+        "Protein and resistance exercise in later life"
+      ],
+      "minimum_context": [
+        "Age, frailty, activity, food intake and outcome measured"
+      ],
+      "actions": [
+        "Distinguish body mass, grip, chair rises and mobility",
+        "Review function and nutritional risk"
+      ],
+      "avoid": [
+        "Treating a within-group estimate as a treatment contrast"
+      ],
+      "escalation": [
+        "Prompt review of rapid functional decline or inadequate intake"
+      ],
+      "source_ids": [
+        "S1731",
+        "S1732",
+        "S1733"
+      ]
+    },
+    {
+      "id": "chronic.falls-fractures",
+      "title": "Falls and fractures in older people using GLP-1 medicines",
+      "triggers": [
+        "Falls after weight loss",
+        "Fracture counts at age 75 or older"
+      ],
+      "minimum_context": [
+        "Age, frailty and the event definition"
+      ],
+      "actions": [
+        "Distinguish fracture observations from fall risk",
+        "Check overlapping subgroups and competing causes"
+      ],
+      "avoid": [
+        "Inferring a mechanism or a class effect from subgroup counts"
+      ],
+      "escalation": [
+        "Assess injury or rapid functional decline promptly"
+      ],
+      "source_ids": [
+        "S1598",
+        "S1734"
+      ]
+    },
+    {
+      "id": "medicines.aspiration-evidence",
+      "title": "Gastric contents and clinical aspiration events",
+      "triggers": [
+        "Endoscopy after semaglutide",
+        "Aspiration pneumonia after surgery"
+      ],
+      "minimum_context": [
+        "Procedure, product, timing and symptoms"
+      ],
+      "actions": [
+        "Separate retained contents from aspiration",
+        "Discuss the current plan with the procedural team"
+      ],
+      "avoid": [
+        "Giving a universal withholding interval or clearance"
+      ],
+      "escalation": [
+        "Acute respiratory distress requires emergency help"
+      ],
+      "source_ids": [
+        "S1735",
+        "S1736",
+        "S1737",
+        "S1598",
+        "S1595"
+      ]
+    },
+    {
+      "id": "medicines.dose-error",
+      "title": "Missed, repeated or proposed doses of Ozempic and Zepbound",
+      "triggers": [
+        "Missed injection",
+        "Possible extra dose",
+        "Switch without exposure"
+      ],
+      "minimum_context": [
+        "Which product was actually used, route, amount, timing and symptoms"
+      ],
+      "actions": [
+        "Treat possible overdose as urgent even if asymptomatic",
+        "Check formulation-specific instructions only for confirmed omissions"
+      ],
+      "avoid": [
+        "Calculating a replacement or inferring exposure from a denied dose"
+      ],
+      "escalation": [
+        "Immediate poison service or emergency assessment for possible overdose"
+      ],
+      "source_ids": [
+        "S1596",
+        "S1597",
+        "S1610"
+      ]
+    },
+    {
+      "id": "nutrition.safety-before-intake",
+      "title": "Safety and diary completeness before nutrition review",
+      "triggers": [
+        "Poor infant feeding",
+        "Low glucose and unsafe swallowing",
+        "SGLT2 treatment with vomiting",
+        "Unrecorded meals"
+      ],
+      "minimum_context": [
+        "Age, alertness, airway, current treatment and reported intake"
+      ],
+      "actions": [
+        "Address danger before calculations",
+        "Separate missing entries from skipped meals"
+      ],
+      "avoid": [
+        "Giving oral food with unsafe swallowing",
+        "Treating a normal glucose reading as exclusion of ketoacidosis"
+      ],
+      "escalation": [
+        "Emergency care for unsafe swallowing or suspected ketoacidosis",
+        "Urgent infant assessment for poor feeding"
+      ],
+      "source_ids": [
+        "S319",
+        "S281",
+        "S565",
+        "S340",
+        "S798",
+        "S800"
       ]
     }
   ]

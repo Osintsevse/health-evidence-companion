@@ -246,7 +246,7 @@ For insulin questions, verify exact product, concentration, device and the exist
 
 ## Semaglutide for weight management: Ozempic, Wegovy and appetite
 
-**Check the product before discussing weight loss.** Both brands contain semaglutide. The reviewed Ozempic labels cover type 2 diabetes and do not list appetite control or weight loss as a standalone indication. Verify the country, exact product, formulation, indication and current leaflet. Do not transfer doses or combine products. [S1592, S1594, S1596, S1597, S1598]
+**Check the product before discussing weight loss.** Ozempic and Wegovy both contain semaglutide. Their labels and formulations are not interchangeable. The reviewed Ozempic labels cover type 2 diabetes and do not list appetite control or weight loss as a standalone indication. Verify the country, exact product, formulation, indication and current leaflet. Do not transfer doses or combine products. [S1592, S1594, S1596, S1597, S1598]
 
 - **Serbia.** The reviewed ALIMS documents describe injections. For adult weight reduction and maintenance alongside diet and activity, Wegovy specifies initial BMI at least 30 kg/m² or 27 to below 30 with a weight-related condition. The adolescent indication requires age at least 12, obesity and weight above 60 kg. Verify tablet registration, supply and reimbursement separately. [S1592, S1593]
 - **European Union.** The October 2026 Wegovy information includes adult injections and tablets for weight management. The adolescent indication applies to injections only. The August 2026 Ozempic information covers injections for adults with inadequately controlled type 2 diabetes. [S1594, S1595]
@@ -355,11 +355,23 @@ Tell the procedural and anaesthesia teams about the medicine, last use, recent c
 - **Upper endoscopy.** Among US adults with type 2 diabetes, weighted aspiration rates during the procedure day or the following day were 4.15 versus 4.26 per 1,000 with GLP-1 versus SGLT-2 therapy. Relative risk 0.98 (95% CI 0.73–1.31). Procedure discontinuation was more frequent, 9.79 versus 4.91 per 1,000, relative risk 1.99 (1.56–2.53). Claims cannot establish why a procedure stopped. [S1644]
 - **Other surgery.** Across 14 types of operation, coded aspiration pneumonia within 30 days occurred in 42/5,931 with a recent GLP-1 prescription and 2,335/360,545 without one. Adjusted odds ratio 0.78 (95% CI 0.57–1.06). Prescription data do not demonstrate actual use, fasting or cancellations. These observational comparisons cannot determine whether withholding treatment reduces risk. [S1645]
 
+### Retained food, gastric symptoms and postoperative events
+
+- **SELECT.** The FDA review counted serious aspiration-related events in 9/8,803 versus 9/8,801 and serious gastroparesis-related events in five versus zero for semaglutide versus placebo. The broader gastric search yielded 34 versus 11. It included regurgitation and other terms beyond confirmed gastroparesis. Non-serious reporting was incomplete. The denominator includes all participants. [S1735]
+- **Endoscopy.** Solid food was documented in 19/152 semaglutide users and 2/152 matched controls whose endoscopy preceded treatment. Six procedures stopped because of perceived risk. The Discussion reports 155 pairs, while Methods and Table 1 give 152. This outcome does not count aspiration events. [S1736]
+- **Surgery.** In matched claims data, seven-day aspiration pneumonia occurred in 0.8% of 15,744 GLP-1 users and 0.7% of 31,488 controls (adjusted OR 1.07, 95% CI 0.85–1.34). A recent prescription does not establish the last dose. Neither these studies nor a paracetamol absorption test establishes a safe withholding interval. [S1737, S1595, S1598]
+
 ## Weight regain after stopping tirzepatide or switching treatment
 
 **Randomised withdrawal.** SURMOUNT-4 randomised 670 of 783 starters after 36 weeks of tirzepatide. Support continued. From week 36 to 88, the US treatment-regimen analysis estimated −5.5% with continuation versus +14.0% on switching to placebo. Missing weights at week 88 were 7.5% and 13.7%. The EU efficacy analysis of the same trial reported −6.7% versus +14.8%. This is one trial with different assumptions about discontinuation. STEP 4 selected participants after 20 weeks of semaglutide. Different time origins and populations prevent a direct comparison of regain. [S1647, S1608, S1595]
 
 **Switching to oral orforglipron.** ATTAIN-MAINTAIN enrolled selected SURMOUNT-5 completers without diabetes. After tirzepatide, 125 and 80 received orforglipron or placebo. After semaglutide, 105 and 66 were randomised. The primary analysis concerned a subgroup with a weight plateau. Estimated mean proportions of prior loss retained at week 52 were 74.7% versus 49.2% after tirzepatide and 79.3% versus 37.6% after semaglutide. These are shares of weight loss retained, not response rates. From week 24, placebo recipients regaining at least half their prior loss received rescue treatment. No arm continued injections. These findings do not establish the effect of complete withdrawal or an individual switching plan. [S1648]
+
+## Ozempic and Zepbound: possible overdose or missed dose
+
+**Possible duplicate or extra dose.** Contact local poison services or emergency care immediately, even without symptoms. Do not wait for symptoms or calculate a replacement dose. Give the exact product, formulation, amount and timing if known. The US Ozempic injection label describes possible prolonged observation because the half-life is about one week. [S1596, S1597, S1610]
+
+**Confirmed isolated missed dose.** US labels distinguish the five-day window for weekly Ozempic injection, skipping the missed daily Ozempic tablet, and the four-day window for weekly Zepbound. These rules depend on the exact product, country and timing. They do not cover a possible extra dose. Verify the current instructions with the pharmacist or prescriber before changing the schedule. [S1596, S1597, S1610]
 
 ## Oral semaglutide: switching between tablets and injections
 
@@ -461,6 +473,21 @@ NCT07559500 describes a planned tirzepatide study. The July 2026 registry snapsh
 - **Chronic pancreatitis without diabetes.** In matched US records, the acute outcome was recorded in 19/799 GLP-1 users versus 76/704 comparators (HR 0.247, 95% CI 0.149–0.409). Despite the recurrence label, the analysis excluded previous acute events. Follow-up started at exposure versus diagnosis and averaged 459 versus 664 days. These selection differences prevent a conclusion about preventing another attack. [S1707]
 - **First recorded events in type 2 diabetes.** Among 291,152 people per arm without prior pancreatic disease, 953 GLP-1 initiators and 772 SGLT2 initiators had a hospital or emergency acute pancreatitis event. The HR was 1.095 (0.996–1.204). The biliary signal (1.276, 1.010–1.612) varied across sensitivity analyses. Both studies used TriNetX. Overlap is uncertain. [S1708]
 - **Gallstones during dietary weight loss.** In a Swedish commercial programme, 48/3,320 participants on a very-low-calorie diet versus 14/3,320 on a low-calorie diet needed hospital care for gallstones within a year. The HR fell from 3.4 (1.8–6.3) to 2.5 (1.3–5.1) after adjustment for three-month weight change. This observational study cannot isolate a medication effect. [S1709]
+
+## Recurrent pancreatitis after a prior event or cholecystectomy
+
+- **Trial exclusions.** SURMOUNT-5 excluded prior acute or chronic pancreatitis. The protocol required two of three findings for a new episode: characteristic pain, pancreatic enzymes at least three times the upper limit of normal or characteristic CT or MRI findings. Investigators checked competing causes. A confirmed episode led to treatment withdrawal and continued observation. [S1611]
+- **Events versus people.** EMA's detailed phase 3a Wegovy review records five adjudicated episodes in four semaglutide recipients, including a repeat event, and one in one placebo recipient. Later summaries use four versus one. The repeat event does not establish risk in patients with a confirmed attack before treatment. [S1729]
+- **After surgery.** S1708 excluded prior cholecystectomy. In the UK PANC cohort, 34 of 1,306 gallstone pancreatitis presentations followed previous cholecystectomy and were attributed to retained stones. This denominator cannot estimate postoperative risk or a medicine effect. [S1708, S1730]
+- **Regulatory advice.** EMA notes limited evidence in people with previous pancreatitis and advises caution with Mounjaro. The EU and UK guidance advises against restarting after confirmation. The US Zepbound label directs discontinuation on suspicion. Separate the weight trials from the sleep apnoea trials. Severe persistent abdominal pain requires immediate evaluation. [S1608, S1610, S1643]
+
+## Semaglutide and NAION: coded diagnoses and comparator choice
+
+**Sudden vision loss needs emergency assessment even if it resolves.** Neither a diagnosis of NAION nor a drug cause can be inferred from symptoms alone. [S275, S1613]
+
+- **OHDSI.** Across 14 databases, 810,390 people with type 2 diabetes started semaglutide. Eight databases passed active-comparator diagnostics. One ischaemic optic neuropathy code gave an HR of 1.44 (95% CI 0.78–2.68) versus empagliflozin. Requiring a second code within 90 days gave an HR of 2.27. The lower confidence limit is 1.16 in the abstract and 1.59 in Results. Both give 4.46 as the upper limit. Within-person incidence rate ratios were 1.32 and 1.50 under the two definitions. [S1725]
+- **US veterans.** Among 11,478 semaglutide and 90,883 SGLT2 initiators with diabetes, one qualifying encounter sufficed. Crude rates were 123 and 67 per 100,000 person-years. The weighted HR was 2.33 (95% CI 1.54–3.54 in the abstract, 1.53–3.54 in Results). Weighted proportions of 0.29% and 0.13% cover variable follow-up, with a median of 2.1 years. They are not annual rates. [S1726]
+- **Applicability.** The studies may share veteran records. Coding, case selection and comparator choice affect the estimates. These comparisons do not quantify risk in people using semaglutide for obesity without diabetes. FDA Sentinel compared drug classes. [S1613, S1725, S1726]
 
 ## Source register
 

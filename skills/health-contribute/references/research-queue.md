@@ -105,12 +105,25 @@ Keep these questions open. A preliminary review records the population, evidence
 
 | ID | Question | Evidence to check |
 | --- | --- | --- |
-| WM-39 | MASH and cirrhosis | Separate biopsy endpoints, clinical progression, impairment and approval by jurisdiction. |
-| WM-40 | Kidney disease and dialysis | Compare weight, volume status, albuminuria, clinical outcomes and treatment persistence. |
-| WM-41 | Vision loss and NAION | Compare diagnosis definitions, baseline risks and non-diabetic populations. |
-| WM-42 | Appetite over time | Compare appetite ratings, food intake and changes during maintenance or withdrawal. |
-| WM-43 | Evidence after acute pancreatitis | Seek subsequent attacks in patients with prior confirmed disease and evaluate competing causes. |
-| WM-44 | Distinguishing urgent from planned care | Retest colloquial symptoms, resolved events, multiple concerns and negative controls. |
+| WM-39 | MASH and cirrhosis | Separate biopsy endpoints, clinical progression, impairment and approval by jurisdiction. [Preliminary review · 2026-12-28](#wm-39--preliminary-review) |
+| WM-40 | Kidney disease and dialysis | Compare weight, volume status, albuminuria, clinical outcomes and treatment persistence. [Preliminary review · 2026-12-28](#wm-40--preliminary-review) |
+| WM-41 | Vision loss and NAION | Compare diagnosis definitions, baseline risks and non-diabetic populations. [Preliminary review · 2026-12-28](#wm-41--preliminary-review) |
+| WM-42 | Appetite over time | Compare appetite ratings, food intake and changes during maintenance or withdrawal. [Preliminary review · 2026-12-28](#wm-42--preliminary-review) |
+| WM-43 | Evidence after acute pancreatitis | Seek subsequent attacks in patients with prior confirmed disease and evaluate competing causes. [Preliminary review · 2026-12-28](#wm-43--preliminary-review) |
+| WM-44 | Distinguishing urgent from planned care | Retest colloquial symptoms, resolved events, multiple concerns and negative controls. [Preliminary review · 2026-12-28](#wm-44--preliminary-review) |
+
+## Clinical skills and wider medical review
+
+| ID | Question | Evidence to check |
+| --- | --- | --- |
+| WM-45 | Nutrition, activity and function after age 65 | Distinguish muscle, strength, falls, fractures and frailty during weight loss. [Preliminary review · 2026-12-28](#wm-45--preliminary-review) |
+| WM-46 | Gastric emptying and anaesthesia | Compare gastric contents, symptoms and clinical aspiration events. [Preliminary review · 2026-12-28](#wm-46--preliminary-review) |
+| WM-47 | health-research | Test emergency priority, retrieval, source verification, rights and claim locators. [Preliminary review · 2026-12-28](#wm-47--preliminary-review) |
+| WM-48 | health-medicine-info | Verify product identification, interaction checks, dosing errors and regional labels. [Preliminary review · 2026-12-28](#wm-48--preliminary-review) |
+| WM-49 | health-nutrition | Test diary completeness, risk recognition, evidence appraisal and privacy. [Preliminary review · 2026-12-28](#wm-49--preliminary-review) |
+| MED-1 | Clinical evidence coverage | Inventory unassessed passages and prioritise emergency, paediatric and medication decisions for exact claim review. |
+| MED-2 | Primary prevention and omega-3 | Distinguish supplements from prescription products, cardiovascular events from biomarkers and primary from secondary prevention. |
+| MED-3 | Emergency and symptom routing | Check mixed messages, resolved signs and the availability of appropriate sources across skills. |
 
 ## Evaluation and delivery
 
@@ -385,3 +398,55 @@ S1085, S1595, S1598 and S1707–S1709 separate urgent pain, past pancreatitis an
 ### WM-38 · Preliminary review
 
 The corrected queries now find the planned secondary prevention passage in Russian and Serbian, the sudden vision loss passage in Serbian and the oral formulation passage for the short Serbian query. Retest longer utterances and confirm emergency priority in responses independent of the ranking.
+
+## Clinical outcomes, appetite and safety retrieval, 2026-12-28
+
+### WM-39 · Preliminary review
+
+S1595, S1598 and S1718–S1720 separate histology from planned clinical outcomes. Check the 240-week endpoint, any registry amendments, low-BMI subgroups and the effects of portal hypertension. The F4 trial excluded decompensation.
+
+### WM-40 · Preliminary review
+
+S1721–S1724 distinguish SELECT, dialysis weight, fluid status and transplantation. Reconcile model and raw estimates, track NCT07017270, and check SMART (NCT04889183) access and rights before use. Seek diet, strength and hydration outcomes and evidence in peritoneal dialysis.
+
+### WM-41 · Preliminary review
+
+S1613, S1725 and S1726 show sensitivity to the comparator and case definition. Check the OHDSI Figure 2 confidence limits, the corrected veterans figure and independent ophthalmologist-confirmed cases in people without diabetes.
+
+### WM-42 · Preliminary review
+
+S1673 and S1727–S1728 distinguish eating behaviour, hormones and observed intake. Check the SWEET enrolment and age criteria, selected S-LiTE analyses and direct measurements of hunger or intake after withdrawal.
+
+### WM-43 · Preliminary review
+
+S1611, S1608, S1610, S1643, S1708 and S1729–S1730 distinguish recurrent and incident events. Seek cohorts with verified attacks before treatment, comparable start dates and documentation of stone clearance. A recurrence during a trial cannot establish risk after a prior episode.
+
+### WM-44 · Preliminary review
+
+Twelve synthetic messages in two corpora exposed five first-result misses involving negation, Serbian inflection and symptom timing. Reviewed the intended passages and changed the lookup guidance and aliases. The first result is a navigation cue. Read the entire message before choosing emergency actions or a focused search.
+
+Expand the checks to colloquial non-English queries, acute poisoning, medication switches and questions about someone else. Keep response assessment separate from retrieval.
+
+## Function, procedures and skill checks, 2026-12-28
+
+### WM-45 · Preliminary review
+
+S1731–S1734 and S1598 separate strength, body composition, falls and fractures. Check frailty, prospective falls and nutrition in adults aged 75 and over. The exercise trials do not isolate effects during GLP-1 treatment.
+
+### WM-46 · Preliminary review
+
+S1735–S1737, S1595 and S1598 distinguish retained contents from clinical aspiration. Check confirmed last dose, fasting, symptoms, cancellations and actual events in the same population. The evidence does not establish a withholding interval.
+
+### WM-47 · Preliminary review
+
+Checked health-research links and command paths. Added immediate actions and source verification steps. Check partial reads, negative symptoms, unclear rights and raw multilingual searches. Repeat with independent response assessment.
+
+### WM-48 · Preliminary review
+
+Checked health-medicine-info, S1596, S1597, S1608 and S1610. Added an exposure check and product-specific pathways for omissions, duplicates and switches. Recheck formulation and jurisdiction before applying a label. Test responses to ambiguous timing and partial negation.
+
+### WM-49 · Preliminary review
+
+Checked health-nutrition, S319, S281, S565, S798 and S800. Added urgent triage, diary completeness and the private save handoff. Recheck age-specific feeding pathways, missing days and restriction with normal BMI.
+
+The wider medical review remains open. MED-1 has an initial section inventory. MED-2 has research leads pending independent appraisal. MED-3 requires further checks across topics. Keep these three questions in the queue.

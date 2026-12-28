@@ -14261,3 +14261,163 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-36. Identify the adult weight indication.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1718 - FDA. Wegovy MASH accelerated approval and confirmatory requirements, 15 August 2025
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s024ltr.pdf
+- Region: United States
+- Reading status: Read pp. 1–3 and 5–6, requirement 4882-1.
+- Purpose: WM-39. Check clinical outcomes required after accelerated approval.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1719 - ClinicalTrials.gov. ESSENCE, NCT04822181, updated 9 December 2026
+- URL: https://clinicaltrials.gov/api/v2/studies/NCT04822181
+- Region: Multinational
+- Reading status: Read study status, enrolment, design and current primary outcomes.
+- Purpose: WM-39. Track the confirmatory endpoint and distinguish denominators.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1720 - ClinicalTrials.gov. Semaglutide in compensated cirrhosis, NCT03987451, results update 29 May 2024
+- URL: https://clinicaltrials.gov/api/v2/studies/NCT03987451
+- Region: Multinational
+- Reading status: Read eligibility, study arms, primary outcome, analyses and adverse events.
+- Purpose: WM-39. Assess the separate F4 population.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1721 - Couture et al. Semaglutide and body weight on maintenance haemodialysis, 2025
+- URL: https://journals.sagepub.com/doi/pdf/10.1177/20543581251324588
+- Region: Canada
+- Reading status: Read Methods, Figure 1, Tables 1–2, Figure 2 and Discussion.
+- Purpose: WM-40. Compare target weight and treatment persistence at one year.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1722 - Navaux et al. Semaglutide in kidney transplant candidates, 2025
+- URL: https://www.frontiersin.org/journals/transplantation/articles/10.3389/frtra.2025.1623096/full
+- Region: Belgium
+- Reading status: Read Methods, Table 1, Figures 1–2 and Discussion.
+- Purpose: WM-40. Separate weight change, listing and transplant outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1723 - Yugueros et al. Semaglutide, body composition and haemodialysis, 2026
+- URL: https://www.mdpi.com/1648-9144/62/2/386
+- Region: Spain
+- Reading status: Read sections 2–3.2, Tables 1–2, Figure 1 and Discussion.
+- Purpose: WM-40. Distinguish dry weight, bioimpedance and glucose outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1724 - SELECT. Long-term kidney outcomes in adults with overweight or obesity and cardiovascular disease, 2024
+- URL: https://www.nature.com/articles/s41591-024-03015-5.pdf
+- Region: Multinational
+- Reading status: Read Methods, Figure 2, additional kidney outcomes and limitations.
+- Purpose: WM-40. Distinguish albuminuria and kidney replacement outcomes without diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1725 - Cai et al. OHDSI. Semaglutide and ischemic optic neuropathy in type 2 diabetes, 2025
+- URL: https://cdn.jamanetwork.com/article-minimal/2830475
+- Region: Multinational
+- Reading status: Read Outcome and Time at Risk, NAION Incidence, Results, Strengths and Limitations and Article Information.
+- Purpose: WM-41. Compare sensitive and specific case definitions and within-person outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1726 - Heberer et al. Semaglutide and NAION in US veterans with diabetes, 2026
+- URL: https://cdn.jamanetwork.com/article-minimal/2844873
+- Region: United States
+- Reading status: Read Participants and Exposure, Follow-Up and Outcomes, Primary Outcome, Limitations and Article Information.
+- Purpose: WM-41. Distinguish weighted proportions from unweighted person-time rates.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1727 - Breit et al. Eating behaviour and fasting hormones in 4:3 and daily restriction, 2025
+- URL: https://www.mdpi.com/2072-6643/17/14/2385
+- Region: United States
+- Reading status: Read sections 2.2–2.6 and 3.2–3.4, Tables 2–3, Figures 1–2.
+- Purpose: WM-42. Compare behavioural scales with fasting hormones across one year.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1728 - Andersen et al. SWEET. Test drink, appetite ratings and meal intake, 2026
+- URL: https://www.mdpi.com/2072-6643/18/6/948
+- Region: Denmark
+- Reading status: Read sections 2.1–2.3, 3.1–3.5 and Figures 2–6.
+- Purpose: WM-42. Compare ratings and ad libitum meal intake across six months.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1729 - EMA. Wegovy public assessment report EMA/112307/2022, phase 3a safety
+- URL: https://www.ema.europa.eu/en/documents/assessment-report/wegovy-epar-public-assessment-report_en.pdf
+- Region: European Union
+- Reading status: Read pp. 146, 154 and 171, pancreatitis and pancreatic enzymes.
+- Purpose: WM-43. Separate episodes from affected participants and competing biliary causes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1730 - PANC Study Collaborative. Acute pancreatitis in the UK, 2023
+- URL: https://www.research.ed.ac.uk/files/368398452/PANC_Study.pdf
+- Region: United Kingdom
+- Reading status: Read Methods and Results, p. 5, previous cholecystectomy.
+- Purpose: WM-43. Identify retained stones as a competing explanation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1731 - Verreijen et al. Protein and resistance exercise during weight loss, 2017
+- URL: https://research.hva.nl/files/6002846/s12937_017_0229_6.pdf
+- Region: Netherlands
+- Reading status: Read pp. 1, 3–6, Figure 1, Table 3 and footnotes.
+- Purpose: WM-45. Distinguish interaction estimates from within-group changes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1732 - Kemmler et al. FranSO, whey and electrical stimulation in men with sarcopenic obesity, 2018
+- URL: https://link.springer.com/article/10.1186/s12877-018-0759-6
+- Region: Germany
+- Reading status: Read Methods, Results and Tables 2–4.
+- Purpose: WM-45. Compare body composition in men aged 70 or older.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1733 - Liao et al. Elastic-band exercise in women with sarcopenic obesity, 2018
+- URL: https://www.nature.com/articles/s41598-018-20677-7.pdf
+- Region: Taiwan
+- Reading status: Read Methods, Figure 1, Tables 2–3 and Discussion.
+- Purpose: WM-45. Distinguish chair rises, mobility and muscle mass.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1734 - Suzuki et al. Falls after hospital discharge in adults with type 2 diabetes, 2025
+- URL: https://www.nature.com/articles/s41598-025-91101-0.pdf
+- Region: Japan
+- Reading status: Read pp. 2–3 and 6–7, Table 3, Figure 2 and Discussion.
+- Purpose: WM-45. Check drug class comparisons and interaction.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1735 - FDA. Wegovy cardiovascular outcomes clinical review, NDA 215256/S-011, 2024
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215256Orig1s011.pdf
+- Region: United States
+- Reading status: Read clinical review pp. 119–124, Tables 47–49.
+- Purpose: WM-46. Distinguish coded event groups from confirmed diagnoses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1736 - Gu et al. Semaglutide and retained gastric contents at endoscopy, 2025
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11996017/pdf/
+- Region: United States
+- Reading status: Read Methods, Table 1, Figures 1–3 and 6, Results and Discussion.
+- Purpose: WM-46. Separate retained solids from actual aspiration.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1737 - Wright et al. GLP-1 receptor agonists and postoperative aspiration pneumonia, 2025
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12165584/pdf/
+- Region: United States
+- Reading status: Read Methods, Table 1, Figure 1 and Discussion, pp. 4090–4092.
+- Purpose: WM-46. Compare seven-day clinical events after selected operations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

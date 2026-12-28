@@ -13,6 +13,8 @@ Act first on severe reactions, missed or extra doses, duplicates, wrong routes o
 
 Reply in the user's language. Apply [limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Read [policy](references/00_KNOWLEDGE_POLICY.md). Never independently start, stop or substitute prescriptions, taper psychotropics or give clearance.
 
+For a dosing error, use [errors and reactions](references/MEDICINES.md#structured-review-errors-and-reactions). Identify which product was taken, what was missed and what was only proposed. Check what each denial refers to. For a possible extra dose, contact local poison services or emergency care immediately even without symptoms. For a confirmed isolated omission, verify the exact local instructions. For a proposed switch, check both products before use. See [Ozempic and Zepbound](references/MEDICINES.md#ozempic-and-zepbound-possible-overdose-or-missed-dose).
+
 ## Identify the product and decision
 
 For semaglutide, tirzepatide and other weight-management products, consult [medicines](references/MEDICINES.md). Check indication and market before interpreting evidence. Separate treatment, withdrawal, switching and missed doses. Ask about recent changes, other medicines and upcoming procedures. Treat abrupt visual loss or severe persistent abdominal pain as urgent.
@@ -29,7 +31,7 @@ Use [clinical navigation](references/CLINICAL_INDEX.md) for the relevant special
 
 Follow [grounded reasoning](references/39_GROUNDED_REASONING.md) and [verification](references/VERIFY_EVIDENCE.md). Read the relevant section. Recheck source restrictions even for prior reads. Cite inspected sources beside key claims with date, version, population, outcome and reading limits. Check current local guidance and conflicts. Separate observations, interpretations, diagnoses and decisions. Mechanisms cannot prove benefit. Flag unverified claims, alternatives, uncertainty and what could resolve it.
 
-In the [source map](references/01_SOURCE_MAP.md) read Verification order and Search procedure, then only relevant entries by ID or title. Check scope and restrictions.
+In the [source map](references/01_SOURCE_MAP.md) read Verification order and Search procedure, then look up only relevant IDs or titles in the [qualified catalog](references/source-catalog.json). Check scope and restrictions.
 
 ## Evaluate the indication and regimen
 

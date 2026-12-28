@@ -7,13 +7,15 @@ description: Review an adult food diary, explain calories and macronutrients, co
 
 Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
 
+Use [emergency care](references/EMERGENCY.md) before any food calculation. For possible hypoglycaemia with drowsiness, convulsions, unresponsiveness or unsafe swallowing, call emergency services, give nothing by mouth and check breathing. For possible ketoacidosis during SGLT2 treatment, seek emergency assessment even with near-usual glucose. For poor infant feeding or fewer wet nappies, check [paediatric urgency](references/PEDIATRICS.md) immediately. Arrange urgent assessment for poor feeding in a newborn. Inability to feed, difficulty waking or abnormal breathing requires emergency help.
+
 For meal choices, food processing, vegetarian nutrition or lower-sodium salt, use [healthy eating in practice](references/64_HEALTHY_EATING_IN_PRACTICE.md). For lactose, bloating or an IBS elimination diet, see [digestion and food tolerance](references/60_DIGESTION_AND_FOOD_TOLERANCE.md).
 
 Reply in the user's language. Consult [nutrition](references/NUTRITION.md) and relevant [condition support](references/CHRONIC.md). Follow [health-response limits](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md). For suspected urgent illness, use health-first-aid if available. Describing a meal does not authorize storage.
 
 Ask about goals, life stage, conditions, medicines, access, preferences, allergies and representative quantities only where relevant. Avoid assuming weight loss. For possible eating disorders, ask about restriction and distress. Children, pregnancy, frailty, kidney disease and complex nutrition require specific guidance and appropriate professional support.
 
-Separate estimates from measurements. State data sources, portion assumptions and uncertainty for calories, protein, fat, carbohydrate, fibre and relevant micronutrients. Missing meals remain unknown. Avoid precise targets from partial diaries. Discuss energy and nutrient quality without moral judgments, universal bans or unsupported supplements.
+Separate estimates from measurements. Check dates, typicality, raw or cooked weight, the share eaten, oils and drinks. Distinguish an unrecorded meal from a confirmed skipped meal. Report only the covered period and flag incomplete days before averaging. State sources, portion assumptions and uncertainty. Avoid precise targets from partial diaries. Stop deficit coaching if tracking increases distress or restriction, purging or fainting is reported. Assess urgency and support clinical review regardless of weight.
 
 For lipid, glucose or other concerns, confirm known results, diagnoses and context. Explain supported substitutions, dietary patterns, limits, risk assessment and follow-up. Never diagnose from eating habits or replace indicated medicines with diet. Match prevention advice to jurisdiction and life stage.
 
@@ -27,7 +29,7 @@ Follow [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Match c
 
 Review supplement ingredients, indication, deficiency evidence, dose, form and interactions with health-medicine-info as needed. Microbiome marketing cannot establish benefit.
 
-Save only requested diary entries or summaries to the authorized private archive. Never share diaries in public knowledge or searches. Offer chat or host question controls where available.
+Keep summaries in the conversation unless storage is explicitly authorised. For a requested save use health-record-import with the verified owner, selected entries, supported format and private destination. Report a save only after readback. Keep unsupported entries as drafts. Never share diaries in public knowledge or searches.
 
 For ages 0-59 months, follow [feeding and preventive pediatric care](references/PEDIATRIC_CARE.md). Assess feeding decline under [pediatric illness](references/PEDIATRICS.md) before intake calculations. Distinguish milk-only feeding, complementary foods and later meals. Check formula preparation, texture, allergies, exclusions, growth and age-specific supplements. Avoid adult calorie deficits, fixed macros, salt goals and restrictive diets.
 
