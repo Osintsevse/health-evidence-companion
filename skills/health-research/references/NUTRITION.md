@@ -93,7 +93,11 @@ DASH is a flexible eating pattern using common foods. Its serving tables vary by
 
 **Triglycerides.** Confirm the laboratory unit, fasting context, repeat status, clinician interpretation, alcohol use and relevant conditions before recommending a pattern. ACC separates moderate from severe hypertriglyceridemia; the latter can require a supervised very-low-fat approach, rather than routinely adding oils and nuts. Values at or above 500 mg/dL (about 5.6 mmol/L) warrant timely clinical review, particularly at or above 1000 mg/dL (about 11.3 mmol/L). Severe abdominal pain or persistent vomiting with marked elevation needs urgent assessment for possible pancreatitis. Do not generate a therapeutic fat-gram prescription or replace prescribed lipid treatment with supplements. S327
 
-**Diabetes.** There is no single ideal macronutrient distribution for everyone; goals and medicines matter. Different eating patterns can be discussed with a dietitian. A carbohydrate estimate should preserve label definitions and the person's taught counting method. Chat cannot safely derive insulin doses from it. Large meal changes, fasting or exercise may need a medication review, especially with insulin or sulfonylureas; follow a verified existing hypoglycemia plan rather than improvising treatment. Very-low-carbohydrate eating or prolonged fasting with an SGLT2 inhibitor needs clinician review because ketoacidosis risk can change. Vomiting, abdominal pain and laboured breathing while taking empagliflozin warrant emergency assessment for possible ketoacidosis even with near-usual glucose. S319 The 2026 ADA nutrition source was available through indexed excerpts, not full direct retrieval; keep specific treatment claims within that limit. S338 S340
+**Diabetes.** Individualise the macronutrient discussion. The 2026 ADA meal-planning and ketogenic-diet cautions were checked through indexed excerpts only. Very-low-carbohydrate eating or prolonged fasting with an SGLT2 inhibitor needs clinician review. [S338]
+
+Use the person's taught carbohydrate-counting method and existing hypoglycaemia plan. Review changes in meal timing, activity or intake with the care team, particularly with insulin or sulfonylureas. Do not derive insulin doses from a diary. [S340]
+
+**Possible ketoacidosis.** Nausea or vomiting with laboured breathing during empagliflozin treatment needs emergency assessment even with near-usual glucose. Abdominal pain or marked malaise can also occur. Do not wait for all symptoms or a ketone result. The US label directs discontinuation of empagliflozin when ketoacidosis is suspected and prompt evaluation. This does not authorise changes to basal insulin. [S319]
 
 **CKD.** There is no single renal diet. Ask stage or current kidney information, dialysis status, laboratory trends and the treating team's instructions. Protein needs differ before and during dialysis, and insufficient intake can cause harm. Potassium, phosphorus, sodium and fluids need individualized assessment; do not ban all beans, fruit or vegetables, or prescribe a generic low-protein diet. Salt substitutes, potassium-containing supplements and high-protein products warrant review. Specialist dietitian input can reconcile renal constraints with diabetes, cardiovascular goals and adequate energy. S328
 
@@ -106,6 +110,100 @@ DASH is a flexible eating pattern using common foods. Its serving tables vary by
 **Pregnancy and lactation.** The selected NHS pregnancy page supports variety and nutritional balance with maternity-team guidance on food safety and supplements. This workflow supplies no weight-loss plan, supplement dose or lactation regimen; those require their applicable guidance. [S799]
 
 **Vegetarian or vegan eating.** Ask which foods are excluded and which fortified products or supplements are actually used. Check reliable B12 sources and review calcium, vitamin D, iodine, iron and protein variety. The fact that a product is plant-based does not establish nutritional equivalence to dairy or adequate fortification. Read the exact carton. Pregnancy, children and frail older adults benefit from qualified guidance when planning exclusions or correcting low intake. Do not prescribe high-dose supplements from a diary alone. S332
+
+## Appetite, hunger, satiety and weight loss without medicines
+
+Ask what the person wants to change. Hunger between meals, cravings, feeling full after eating and loss of control can call for different questions. Check food access, sleep, activity, medicines and restrictive eating. A low appetite with unintentional weight loss needs assessment. Do not assume a weight-loss goal.
+
+- **Protein and glycaemic index.** In PREVIEW, adults with prediabetes tried different maintenance diets after initial weight loss. The higher-protein, lower-glycaemic-index group reported less hunger at weeks 52, 104 and 156. At week 156 the changes were −1.7 versus +1.2 mm on a 100-mm scale. The diet-by-time interaction differed for hunger (p=0.018), with no detected difference in weight regain (p=0.630). The diets changed more than protein. Of 2,224 starting weight loss, 962 completed year three. [S1602, S1603]
+- **Energy density.** In a two-day crossover study of 26 women, a larger lunch with fewer calories per gram was followed by lower hunger and greater fullness until dinner. Subsequent buffet intake and whole-day ratings showed no clear difference. Meal composition also varied, reported test statistics and p values appear inconsistent, and long-term weight was not measured. [S1605]
+- **Fibre supplements.** A 12-week PGX trial found no weight or BMI effect in the corrected per-protocol analysis. A 1.4 kg decrease was a within-group observation among 18 adherent granule users. The report gives 83 of 118 completers but calls this 63% rather than 70.3%. The analysis does not establish a general effect of fibre or a reliable estimate for this product. [S1606, S1607]
+- **Processing and intake.** In UPDATE, two eight-week supplied diets differed by 1.01 percentage points in weight loss (95% CI 0.14–1.87) favouring minimally processed food. Fasting and post-meal appetite ratings showed no significant between-diet differences. Intake was self-reported by 24-hour recall. The direct contrast of −327.3 kcal/day differs from −214.1 obtained by subtracting reported changes from baseline. Do not use either as a personal target. [S889]
+
+Discuss a feasible change in meal structure or food choice and assess hunger, adequacy and function separately. For semaglutide products and weight regain, see the medicines chapter. A new symptom or distressing restriction needs individual assessment.
+
+## Sleep, eating windows and loss of control over eating
+
+**Short sleep.** A Chicago trial randomised 81 adults aged 21–40 with overweight and habitual sleep below 6.5 hours. Eighty were analysed. After two weeks of sleep counselling, sleep increased by 1.2 hours per night relative to control. The between-group change in estimated intake was −270.4 kcal/day (95% CI −393.4 to −147.4). Intake was calculated from energy expenditure and changing body stores. Insomnia, sleep apnoea and shift work were excluded. This was a short-term intake result, with no established effect on hunger or sustained weight loss. [S1621]
+
+**Meal timing.** In ChronoFast, 31 women completed two weeks each of early and late eating with intended stable intake. Hunger and satiety assessed once at 20:00 on each final day did not differ between windows. In a separate trial of 24 young women, all groups exercised. At eight weeks the mixed model estimated −2.92 kg for early eating versus control (p=0.004). The Tukey-adjusted comparison gave p=0.060. The time-by-group interaction addresses a different question. Small groups and limited intake data prevent attribution to timing alone. [S1622, S1623]
+
+**Binge eating.** Ask sensitively about loss of control, distress and restriction. In a Dutch trial of 180 adults with binge eating disorder or a related subthreshold condition, guided online CBT-E self-help reduced interview-assessed binge episodes over 28 days from 19.4 to 2.6 versus 16.0 to 13.1 on a waiting list. The week-12 difference was −10.4 episodes (95% CI −13.6 to −7.3). After both groups received treatment, differences were no longer detected. BMI did not change. Allocation and abstinence counts differed across sections. Offer assessment for distressing episodes and avoid turning this into a weight-loss plan. [S1624]
+
+## Weight maintenance, strength and everyday function
+
+Check absolute strength, ability to perform tasks and the method used to estimate body composition. Fat-free mass includes tissues other than muscle. Improved performance can coexist with little change in measured strength.
+
+- **S-LiTE.** In 193 adults without diabetes randomised after initial weight loss, exercise plus liraglutide shortened stair-climb time by 1.24 seconds versus liraglutide alone at week 52 (95% CI 0.62–1.85 seconds faster). Absolute knee-extensor torque did not differ significantly between groups. This was an exploratory, unblinded secondary analysis during treatment. [S1625]
+- **Home strength training.** In a 12-week pilot with 39 of 48 adults completing follow-up, adding training to dietary support improved grip by 2.82 kg (95% CI 0.05–5.58) and 30-second chair rises by 4.42 repetitions (2.35–6.49). The between-group difference in fat-free mass was −0.21 kg (−1.45 to 1.04). Bioimpedance and ultrasound were used. [S1626]
+- **Longer follow-up.** In a separate diet and exercise study, 180 of 239 completed the programme and 98 returned at three years. Of those 98, 32 maintained at least 5% weight loss. The complete-case analysis found no significant group-by-time interaction for weight or DXA fat-free mass. Attrition and inconsistent reporting limit interpretation. These trials do not establish maintenance after stopping semaglutide or tirzepatide. [S1627]
+
+## Glucomannan, psyllium and inulin for appetite and weight
+
+A trial randomised 112 adults with selected genetic variants. Both groups received nutrition and activity support. At day 180, mean changes were −7.3% with a three-fibre blend versus −2.4% with placebo. At least 5% weight loss was reported in 42/71 and 9/34. The post-breakfast hunger difference was −9.2 scale points. The mixture prevents attribution to an individual fibre. For psyllium alone, see the separate trial below. S.Lab provided the product. [S1635]
+
+Table 2 lists 105 participants despite the stated intention-to-treat approach. The reported p value below 0.01 for at least 10% loss cannot be reproduced with an unadjusted comparison of 15/71 and 3/34. This does not reconstruct the adjusted analysis. Adverse events were reported by 74.6% of the active group, mainly gastrointestinal. Table 5 lists 9/71 as 9.9% for moderate flatulence, although the fraction is 12.7%. [S1635]
+
+The EU glucomannan claim has defined labelling conditions within an energy-restricted diet and a choking warning for difficulty swallowing or insufficient liquid. Check the current label with a pharmacist. A regulated claim does not quantify an individual benefit. [S1636]
+
+## Eating windows, low carbohydrate diets and weight loss at one year
+
+Check whether the comparison matched calorie targets, provided food or relied on reported intake. The following trials do not establish durability after support ends.
+
+- **TREATY-FLD.** In 88 adults with obesity and fatty liver disease, both groups received the same sex-specific calorie targets and counselling. At one year, weight changes were −8.4 kg with early eating and −7.8 kg with usual timing, difference −0.6 kg (95% CI −3.3 to 2.2). Liver fat was the primary endpoint. Completion differed (34/45 versus 40/43). The interval does not establish equivalence. [S1653]
+- **Eating window versus calorie counting.** A Chicago secondary analysis of 90 adults compared a time window with daily calorie restriction. The year-end difference was +0.81 kg (95% CI −3.07 to 4.69). The two negative estimates reported elsewhere in the table compare each strategy with control. Intake was not matched. [S1654]
+- **Diet composition.** In 148 adults, Hu et al. reported model estimates of −5.3 and −1.8 kg with lower-carbohydrate and lower-fat diets at one year. Table A1 gives a difference of −3.5 kg (95% CI −5.6 to −1.4). The narrative gives 1.5 kg of loss for the lower-fat group. Protein intake differed as well. Only 103 supplied dietary recalls at that time. [S1655]
+- **Switching diets.** Landry et al. randomised diet order. Figure 1 shows 61 randomised, while the abstract says 42. The month 6–9 percentage change compared with months 3–6 differed by +0.9 percentage points (95% CI −0.1 to 1.9). Both groups switched. Without a group continuing its diet, the study cannot establish an effect of switching at a plateau. [S1656]
+
+## Lean mass, grip strength and walking capacity during weight loss
+
+**Body composition.** DXA and MRI assess tissue composition. In STEP 1, STEP UP and SURMOUNT-1, regulatory summaries describe larger reductions in fat than lean mass. They do not quantify muscle strength. A change in total lean tissue cannot establish sarcopenia. [S1595, S1608]
+
+**BELIEVE.** In this phase 2 study of 507 adults, 377 completed week 48. Semaglutide was open-label. With semaglutide 2.4 mg alone versus the combination with bimagrumab 30 mg/kg, appendicular lean mass changes were −7.9% and −2.1%. Estimated grip changes were +2.2 and +2.3 kg. Grip was exploratory. The body-composition analysis used imputed values, while the grip model excluded observations after some intercurrent events. Less lean tissue loss does not establish a strength advantage. The extension had no ongoing placebo group. [S1657]
+
+**Walking capacity.** In obesity with heart failure and preserved ejection fraction, the estimated differences versus placebo at week 52 in six-minute walking distance were +20.3 m in STEP-HFpEF, +14.3 m in STEP-HFpEF-DM and +30.3 m in SUMMIT. These are separate trials. A change in walking capacity does not identify a muscle mechanism or establish a drug ranking. [S1595, Table 12] [S1608, Table 15]
+
+## Weight stigma, treatment engagement and binge eating
+
+Ask permission to discuss weight. Check what the person wants help with, including distress, eating patterns, function and barriers to attending care. Review these outcomes separately from body weight.
+
+- **Weight stigma.** One review found improvement within 16 of 20 studies. Six controlled studies favoured intervention and five found no between-group difference. A second review included overlapping reports. In a behavioural weight-loss trial, additional stigma-focused CBT improved one self-devaluation subscale, while another scale did not differ. Neither total score differed at six months after treatment. These reviews do not establish sustained improvement in daily functioning. [S1667, S1668]
+- **Attendance.** In 135 self-enrolled Canadian adults, two motivational interviews versus matched attention-control interviews yielded 3.71 versus 4.07 missed sessions out of 24 (p=0.65). The attendance analysis denominator was unclear. No extra weight benefit was detected at follow-up. Attendance cannot establish dietary adherence. [S1669]
+- **Binge eating disorder.** A Brazilian trial compared online HAPIFED with enhanced CBT in 119 adults. Only 55 had six-month assessments. No outcome showed a significant treatment-by-time interaction. Weight losses computed from group means were 6.8% versus 3.9%, while paired individual estimates were 2.4% versus 3.8% (p=0.419). These estimates cannot establish superior remission or weight benefit. Check individual deterioration and loss of control even if a group mean improves. [S1670]
+
+## Food noise, cravings, loss of control and binge days
+
+Ask what the person means by food noise. Intrusive thoughts, hunger, cravings, amount eaten and episodes involving loss of control are distinct. Seek assessment for distressing or recurrent episodes and avoid self-directed restriction.
+
+- **INFORM.** In a US survey, 547 of 550 current injectable semaglutide users provided both scores. Median food-noise scores were 13 before treatment by recall and 6 at survey. The median individual change was −5 (IQR −10 to −2). Both ratings were collected on one occasion. The study excluded former users and had no controls. It cannot establish a treatment effect. [S1671]
+- **Tirzepatide.** A six-week trial in 114 adults without diabetes measured intake at one unrestricted lunch. At week three, the baseline-adjusted difference versus placebo was −534.1 kcal (95% CI −668.2 to −400.0). The abstract's −524.6 kcal came from a different repeated-measures model. Fasting hunger declined, while post-meal ratings did not differ significantly. This does not estimate daily intake or binge frequency. [S1672]
+- **Liraglutide.** In S-LiTE, 195 adults were randomised after initial weight loss and 130 adhered to protocol. An exploratory per-protocol comparison found post-meal hunger changed by −1.7% versus +21.9% with placebo at one year. Emotional and uncontrolled eating scores showed no significant change. These ratings do not count binge days. [S1673]
+- **Binge eating disorder.** The US Vyvanse label covers moderate-to-severe disorder in adults and excludes weight loss as an indication. In two 12-week trials, differences versus placebo were −1.35 and −1.66 binge days per week. A day with multiple episodes counted once. The label warns about misuse and dependence. A change in food thoughts cannot establish a change in binge days. [S1674]
+
+## Psyllium, appetite and weight loss: short-term versus sustained effects
+
+In an Australian trial, 159 adults were randomised to psyllium, PGX or rice flour. Only 127 completed at least three months and entered the analysis. With psyllium, the weight difference versus control was −2.4 kg at six months. At 12 months the difference in weight and reported energy intake was no longer statistically significant. The trial used three-day diaries and did not directly measure satiety. The PGX follow-up counts differ across figures. Factors Group funded the trial and authors disclosed commercial ties. These results do not establish maintenance after stopping a supplement. [S1690]
+
+## Protein, fibre and appetite during controlled dietary changes
+
+**Protein.** A trial enrolled 47 adults and analysed 34. Participants crossed over through three four-week periods at 10%, 20% and 30% of energy from protein. The prescribed energy intake stayed constant within each participant. Carbohydrate replaced protein at lower levels. Daily fullness was higher at 30% than at 10% (p=0.03), without detected differences in hunger or desire to eat. Weight change across all periods cannot identify the effect of a single protein level. [S1696]
+
+**Fibre-enriched foods.** In 115 randomised adults, 108 completed 12 weeks. Intervention-group fibre intake rose from 22.5 to 36.0 g/day, while weight changed from 80.8 to 80.6 kg. Neither weight nor energy intake changed significantly within that group. The primary objective was greater fibre intake. Appetite was not measured. [S1697]
+
+**Isolated fibres.** A November 2025 preprint reports 235 randomised and 195 completing six weeks. Between-meal satiety improved from baseline in all three groups, including the cellulose comparator. No between-group difference was detected, and recalls showed no energy-intake reduction. There was no fibre-free comparator. [S1698]
+
+**UPDATE.** The reported −327.3 kcal/day direct comparison differs from −214.1 kcal/day obtained by subtracting changes from baseline. The 113.2 kcal/day gap remains unresolved. Different periods, missing data or contrasts could matter. The public analysis scripts did not establish the exact intake calculation. The 50 participants with primary outcomes and 43 who completed both periods are weight-outcome counts. Do not substitute them for intake denominators. [S889]
+
+## Weight loss, strength and physical function in older adults
+
+- **Diet and resistance exercise.** Of 122 randomised adults, 100 attended baseline at ages 55–80 and 32 subsequently withdrew. At ten weeks the protein-by-exercise interaction for summed bilateral grip was +6.2 kg (95% CI 0.6–11.8). This is a difference between effects. The combined group's 0.6 kg gain in fat-free mass was a within-group finding without a significant interaction. No separate estimate for ages 65 and over was reported. [S1731]
+- **Sarcopenic obesity.** In 100 men aged at least 70, 16-week fat mass changes were −6.7% with electrical stimulation plus whey, −3.6% with whey and +1.6% in controls. The active comparison was inconclusive (p=0.073). In a separate study of 56 women, elastic-band training improved chair rises by 2.99 at three months and 4.16 at nine months versus control. Nine missing final observations were replaced by earlier values. Neither trial established function during semaglutide treatment. [S1732, S1733]
+
+## Appetite during weight maintenance: eating behaviour, hormones and test meals
+
+- **Intermittent versus daily restriction.** In 165 adults randomised to 4:3 or daily energy restriction with the same intended weekly deficit, binge-eating and uncontrolled-eating scores improved more with 4:3 over 12 months. Both group-by-time tests gave p<0.01. Fasting hormone changes did not differ by regime over time. These exploratory analyses lacked multiplicity adjustment and excluded eating disorders and recurrent binge eating. They do not establish a reduction in hunger or treatment of binge eating disorder. [S1727]
+- **SWEET.** Among 30 recruited in the Results, 26, 22 and 16 completed tests at months 0, 2 and 6. The abstract calls 26 recruited. A sweetened drink versus water was followed by lower desire for sweet food at several time points, with no detected difference in the integrated score. Hunger differences weakened after adjustment for taste. No test day showed a difference in pizza intake. Participants also followed different diets. [S1728]
+- **S-LiTE.** Of 195 randomised after weight loss, 166 were assessed at one year and 130 met protocol criteria. In the latter group, the post-meal appetite suppression score changed by −0.3% on continuing liraglutide versus −14.0% on placebo. This subjective composite differs from hunger alone. It did not predict weight change in the adjusted model. No free-choice meal intake or post-withdrawal effect follows from these results. [S1673]
 
 ## Allergy, intolerance and restrictive eating
 

@@ -40,7 +40,18 @@ def upload_bytes(root, rel):
     raw = (root / rel).read_bytes()
     if len(rel.parts) < 4 or rel.parts[0] != 'skills' or rel.parts[2] != 'references':
         return raw
-    if Path(*rel.parts[3:]).as_posix() not in COMPACT_REGISTRIES:
+    name = Path(*rel.parts[3:]).as_posix()
+    if name == '01_SOURCE_MAP.md' and rel.parts[1] != 'health-research':
+        # These skills already ship the same source records in the qualified catalog.
+        guide, marker, _ = raw.partition(b'\n## Entries\n')
+        if not marker or not (root / rel.parent / 'source-catalog.json').is_file():
+            raise ValueError('Missing source map boundary or standalone catalog')
+        return guide + (
+            b'\n## Entries\n\n'
+            b'Look up each medical ID or title in [the qualified catalog](source-catalog.json). '
+            b'Use [the search guide](knowledge-search.md) for field defaults and source checks.\n'
+        )
+    if name not in COMPACT_REGISTRIES:
         return raw
     packed = registry_bytes(raw)
     return packed if len(packed) < len(raw) else raw

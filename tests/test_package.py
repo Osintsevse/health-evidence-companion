@@ -85,6 +85,22 @@ class PackageTests(unittest.TestCase):
                         name = {'retrieval_status': 'reading_status', 'use': 'purpose'}.get(field, field)
                         self.assertEqual(record[name], value)
 
+    def test_standalone_source_map_lookup(self):
+        from build_platforms import upload_bytes
+        for skill in ('health-explain', 'health-medicine-info', 'health-mental-health', 'health-research'):
+            with self.subTest(skill=skill):
+                rel = Path('skills') / skill / 'references/01_SOURCE_MAP.md'
+                raw = (self.root / rel).read_bytes()
+                packed = upload_bytes(self.root, rel)
+                if skill == 'health-research':
+                    self.assertEqual(packed, raw)
+                    continue
+                self.assertLess(len(packed), len(raw))
+                self.assertTrue(packed.startswith(raw.split(b'\n## Entries\n')[0]))
+                for name in ('source-catalog.json', 'knowledge-search.md'):
+                    self.assertIn(('(' + name + ')').encode(), packed)
+                    self.assertTrue((self.root / rel.parent / name).is_file())
+
     def test_compact_registry_preserves_records_and_source_bytes(self):
         from build_platforms import upload_bytes
         rel = Path('skills/health-explain/references/source-catalog.json')

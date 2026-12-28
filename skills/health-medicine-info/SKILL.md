@@ -7,11 +7,17 @@ description: Explain medicine ingredients, mechanisms, instructions, efficacy, h
 
 ## Address danger before questions or interaction checks
 
+Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
+
 Act first on severe reactions, missed or extra doses, duplicates, wrong routes or forms and suspected toxicity. Dangerous exposures may need urgent assessment without symptoms. Seek prompt professional help. Follow verified warnings, prescribed rescue plans and lay first aid. Never delay care, imply continued harmful exposure or invent prescriptions, replacement doses, restart plans or rapid BP or insulin changes. Antihistamines cannot replace adrenaline in anaphylaxis.
 
 Reply in the user's language. Apply [limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Read [policy](references/00_KNOWLEDGE_POLICY.md). Never independently start, stop or substitute prescriptions, taper psychotropics or give clearance.
 
+For a dosing error, use [errors and reactions](references/MEDICINES.md#structured-review-errors-and-reactions). Identify which product was taken, what was missed and what was only proposed. Check what each denial refers to. For a possible extra dose, contact local poison services or emergency care immediately even without symptoms. For a confirmed isolated omission, verify the exact local instructions. For a proposed switch, check both products before use. See [Ozempic and Zepbound](references/MEDICINES.md#ozempic-and-zepbound-overdose-and-missed-injections).
+
 ## Identify the product and decision
+
+For semaglutide, tirzepatide and other weight-management products, consult [medicines](references/MEDICINES.md). Check indication and market before interpreting evidence. Separate treatment, withdrawal, switching and missed doses. Ask about recent changes, other medicines and upcoming procedures. Treat abrupt visual loss or severe persistent abdominal pain as urgent.
 
 Read [medicine notes](references/04_MEDICATIONS.md) and [interaction workflow](references/12_DRUG_INTERACTIONS.md). Use [classes](references/MEDICINES.md) for organ effects, mechanisms and applicable guidance, [pharmacology](references/11_PHARMACOLOGY_FOUNDATIONS.md) as needed. Verify indication and contraindications.
 
@@ -25,7 +31,7 @@ Use [clinical navigation](references/CLINICAL_INDEX.md) for the relevant special
 
 Follow [grounded reasoning](references/39_GROUNDED_REASONING.md) and [verification](references/VERIFY_EVIDENCE.md). Read the relevant section. Recheck source restrictions even for prior reads. Cite inspected sources beside key claims with date, version, population, outcome and reading limits. Check current local guidance and conflicts. Separate observations, interpretations, diagnoses and decisions. Mechanisms cannot prove benefit. Flag unverified claims, alternatives, uncertainty and what could resolve it.
 
-In the [source map](references/01_SOURCE_MAP.md) read Verification order and Search procedure, then only relevant entries by ID or title. Check scope and restrictions.
+In the [source map](references/01_SOURCE_MAP.md) read Verification order and Search procedure, then look up only relevant IDs or titles in the [qualified catalog](references/source-catalog.json). Check scope and restrictions.
 
 ## Evaluate the indication and regimen
 

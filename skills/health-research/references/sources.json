@@ -14884,5 +14884,1319 @@
     "retrieval_status": "Read publisher PDF pp. 1–4 and 7–10, Tables 1, 5–6, Discussion, disclosures and licence.",
     "use": "BIL-3 preliminary review. Check stimulation protocol, treatment selection and follow-up.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1592",
+    "title": "ALIMS. Ozempic, semaglutide injection, Serbian summary of product characteristics, March 2025",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/002110686%202024%2059010%20007%20000%20515%20021%2004%20001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read sections 1, 3, 4.1, 4.3 and 9–10.",
+    "use": "WM-1. Identify the injectable product and diabetes indication.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1593",
+    "title": "ALIMS. Wegovy, semaglutide injection, Serbian summary of product characteristics, December 2023, corrected 11 June 2025",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-04149-22-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read sections 1, 3, 4.1, 4.3, 8–10 and correction note.",
+    "use": "WM-1. Compare age and baseline weight criteria for injectable treatment.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1594",
+    "title": "EMA. Ozempic, semaglutide injection, EU product information, 25 August 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/ozempic-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read sections 4.1, 4.3, 4.4 and 4.8.",
+    "use": "WM-1. Distinguish indication and warnings by formulation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1595",
+    "title": "EMA. Wegovy, semaglutide, EU product information, 26 October 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read sections 4.1, 4.3, 4.4, 4.8 and 5.1, including STEP Tables 4, 5, 7, 8, 11 and notes.",
+    "use": "WM-1 and WM-2. Distinguish indications and trial estimates by population and baseline.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1596",
+    "title": "FDA. Ozempic injection, US prescribing information, December 2026, NDA 209637/S-047",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read sections 1, 3, 4, 5.10 and 8.4.",
+    "use": "WM-1. Separate glycaemic, cardiovascular and kidney indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1597",
+    "title": "FDA. Ozempic tablets, US prescribing information, December 2026, NDA 213051/S-032 and S-035",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read sections 1, 3, 4, 5.9 and 8.4.",
+    "use": "WM-1. Distinguish tablet indications from injection indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1598",
+    "title": "FDA. Wegovy injection and tablets, US prescribing information, December 2026, NDA 215256/S-051 and 218316/S-012",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051%3B218316s012lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read sections 1, 3, 4, 5.10 and 8.4.",
+    "use": "WM-1. Compare adult, adolescent, cardiovascular and liver indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1599",
+    "title": "Wilding et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension (2022), doi 10.1111/dom.14725",
+    "url": "https://dom-pubs.onlinelibrary.wiley.com/doi/pdf/10.1111/dom.14725",
+    "region": "Selected international STEP 1 sites",
+    "retrieval_status": "Bibliographic pointer only. Publisher policy hold, no active evidence use.",
+    "use": "Identify the study for future rights review.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1600",
+    "title": "Garvey et al. Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial (2022), doi 10.1038/s41591-022-02026-4",
+    "url": "https://www.nature.com/articles/s41591-022-02026-4",
+    "region": "International adult trial without diabetes",
+    "retrieval_status": "Read Results, Figure 2, Tables 2–3, Methods, funding and licence.",
+    "use": "WM-2. Compare measured outcomes with estimates under different treatment assumptions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1601",
+    "title": "Ryan et al. Long-term weight loss effects of semaglutide in obesity without diabetes in the SELECT trial (2024), doi 10.1038/s41591-024-02996-7",
+    "url": "https://www.nature.com/articles/s41591-024-02996-7",
+    "region": "International adult cardiovascular disease trial",
+    "retrieval_status": "Read Figure 1, Percentage weight loss, Methods, funding and licence.",
+    "use": "WM-2. Compare long-term in-trial estimates and observations available at week 208.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1602",
+    "title": "Zhu et al. PREVIEW appetite analysis, Frontiers in Nutrition (2021), doi 10.3389/fnut.2021.685648",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.685648/full",
+    "region": "Multinational adults with prediabetes",
+    "retrieval_status": "Read Methods, Figures 1–2, Discussion, funding and disclosures.",
+    "use": "WM-3. Compare hunger ratings and weight regain after initial weight loss.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1603",
+    "title": "Zhu et al. PREVIEW appetite analysis corrigendum (2021), doi 10.3389/fnut.2021.736531",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.736531/full",
+    "region": "Multinational",
+    "retrieval_status": "Read correction to affiliations and competing interests.",
+    "use": "WM-3. Check disclosures for S1602.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1604",
+    "title": "Raben et al. The PREVIEW intervention study (2021), doi 10.1111/dom.14219",
+    "url": "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.14219",
+    "region": "Multinational adults with prediabetes",
+    "retrieval_status": "Bibliographic pointer only. Publisher policy hold, no active evidence use.",
+    "use": "Identify the study for future rights review.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1605",
+    "title": "Hannon et al. Lower Energy-Dense Ready Meal Consumption Affects Self-Reported Appetite Ratings with No Effect on Subsequent Food Intake in Women (2021), doi 10.3390/nu13124505",
+    "url": "https://www.mdpi.com/2072-6643/13/12/4505",
+    "region": "United Kingdom",
+    "retrieval_status": "Read sections 3.1 and 3.3, Figures 3 and 5, Table 2 and funding.",
+    "use": "WM-3. Separate post-lunch ratings from subsequent intake.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1606",
+    "title": "Solah et al. Effect of Fibre Supplementation on Body Weight and Composition, Frequency of Eating and Dietary Choice in Overweight Individuals (2017), doi 10.3390/nu9020149",
+    "url": "https://www.mdpi.com/2072-6643/9/2/149",
+    "region": "Australia",
+    "retrieval_status": "Read sections 3.1–3.3, Tables 2–5, acknowledgements, disclosures and correction.",
+    "use": "WM-3. Check PGX results by analysis population.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1607",
+    "title": "Erratum to Solah et al. Effect of Fibre Supplementation on Body Weight and Composition (2017), doi 10.3390/nu9040409",
+    "url": "https://www.mdpi.com/2072-6643/9/4/409",
+    "region": "Australia",
+    "retrieval_status": "Read the correction to analysis populations, including Tables 4 and 5.",
+    "use": "WM-3. Distinguish per-protocol results from subgroup findings.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1608",
+    "title": "EMA. Mounjaro, tirzepatide, EU product information, 16 December 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read section 5.1 pp. 14–15, Table 3 and SURMOUNT-5 on p. 34.",
+    "use": "WM-5. Compare weight outcomes in direct trials with semaglutide.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1609",
+    "title": "FDA. Mounjaro, tirzepatide injection, US prescribing information, December 2026, NDA 215866/S-065",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s065lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read section 14.2, Table 5 and notes.",
+    "use": "WM-5. Compare SURPASS-2 estimates with the EU summary.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1610",
+    "title": "FDA. Zepbound, tirzepatide injection, US prescribing information, December 2026, NDA 217806/S-048 and S-066",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read section 14.1, Table 2 and footnotes.",
+    "use": "WM-5. Distinguish placebo comparisons in adults with and without type 2 diabetes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1611",
+    "title": "SURMOUNT-5 protocol NCT05822830, amendment c, 24 August 2023",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/30/NCT05822830/Prot_000.pdf",
+    "region": "Adult weight management trial",
+    "retrieval_status": "Read sections 3, 5.2 and 9.3.2.",
+    "use": "WM-5. Check exclusions and planned analyses.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1612",
+    "title": "STEP 8 protocol NCT04074161, version 4.0, 25 November 2020",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/61/NCT04074161/Prot_000.pdf",
+    "region": "Adult weight management trial",
+    "retrieval_status": "Read pp. 22 and 27 for population and analysis design.",
+    "use": "WM-5. Check eligibility and active comparator design.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1613",
+    "title": "FDA. GLP-1 receptor agonists and the potential risk of NAION, drug safety communication, 9 November 2026",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
+    "region": "United States",
+    "retrieval_status": "Read What Did FDA Find and patient and clinician guidance.",
+    "use": "WM-6. Separate class-level trial counts and comparator-specific observational estimates.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1614",
+    "title": "Grauslund et al. Once-weekly semaglutide doubles the five-year risk of nonarteritic anterior ischemic optic neuropathy in a Danish cohort of 424,152 persons with type 2 diabetes (2024), doi 10.1186/s40942-024-00620-x",
+    "url": "https://link.springer.com/article/10.1186/s40942-024-00620-x",
+    "region": "Denmark",
+    "retrieval_status": "Read methods, Tables 1–2, limitations, disclosures and licence.",
+    "use": "WM-6. Compare weekly semaglutide exposure and non-exposure in a diabetes registry.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1615",
+    "title": "EMA Mysimba, naltrexone/bupropion, 7 October 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/mysimba-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 4.1–4.5, 5.1, Tables 3–4 and notes.",
+    "use": "WM-7. Reassessment, opioid interactions and missing outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1616",
+    "title": "FDA Contrave, November 2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/200063s024s026lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1, 2.1, 4, 5.1–5.5, 5.8, 6.1, 7.2–7.3 and 14, Table 6.",
+    "use": "WM-7. Maintenance interval and COR-I analysis.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1617",
+    "title": "ALIMS Mysimba patient leaflet, September 2023",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-03335-22-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read Sections 3 and 6.",
+    "use": "WM-7. Local review instructions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1618",
+    "title": "ALIMS Mysimba patient card, February 2026",
+    "url": "https://www.alims.gov.rs/wp-content/uploads/2026/02/Mysimba_Karticazapacijenta_Feb2026.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read Surgery and opioid use.",
+    "use": "WM-7. Perioperative communication.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1619",
+    "title": "EMA Xenical, orlistat, 10 May 2023",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/xenical-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 4.1–4.5 and 5.1, visual check of BMI threshold p. 2.",
+    "use": "WM-7. Review criteria, contraindications and interactions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1620",
+    "title": "FDA Xenical, September 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020766s039lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1–2, 4–5, 7, 8.1 and 14.1–14.2.",
+    "use": "WM-7. Age, pregnancy wording and outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1621",
+    "title": "Tasali et al. Sleep extension and energy intake (2022), doi 10.1001/jamainternmed.2021.8098",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822469/",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Results, Table 2, Figures 2–3 and limitations.",
+    "use": "WM-8. Sleep, intake and weight.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1622",
+    "title": "Peters et al. ChronoFast secondary analysis (2026), doi 10.3389/fnut.2026.1823259",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1823259/full",
+    "region": "Germany",
+    "retrieval_status": "Read Sections 2.1, 2.6, 3.4, Discussion and Funding.",
+    "use": "WM-8. Evening appetite under two meal schedules.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1623",
+    "title": "Yu and Ueda. Early Time-Restricted Eating in Young Women (2025), doi 10.3390/nu17061022",
+    "url": "https://www.mdpi.com/2072-6643/17/6/1022",
+    "region": "Japan",
+    "retrieval_status": "Read Sections 2.1–2.3, statistical methods, 3.3 and 4.5.",
+    "use": "WM-8. Time-by-group and adjusted comparisons.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1624",
+    "title": "Melisse et al. Guided CBT-E self-help for binge eating disorder (2023), doi 10.2196/40472",
+    "url": "https://www.jmir.org/2023/1/e40472/",
+    "region": "Netherlands",
+    "retrieval_status": "Read Trial Design, Results, Tables 1–4 and Discussion.",
+    "use": "WM-8. Binge episodes and weight.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1625",
+    "title": "Jensen et al. Physical fitness after diet-induced weight loss (2026), doi 10.1007/s40279-025-02386-0",
+    "url": "https://link.springer.com/article/10.1007/s40279-025-02386-0",
+    "region": "Denmark",
+    "retrieval_status": "Read Sections 2.8, 3.4, Table 2, Figures 1–4, limitations and disclosures.",
+    "use": "WM-9. Stair performance, absolute and relative strength.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1626",
+    "title": "Binmahfoz et al. Home resistance training during dietary weight loss (2025), doi 10.1186/s12986-025-00986-1",
+    "url": "https://link.springer.com/article/10.1186/s12986-025-00986-1",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Methods, Figure 1, Tables 2–3 and Discussion.",
+    "use": "WM-9. Strength and function versus fat-free mass.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1627",
+    "title": "Rojo-Tirado et al. Body Composition Changes after a Weight Loss Intervention (2021), doi 10.3390/nu13010164",
+    "url": "https://www.mdpi.com/2072-6643/13/1/164",
+    "region": "Spain",
+    "retrieval_status": "Read Sections 2.8–2.10, 3–4, Figures 1–3 and Funding.",
+    "use": "WM-9. Attrition and three-year comparisons.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1628",
+    "title": "CHMP Mounjaro variation assessment, 25 June 2026, EMA/VR/0000310637",
+    "url": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-vr-0000310637-epar-assessment-report-variation_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read pp. 27–28, 58–59, 72–73, 78, 80–81 and 130, Table 25.",
+    "use": "WM-10. Renal outcomes and eGFR models.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1629",
+    "title": "Diab et al. Subcutaneous semaglutide and human milk (2024), doi 10.3390/nu16172886",
+    "url": "https://www.mdpi.com/2072-6643/16/17/2886",
+    "region": "United States",
+    "retrieval_status": "Read Methods, sections 3.2–3.3, Tables 1–2 and Discussion.",
+    "use": "WM-11. Sampling frequency and detection limits.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1630",
+    "title": "By-Band-Sleeve Collaborative Group. Roux-en-Y gastric bypass, adjustable gastric banding or sleeve gastrectomy for severe obesity. NIHR Journals Library (2026), doi 10.3310/CXSE2951",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK620609/pdf/Bookshelf_NBK620609.pdf",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Abstract, scientific summary, Tables 13, 15–16 and 24–25 and Figure 12.",
+    "use": "WM-12. Initial versus excess weight and events by procedure.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1631",
+    "title": "Saarinen et al. SLEEVEPASS ten-year nutritional outcomes (2025), doi 10.1093/bjs/znaf132",
+    "url": "https://academic.oup.com/bjs/article/112/7/znaf132/8186085",
+    "region": "Finland",
+    "retrieval_status": "Read Methods, Results, Figure 1, Tables 1–3 and limitations.",
+    "use": "WM-12. Iron status, anaemia and missingness.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1632",
+    "title": "FDA. Apollo ESG, MERIT, DEN210045 decision summary (2022)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN210045.pdf",
+    "region": "United States",
+    "retrieval_status": "Read pp. 9–12, 14–18 and 25–28, Tables 5, 7, 9–10 and Figure 6.",
+    "use": "WM-12. Randomisation, observed efficacy and safety populations.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1633",
+    "title": "FDA. ORBERA intragastric balloon, P140008 safety and effectiveness summary (2015)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140008B.pdf",
+    "region": "United States",
+    "retrieval_status": "Read sections II–III, X, XIII, pp. 14–16, 23–24 and Tables 9–11.",
+    "use": "WM-12. Outcomes at removal and six months later.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1634",
+    "title": "FDA. Weight-Loss and Weight-Management Devices, Reports of Problems, page update March 2026",
+    "url": "https://www.fda.gov/medical-devices/products-and-medical-procedures/weight-loss-and-weight-management-devices",
+    "region": "United States",
+    "retrieval_status": "Read Reports of Problems and scope of the update.",
+    "use": "WM-12. Balloon complications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1635",
+    "title": "Pokushalov et al. Fibre blend trial in adults selected by genetic variants (2024), doi 10.3390/nu16040557",
+    "url": "https://www.mdpi.com/2072-6643/16/4/557",
+    "region": "Adults aged 40–60, selected trial",
+    "retrieval_status": "Read Sections 2.1–2.4, 3.1–3.4, Tables 2, 4–5, funding and disclosures.",
+    "use": "WM-13. Check weight, hunger and adverse-event denominators.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1636",
+    "title": "EU Regulation 432/2012, consolidated 20 August 2025, glucomannan claim",
+    "url": "https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20",
+    "region": "European Union",
+    "retrieval_status": "Read Indexed official annex row on glucomannan. Direct reopening failed.",
+    "use": "WM-13. Check claim conditions and choking warning.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1637",
+    "title": "FDA. Concerns about unapproved GLP-1 drugs used for weight loss, reports through 31 October 2026",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+    "region": "United States",
+    "retrieval_status": "Read Fraudulent products, dosing concerns, salt forms and adverse-event reports.",
+    "use": "WM-13. Identify compounded product risks.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1638",
+    "title": "FDA. Counterfeit Ozempic in the US drug supply chain, 5 December 2025 update",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-consumers-not-use-counterfeit-ozempic-semaglutide-found-us-drug-supply-chain",
+    "region": "United States",
+    "retrieval_status": "Read Recommendations and ongoing investigation, December update.",
+    "use": "WM-13. Check limits of lot-number verification.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1639",
+    "title": "EMA and HMA. Warning about illegal medicines sold in the EU, 3 September 2025",
+    "url": "https://www.ema.europa.eu/en/news/warning-about-sharp-rise-illegal-medicines-sold-eu",
+    "region": "European Union",
+    "retrieval_status": "Read Warning signs and retailer checks.",
+    "use": "WM-13. Identify false endorsements and check the EU retailer register.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1640",
+    "title": "Rodriguez et al. Discontinuation and reinitiation of GLP-1 receptor agonists (2025)",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2829779",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Outcomes, Figure 1, Table 2, Reinitiation and limitations.",
+    "use": "WM-14. Compare dispensing gaps and subsequent fills.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1641",
+    "title": "Murugadoss et al. Weight trajectories after last tirzepatide or semaglutide prescription (2026), doi 10.1093/biomethods/bpag020",
+    "url": "https://doi.org/10.1093/biomethods/bpag020",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figures 2–4, Tables 1–2, Discussion, funding and conflicts.",
+    "use": "WM-14. Check weight after a recorded prescription gap.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1642",
+    "title": "Milani et al. Real-world semaglutide in obesity cohort (2026), doi 10.3389/fendo.2026.1819337",
+    "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1819337/full",
+    "region": "Italy",
+    "retrieval_status": "Read Sections 2.1–2.2, 4.1–4.2, 4.6, Figure 1, Table 1 and Discussion.",
+    "use": "WM-14. Check treatment persistence, missing measurements and weight outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1643",
+    "title": "MHRA. GLP-1 receptor agonists and pancreatitis, 29 January 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/697a35293c71d838df6bd3fb/DSU_GLP-1s_and_pancreatitis_for_publishing_29-01-26.pdf",
+    "region": "United Kingdom",
+    "retrieval_status": "Read pp. 1–3, advice and reporting periods.",
+    "use": "WM-16. Warning signs and non-comparable reporting periods.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1644",
+    "title": "Alkabbani et al. GLP-1 receptor agonists before upper gastrointestinal endoscopy (2024), doi 10.1136/bmj-2024-080340",
+    "url": "https://www.bmj.com/content/387/bmj-2024-080340",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figure 2, Table 2, limitations and funding.",
+    "use": "WM-17. Aspiration versus procedure discontinuation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1645",
+    "title": "Chen et al. Postoperative aspiration pneumonia among adults using GLP-1 receptor agonists (2025)",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2830835",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Tables 2–3 and limitations.",
+    "use": "WM-17. Postoperative pneumonia and exposure definition.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1646",
+    "title": "Ahmad et al. Gastric ultrasound before bariatric surgery (2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719082/pdf/",
+    "region": "Saudi Arabia",
+    "retrieval_status": "Read Methods, Tables 1–4, Discussion and licence, pp. 795–799.",
+    "use": "WM-17. Ultrasound findings and predicted risk.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1647",
+    "title": "FDA. Zepbound, tirzepatide injection, April 2026 prescribing information, NDA 217806/S-050",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 6.1 and 14.1, Study 4, Table 6 and Figure 6.",
+    "use": "WM-18. Historical SURMOUNT-4 analysis for comparison with EMA.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1648",
+    "title": "ATTAIN-MAINTAIN. Orforglipron after injectable treatment (2026), doi 10.1038/s41591-026-04386-7",
+    "url": "https://www.nature.com/articles/s41591-026-04386-7",
+    "region": "United States",
+    "retrieval_status": "Read Results, Figure 1, Tables 1–2, Methods, rescue therapy, funding and disclosures.",
+    "use": "WM-18. Weight retained after switching, subgroup and rescue assumptions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1649",
+    "title": "ALIMS Rybelsus, oral semaglutide, May 2022",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-02195-21-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read Sections 1–3, 4.1–4.2, 5.2 and 8–10.",
+    "use": "WM-19. Identify older formulations and local presentation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1650",
+    "title": "EMA Rybelsus product information, 22 April 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 1–3, 4.1–4.2 and 5.1.",
+    "use": "WM-19. Compare strengths and authorised use.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1651",
+    "title": "EMA Rybelsus medication error warning, 1 August 2025",
+    "url": "https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-rybelsus-oral-semaglutide-risk-medication-error-due-introduction-new-formulation-increased-bioavailability_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read pp. 1–2, formulation table and warning.",
+    "use": "WM-19. Check bioavailability and transition hazards.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1652",
+    "title": "FDA. Ozempic tablets approval letter, 2 December 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032%2C%20213051Orig1s035ltr.pdf",
+    "region": "United States",
+    "retrieval_status": "Read p. 1 and signature page.",
+    "use": "WM-19. Check the additional strength and distribution change.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1653",
+    "title": "Wei et al. TREATY-FLD (2023), doi 10.1001/jamanetworkopen.2023.3513",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2023.3513",
+    "region": "China",
+    "retrieval_status": "Read Methods, Figure 1, Table 2 and Weight Loss and Body Fat.",
+    "use": "WM-20. Compare early and usual eating windows under matched calorie targets.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1654",
+    "title": "Lin et al. Time-restricted eating and calorie restriction (2025), doi 10.3390/nu17071130",
+    "url": "https://www.mdpi.com/2072-6643/17/7/1130",
+    "region": "United States",
+    "retrieval_status": "Read Sections 2.2, 2.4.3, 3.1–3.4, Figure 1 and Table 2.",
+    "use": "WM-20. Separate the direct comparison from changes versus control.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1655",
+    "title": "Hu et al. Low-carbohydrate versus low-fat diets (2015), doi 10.3390/nu7097978",
+    "url": "https://www.mdpi.com/2072-6643/7/9/7978",
+    "region": "United States",
+    "retrieval_status": "Read Sections 2.2–2.4 and 3.1, Tables 2 and A1.",
+    "use": "WM-20. Compare adjusted weight change and intake.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1656",
+    "title": "Landry et al. Diet switching (2024), doi 10.1038/s41598-024-60547-z",
+    "url": "https://www.nature.com/articles/s41598-024-60547-z.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Figures 1 and 3, pp. 2–4, Historical Control and Statistical Analysis.",
+    "use": "WM-20. Check trajectories after diet switching.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1657",
+    "title": "Heymsfield et al. BELIEVE (2026), doi 10.1038/s41591-026-04204-0",
+    "url": "https://www.nature.com/articles/s41591-026-04204-0.pdf",
+    "region": "Multicentre adult trial",
+    "retrieval_status": "Read Figure 2d, Table 2, Grip strength, Extended Data Table 1, Methods and disclosures.",
+    "use": "WM-21. Separate lean tissue and measured strength.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1658",
+    "title": "EMA PRAC meeting, 23–26 October 2023, thyroid cancer review",
+    "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-october-2023",
+    "region": "European Union",
+    "retrieval_status": "Read GLP-1 receptor agonist safety conclusion.",
+    "use": "WM-22. Distinguish a safety signal from causality.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1659",
+    "title": "Pasternak et al. GLP-1 receptor agonists and risk of thyroid cancer (2024), doi 10.1136/bmj-2023-078225",
+    "url": "https://www.bmj.com/content/385/bmj-2023-078225",
+    "region": "Scandinavia",
+    "retrieval_status": "Read Indexed primary passages from Methods, Results and Table 2. Direct full reopening failed.",
+    "use": "WM-22. Compare all thyroid cancers and MTC separately.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1660",
+    "title": "EMA PRAC meeting, 8–11 April 2024, GLP-1 and suicidal thoughts",
+    "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-april-2024",
+    "region": "European Union",
+    "retrieval_status": "Read Conclusion and named medicines.",
+    "use": "WM-22. Check regulatory review of suicidal thoughts and self-harm.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1661",
+    "title": "FDA. Request to remove suicidal behaviour and ideation warning from GLP-1 labels, 13 January 2026",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp",
+    "region": "United States",
+    "retrieval_status": "Read Patient advice and Data Summary.",
+    "use": "WM-22. Separate trial and Sentinel evidence.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1662",
+    "title": "FDA. Wegovy label change approval letter, 25 February 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215256Orig1s033%2C218316Orig1s004ltr.pdf",
+    "region": "United States",
+    "retrieval_status": "Read pp. 1 and 4.",
+    "use": "WM-22. Verify removal for both formulations.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1663",
+    "title": "Shapiro et al. GLP-1 receptor agonists and suicidality in adults with type 2 diabetes (2025), doi 10.1136/bmj-2024-080679",
+    "url": "https://www.bmj.com/content/388/bmj-2024-080679",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Methods, Tables 3 and 6, limitations and published correction.",
+    "use": "WM-22. Compare crude and weighted results.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1664",
+    "title": "BMJ correction to Shapiro et al., 28 April 2025, doi 10.1136/bmj.r845",
+    "url": "https://www.bmj.com/content/389/bmj.r845.full-text.print",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Correction notice, baseline Tables 1, 2 and 4.",
+    "use": "WM-22. Check the scope of the correction.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1665",
+    "title": "CHMP Mounjaro OSA assessment, 12 December 2024, II/0027",
+    "url": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0027-epar-assessment-report-variation_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read pp. 33–34 and 42, Table 10 verified visually.",
+    "use": "WM-23. Compare analyses of apnoea frequency.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1666",
+    "title": "CHMP Mounjaro HFpEF assessment, 29 January 2026, II/0038",
+    "url": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0038-epar-assessment-report-variation_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read pp. 27–28, 38–42 and 62–64.",
+    "use": "WM-23. Check interpretation of SUMMIT outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1667",
+    "title": "D’Adamo et al. Interventions for internalised weight stigma (2024), doi 10.1186/s40337-024-01132-7",
+    "url": "https://link.springer.com/article/10.1186/s40337-024-01132-7",
+    "region": "Multiple settings",
+    "retrieval_status": "Read Results, Discussion and limitations.",
+    "use": "WM-24. Distinguish within-group changes and controlled comparisons.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1668",
+    "title": "Ramsamy et al. Weight stigma, body image and quality of life (2024), doi 10.3389/fpsyg.2024.1421609",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1421609/full",
+    "region": "Multiple settings",
+    "retrieval_status": "Read Tables 1–2, Pearl 2020a/b and Discussion.",
+    "use": "WM-24. Check overlapping studies and different scales.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1669",
+    "title": "Moss et al. Motivational interviewing and weight management attendance (2017), doi 10.1186/s13063-017-2094-1",
+    "url": "https://link.springer.com/article/10.1186/s13063-017-2094-1",
+    "region": "Canada",
+    "retrieval_status": "Read Methods, Results, Tables 1–2 and Discussion.",
+    "use": "WM-24. Separate attendance from weight.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1670",
+    "title": "da Luz et al. HAPIFED and enhanced CBT comparison (2024), doi 10.3390/obesities4020014",
+    "url": "https://www.mdpi.com/2673-4168/4/2/14",
+    "region": "Brazil",
+    "retrieval_status": "Read Sections 2.3–2.5, Figure 1, Tables 2–5 and Discussion.",
+    "use": "WM-24. Compare symptom and weight analyses.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1671",
+    "title": "Arnaut et al. INFORM survey of food-related thoughts (2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13415491/pdf/",
+    "region": "United States",
+    "retrieval_status": "Read Study Design, FNQ Questions, Results, Figures 1–2, Discussion and funding.",
+    "use": "WM-4. Compare recalled and current scores.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1672",
+    "title": "Martin et al. Tirzepatide, appetite and meal intake (2025), doi 10.1038/s41591-025-03774-9",
+    "url": "https://www.nature.com/articles/s41591-025-03774-9.pdf",
+    "region": "Adult trial without diabetes",
+    "retrieval_status": "Read Figure 2, Table 2, Statistical analysis and Acknowledgements.",
+    "use": "WM-4. Distinguish model estimates and appetite measures.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1673",
+    "title": "Jensen et al. S-LiTE eating behaviour (2022), doi 10.1038/s41467-022-32307-y",
+    "url": "https://www.nature.com/articles/s41467-022-32307-y.pdf",
+    "region": "Denmark",
+    "retrieval_status": "Read Figure 1, Table 2, Eating behavior and statistical analyses.",
+    "use": "WM-4. Check post-meal hunger and uncontrolled eating.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1674",
+    "title": "FDA. Vyvanse, lisdexamfetamine, US prescribing information, April 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040%2C021977s052%2C208510s009%2C022063s007lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Boxed warning, sections 1 and 14.2, Table 7.",
+    "use": "WM-4. Distinguish binge days from hunger and weight outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1675",
+    "title": "Hsu et al. Diet and resistance exercise in knee osteoarthritis (2021), doi 10.3390/ijerph18157744",
+    "url": "https://www.mdpi.com/1660-4601/18/15/7744",
+    "region": "Taiwan",
+    "retrieval_status": "Read Sections 2.1–2.4, 3.1–3.3, Tables 2, 3 and 5, Discussion.",
+    "use": "WM-23. Compare pain and function with diet and exercise.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1676",
+    "title": "Jenkinson et al. Diet and exercise in adults with knee pain (2009), doi 10.1136/bmj.b3170",
+    "url": "https://www.bmj.com/content/339/bmj.b3170",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Indexed publisher passages from Methods, Table 3, Results and Discussion. Direct reopening unsuccessful.",
+    "use": "WM-23. Check the 30% response outcome at two years.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1677",
+    "title": "Dao et al. GLP-1 receptor agonists in early pregnancy (2024), doi 10.1136/bmjopen-2023-083550",
+    "url": "https://bmjopen.bmj.com/content/14/4/e083550",
+    "region": "Six teratology services",
+    "retrieval_status": "Read pp. 4–8, Tables 1–4, Figure 1 and limitations.",
+    "use": "WM-27. Compare exposed pregnancies and two reference populations.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1678",
+    "title": "Cesta et al. Periconceptional antidiabetic treatment and major congenital malformations (2024), doi 10.1001/jamainternmed.2023.6663",
+    "url": "https://cdn.jamanetwork.com/article-minimal/2812743",
+    "region": "Six countries",
+    "retrieval_status": "Read Methods, Results, Table 2 and Strengths and Limitations.",
+    "use": "WM-27. Evaluate major malformations among live births in type 2 diabetes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1679",
+    "title": "Periconceptional GLP-1 receptor agonist exposure and obstetric outcomes: a Danish nationwide cohort study (2026), doi 10.1093/hropen/hoag015",
+    "url": "https://doi.org/10.1093/hropen/hoag015",
+    "region": "Denmark",
+    "retrieval_status": "Read Exposure assessment, Outcomes, Tables 1–5, Figure 2, Discussion and funding.",
+    "use": "WM-27. Distinguish preterm birth and diabetes status.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1680",
+    "title": "NIDDK. Recent Advances and Emerging Opportunities 2025, ARMMS-T2D",
+    "url": "https://www.niddk.nih.gov/-/media/Files/Strategic-Plans/2025/NIDDK-RecentAdvances_2025-DEM.pdf",
+    "region": "United States",
+    "retrieval_status": "Read pp. 38–39, summary of four pooled trials.",
+    "use": "WM-28. Distinguish glycaemic targets from remission.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1681",
+    "title": "Trastulli et al. Sleeve gastrectomy versus conventional therapy in newly diagnosed type 2 diabetes (2026), doi 10.1007/s40618-026-03021-z",
+    "url": "https://link.springer.com/content/pdf/10.1007/s40618-026-03021-z.pdf",
+    "region": "Italy",
+    "retrieval_status": "Read Study endpoints, statistical analysis, Figure 1, Tables 1–2, Glycemic outcomes and funding.",
+    "use": "WM-28. Check primary and secondary remission endpoints.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1682",
+    "title": "West et al. Weight regain after cessation of medication for weight management (2026), doi 10.1136/bmj-2025-085304",
+    "url": "https://www.bmj.com/content/392/bmj-2025-085304.full",
+    "region": "Multiple settings",
+    "retrieval_status": "Read Results, models 1 and 3, Figures 1–2, limitations and funding.",
+    "use": "WM-29. Separate measured follow-up from projected return to baseline.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1683",
+    "title": "Marchetti et al. Weight Regain After Discontinuation of GLP-1 and GIP/GLP-1 Receptor Agonists (2026), doi 10.3390/metabo16100757",
+    "url": "https://www.mdpi.com/2218-1989/16/10/757",
+    "region": "Multiple settings",
+    "retrieval_status": "Read Results, risk-of-bias assessment, Tables 3–4 and limitations.",
+    "use": "WM-29. Check overlap and strategy evidence.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1684",
+    "title": "FDA Qsymia, phentermine and topiramate extended release, March 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1–2.3, 4, 5.1–5.5, 5.9, 8.1, 8.3 and 14, Tables 10 and 13.",
+    "use": "WM-7. Separate adult weight, adolescent BMI and pregnancy restrictions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1685",
+    "title": "EMA Qsiva central application refusal, 21 February 2013",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qsiva",
+    "region": "European Union",
+    "retrieval_status": "Read Refusal and reasons.",
+    "use": "WM-7. Separate central and national decisions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1686",
+    "title": "EMA topiramate referral, 11 October 2023",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/topiramate",
+    "region": "European Union",
+    "retrieval_status": "Read Information for healthcare professionals and More about the medicine.",
+    "use": "WM-7. Check the pregnancy prevention programme and indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1687",
+    "title": "DailyMed Adipex-P, phentermine, March 2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5b2f9d8-2226-476e-9caf-9d41e6891c46",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1, 4, 5.1, 5.4–5.6, 6, 8.1, 9 and 14.",
+    "use": "WM-7. Separate short-term single-agent use.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1688",
+    "title": "FDA Imcivree, setmelanotide, March 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1, 2.1, 5.2, 8.1 and 14.1–14.2, Tables 9–13.",
+    "use": "WM-7. Identify disease-specific eligibility and outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1689",
+    "title": "EMA Imcivree, setmelanotide, 27 May 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/imcivree-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 4.1–4.2, 4.4, 4.6 and 5.1, Tables 15 and 17.",
+    "use": "WM-7. Check genetic confirmation and age restrictions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1690",
+    "title": "Pal et al. Psyllium and PGX trial (2016), doi 10.1186/s12986-016-0141-7",
+    "url": "https://nutritionandmetabolism.biomedcentral.com/counter/pdf/10.1186/s12986-016-0141-7",
+    "region": "Australia",
+    "retrieval_status": "Read Methods, Results, Figures 1–2, funding and competing interests.",
+    "use": "WM-13. Compare trial follow-up and fibre effects.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1691",
+    "title": "Chen et al. Semaglutide and metformin in PCOS (2025), doi 10.1186/s12958-025-01447-3",
+    "url": "https://link.springer.com/article/10.1186/s12958-025-01447-3",
+    "region": "China",
+    "retrieval_status": "Read Methods, Figure 1, Tables 3–6, Results and Discussion.",
+    "use": "WM-23. Separate menstrual bleeding and pregnancy outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1692",
+    "title": "Carmina and Longo. Semaglutide in PCOS (2023), doi 10.3390/jcm12185921",
+    "url": "https://www.mdpi.com/2077-0383/12/18/5921",
+    "region": "Italy",
+    "retrieval_status": "Read Methods, Results, Tables 1–3 and funding.",
+    "use": "WM-23. Identify the selected responders.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1693",
+    "title": "Jensterle et al. Liraglutide, roflumilast and metformin in PCOS (2015), doi 10.1186/s13048-015-0161-3",
+    "url": "https://link.springer.com/article/10.1186/s13048-015-0161-3",
+    "region": "Slovenia",
+    "retrieval_status": "Read Methods, Results, Tables 1–2 and competing interests.",
+    "use": "WM-23. Distinguish weight and menstrual frequency.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1694",
+    "title": "Gorczyca et al. Remote lifestyle support in PCOS (2022), doi 10.3389/frph.2022.940945",
+    "url": "https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2022.940945/full",
+    "region": "United States",
+    "retrieval_status": "Read Participant eligibility, Ovulation, Results, Figure 1 and Tables 1–2.",
+    "use": "WM-23. Check LH testing and ovulation inference.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1695",
+    "title": "Tsushima et al. Ketogenic diet and reproductive outcomes in PCOS (2024), doi 10.3389/fnut.2024.1395977",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1395977/full",
+    "region": "United States",
+    "retrieval_status": "Read Methods, sections 3.1–3.5, Tables 1–4 and Discussion.",
+    "use": "WM-23. Examine selection and concurrent treatment.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1696",
+    "title": "Li et al. Dietary protein and appetite (2016), doi 10.3390/nu8020063",
+    "url": "https://www.mdpi.com/2072-6643/8/2/63",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figures 1–4 and 6, Discussion and Acknowledgments.",
+    "use": "WM-32. Separate fullness, hunger and intake.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1697",
+    "title": "Brandl et al. Fibre-enriched foods (2022), doi 10.3389/fnut.2022.816299",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.816299/full",
+    "region": "Germany",
+    "retrieval_status": "Read Figure 1, Tables 1–2, gastrointestinal tolerance and disclosures.",
+    "use": "WM-32. Check fibre intake and weight.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1698",
+    "title": "Deehan et al. Personalised responses to dietary fibre, medRxiv v1, 21 November 2025, doi 10.1101/2025.11.20.25340625",
+    "url": "https://www.medrxiv.org/content/10.1101/2025.11.20.25340625v1.full.pdf",
+    "region": "Adults in a six-week trial",
+    "retrieval_status": "Read Figures 1, 3g, S5a, Perceived satiety and disclosures.",
+    "use": "WM-32. Check satiety across three fibre groups.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1699",
+    "title": "Hendershot et al. Semaglutide in adults with alcohol use disorder (2025)",
+    "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figures 1–3, Limitations and Funding.",
+    "use": "WM-33. Separate laboratory drinking, craving and drinking days.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1700",
+    "title": "Quddos et al. Semaglutide, tirzepatide and alcohol consumption (2023), doi 10.1038/s41598-023-48267-2",
+    "url": "https://www.nature.com/articles/s41598-023-48267-2",
+    "region": "Adult online survey",
+    "retrieval_status": "Read Table 1, Figure 6, TLFB and AUDIT methods, limitations and funding.",
+    "use": "WM-33. Identify self-report and selection limits.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1701",
+    "title": "Cai et al. GLP-1 receptor agonists and risk of substance use disorders (2026), doi 10.1136/bmj-2025-086886",
+    "url": "https://www.bmj.com/content/392/bmj-2025-086886",
+    "region": "United States veterans",
+    "retrieval_status": "Read Protocol 1, Figures 1 and 3, results and funding.",
+    "use": "WM-33. Compare recorded incident diagnoses.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1702",
+    "title": "ClinicalTrials.gov NCT07559500, NIAAA, 28 July 2026 registry update",
+    "url": "https://clinicaltrials.gov/study/NCT07559500",
+    "region": "United States",
+    "retrieval_status": "Read Design, Eligibility and Outcomes.",
+    "use": "WM-33. Track planned endpoints and recruitment.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1703",
+    "title": "FDA Foundayo, orforglipron tablets, December 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s008lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1–2, 5.3, 6.1 and 14.1, Table 7 and notes.",
+    "use": "WM-34. Check indications, tolerability and treatment estimates.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1704",
+    "title": "European Commission. Foundayo product information, EU/1/26/2084, 14 December 2026",
+    "url": "https://ec.europa.eu/health/documents/community-register/2026/20261214171390/anx_171390_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Annex I, sections 4.1–4.2, 4.8, 5.1–5.2 and Tables 3–5 and 8.",
+    "use": "WM-34. Compare formulation and trial populations.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1705",
+    "title": "ACCESS. Aleniglipron phase 2b trial (2026), doi 10.1038/s41591-026-04476-6",
+    "url": "https://www.nature.com/articles/s41591-026-04476-6.pdf",
+    "region": "Adults without diabetes",
+    "retrieval_status": "Read Methods, Results, Figure 3, Table 2 and funding.",
+    "use": "WM-34. Check the placebo-adjusted outcome separately from the within-arm result.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1706",
+    "title": "ACCESS publisher correction, 24 June 2026, doi 10.1038/s41591-026-04532-1",
+    "url": "https://www.nature.com/articles/s41591-026-04532-1",
+    "region": "Adults without diabetes",
+    "retrieval_status": "Read Correction to Figures 3b and 4.",
+    "use": "WM-34. Check the revised figure against the text.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1707",
+    "title": "Dhali et al. GLP-1 receptor agonists and recorded outcomes in chronic pancreatitis, US TriNetX, 2026",
+    "url": "https://www.mdpi.com/2075-4426/16/8/437",
+    "region": "United States",
+    "retrieval_status": "Read sections 2.1–2.4, 3.1–3.2, Table 2 and limitations.",
+    "use": "WM-37. Check the acute event denominator in chronic pancreatitis without diabetes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1708",
+    "title": "Sun et al. Acute pancreatitis after GLP-1 or SGLT2 treatment initiation in type 2 diabetes, TriNetX, 2026",
+    "url": "https://www.mdpi.com/2075-4426/16/9/478",
+    "region": "Multinational",
+    "retrieval_status": "Read sections 2.1–2.5, Figures 2–3 and discussion.",
+    "use": "WM-37. Compare first recorded acute events and biliary subgroups.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1709",
+    "title": "Johansson et al. Symptomatic gallstones and cholecystectomy after two energy-restricted diets, 2014",
+    "url": "https://www.nature.com/articles/ijo201383.pdf",
+    "region": "Sweden",
+    "retrieval_status": "Read Methods, Tables 1–2, Results and Discussion.",
+    "use": "WM-37. Separate the dietary intervention and weight change from medication exposure.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1710",
+    "title": "RFZO Serbia. Current medicine lists, A, A1, B and C",
+    "url": "https://rfzo.rs/osiguranalica/lekovi-info/lekovi-actual",
+    "region": "Serbia",
+    "retrieval_status": "Read the current list links and workbook entries for the six brands and active ingredients.",
+    "use": "WM-36. Compare current reimbursement listings by brand and JKL.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1711",
+    "title": "RFZO Serbia. List A, effective 26 August 2026",
+    "url": "https://rfzo.rs/dokumenta/Lista%20A_primena%20od%2026-08-2026-.xlsx",
+    "region": "Serbia",
+    "retrieval_status": "Read sheet 1, rows 78–80, columns A, F, L–N.",
+    "use": "WM-36. Check Ozempic presentation, eligibility and continuation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1712",
+    "title": "RFZO Serbia. List A1, effective 26 August 2026",
+    "url": "https://rfzo.rs/dokumenta/Lista%20A1_primena%20od%2026-08-2026-.xlsx",
+    "region": "Serbia",
+    "retrieval_status": "Read sheet 1, row 62 and brand search.",
+    "use": "WM-36. Distinguish Lirux from Saxenda.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1713",
+    "title": "ALIMS Serbia. Ozempic 0.5 mg, 3 mL, JKL 0341041",
+    "url": "https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=497427",
+    "region": "Serbia",
+    "retrieval_status": "Read PIS entry, registration 15 September 2026.",
+    "use": "WM-36. Separate the 3 mL presentation from JKL 0341005.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1714",
+    "title": "ALIMS Serbia. Wegovy 0.5 mg, 3 mL, JKL 0341013",
+    "url": "https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=497660",
+    "region": "Serbia",
+    "retrieval_status": "Read PIS entry, decision 2 October 2026.",
+    "use": "WM-36. Check the additional injectable presentation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1715",
+    "title": "ALIMS Serbia. Mounjaro, tirzepatide, May 2025",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/001451357%202024%2059010%20007%20000%20515%20020%2004%20001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read sections 1–3 and 4.1, vial presentation.",
+    "use": "WM-36. Verify adult diabetes and weight indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1716",
+    "title": "ALIMS Serbia. Saxenda, liraglutide, March 2022",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-01692-21-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read sections 1–3 and 4.1.",
+    "use": "WM-36. Identify weight indications by age.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1717",
+    "title": "ALIMS Serbia. Mysimba, naltrexone and bupropion, September 2023",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-03335-22-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read sections 1–3 and 4.1.",
+    "use": "WM-36. Identify the adult weight indication.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1718",
+    "title": "FDA. Wegovy MASH accelerated approval and confirmatory requirements, 15 August 2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s024ltr.pdf",
+    "region": "United States",
+    "retrieval_status": "Read pp. 1–3 and 5–6, requirement 4882-1.",
+    "use": "WM-39. Check clinical outcomes required after accelerated approval.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1719",
+    "title": "ClinicalTrials.gov. ESSENCE, NCT04822181, updated 9 December 2026",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04822181",
+    "region": "Multinational",
+    "retrieval_status": "Read study status, enrolment, design and current primary outcomes.",
+    "use": "WM-39. Track the confirmatory endpoint and distinguish denominators.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1720",
+    "title": "ClinicalTrials.gov. Semaglutide in compensated cirrhosis, NCT03987451, results update 29 May 2024",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT03987451",
+    "region": "Multinational",
+    "retrieval_status": "Read eligibility, study arms, primary outcome, analyses and adverse events.",
+    "use": "WM-39. Assess the separate F4 population.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1721",
+    "title": "Couture et al. Semaglutide and body weight on maintenance haemodialysis, 2025",
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/20543581251324588",
+    "region": "Canada",
+    "retrieval_status": "Read Methods, Figure 1, Tables 1–2, Figure 2 and Discussion.",
+    "use": "WM-40. Compare target weight and treatment persistence at one year.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1722",
+    "title": "Navaux et al. Semaglutide in kidney transplant candidates, 2025",
+    "url": "https://www.frontiersin.org/journals/transplantation/articles/10.3389/frtra.2025.1623096/full",
+    "region": "Belgium",
+    "retrieval_status": "Read Methods, Table 1, Figures 1–2 and Discussion.",
+    "use": "WM-40. Separate weight change, listing and transplant outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1723",
+    "title": "Yugueros et al. Semaglutide, body composition and haemodialysis, 2026",
+    "url": "https://www.mdpi.com/1648-9144/62/2/386",
+    "region": "Spain",
+    "retrieval_status": "Read sections 2–3.2, Tables 1–2, Figure 1 and Discussion.",
+    "use": "WM-40. Distinguish dry weight, bioimpedance and glucose outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1724",
+    "title": "SELECT. Long-term kidney outcomes in adults with overweight or obesity and cardiovascular disease, 2024",
+    "url": "https://www.nature.com/articles/s41591-024-03015-5.pdf",
+    "region": "Multinational",
+    "retrieval_status": "Read Methods, Figure 2, additional kidney outcomes and limitations.",
+    "use": "WM-40. Distinguish albuminuria and kidney replacement outcomes without diabetes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1725",
+    "title": "Cai et al. OHDSI. Semaglutide and ischemic optic neuropathy in type 2 diabetes, 2025",
+    "url": "https://cdn.jamanetwork.com/article-minimal/2830475",
+    "region": "Multinational",
+    "retrieval_status": "Read Outcome and Time at Risk, NAION Incidence, Results, Strengths and Limitations and Article Information.",
+    "use": "WM-41. Compare sensitive and specific case definitions and within-person outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1726",
+    "title": "Heberer et al. Semaglutide and NAION in US veterans with diabetes, 2026",
+    "url": "https://cdn.jamanetwork.com/article-minimal/2844873",
+    "region": "United States",
+    "retrieval_status": "Read Participants and Exposure, Follow-Up and Outcomes, Primary Outcome, Limitations and Article Information.",
+    "use": "WM-41. Distinguish weighted proportions from unweighted person-time rates.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1727",
+    "title": "Breit et al. Eating behaviour and fasting hormones in 4:3 and daily restriction, 2025",
+    "url": "https://www.mdpi.com/2072-6643/17/14/2385",
+    "region": "United States",
+    "retrieval_status": "Read sections 2.2–2.6 and 3.2–3.4, Tables 2–3, Figures 1–2.",
+    "use": "WM-42. Compare behavioural scales with fasting hormones across one year.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1728",
+    "title": "Andersen et al. SWEET. Test drink, appetite ratings and meal intake, 2026",
+    "url": "https://www.mdpi.com/2072-6643/18/6/948",
+    "region": "Denmark",
+    "retrieval_status": "Read sections 2.1–2.3, 3.1–3.5 and Figures 2–6.",
+    "use": "WM-42. Compare ratings and ad libitum meal intake across six months.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1729",
+    "title": "EMA. Wegovy public assessment report EMA/112307/2022, phase 3a safety",
+    "url": "https://www.ema.europa.eu/en/documents/assessment-report/wegovy-epar-public-assessment-report_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read pp. 146, 154 and 171, pancreatitis and pancreatic enzymes.",
+    "use": "WM-43. Separate episodes from affected participants and competing biliary causes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1730",
+    "title": "PANC Study Collaborative. Acute pancreatitis in the UK, 2023",
+    "url": "https://www.research.ed.ac.uk/files/368398452/PANC_Study.pdf",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Methods and Results, p. 5, previous cholecystectomy.",
+    "use": "WM-43. Identify retained stones as a competing explanation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1731",
+    "title": "Verreijen et al. Protein and resistance exercise during weight loss, 2017",
+    "url": "https://research.hva.nl/files/6002846/s12937_017_0229_6.pdf",
+    "region": "Netherlands",
+    "retrieval_status": "Read pp. 1, 3–6, Figure 1, Table 3 and footnotes.",
+    "use": "WM-45. Distinguish interaction estimates from within-group changes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1732",
+    "title": "Kemmler et al. FranSO, whey and electrical stimulation in men with sarcopenic obesity, 2018",
+    "url": "https://link.springer.com/article/10.1186/s12877-018-0759-6",
+    "region": "Germany",
+    "retrieval_status": "Read Methods, Results and Tables 2–4.",
+    "use": "WM-45. Compare body composition in men aged 70 or older.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1733",
+    "title": "Liao et al. Elastic-band exercise in women with sarcopenic obesity, 2018",
+    "url": "https://www.nature.com/articles/s41598-018-20677-7.pdf",
+    "region": "Taiwan",
+    "retrieval_status": "Read Methods, Figure 1, Tables 2–3 and Discussion.",
+    "use": "WM-45. Distinguish chair rises, mobility and muscle mass.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1734",
+    "title": "Suzuki et al. Falls after hospital discharge in adults with type 2 diabetes, 2025",
+    "url": "https://www.nature.com/articles/s41598-025-91101-0.pdf",
+    "region": "Japan",
+    "retrieval_status": "Read pp. 2–3 and 6–7, Table 3, Figure 2 and Discussion.",
+    "use": "WM-45. Check drug class comparisons and interaction.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1735",
+    "title": "FDA. Wegovy cardiovascular outcomes clinical review, NDA 215256/S-011, 2024",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215256Orig1s011.pdf",
+    "region": "United States",
+    "retrieval_status": "Read clinical review pp. 119–124, Tables 47–49.",
+    "use": "WM-46. Distinguish coded event groups from confirmed diagnoses.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1736",
+    "title": "Gu et al. Semaglutide and retained gastric contents at endoscopy, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11996017/pdf/",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Table 1, Figures 1–3 and 6, Results and Discussion.",
+    "use": "WM-46. Separate retained solids from actual aspiration.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1737",
+    "title": "Wright et al. GLP-1 receptor agonists and postoperative aspiration pneumonia, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165584/pdf/",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Table 1, Figure 1 and Discussion, pp. 4090–4092.",
+    "use": "WM-46. Compare seven-day clinical events after selected operations.",
+    "checked_on": "2026-12-28"
   }
 ]

@@ -199,16 +199,16 @@ for _skill in SEARCH_SKILLS:
         'docs/knowledge-search.md', 'knowledge/search-aliases.json',
         'knowledge/source-catalog.json', 'knowledge/clinical/source-use-policy.json']))
 
-# Keep the human-readable bibliography where the skill links to it.
-# The qualified catalog includes all seven medical fields. Other skills can
-# resolve medical:S IDs without a second, unqualified copy of those records.
+# Retain the linked human-readable bibliography. Use the qualified catalog
+# for the same seven medical fields unless a skill needs the raw registry.
 for _skill in MAP:
+    omit = set()
     if _skill not in {'health-explain', 'health-mental-health', 'health-medicine-info', 'health-research'}:
-        omit = {'knowledge/01_SOURCE_MAP.md'}
-        # The intake emergency form has a direct registry integrity check.
-        if _skill != 'health-history-intake' and 'knowledge/source-catalog.json' in MAP[_skill]:
-            omit.add('knowledge/sources.json')
-        MAP[_skill] = [src for src in MAP[_skill] if src not in omit]
+        omit.add('knowledge/01_SOURCE_MAP.md')
+    # Intake checks raw registry integrity. Research keeps the canonical view.
+    if _skill not in {'health-history-intake', 'health-research'} and 'knowledge/source-catalog.json' in MAP[_skill]:
+        omit.add('knowledge/sources.json')
+    MAP[_skill] = [src for src in MAP[_skill] if src not in omit]
 
 
 def search_map(skill):

@@ -5,6 +5,8 @@ description: Help people reason about symptoms and possible diagnoses, check sel
 
 # Health explanations
 
+Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
+
 Address danger before setup, questions, photos, research or records. Use [lay emergency actions](references/EMERGENCY.md) and health-first-aid if available. Exposures and possible overdose can be urgent without symptoms. Recommend urgent local care when indicated and verify emergency numbers.
 
 For setup, first use or updates follow [agent setup](references/agent-setup.md). Explain use without records first. Run [release checks](references/release-check.md) only on request or after routine use with prior opt-in. The [offline helper](scripts/check_release.py) checks eligibility.
@@ -13,7 +15,7 @@ For setup, first use or updates follow [agent setup](references/agent-setup.md).
 
 Reply in the user's language at their level. Include the short [module 19 disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) even on follow-ups. Explain uncertainty and next steps. A disclaimer cannot support a claim.
 
-Read [policy](references/00_KNOWLEDGE_POLICY.md). Choose the relevant section through [clinical navigation](references/CLINICAL_INDEX.md) or [package search](references/knowledge-search.md) (`scripts/knowledge_search.py`, public notes only). Read the selected module section before drawing conclusions. Check [source-use policy](references/source-use-policy.json) before research or contributions. In the [source map](references/01_SOURCE_MAP.md) read Verification order and Search procedure, then only relevant entries by ID or title. Check scope and restrictions even for previously read material.
+Read [policy](references/00_KNOWLEDGE_POLICY.md). Choose the relevant section through [clinical navigation](references/CLINICAL_INDEX.md) or [package search](references/knowledge-search.md) (`scripts/knowledge_search.py`, public notes only). Read the selected module section before drawing conclusions. Check [source-use policy](references/source-use-policy.json) before research or contributions. In the [source map](references/01_SOURCE_MAP.md) read Verification order and Search procedure, then look up only relevant IDs or titles in the [qualified catalog](references/source-catalog.json). Check scope and restrictions even for previously read material.
 
 1. Answer simple questions directly. Never use photos to exclude disease or delay help. They can illustrate nonurgent findings, labels or reports.
 2. Ask only what changes urgency, likely causes or next steps. Consider onset, progression, medicines, allergies, conditions, age and country. Use voluntary non-identifying values and redacted text in the authorized chat. Never request identity, full records or credentials. Keep real cases out of searches.

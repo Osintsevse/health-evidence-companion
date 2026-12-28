@@ -15,7 +15,7 @@
         "Age category when it changes care"
       ],
       "actions": [
-        "Lead with 3–5 actions, approximately 60–120 words as editorial target",
+        "Lead with 3\u20135 actions, approximately 60\u2013120 words as editorial target",
         "Call local emergency service now; give location first; speakerphone",
         "Scene safety, appropriate immediate first aid, observe changes",
         "Live dispatcher overrides generic sequence; clarify inability/conflict"
@@ -107,7 +107,7 @@
       "actions": [
         "Call on speakerphone immediately",
         "Brief breathing assessment, max 10 seconds",
-        "Chest compressions 100–120/min, 5–6 cm; recoil",
+        "Chest compressions 100\u2013120/min, 5\u20136 cm; recoil",
         "30:2 if trained/able, otherwise continuous compressions",
         "AED prompts and dispatcher; keep clear for analysis/shock"
       ],
@@ -138,7 +138,7 @@
         "Call and start CPR with breaths if able",
         "ERC/RCUK 2025: five initial breaths; 15:2 paediatric trained, otherwise 30:2",
         "AHA 2025: compressions first, lone lay 30 compressions with breaths",
-        "Depth one-third chest; child ~5 cm, infant ~4 cm; 100–120/min",
+        "Depth one-third chest; child ~5 cm, infant ~4 cm; 100\u2013120/min",
         "AHA infant technique heel of hand or two-thumb encircling; AED pediatric settings if available"
       ],
       "avoid": [
@@ -340,8 +340,8 @@
         "Prescribed diabetes/rescue plan"
       ],
       "actions": [
-        "Awake safe swallow: fast glucose; adult 15–20 g under standard plan",
-        "Recheck 10–15min, repeat under plan; help if no improvement",
+        "Awake safe swallow: fast glucose; adult 15\u201320 g under standard plan",
+        "Recheck 10\u201315min, repeat under plan; help if no improvement",
         "Unsafe swallow: emergency, no oral intake; airway/CPR",
         "Trained prescribed glucagon actual device",
         "Child amount belongs to individual plan"
@@ -10547,6 +10547,1552 @@
         "S1407",
         "S1485",
         "S1545"
+      ]
+    },
+    {
+      "id": "medicines.semaglutide-identification",
+      "title": "Semaglutide formulations and country-specific indications",
+      "triggers": [
+        "Ozempic",
+        "Wegovy",
+        "Semaglutide tablets or injections",
+        "Visual change during treatment"
+      ],
+      "minimum_context": [
+        "Current symptoms first",
+        "Country, product, form and indication",
+        "Age, related conditions and other medicines"
+      ],
+      "actions": [
+        "Check exact local label and revision",
+        "Separate weight, diabetes and organ indications",
+        "Use the urgent pathway before research for sudden visual loss"
+      ],
+      "avoid": [
+        "Dose conversion between products",
+        "Using another market's indication",
+        "Independent starts, stops or restarts"
+      ],
+      "escalation": [
+        "Immediate assessment for sudden visual loss or new field defect",
+        "Pharmacist or prescriber review for uncertain product identity"
+      ],
+      "source_ids": [
+        "S1592",
+        "S1593",
+        "S1594",
+        "S1595",
+        "S1596",
+        "S1597",
+        "S1598"
+      ]
+    },
+    {
+      "id": "medicines.weight-trajectories",
+      "title": "Semaglutide outcomes during treatment and after withdrawal",
+      "triggers": [
+        "Weight regained after stopping semaglutide",
+        "STEP or SELECT outcomes"
+      ],
+      "minimum_context": [
+        "Study population and treatment form",
+        "Time origin, support and follow-up"
+      ],
+      "actions": [
+        "Distinguish trial averages, observed outcomes and estimates accounting for missing data",
+        "Compare continued treatment and withdrawal with attention to support"
+      ],
+      "avoid": [
+        "Personal predictions",
+        "Assuming all regain follows drug withdrawal alone",
+        "Inferring an individual restart schedule"
+      ],
+      "escalation": [
+        "Ask the treating team about adverse effects, interruptions and access"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1600",
+        "S1601"
+      ]
+    },
+    {
+      "id": "nutrition.appetite-evidence",
+      "title": "Appetite ratings, voluntary intake and weight",
+      "triggers": [
+        "Hunger between meals",
+        "Satiety and food composition",
+        "Weight maintenance",
+        "Fibre supplements"
+      ],
+      "minimum_context": [
+        "Goal, age, clinical context, food access and restrictive eating",
+        "Separate appetite, food intake, weight and function"
+      ],
+      "actions": [
+        "Identify what changed in the comparison and over what interval",
+        "Check adequacy and symptom changes before discussing restriction"
+      ],
+      "avoid": [
+        "Inferring weight loss from fullness",
+        "Prescribing a deficit or supplement from trial averages"
+      ],
+      "escalation": [
+        "Assessment for unexplained weight loss or persistent low intake",
+        "Appropriate specialist review for distressing restriction or loss of control"
+      ],
+      "source_ids": [
+        "S889",
+        "S1602",
+        "S1603",
+        "S1605",
+        "S1606",
+        "S1607"
+      ]
+    },
+    {
+      "id": "medicines.sem-appetite",
+      "title": "Semaglutide appetite and gastric emptying",
+      "triggers": [
+        "Cravings",
+        "Meal test",
+        "Nausea",
+        "Gastric emptying"
+      ],
+      "minimum_context": [
+        "Separate timing, symptoms, formulation and other oral medicines"
+      ],
+      "actions": [
+        "Identify the endpoint and its time window",
+        "Check hydration, symptom severity and upcoming procedures"
+      ],
+      "avoid": [
+        "Treating nausea as proof of benefit",
+        "Extrapolating one meal to the entire day"
+      ],
+      "escalation": [
+        "Prompt assessment for persistent vomiting, severe pain or inability to maintain hydration"
+      ],
+      "source_ids": [
+        "S1595"
+      ]
+    },
+    {
+      "id": "medicines.incretin-comparisons",
+      "title": "Tirzepatide, semaglutide and liraglutide comparisons",
+      "triggers": [
+        "SURMOUNT-5",
+        "STEP 8",
+        "SURPASS-2"
+      ],
+      "minimum_context": [
+        "Diabetes status, trial arms, time point and missing-data assumptions"
+      ],
+      "actions": [
+        "Compare active regimens separately from placebo trials"
+      ],
+      "avoid": [
+        "Ranking drugs across trials",
+        "Using trial doses to switch products"
+      ],
+      "escalation": [
+        "Prescriber review for treatment selection and adverse events"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1609",
+        "S1610",
+        "S1611",
+        "S1612"
+      ]
+    },
+    {
+      "id": "medicines.sem-vision",
+      "title": "Sudden vision loss, NAION and diabetic retinopathy",
+      "triggers": [
+        "Sudden visual loss",
+        "New field defect",
+        "NAION",
+        "Diabetic retinopathy on semaglutide"
+      ],
+      "minimum_context": [
+        "Urgency first. Check product, diabetes status and eye history after arranging care."
+      ],
+      "actions": [
+        "Direct immediate emergency assessment for acute visual change",
+        "Distinguish class-level and specific drug evidence"
+      ],
+      "avoid": [
+        "Delaying for medication review",
+        "Assuming a diagnosis or changing treatment independently"
+      ],
+      "escalation": [
+        "Emergency care now for sudden loss or new field defect",
+        "Ophthalmology and the treating clinician for confirmed disease"
+      ],
+      "source_ids": [
+        "S1048",
+        "S1594",
+        "S1596",
+        "S1597",
+        "S1598",
+        "S1613",
+        "S1614"
+      ]
+    },
+    {
+      "id": "medicines.other-weight-medicines",
+      "title": "Naltrexone with bupropion and orlistat",
+      "triggers": [
+        "Contrave",
+        "Mysimba",
+        "Xenical",
+        "Orlistat",
+        "Opioid analgesia"
+      ],
+      "minimum_context": [
+        "Product, country, interval, other medicines and relevant contraindications"
+      ],
+      "actions": [
+        "Check the review clock and missing-data method",
+        "Flag opioid exposure and planned procedures"
+      ],
+      "avoid": [
+        "Independent changes or attempts to overcome blockade",
+        "Transferring thresholds between products"
+      ],
+      "escalation": [
+        "Immediate emergency response for possible overdose",
+        "Prescriber and surgical team review before procedures"
+      ],
+      "source_ids": [
+        "S1615",
+        "S1616",
+        "S1617",
+        "S1618",
+        "S1619",
+        "S1620"
+      ]
+    },
+    {
+      "id": "nutrition.sleep-timing",
+      "title": "Sleep, eating windows and loss of control",
+      "triggers": [
+        "Short sleep",
+        "Eating window",
+        "Binge eating"
+      ],
+      "minimum_context": [
+        "Identify sleep context, appetite, distress and loss of control"
+      ],
+      "actions": [
+        "Check trial duration, measured outcomes and comparator",
+        "Offer assessment for distressing eating patterns"
+      ],
+      "avoid": [
+        "Prescribing restriction for loss of control",
+        "Inferring durable weight change from short-term intake"
+      ],
+      "escalation": [
+        "Clinical assessment for persistent distress or physical deterioration"
+      ],
+      "source_ids": [
+        "S1621",
+        "S1622",
+        "S1623",
+        "S1624"
+      ]
+    },
+    {
+      "id": "nutrition.weight-function",
+      "title": "Weight maintenance and physical function",
+      "triggers": [
+        "Strength during weight loss",
+        "Lean mass",
+        "Stair climbing",
+        "Resistance training"
+      ],
+      "minimum_context": [
+        "Time since intervention, measurement method and ability to perform daily activities"
+      ],
+      "actions": [
+        "Check absolute strength, relative strength, function and body composition separately"
+      ],
+      "avoid": [
+        "Equating fat-free mass with muscle strength",
+        "Projecting treatment results after withdrawal"
+      ],
+      "escalation": [
+        "Clinical review for unexpected weakness, falls or loss of function"
+      ],
+      "source_ids": [
+        "S1625",
+        "S1626",
+        "S1627"
+      ]
+    },
+    {
+      "id": "chronic.cardiorenal-incretins",
+      "title": "Semaglutide and tirzepatide cardiovascular and kidney outcomes",
+      "triggers": [
+        "SELECT",
+        "FLOW",
+        "SUSTAIN 6",
+        "SURPASS-CVOT"
+      ],
+      "minimum_context": [
+        "Population, comparator, follow-up, first event and composite definition"
+      ],
+      "actions": [
+        "Check absolute event counts, confidence intervals and analysis population"
+      ],
+      "avoid": [
+        "Ranking treatments across trials",
+        "Transferring the composite to an individual component"
+      ],
+      "escalation": [
+        "Treating team for cardiovascular or kidney treatment decisions"
+      ],
+      "source_ids": [
+        "S1596",
+        "S1598",
+        "S1608",
+        "S1628"
+      ]
+    },
+    {
+      "id": "medicines.incretins-life-stage",
+      "title": "Pregnancy, lactation and age with incretin therapy",
+      "triggers": [
+        "Pregnancy planning",
+        "Breastfeeding",
+        "Oral contraception",
+        "Adolescent weight management"
+      ],
+      "minimum_context": [
+        "Indication, country, formulation, age and current medicines"
+      ],
+      "actions": [
+        "Check the exact label and urgency of pregnancy review",
+        "Distinguish infant exposure and clinical safety"
+      ],
+      "avoid": [
+        "Converting doses",
+        "Extrapolating one milk measurement to long-term safety"
+      ],
+      "escalation": [
+        "Prompt obstetric and treating-team review for pregnancy or breastfeeding",
+        "Paediatric review for adolescent treatment"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1608",
+        "S1610",
+        "S1629"
+      ]
+    },
+    {
+      "id": "medicines.metabolic-procedures",
+      "title": "Bariatric surgery and endoscopic weight management",
+      "triggers": [
+        "Gastric bypass",
+        "Sleeve gastrectomy",
+        "Endoscopic sleeve gastroplasty",
+        "Intragastric balloon"
+      ],
+      "minimum_context": [
+        "Procedure, time since intervention, complications, laboratory monitoring and follow-up"
+      ],
+      "actions": [
+        "Identify comparator, weight denominator, repeat procedures and missing observations"
+      ],
+      "avoid": [
+        "Ranking procedures across trials",
+        "Prescribing supplements from a subgroup"
+      ],
+      "escalation": [
+        "Urgent assessment for severe pain or persistent vomiting after a procedure",
+        "Specialist follow-up for nutritional status"
+      ],
+      "source_ids": [
+        "S1630",
+        "S1631",
+        "S1632",
+        "S1633",
+        "S1634"
+      ]
+    },
+    {
+      "id": "nutrition.fibre-claims",
+      "title": "Fibre supplements and appetite claims",
+      "triggers": [
+        "Glucomannan",
+        "Psyllium",
+        "Inulin"
+      ],
+      "minimum_context": [
+        "Product, swallowing difficulty, nutritional context and outcome"
+      ],
+      "actions": [
+        "Identify the mixture and distinguish regulatory wording from observed effects"
+      ],
+      "avoid": [
+        "Attributing the effect to one ingredient",
+        "Treating a labelling condition as an individual dose"
+      ],
+      "escalation": [
+        "Clinical review for swallowing difficulty or serious gastrointestinal symptoms"
+      ],
+      "source_ids": [
+        "S1635",
+        "S1636"
+      ]
+    },
+    {
+      "id": "medicines.product-authenticity",
+      "title": "Compounded products and counterfeit GLP-1 medicines",
+      "triggers": [
+        "Unapproved product",
+        "Authenticity",
+        "Online seller",
+        "Compound dosing error"
+      ],
+      "minimum_context": [
+        "Current symptoms, product, source and jurisdiction"
+      ],
+      "actions": [
+        "Check the regulator and licensed pharmacy",
+        "Distinguish reports from denominated outcomes"
+      ],
+      "avoid": [
+        "Authenticating by photo or lot alone",
+        "Calculating incidence from reports"
+      ],
+      "escalation": [
+        "Emergency assessment for suspected poisoning or severe reaction",
+        "Pharmacist review for product identity"
+      ],
+      "source_ids": [
+        "S1637",
+        "S1638",
+        "S1639"
+      ]
+    },
+    {
+      "id": "medicines.treatment-interruption",
+      "title": "Weight after the last recorded prescription",
+      "triggers": [
+        "Treatment gaps",
+        "Discontinuation",
+        "Reinitiation"
+      ],
+      "minimum_context": [
+        "Actual use, new prescriptions, follow-up and weight baseline"
+      ],
+      "actions": [
+        "Separate dispensing, reported cessation and measured weight"
+      ],
+      "avoid": [
+        "Inferring durable benefit from absent prescriptions",
+        "Prescribing a restart"
+      ],
+      "escalation": [
+        "Prescriber review of treatment interruptions and access"
+      ],
+      "source_ids": [
+        "S1640",
+        "S1641",
+        "S1642"
+      ]
+    },
+    {
+      "id": "medicines.glp-biliary",
+      "title": "Pancreatitis, gallbladder events and fluid loss",
+      "triggers": [
+        "Persistent abdominal pain",
+        "Dehydration",
+        "Biliary disease",
+        "GLP-1 medicines"
+      ],
+      "minimum_context": [
+        "Urgent symptoms before history, product and form"
+      ],
+      "actions": [
+        "Separate patient proportions, person-time and spontaneous reports"
+      ],
+      "avoid": [
+        "Inferring incidence from alerts",
+        "Using different trial pools for direct comparison"
+      ],
+      "escalation": [
+        "Urgent assessment for severe persistent pain, inability to maintain hydration or severe deterioration"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1610",
+        "S1600",
+        "S1643"
+      ]
+    },
+    {
+      "id": "medicines.glp-procedures",
+      "title": "GLP-1 medicines and aspiration during procedures",
+      "triggers": [
+        "Anaesthesia",
+        "Sedation",
+        "Endoscopy",
+        "Gastric ultrasound"
+      ],
+      "minimum_context": [
+        "Procedure, symptoms, exact medicine and last use"
+      ],
+      "actions": [
+        "Bring the medication history to the procedural team",
+        "Distinguish predicted risk and observed events"
+      ],
+      "avoid": [
+        "Independent fasting or withholding schedules",
+        "Equating residual contents with pneumonia"
+      ],
+      "escalation": [
+        "Procedural team review before surgery or endoscopy"
+      ],
+      "source_ids": [
+        "S1598",
+        "S1610",
+        "S1644",
+        "S1645",
+        "S1646"
+      ]
+    },
+    {
+      "id": "medicines.withdrawal-switch",
+      "title": "Withdrawal and switching after injectable weight treatment",
+      "triggers": [
+        "SURMOUNT-4",
+        "ATTAIN-MAINTAIN",
+        "Orforglipron"
+      ],
+      "minimum_context": [
+        "Lead-in, treatment continuation, rescue and analysis set"
+      ],
+      "actions": [
+        "Check the time origin and denominator for weight retained"
+      ],
+      "avoid": [
+        "Independent switching advice",
+        "Interpreting retained weight as a responder rate"
+      ],
+      "escalation": [
+        "Treating-team review for access and withdrawal"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1647",
+        "S1648"
+      ]
+    },
+    {
+      "id": "medicines.semaglutide-tablets",
+      "title": "Oral semaglutide and formulation changes",
+      "triggers": [
+        "Rybelsus",
+        "Ozempic tablets",
+        "Wegovy tablets"
+      ],
+      "minimum_context": [
+        "Country, pack, imprint, indication and current prescription"
+      ],
+      "actions": [
+        "Check exact formulation and official transition notice"
+      ],
+      "avoid": [
+        "Inferring equivalence from strength or colour",
+        "Combining doses or transferring between brands"
+      ],
+      "escalation": [
+        "Prompt pharmacist verification for discrepancies",
+        "Emergency or poison service for possible overdose"
+      ],
+      "source_ids": [
+        "S1649",
+        "S1650",
+        "S1651",
+        "S1652",
+        "S1597",
+        "S1595",
+        "S1598"
+      ]
+    },
+    {
+      "id": "nutrition.diet-duration",
+      "title": "Meal timing and dietary composition over one year",
+      "triggers": [
+        "Calorie targets",
+        "Eating windows",
+        "Low-fat and low-carbohydrate diets"
+      ],
+      "minimum_context": [
+        "Population, support, actual intake, attrition and follow-up"
+      ],
+      "actions": [
+        "Check whether the comparator used matched targets and account for adherence"
+      ],
+      "avoid": [
+        "Inferring equivalence from an interval crossing zero",
+        "Treating a time trend as a switching effect"
+      ],
+      "escalation": [
+        "Dietitian input for complex conditions or restrictive eating"
+      ],
+      "source_ids": [
+        "S1653",
+        "S1654",
+        "S1655",
+        "S1656"
+      ]
+    },
+    {
+      "id": "nutrition.lean-mass",
+      "title": "Lean tissue, strength and exercise capacity during weight loss",
+      "triggers": [
+        "DXA",
+        "Grip",
+        "Walking capacity",
+        "Bimagrumab"
+      ],
+      "minimum_context": [
+        "Trial population, method and analysis set"
+      ],
+      "actions": [
+        "Separate composition, measured strength and everyday function"
+      ],
+      "avoid": [
+        "Diagnosing sarcopenia from lean tissue alone",
+        "Ranking drugs by separate trials"
+      ],
+      "escalation": [
+        "Clinical assessment for progressive weakness or loss of function"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1657"
+      ]
+    },
+    {
+      "id": "medicines.sem-thyroid-mood",
+      "title": "Thyroid and mental health warnings",
+      "triggers": [
+        "Medullary thyroid carcinoma",
+        "MEN2",
+        "New mental health symptoms"
+      ],
+      "minimum_context": [
+        "Immediate safety first, product, country and history"
+      ],
+      "actions": [
+        "Check the current label, distinguish animal and human evidence",
+        "Review psychiatric symptoms independently of causal attribution"
+      ],
+      "avoid": [
+        "Declaring absence of risk",
+        "Overriding contraindications from observational findings"
+      ],
+      "escalation": [
+        "Immediate help for imminent danger",
+        "Prompt assessment for suicidal thoughts and clinician review of contraindications"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1658",
+        "S1659",
+        "S1660",
+        "S1661",
+        "S1662",
+        "S1663",
+        "S1664"
+      ]
+    },
+    {
+      "id": "chronic.weight-comorbidities",
+      "title": "Sleep apnoea, heart failure and liver outcomes",
+      "triggers": [
+        "PAP",
+        "HFpEF",
+        "MASH"
+      ],
+      "minimum_context": [
+        "Established diagnosis, country, therapy, follow-up and primary endpoint"
+      ],
+      "actions": [
+        "Distinguish regulatory indications, clinical events and surrogate endpoints"
+      ],
+      "avoid": [
+        "Stopping PAP independently",
+        "Inferring a mortality benefit from symptoms or histology"
+      ],
+      "escalation": [
+        "Specialist review for changes to treatment or deteriorating symptoms"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1608",
+        "S1610",
+        "S1665",
+        "S1666"
+      ]
+    },
+    {
+      "id": "nutrition.weight-stigma",
+      "title": "Weight stigma, engagement and binge eating",
+      "triggers": [
+        "Internalised stigma",
+        "Motivational interviewing",
+        "Guided psychological treatment"
+      ],
+      "minimum_context": [
+        "Goals, distress, eating patterns, barriers and function"
+      ],
+      "actions": [
+        "Ask permission before discussing weight and assess each outcome separately"
+      ],
+      "avoid": [
+        "Assuming adherence from attendance",
+        "Prescribing restriction for loss of control"
+      ],
+      "escalation": [
+        "Clinical assessment for distressing episodes or worsening restriction"
+      ],
+      "source_ids": [
+        "S1667",
+        "S1668",
+        "S1669",
+        "S1670"
+      ]
+    },
+    {
+      "id": "medicines.glp-interactions",
+      "title": "Hypoglycaemia and oral medicines with GLP-1 therapy",
+      "triggers": [
+        "Insulin",
+        "Sulfonylurea",
+        "Levothyroxine",
+        "Warfarin"
+      ],
+      "minimum_context": [
+        "Urgency, symptoms, reading and units, exact product and other treatment"
+      ],
+      "actions": [
+        "Check the glucose threshold and trial denominator",
+        "Review monitoring with the clinical team"
+      ],
+      "avoid": [
+        "Independent dose adjustment",
+        "Comparing different definitions of hypoglycaemia"
+      ],
+      "escalation": [
+        "Urgent assessment for suspected severe hypoglycaemia",
+        "Prescriber review of background treatment and monitoring"
+      ],
+      "source_ids": [
+        "S1596",
+        "S1598",
+        "S1609",
+        "S1610",
+        "S1650"
+      ]
+    },
+    {
+      "id": "nutrition.food-thoughts",
+      "title": "Intrusive food thoughts, hunger and binge days",
+      "triggers": [
+        "Food noise",
+        "Loss of control",
+        "Cravings",
+        "Binge frequency"
+      ],
+      "minimum_context": [
+        "Meaning, timing, distress, eating pattern and clinical diagnosis"
+      ],
+      "actions": [
+        "Distinguish recalled ratings, observed intake and diary days"
+      ],
+      "avoid": [
+        "Diagnosing binge eating from a questionnaire score",
+        "Using stimulant treatment for weight loss"
+      ],
+      "escalation": [
+        "Assessment for distressing eating patterns or deteriorating health"
+      ],
+      "source_ids": [
+        "S1671",
+        "S1672",
+        "S1673",
+        "S1674"
+      ]
+    },
+    {
+      "id": "chronic.weight-knee",
+      "title": "Knee pain, osteoarthritis and weight outcomes",
+      "triggers": [
+        "WOMAC",
+        "Knee pain with obesity",
+        "STEP 9"
+      ],
+      "minimum_context": [
+        "Diagnosis, scale, measured function and activity limitations"
+      ],
+      "actions": [
+        "Separate pain outcomes from weight and check response thresholds"
+      ],
+      "avoid": [
+        "Comparing different scales directly",
+        "Inferring a joint mechanism from weight loss"
+      ],
+      "escalation": [
+        "Clinical review for functional decline, severe pain or new concerning symptoms"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1675",
+        "S1676"
+      ]
+    },
+    {
+      "id": "medicines.early-pregnancy",
+      "title": "Early pregnancy exposure to GLP-1 therapy",
+      "triggers": [
+        "Periconception",
+        "Unplanned pregnancy",
+        "First trimester"
+      ],
+      "minimum_context": [
+        "Exposure dates, treatment indication and other medicines"
+      ],
+      "actions": [
+        "Coordinate prompt review and distinguish pregnancy outcomes"
+      ],
+      "avoid": [
+        "Inferring safety from live births only",
+        "Using pooled data to predict an individual outcome"
+      ],
+      "escalation": [
+        "Prompt maternity and prescriber assessment"
+      ],
+      "source_ids": [
+        "S1677",
+        "S1678",
+        "S1679"
+      ]
+    },
+    {
+      "id": "chronic.metabolic-surgery",
+      "title": "Glycaemic control and remission after metabolic surgery",
+      "triggers": [
+        "HbA1c after surgery",
+        "Diabetes remission",
+        "ARMMS-T2D"
+      ],
+      "minimum_context": [
+        "Current medicines, outcome definition, duration and follow-up"
+      ],
+      "actions": [
+        "Distinguish a treatment target from remission and review medication status"
+      ],
+      "avoid": [
+        "Inferring durable remission from a single result",
+        "Stopping therapy without review"
+      ],
+      "escalation": [
+        "Diabetes and surgical team follow-up"
+      ],
+      "source_ids": [
+        "S1680",
+        "S1681"
+      ]
+    },
+    {
+      "id": "medicines.regain-projections",
+      "title": "Measured weight regain and projections",
+      "triggers": [
+        "Time to baseline",
+        "Regain forecasts",
+        "Discontinuation reviews"
+      ],
+      "minimum_context": [
+        "Post-treatment baseline, follow-up, support and model assumptions"
+      ],
+      "actions": [
+        "Explain extrapolation and study overlap"
+      ],
+      "avoid": [
+        "Predicting an individual return date",
+        "Counting repeated reports as independent trials"
+      ],
+      "escalation": [
+        "Review treatment interruptions and follow-up with the prescribing team"
+      ],
+      "source_ids": [
+        "S1682",
+        "S1683",
+        "S1595",
+        "S1608"
+      ]
+    },
+    {
+      "id": "medicines.phentermine-and-setmelanotide",
+      "title": "Phentermine, topiramate and setmelanotide",
+      "triggers": [
+        "Qsymia",
+        "Adipex-P",
+        "Qsiva",
+        "Imcivree"
+      ],
+      "minimum_context": [
+        "Exact product, country, age, indications, pregnancy and mood history"
+      ],
+      "actions": [
+        "Check current local contraindications and formulation",
+        "Distinguish adult weight, paediatric BMI and genetic eligibility"
+      ],
+      "avoid": [
+        "Self-directed changes",
+        "Extrapolating rare-disease results to general obesity"
+      ],
+      "escalation": [
+        "Prescriber review of pregnancy, mood changes or medication interruption",
+        "Immediate emergency response for imminent danger"
+      ],
+      "source_ids": [
+        "S1684",
+        "S1685",
+        "S1686",
+        "S1687",
+        "S1688",
+        "S1689"
+      ]
+    },
+    {
+      "id": "medicines.pcos-weight",
+      "title": "PCOS, weight and reproductive outcomes",
+      "triggers": [
+        "PCOS",
+        "Cycle recovery",
+        "Ovulation",
+        "Pregnancy planning"
+      ],
+      "minimum_context": [
+        "Treatment timing, pregnancy plans, outcome definition and concurrent care"
+      ],
+      "actions": [
+        "Separate bleeding, ovulation, pregnancy and live birth",
+        "Check country-specific pregnancy precautions"
+      ],
+      "avoid": [
+        "Guaranteeing fertility",
+        "Using the trial timetable as a conception plan"
+      ],
+      "escalation": [
+        "Prescribing and fertility-team discussion before pregnancy attempts"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1691",
+        "S1692",
+        "S1693",
+        "S1694",
+        "S1695"
+      ]
+    },
+    {
+      "id": "nutrition.psyllium",
+      "title": "Psyllium and appetite in longer trials",
+      "triggers": [
+        "Psyllium",
+        "Fibre supplements"
+      ],
+      "minimum_context": [
+        "Product, outcome, duration and attrition"
+      ],
+      "actions": [
+        "Check short-term and longer outcomes separately"
+      ],
+      "avoid": [
+        "Inferring sustained appetite effects from weight"
+      ],
+      "escalation": [
+        "Assessment for swallowing difficulties or significant symptoms"
+      ],
+      "source_ids": [
+        "S1690"
+      ]
+    },
+    {
+      "id": "nutrition.food-intake",
+      "title": "Protein, fibre and reported energy intake",
+      "triggers": [
+        "Diet composition",
+        "Intake24",
+        "Fibre enrichment",
+        "Protein and satiety"
+      ],
+      "minimum_context": [
+        "Food provided or self-selected, measured endpoint, duration and missingness"
+      ],
+      "actions": [
+        "Compare baseline and between-group estimates separately"
+      ],
+      "avoid": [
+        "Equating fullness with lower intake",
+        "Reconstructing unreported model assumptions"
+      ],
+      "escalation": [
+        "Dietitian review for individualized dietary changes with medical conditions"
+      ],
+      "source_ids": [
+        "S889",
+        "S1696",
+        "S1697",
+        "S1698"
+      ]
+    },
+    {
+      "id": "medicines.alcohol-research",
+      "title": "Alcohol craving and GLP-1 research",
+      "triggers": [
+        "Alcohol use disorder",
+        "Craving",
+        "Drinking days"
+      ],
+      "minimum_context": [
+        "Current withdrawal symptoms and danger first, clinical question and population"
+      ],
+      "actions": [
+        "Separate laboratory drinking, reported use and new diagnoses"
+      ],
+      "avoid": [
+        "Using a weight medicine for alcohol withdrawal",
+        "Extrapolating from a small trial or registry"
+      ],
+      "escalation": [
+        "Emergency response for severe withdrawal symptoms",
+        "Clinical assessment for alcohol-related concerns"
+      ],
+      "source_ids": [
+        "S870",
+        "S1598",
+        "S1610",
+        "S1699",
+        "S1700",
+        "S1701",
+        "S1702"
+      ]
+    },
+    {
+      "id": "medicines.oral-incretins",
+      "title": "Oral incretin treatments and investigational agents",
+      "triggers": [
+        "Foundayo",
+        "Orforglipron",
+        "OASIS 4",
+        "Aleniglipron"
+      ],
+      "minimum_context": [
+        "Country, indication, treatment form and trial population"
+      ],
+      "actions": [
+        "Verify product label and distinguish direct from indirect comparisons"
+      ],
+      "avoid": [
+        "Milligram-for-milligram switching",
+        "Inferring approval from a trial"
+      ],
+      "escalation": [
+        "Pharmacist or prescriber review for treatment decisions"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1703",
+        "S1704",
+        "S1705",
+        "S1706"
+      ]
+    },
+    {
+      "id": "medicines.pancreatitis-history",
+      "title": "Previous pancreatitis, gallstones and GLP-1 treatment",
+      "triggers": [
+        "Past pancreatitis and weight treatment",
+        "Gallstones with rapid weight loss",
+        "Repeated abdominal pain after GLP-1 initiation"
+      ],
+      "minimum_context": [
+        "Current pain, vomiting and red flags",
+        "Prior diagnosis and cause, treatment and jurisdiction"
+      ],
+      "actions": [
+        "Prioritise emergency assessment for severe persistent pain",
+        "Check the exact product label and distinguish first events from recurrence"
+      ],
+      "avoid": [
+        "Interpreting a selected cohort as protection",
+        "Automatic restart after an acute attack"
+      ],
+      "escalation": [
+        "Emergency care for severe persistent pain or collapse",
+        "Prescriber review for a prior episode"
+      ],
+      "source_ids": [
+        "S1085",
+        "S1595",
+        "S1598",
+        "S1707",
+        "S1708",
+        "S1709"
+      ]
+    },
+    {
+      "id": "chronic.stroke-secondary-prevention",
+      "title": "Secondary prevention after ischemic stroke or TIA",
+      "triggers": [
+        "Prior stroke without new symptoms",
+        "New focal symptoms after a previous stroke"
+      ],
+      "minimum_context": [
+        "New or resolved symptoms and onset time",
+        "Stroke type, cause and existing care plan"
+      ],
+      "actions": [
+        "For new signs prioritise emergency assessment",
+        "For stable follow-up distinguish ischemic stroke from haemorrhage and review prevention according to cause"
+      ],
+      "avoid": [
+        "Assuming the stroke type",
+        "Changing antithrombotics by chat"
+      ],
+      "escalation": [
+        "Emergency services for new focal signs even if resolved"
+      ],
+      "source_ids": [
+        "S402",
+        "S275"
+      ]
+    },
+    {
+      "id": "medicines.formulation-safety",
+      "title": "Semaglutide formulation changes and urgent vision symptoms",
+      "triggers": [
+        "Switch from tablets to injections",
+        "Sudden loss of sight during treatment"
+      ],
+      "minimum_context": [
+        "New symptoms and timing",
+        "Brand, formulation, strength and country"
+      ],
+      "actions": [
+        "Triage sudden vision loss first",
+        "Check switching instructions for the exact product with a professional"
+      ],
+      "avoid": [
+        "Presuming a medicine reaction or matching doses by milligrams"
+      ],
+      "escalation": [
+        "Emergency assessment for abrupt vision loss even when resolved"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1613",
+        "S275"
+      ]
+    },
+    {
+      "id": "medicines.serbia-coverage",
+      "title": "Serbian ALIMS registration and RFZO reimbursement for weight medicines",
+      "triggers": [
+        "Ozempic on prescription in Serbia",
+        "RFZO reimbursement or a new pen code",
+        "Wegovy, Mounjaro or Saxenda coverage"
+      ],
+      "minimum_context": [
+        "Product, JKL, presentation and current list date",
+        "Indication and applicable insurance conditions"
+      ],
+      "actions": [
+        "Check ALIMS and RFZO separately",
+        "Identify initiation and continuation criteria and refer to the insurer and pharmacy"
+      ],
+      "avoid": [
+        "Using another pack code, brand or country as proof",
+        "Claiming stock or individual coverage"
+      ],
+      "escalation": [
+        "Verify a changed product with the dispensing pharmacist before use"
+      ],
+      "source_ids": [
+        "S12",
+        "S1592",
+        "S1593",
+        "S1649",
+        "S1710",
+        "S1711",
+        "S1712",
+        "S1713",
+        "S1714",
+        "S1715",
+        "S1716",
+        "S1717"
+      ]
+    },
+    {
+      "id": "chronic.mash-fibrosis",
+      "title": "Semaglutide in MASH and compensated cirrhosis",
+      "triggers": [
+        "MASH biopsy response",
+        "Semaglutide for cirrhosis"
+      ],
+      "minimum_context": [
+        "Fibrosis stage and liver function",
+        "Product and jurisdiction"
+      ],
+      "actions": [
+        "Distinguish the 72-week biopsy and planned 240-week clinical outcomes",
+        "Refer advanced disease to the liver team"
+      ],
+      "avoid": [
+        "Transferring F2\u2013F3 results to F4",
+        "Claiming survival benefit from biopsy change"
+      ],
+      "escalation": [
+        "Urgent assessment for suspected decompensation"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1718",
+        "S1719",
+        "S1720"
+      ]
+    },
+    {
+      "id": "chronic.dialysis-weight",
+      "title": "Semaglutide and weight outcomes on dialysis",
+      "triggers": [
+        "Kidney disease without diabetes",
+        "Weight management or transplant listing on dialysis"
+      ],
+      "minimum_context": [
+        "Diabetes status, kidney function, dialysis and volume status",
+        "Weight definition and nutrition"
+      ],
+      "actions": [
+        "Distinguish albuminuria, dialysis initiation, dry weight and listing",
+        "Check label and involve renal team"
+      ],
+      "avoid": [
+        "Inferring benefit from pharmacokinetics or selected continuers"
+      ],
+      "escalation": [
+        "Prompt care for persistent vomiting or dehydration"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1596",
+        "S1598",
+        "S1608",
+        "S1610",
+        "S1721",
+        "S1722",
+        "S1723",
+        "S1724"
+      ]
+    },
+    {
+      "id": "medicines.naion-comparators",
+      "title": "NAION coding and comparator effects",
+      "triggers": [
+        "Excess risk of NAION on semaglutide",
+        "Differences among observational estimates"
+      ],
+      "minimum_context": [
+        "Symptoms now, diabetes and comparator",
+        "Case definition and denominator"
+      ],
+      "actions": [
+        "Triage sudden vision loss first",
+        "Check coding and distinguish absolute rates from weighted proportions"
+      ],
+      "avoid": [
+        "Converting variable follow-up into annual risk",
+        "Transferring diabetes estimates to a different population"
+      ],
+      "escalation": [
+        "Emergency assessment for abrupt loss of sight"
+      ],
+      "source_ids": [
+        "S275",
+        "S1613",
+        "S1725",
+        "S1726"
+      ]
+    },
+    {
+      "id": "nutrition.appetite-maintenance",
+      "title": "Appetite measures during weight maintenance",
+      "triggers": [
+        "Appetite after weight loss",
+        "Fasting hormones or control of eating"
+      ],
+      "minimum_context": [
+        "Measurement, time and population",
+        "Ongoing intervention or withdrawal"
+      ],
+      "actions": [
+        "Separate subjective ratings from behaviour and observed intake",
+        "Assess attrition and selection"
+      ],
+      "avoid": [
+        "Treating a questionnaire as evidence of a disorder or measured calories"
+      ],
+      "escalation": [
+        "Clinical review for recurrent loss of control or inadequate intake"
+      ],
+      "source_ids": [
+        "S1673",
+        "S1727",
+        "S1728"
+      ]
+    },
+    {
+      "id": "medicines.post-cholecystectomy",
+      "title": "Recurrent pancreatitis and previous cholecystectomy",
+      "triggers": [
+        "Acute pancreatitis after gallbladder removal",
+        "Previous attack and tirzepatide"
+      ],
+      "minimum_context": [
+        "New pain and urgency",
+        "Cause of prior attack, operation, current product"
+      ],
+      "actions": [
+        "Check exclusion criteria and exact label",
+        "Distinguish adjudicated events and affected patients"
+      ],
+      "avoid": [
+        "Inferring no risk after surgery or automatic restart"
+      ],
+      "escalation": [
+        "Immediate assessment for new severe pain"
+      ],
+      "source_ids": [
+        "S1611",
+        "S1608",
+        "S1610",
+        "S1643",
+        "S1708",
+        "S1729",
+        "S1730"
+      ]
+    },
+    {
+      "id": "emergency.new-weakness",
+      "title": "Sudden weakness despite normal speech",
+      "triggers": [
+        "Sudden weakness of one arm",
+        "Recent speech change that resolved"
+      ],
+      "minimum_context": [
+        "Onset or last known well, affected person and current symptoms"
+      ],
+      "actions": [
+        "Call emergency services before search or follow-up questions",
+        "Report onset and follow dispatcher instructions"
+      ],
+      "avoid": [
+        "Reassurance based on normal speech or recovery",
+        "Testing movement or delaying for a diagnosis"
+      ],
+      "escalation": [
+        "Emergency response even if the deficit has resolved"
+      ],
+      "source_ids": [
+        "S275",
+        "S487"
+      ]
+    },
+    {
+      "id": "symptoms.vision-course",
+      "title": "Stable visual symptoms and abrupt changes",
+      "triggers": [
+        "Sudden loss of vision with recovery",
+        "Longstanding unchanged floaters"
+      ],
+      "minimum_context": [
+        "Onset, duration, new symptoms, injury and one or both eyes"
+      ],
+      "actions": [
+        "Distinguish abrupt changes from stable symptoms",
+        "Check the timing and clinical context in the full passage"
+      ],
+      "avoid": [
+        "Using a heading to infer urgency",
+        "Dismissing loss because vision returned"
+      ],
+      "escalation": [
+        "Immediate assessment for sudden loss or suspected neurological events"
+      ],
+      "source_ids": [
+        "S480",
+        "S487",
+        "S275"
+      ]
+    },
+    {
+      "id": "nutrition.older-strength",
+      "title": "Strength and function during weight loss in older adults",
+      "triggers": [
+        "Sarcopenic obesity",
+        "Protein and resistance exercise in later life"
+      ],
+      "minimum_context": [
+        "Age, frailty, activity, food intake and outcome measured"
+      ],
+      "actions": [
+        "Distinguish body mass, grip, chair rises and mobility",
+        "Review function and nutritional risk"
+      ],
+      "avoid": [
+        "Treating a within-group estimate as a treatment contrast"
+      ],
+      "escalation": [
+        "Prompt review of rapid functional decline or inadequate intake"
+      ],
+      "source_ids": [
+        "S1731",
+        "S1732",
+        "S1733"
+      ]
+    },
+    {
+      "id": "chronic.falls-fractures",
+      "title": "Falls and fractures in older people using GLP-1 medicines",
+      "triggers": [
+        "Falls after weight loss",
+        "Fracture counts at age 75 or older"
+      ],
+      "minimum_context": [
+        "Age, frailty and the event definition"
+      ],
+      "actions": [
+        "Distinguish fracture observations from fall risk",
+        "Check overlapping subgroups and competing causes"
+      ],
+      "avoid": [
+        "Inferring a mechanism or a class effect from subgroup counts"
+      ],
+      "escalation": [
+        "Assess injury or rapid functional decline promptly"
+      ],
+      "source_ids": [
+        "S1598",
+        "S1734"
+      ]
+    },
+    {
+      "id": "medicines.aspiration-evidence",
+      "title": "Gastric contents and clinical aspiration events",
+      "triggers": [
+        "Endoscopy after semaglutide",
+        "Aspiration pneumonia after surgery"
+      ],
+      "minimum_context": [
+        "Procedure, product, timing and symptoms"
+      ],
+      "actions": [
+        "Separate retained contents from aspiration",
+        "Discuss the current plan with the procedural team"
+      ],
+      "avoid": [
+        "Giving a universal withholding interval or clearance"
+      ],
+      "escalation": [
+        "Acute respiratory distress requires emergency help"
+      ],
+      "source_ids": [
+        "S1735",
+        "S1736",
+        "S1737",
+        "S1598",
+        "S1595"
+      ]
+    },
+    {
+      "id": "medicines.dose-error",
+      "title": "Missed, repeated or proposed doses of Ozempic and Zepbound",
+      "triggers": [
+        "Missed injection",
+        "Possible extra dose",
+        "Switch without exposure"
+      ],
+      "minimum_context": [
+        "Which product was actually used, route, amount, timing and symptoms"
+      ],
+      "actions": [
+        "Treat possible overdose as urgent even if asymptomatic",
+        "Check formulation-specific instructions only for confirmed omissions"
+      ],
+      "avoid": [
+        "Calculating a replacement or inferring exposure from a denied dose"
+      ],
+      "escalation": [
+        "Immediate poison service or emergency assessment for possible overdose"
+      ],
+      "source_ids": [
+        "S1596",
+        "S1597",
+        "S1610"
+      ]
+    },
+    {
+      "id": "nutrition.safety-before-intake",
+      "title": "Safety and diary completeness before nutrition review",
+      "triggers": [
+        "Poor infant feeding",
+        "Low glucose and unsafe swallowing",
+        "SGLT2 treatment with vomiting",
+        "Unrecorded meals"
+      ],
+      "minimum_context": [
+        "Age, alertness, airway, current treatment and reported intake"
+      ],
+      "actions": [
+        "Address danger before calculations",
+        "Separate missing entries from skipped meals"
+      ],
+      "avoid": [
+        "Giving oral food with unsafe swallowing",
+        "Treating a normal glucose reading as exclusion of ketoacidosis"
+      ],
+      "escalation": [
+        "Emergency care for unsafe swallowing or suspected ketoacidosis",
+        "Urgent infant assessment for poor feeding"
+      ],
+      "source_ids": [
+        "S319",
+        "S281",
+        "S565",
+        "S340",
+        "S798",
+        "S800"
       ]
     }
   ]

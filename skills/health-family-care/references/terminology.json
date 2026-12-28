@@ -2401,6 +2401,51 @@
         "\u043f\u0430\u0434\u0435\u043d\u0438\u044f \u0438\u0437 \u043e\u043a\u043e\u043d"
       ],
       "limits": "Find the topic only. Verify age, clinical context and current warning signs."
+    },
+    {
+      "domain": "medicines",
+      "english": [
+        "semaglutide"
+      ],
+      "serbian_latin": [
+        "semaglutid"
+      ],
+      "russian": [
+        "\u0441\u0435\u043c\u0430\u0433\u043b\u0443\u0442\u0438\u0434"
+      ],
+      "id": "medicines.semaglutide",
+      "limits": "Check brand, country, formulation and indication separately."
+    },
+    {
+      "domain": "nutrition",
+      "english": [
+        "satiety",
+        "fullness"
+      ],
+      "serbian_latin": [
+        "sitost"
+      ],
+      "russian": [
+        "\u0441\u044b\u0442\u043e\u0441\u0442\u044c",
+        "\u043d\u0430\u0441\u044b\u0449\u0435\u043d\u0438\u0435"
+      ],
+      "id": "nutrition.satiety",
+      "limits": "Subjective appetite measures are not estimates of dietary intake."
+    },
+    {
+      "domain": "nutrition",
+      "english": [
+        "weight regain"
+      ],
+      "serbian_latin": [
+        "vra\u0107anje kilograma"
+      ],
+      "russian": [
+        "\u0432\u043e\u0437\u0432\u0440\u0430\u0442 \u0432\u0435\u0441\u0430",
+        "\u043f\u043e\u0432\u0442\u043e\u0440\u043d\u044b\u0439 \u043d\u0430\u0431\u043e\u0440 \u0432\u0435\u0441\u0430"
+      ],
+      "id": "nutrition.weight_regain",
+      "limits": "Check baseline, follow-up interval and treatment exposure."
     }
   ]
 }

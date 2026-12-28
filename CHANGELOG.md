@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.24.0 - Unreleased
+
+- Keep 49 weight and appetite questions open with preliminary reviews, source limits and next checks.
+- Expand evidence on incretin medicines, complications, food intake, activity and treatment alternatives. Distinguish Serbian registration, reimbursement and availability.
+- Improve emergency routing, medication error checks, food diary review and multilingual retrieval. Add synthetic cases and claim locators.
+- Keep the full source map in health-research and use the qualified catalog for source lookup in three other packaged skills.
+
 ## 0.23.1 - Unreleased
 
 - Keep DER-1, DEV-2 and BIL-3 open with dated preliminary reviews, source links and questions for the next search.

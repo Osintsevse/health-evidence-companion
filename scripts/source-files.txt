@@ -788,7 +788,6 @@ skills/health-explain/references/search-aliases.json
 skills/health-explain/references/source-catalog.json
 skills/health-explain/references/source-review.json
 skills/health-explain/references/source-use-policy.json
-skills/health-explain/references/sources.json
 skills/health-explain/references/terminology.json
 skills/health-explain/scripts/check_release.py
 skills/health-explain/scripts/knowledge_search.py
@@ -1176,7 +1175,6 @@ skills/health-medicine-info/references/search-aliases.json
 skills/health-medicine-info/references/source-catalog.json
 skills/health-medicine-info/references/source-review.json
 skills/health-medicine-info/references/source-use-policy.json
-skills/health-medicine-info/references/sources.json
 skills/health-medicine-info/references/terminology.json
 skills/health-medicine-info/scripts/knowledge_search.py
 skills/health-mental-health/SKILL.md
@@ -1289,7 +1287,6 @@ skills/health-mental-health/references/search-aliases.json
 skills/health-mental-health/references/source-catalog.json
 skills/health-mental-health/references/source-review.json
 skills/health-mental-health/references/source-use-policy.json
-skills/health-mental-health/references/sources.json
 skills/health-mental-health/references/terminology.json
 skills/health-mental-health/scripts/knowledge_search.py
 skills/health-nutrition/SKILL.md

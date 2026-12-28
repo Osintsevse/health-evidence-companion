@@ -157,6 +157,63 @@ Begin with the relevant decision: improve measurement, obtain confirmation, clar
 
 The final action should be concrete and limited: use the verified measurement method; retain the diary; bring exact products; contact the correct service; or ask the coordinator to reconcile conflicting instructions. Avoid promises that a chronic condition will reverse, that a genetic finding will cause disease, or that an advertised treatment will prevent all events. Current guidance is dated and regional; explain when a newer source was found but could not be fully inspected or legally reused.
 
+## Cardiovascular and kidney outcomes with semaglutide and tirzepatide
+
+Compare the population, first event counted, comparator and follow-up. A difference in weight does not establish a difference in organ outcomes. These trials cannot rank the two medicines for cardiovascular or renal protection.
+
+- **SELECT.** In adults aged at least 45 with established cardiovascular disease, BMI at least 27 and no diabetes, first cardiovascular death, nonfatal infarction or nonfatal stroke occurred in 569/8,803 (6.5%) with injectable semaglutide and 701/8,801 (8.0%) with placebo over a median 41.8 months. Hazard ratio 0.80 (95% CI 0.72–0.90). Superiority for cardiovascular death alone was not established. Trial completion was 96.9%, despite permanent drug discontinuation in 31% and 27%. [S1598, Table 6]
+- **SUSTAIN 6 and FLOW.** In SUSTAIN 6, first major cardiovascular events occurred in 108/1,648 versus 146/1,649 with pooled semaglutide doses versus placebo over a median 2.1 years. Hazard ratio 0.74 (95% CI 0.58–0.95). In FLOW, adults with type 2 diabetes and albuminuric CKD had 331/1,767 versus 410/1,766 first composite events over a median 41 months. Hazard ratio 0.76 (0.66–0.88). The composite included sustained eGFR decline of at least 50%, sustained eGFR below 15, chronic kidney replacement therapy, kidney death or cardiovascular death. For kidney replacement alone the interval crossed one (0.84, 0.63–1.12). Only 16% used SGLT2 inhibitors at baseline. [S1596, Tables 9–10]
+- **SURPASS-CVOT.** In adults with type 2 diabetes and established cardiovascular disease, 13,165 of 13,299 randomised patients were analysed. First major cardiovascular events occurred in 801/6,586 with tirzepatide versus 862/6,579 with dulaglutide over a median four years. Hazard ratio 0.92 (95.3% CI 0.83–1.01). The upper bound met the noninferiority margin of 1.05. Superiority was not established. [S1608, S1628]
+- **Kidney outcomes in SURPASS-CVOT.** The secondary endpoint used persistent eGFR decline of at least 40%, end-stage kidney disease or kidney death. Events occurred in 334/6,586 versus 370/6,579, hazard ratio 0.90 (95% CI 0.77–1.04). The high-risk subgroup finding was nominal. At month 36 the reported eGFR difference of +3.90 mL/min/1.73 m² came from repeated measurements on treatment. An imputed analysis yielded +3.17. These models and the FLOW endpoint differ. [S1628, Table 25 and p. 73]
+
+## Falls and fractures during treatment in older adults
+
+In the cardiovascular trial, hip or pelvic fractures were reported in 17/703 participants aged at least 75 on semaglutide versus 4/663 on placebo. Among women the counts were 24/2,448 versus 5/2,424. The subgroups overlap. These counts alone cannot attribute fractures to falls or muscle loss. [S1598]
+
+A separate diabetes cohort found an adjusted fall odds ratio of 1.61 (95% CI 0.88–2.84) for GLP-1 use alone versus neither GLP-1 nor SGLT2 treatment. The reported number of semaglutide users differs between Results and Discussion (six versus seven). This does not provide a semaglutide-specific estimate for people over 65. Consider frailty, function and nutrition separately. [S1734]
+
+## Semaglutide in kidney disease without diabetes and on dialysis
+
+**SELECT.** In participants with established cardiovascular disease and without diabetes, the five-component kidney endpoint included persistent macroalbuminuria. Events occurred in 155/8,803 versus 198/8,801 with semaglutide versus placebo (HR 0.78, 95% CI 0.63–0.96). Only four versus six started kidney replacement. Two alternative composites excluding macroalbuminuria did not show a clear difference. This secondary analysis cannot establish prevention of dialysis. [S1724]
+
+- **Haemodialysis.** In a Canadian cohort the modelled difference in target weight change was −2.26 percentage points (95% CI −3.68 to −0.84) at three months and −0.64 (−2.04 to 0.76) at one year. At one year only 24/41 semaglutide users and 179/210 controls had measurements. The raw changes, −3.36% versus −0.47%, do not reproduce the model estimate. Thirteen users stopped because of adverse effects. The 15 continuers are a selected subgroup. [S1721]
+- **Body composition.** In 13 people with diabetes on haemodialysis, median dry weight changed from 99.5 to 94 kg at six months. The text reports a 5 kg decrease. Bioimpedance estimates depend on fluid status. Differences between group medians do not measure individual muscle loss. [S1723]
+- **Transplant access.** In an uncontrolled series, 13/23 candidates were listed and 8/23 received a transplant. The reported mean loss of 11.4 kg conflicts with the weighted subgroup mean of 10.8 kg. Selection and follow-up prevent a causal conclusion. [S1722]
+- **Product limits.** EMA does not recommend either Wegovy form below eGFR 30 mL/min/1.73 m², including kidney failure. US Ozempic and US Zepbound describe no renal dose adjustment. EMA Mounjaro also notes limited experience in severe impairment. These statements do not establish efficacy on dialysis. Persistent vomiting or fluid depletion requires prompt assessment for kidney injury. Coordinate weight, fluid status and nutrition with the renal team. [S1595, S1596, S1598, S1608, S1610]
+
+## Sleep apnoea, heart failure and MASH fibrosis in obesity
+
+**Obstructive sleep apnoea.** US Zepbound covers moderate-to-severe disease in adults with obesity. EU Mounjaro lists apnoea as a weight-related condition. In two 52-week trials, 469 adults without type 2 diabetes were randomised and 467 treated. FDA reports placebo-adjusted changes in apnoea–hypopnoea index of −20.0 and −23.8 events/hour, accounting for discontinuation. EMA reports −22.5 and −24.4 under continued-treatment assumptions. Study 1 included people unable or unwilling to use positive airway pressure (PAP). Study 2 suspended PAP for seven days before measurement. These results do not establish when it is safe to stop PAP. [S1610, S1608, S1665]
+
+**Heart failure with preserved ejection fraction.** In SUMMIT, cardiovascular death or a first worsening heart failure event occurred in 36/364 with tirzepatide versus 56/367 with placebo over a median 104 weeks. Hazard ratio 0.62 (95% CI 0.41–0.95). Worsening included urgent visits and intensified oral diuretics. Cardiovascular deaths were 10 versus five, leaving mortality uncertain. The EU summary reports a week-52 adjusted mean difference of +9.8 KCCQ-CSS points versus +6.9 for a median analysis in the assessment report. The EU label presents trial findings under weight management. [S1608, S1666]
+
+In STEP-HFpEF and STEP-HFpEF-DM, semaglutide versus placebo improved KCCQ-CSS by 7.8 and 7.3 points at week 52. The trials included 529 adults without diabetes and 616 with type 2 diabetes. These symptom and function endpoints cannot establish a mortality effect or superiority over tirzepatide. [S1595]
+
+**MASH.** US accelerated approval concerns Wegovy injection in adults with noncirrhotic MASH and F2–F3 fibrosis. In the 800-person week-72 analysis, steatohepatitis resolution without worsening fibrosis was estimated at 63% versus 34%. Fibrosis improvement without worsening steatohepatitis was 37% versus 22%. Missing biopsies were imputed. Prevention of decompensation, transplantation or death remains unestablished by this interim analysis. [S1598, Tables 20–21]
+
+## Knee osteoarthritis, weight change and exercise
+
+Keep pain, physical function and weight separate. Check the scale and whether a response threshold is a percentage of baseline or a fixed number of points. These trials do not compare semaglutide directly with exercise.
+
+- **STEP 9.** In 407 adults with obesity and moderate knee osteoarthritis, both arms received diet and activity counselling. At week 68, weight changes were −13.7% with semaglutide versus −3.2% with placebo. Pain on the 0–100 WOMAC scale changed by −41.7 versus −27.5 points. The adjusted difference was −14.1 points (95% CI −20.0 to −8.3). Model estimates for improvement of at least 37.3 points were 59% and 35%. The trial cannot isolate the effect of weight loss on pain. [S1595, Table 10]
+- **Diet and resistance exercise.** In Taiwan, 63 of 66 participants completed 12 weeks. Combined support improved physical function more than either programme alone. The overall post-treatment pain comparison was inconclusive. Timed Up and Go improved more with combined treatment than exercise alone. The trial excluded severe disease and did not establish durability. [S1675]
+- **Longer follow-up.** In a UK trial of 389 adults with knee pain and BMI at least 28, 289 completed two years. With imputation, exercise increased the proportion with at least 30% relative pain improvement by 11.61 percentage points (95% CI 1.81–21.41). The diet comparison achieved 2.95 kg greater weight loss without a detected pain or function benefit. The study did not require radiographic osteoarthritis. [S1676]
+
+## Type 2 diabetes after metabolic surgery: control and remission
+
+Distinguish meeting a glucose target with treatment from sustained remission without glucose-lowering medication. Continue clinical follow-up, including nutritional monitoring.
+
+- **ARMMS-T2D.** NIDDK summarised follow-up of 262 participants from four US trials. At seven years, 54% after surgery versus 27% with medical and lifestyle care achieved HbA1c below 7%. Mean weight loss was 20% versus 8%. The summary reports more remission after surgery but gives no numerical remission rates, visit-specific denominators or 12-year estimates. It does not compare surgery directly with current incretin regimens. [S1680]
+- **Newly diagnosed type 2 diabetes.** A small Italian trial randomised 30 adults to sleeve gastrectomy plus conventional care or conventional care alone. At 12 months, 13/15 versus 2/15 met the primary endpoint of HbA1c at or below 6.0% without glucose-lowering therapy or ongoing diabetes procedures. A separate remission definition required HbA1c below 6.5% for at least three months without medication. The per-protocol counts were 13/13 versus 2/13. The definition changed during the study. Routine medication withdrawal after surgery versus discretionary withdrawal in controls may favour surgery for medication-free outcomes. Durability is unknown. [S1681]
+
+## Semaglutide for MASH: biopsy endpoints and compensated cirrhosis
+
+**ESSENCE.** At week 72, the adjusted differences for resolution of steatohepatitis and for fibrosis improvement were 29 percentage points (95% CI 21–36) and 14 points (8–21). The latter estimate uses stratification and imputation. Subtracting rounded percentages gives 15 points. Both responses occurred in an estimated 33% versus 16% as a secondary endpoint. The efficacy population was 534 plus 266. The safety population was 800 plus 395. The registry lists 1,205 enrolled. [S1598, S1719]
+
+- **Clinical outcomes.** The US accelerated approval for Wegovy injection concerns noncirrhotic F2–F3 disease. The FDA confirmatory requirement covers progression to cirrhosis, decompensation, transplantation and death. The registry lists cirrhosis-free survival at week 240. Results were pending at review. EMA lists weight management. [S1595, S1598, S1718, S1719]
+- **F4.** A separate trial of 71 adults with compensated cirrhosis found fibrosis improvement without worsening steatohepatitis in 10.6% versus 29.2% at week 48 (approximately 5/47 versus 7/24). The adjusted odds ratio was 0.28 (95% CI 0.06–1.24). The trial did not establish superiority or harm. It excluded prior or current decompensation. [S1720]
+- **Liver function.** Fibrosis stage and Child–Pugh class describe different features. Exposure data do not establish benefit in cirrhosis. For injectable Wegovy, EMA advises against use in MASH with moderate or severe hepatic impairment. Review the specific formulation, jurisdiction and specialist assessment. [S1595, S1598]
+
 ## Source register
 
 - S388: [AHA Home Blood Pressure Measurement Instructions](https://professional.heart.org/-/media/Files/Health-Topics/High-Blood-Pressure/How_to_Measure_Your_Blood_Pressure_Letter_Size.pdf). Full one-page PDF inspected

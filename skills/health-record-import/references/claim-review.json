@@ -2885,10 +2885,10 @@
           "focus_end": 471
         }
       ],
-      "section_sha256": "d8156901775d48777fa949642eaf464beeb7d0a8910486fa488487dd46148764",
+      "section_sha256": "bd1c041389d08ce8e6dfb602ad4c4b2a4c5a45a63843a29e87250da55b3577e5",
       "focus_start": 376,
       "focus_end": 471,
-      "review_sha256": "7d2ef01643a79b9ecaba1cd989cd7bd7e08459839de00b290d1cfdc5bfbfc001"
+      "review_sha256": "9a1874b0fe95ec58b4282695b49dbf4f179d651152b9fd926baf6bffb0e45c7d"
     },
     {
       "claim_id": "emergency.anaphylaxis-repeat-five-minutes",
@@ -5895,10 +5895,10 @@
           "focus_end": 215
         }
       ],
-      "section_sha256": "056571a3831d0df07e2531284aac3c6174246afa68cbf1150844be619c2e9b35",
+      "section_sha256": "b50aec0c48dfa2215dea09274fc96b9d6a9865f67184dec4bfc1a510a515886e",
       "focus_start": 124,
       "focus_end": 215,
-      "review_sha256": "3a6fc58a27abb19556bff5b25db8f00b844cacdc9c93d3eaebbf557c42c24f79"
+      "review_sha256": "af3ec7cc78a9ee7522c3031a433854f0ea5bb99858e1e715b44206fe797a0cae"
     },
     {
       "claim_id": "expanded-self-check.oximeter-accuracy",
@@ -14544,6 +14544,184 @@
       "focus_start": 228,
       "focus_end": 339,
       "review_sha256": "cceeb5e9fb2b4eef272569887ac3b8c7f4f2be4ee43000d36c50cd4835c2fd66"
+    },
+    {
+      "claim_id": "nutrition.inform-food-noise",
+      "topic_ids": [
+        "nutrition"
+      ],
+      "module": "NUTRITION.md",
+      "heading": "Food noise, cravings, loss of control and binge days",
+      "passage_sha256": "229950a9001169c247f6f72badbec09ec574a520cd152a821753d48839a118d0",
+      "applicability": "Retrospective survey of US adults using injectable semaglutide. No treatment effect or binge outcome established.",
+      "sources": [
+        {
+          "source_id": "medical:S1671",
+          "relation": "supports",
+          "version": "Arnaut et al. INFORM survey of food-related thoughts (2026)",
+          "location": "Results, Food Noise and Figure 1, p. 5",
+          "checked_on": "2026-12-28",
+          "reading_depth": "indexed_primary_excerpt",
+          "limits": "Recall and current-user selection. Indexed primary text checked. No reuse of the questionnaire.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13415491/pdf/",
+          "catalog_sha256": "475c039dd269818d2c42b03a3cdd15717db6ac943bd64d899286ffd360cd4d11",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-28",
+          "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13415491/pdf/",
+          "verified_location": "Results, Food Noise and Figure 1, p. 5",
+          "terms_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "focus_start": 100,
+          "focus_end": 229
+        }
+      ],
+      "section_sha256": "8dcb5d4011bd3f2d18c2f01054620bab0d3ccc27c4738552f3da19281c4735c0",
+      "focus_start": 100,
+      "focus_end": 229,
+      "review_sha256": "3977c10b797c6d18227f6d1c79954ec621a033fbead79e2b2e7a4fc9fadfeed9"
+    },
+    {
+      "claim_id": "medicines.ozempic-extra-dose",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Ozempic and Zepbound: overdose and missed injections",
+      "passage_sha256": "1c21434c16b47b2c1c87e43a007e6f88c2e2941a3f7c176c59bf323a115ba5fa",
+      "applicability": "US Ozempic injection. Supportive care is a clinical decision.",
+      "sources": [
+        {
+          "source_id": "medical:S1596",
+          "relation": "supports",
+          "version": "FDA. Ozempic injection, US prescribing information, December 2026, NDA 209637/S-047",
+          "location": "Section 10, p. 13 and Medication Guide",
+          "checked_on": "2026-12-28",
+          "reading_depth": "primary_sections",
+          "limits": "No individual replacement schedule. No republication rights assumed.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+          "catalog_sha256": "068c43f17b4d4a954e660f3a5cd44d1a12b1cb66427908b6acf8d7ef0a284f88",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-28",
+          "verified_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+          "verified_location": "Section 10, p. 13 and Medication Guide",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 245,
+          "focus_end": 357
+        }
+      ],
+      "section_sha256": "3e0bbac6d9cecbd4941a9fd7c78c531d4e3e95ce49143b8205e0392ef15d6d17",
+      "focus_start": 245,
+      "focus_end": 357,
+      "review_sha256": "ce8c093208f0e2ad62d33b801dd8ad712404b4cfd7717fa34efccdab9f7d22ce"
+    },
+    {
+      "claim_id": "medicines.missed-dose-forms",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Ozempic and Zepbound: overdose and missed injections",
+      "passage_sha256": "39e944584a30efcb8c1557f992a8c6f35b8abf76bc371ecd1514f33d234e01ea",
+      "applicability": "US labels for a confirmed isolated omission only.",
+      "sources": [
+        {
+          "source_id": "medical:S1596",
+          "relation": "supports",
+          "version": "FDA. Ozempic injection, US prescribing information, December 2026, NDA 209637/S-047",
+          "location": "Section 2.1",
+          "checked_on": "2026-12-28",
+          "reading_depth": "primary_sections",
+          "limits": "Product-specific label. Not a duplicate dose or switching rule.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+          "catalog_sha256": "068c43f17b4d4a954e660f3a5cd44d1a12b1cb66427908b6acf8d7ef0a284f88",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-28",
+          "verified_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+          "verified_location": "Section 2.1",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 62,
+          "focus_end": 106
+        },
+        {
+          "source_id": "medical:S1597",
+          "relation": "supports",
+          "version": "FDA. Ozempic tablets, US prescribing information, December 2026, NDA 213051/S-032 and S-035",
+          "location": "Section 2.1",
+          "checked_on": "2026-12-28",
+          "reading_depth": "primary_sections",
+          "limits": "Product-specific label. Not a duplicate dose or switching rule.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+          "catalog_sha256": "f3c8f027cadb6b7176b26273ad022e5f689bcabfca2e57cdbd94fa3ee587f426",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-28",
+          "verified_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+          "verified_location": "Section 2.1",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 108,
+          "focus_end": 148
+        },
+        {
+          "source_id": "medical:S1610",
+          "relation": "supports",
+          "version": "FDA. Zepbound, tirzepatide injection, US prescribing information, December 2026, NDA 217806/S-048 and S-066",
+          "location": "Section 2.2",
+          "checked_on": "2026-12-28",
+          "reading_depth": "primary_sections",
+          "limits": "Product-specific label. Not a duplicate dose or switching rule.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+          "catalog_sha256": "f58742ebcda51061ea5e0f60b0b6056dc04fe91a5699da5a99a8692c4dedb79c",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-28",
+          "verified_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+          "verified_location": "Section 2.2",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 158,
+          "focus_end": 193
+        }
+      ],
+      "section_sha256": "3e0bbac6d9cecbd4941a9fd7c78c531d4e3e95ce49143b8205e0392ef15d6d17",
+      "focus_start": 62,
+      "focus_end": 193,
+      "review_sha256": "6324ef89ac44e1859a445d5429df7114c528d04020b80dab5c20ca916e01d7ca"
+    },
+    {
+      "claim_id": "medicines.select-aspiration",
+      "topic_ids": [
+        "medicines"
+      ],
+      "module": "MEDICINES.md",
+      "heading": "Retained food, gastric symptoms and postoperative events",
+      "passage_sha256": "972da98e9268ad280c7b80033e606e80cf9ecc1768ea08dae992f030daa235b0",
+      "applicability": "FDA reviewer search in the cardiovascular outcomes trial. No procedure-specific denominator.",
+      "sources": [
+        {
+          "source_id": "medical:S1735",
+          "relation": "supports",
+          "version": "FDA. Wegovy cardiovascular outcomes clinical review, NDA 215256/S-011, 2024",
+          "location": "Clinical review, pp. 119–124, Tables 47–49",
+          "checked_on": "2026-12-28",
+          "reading_depth": "primary_sections",
+          "limits": "Coded adverse-event groups. Non-serious reporting incomplete.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215256Orig1s011.pdf",
+          "catalog_sha256": "c5be0bf021c076a0d1e2cb4e1fa28392473dbd93121b21c497c244ec2a2ac01e",
+          "rights_sha256": "8fa35d480554510d16e37e0d38bc3e52db9a11aa1d32d7889a08de3de34e136b",
+          "verification_status": "primary_locator_verified",
+          "verified_on": "2026-12-28",
+          "verified_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215256Orig1s011.pdf",
+          "verified_location": "Clinical review, pp. 119–124, Tables 47–49",
+          "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "focus_start": 37,
+          "focus_end": 157
+        }
+      ],
+      "section_sha256": "25cc16f434e850319e28f549008da72090f382784cc0c0487ede44f1515a81fe",
+      "focus_start": 37,
+      "focus_end": 157,
+      "review_sha256": "c9a2ab58b33a9270b4adea85dffe84d25891e577e28aca48c59f83ac66c57357"
     }
   ]
 }

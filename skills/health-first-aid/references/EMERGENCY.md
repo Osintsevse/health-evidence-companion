@@ -27,6 +27,8 @@ Dispatchers can adapt instructions to age, trauma, rescuer ability, location, pr
 
 First actions: **Call an ambulance now for sudden stroke-like symptoms, including symptoms that just stopped.** Note symptom onset, or when the person was last known well. Keep them safe and at rest, monitor breathing and responsiveness, and follow the dispatcher. Do not let them drive. Tell responders about relevant medicines, particularly blood thinners, without delaying the call. S275
 
+If speech suddenly became slurred or one arm is weak, do not wait. S275
+
 Recognise sudden facial droop, one-sided weakness or numbness, abnormal speech or inability to find words. FAST is a recognition aid, not a rule-out test: sudden vision loss, severe unusual headache or marked new balance difficulty also needs urgent assessment. Brief improvement does not establish a harmless cause; a possible TIA needs assessment despite resolved deficits. NHS specifically routes signs within the previous 24 hours to an ambulance even when they stop. Older resolved events still need prompt clinical assessment; do not invent a safe waiting period. S275
 
 Do not recommend aspirin as automatic stroke treatment, a home swallow test, food/drink when swallowing is uncertain, or rapid blood-pressure manipulation. Do not ask for balance challenges or symptom videos before calling. A normal home reading or young age does not clear an acute neurological problem. Migraine, panic or a trapped nerve may enter later reasoning but cannot remotely clear a new sudden deficit. Distinguishing haemorrhage, ischaemia and mimics belongs to clinical assessment. The immediate task is recognition and routing, without numerical diagnostic confidence.

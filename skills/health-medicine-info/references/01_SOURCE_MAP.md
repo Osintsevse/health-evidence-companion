@@ -13253,3 +13253,1171 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: BIL-3 preliminary review. Check stimulation protocol, treatment selection and follow-up.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1592 - ALIMS. Ozempic, semaglutide injection, Serbian summary of product characteristics, March 2025
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/002110686%202024%2059010%20007%20000%20515%20021%2004%20001.pdf
+- Region: Serbia
+- Reading status: Read sections 1, 3, 4.1, 4.3 and 9–10.
+- Purpose: WM-1. Identify the injectable product and diabetes indication.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1593 - ALIMS. Wegovy, semaglutide injection, Serbian summary of product characteristics, December 2023, corrected 11 June 2025
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-04149-22-001.pdf
+- Region: Serbia
+- Reading status: Read sections 1, 3, 4.1, 4.3, 8–10 and correction note.
+- Purpose: WM-1. Compare age and baseline weight criteria for injectable treatment.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1594 - EMA. Ozempic, semaglutide injection, EU product information, 25 August 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/ozempic-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read sections 4.1, 4.3, 4.4 and 4.8.
+- Purpose: WM-1. Distinguish indication and warnings by formulation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1595 - EMA. Wegovy, semaglutide, EU product information, 26 October 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read sections 4.1, 4.3, 4.4, 4.8 and 5.1, including STEP Tables 4, 5, 7, 8, 11 and notes.
+- Purpose: WM-1 and WM-2. Distinguish indications and trial estimates by population and baseline.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1596 - FDA. Ozempic injection, US prescribing information, December 2026, NDA 209637/S-047
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf
+- Region: United States
+- Reading status: Read sections 1, 3, 4, 5.10 and 8.4.
+- Purpose: WM-1. Separate glycaemic, cardiovascular and kidney indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1597 - FDA. Ozempic tablets, US prescribing information, December 2026, NDA 213051/S-032 and S-035
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf
+- Region: United States
+- Reading status: Read sections 1, 3, 4, 5.9 and 8.4.
+- Purpose: WM-1. Distinguish tablet indications from injection indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1598 - FDA. Wegovy injection and tablets, US prescribing information, December 2026, NDA 215256/S-051 and 218316/S-012
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051%3B218316s012lbl.pdf
+- Region: United States
+- Reading status: Read sections 1, 3, 4, 5.10 and 8.4.
+- Purpose: WM-1. Compare adult, adolescent, cardiovascular and liver indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1599 - Wilding et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension (2022), doi 10.1111/dom.14725
+- URL: https://dom-pubs.onlinelibrary.wiley.com/doi/pdf/10.1111/dom.14725
+- Region: Selected international STEP 1 sites
+- Reading status: Bibliographic pointer only. Publisher policy hold, no active evidence use.
+- Purpose: Identify the study for future rights review.
+- Checked: 2026-12-28
+- Active-use disposition: bibliographic_only (not a permission grant)
+
+### S1600 - Garvey et al. Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial (2022), doi 10.1038/s41591-022-02026-4
+- URL: https://www.nature.com/articles/s41591-022-02026-4
+- Region: International adult trial without diabetes
+- Reading status: Read Results, Figure 2, Tables 2–3, Methods, funding and licence.
+- Purpose: WM-2. Compare measured outcomes with estimates under different treatment assumptions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1601 - Ryan et al. Long-term weight loss effects of semaglutide in obesity without diabetes in the SELECT trial (2024), doi 10.1038/s41591-024-02996-7
+- URL: https://www.nature.com/articles/s41591-024-02996-7
+- Region: International adult cardiovascular disease trial
+- Reading status: Read Figure 1, Percentage weight loss, Methods, funding and licence.
+- Purpose: WM-2. Compare long-term in-trial estimates and observations available at week 208.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1602 - Zhu et al. PREVIEW appetite analysis, Frontiers in Nutrition (2021), doi 10.3389/fnut.2021.685648
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.685648/full
+- Region: Multinational adults with prediabetes
+- Reading status: Read Methods, Figures 1–2, Discussion, funding and disclosures.
+- Purpose: WM-3. Compare hunger ratings and weight regain after initial weight loss.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1603 - Zhu et al. PREVIEW appetite analysis corrigendum (2021), doi 10.3389/fnut.2021.736531
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.736531/full
+- Region: Multinational
+- Reading status: Read correction to affiliations and competing interests.
+- Purpose: WM-3. Check disclosures for S1602.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1604 - Raben et al. The PREVIEW intervention study (2021), doi 10.1111/dom.14219
+- URL: https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.14219
+- Region: Multinational adults with prediabetes
+- Reading status: Bibliographic pointer only. Publisher policy hold, no active evidence use.
+- Purpose: Identify the study for future rights review.
+- Checked: 2026-12-28
+- Active-use disposition: bibliographic_only (not a permission grant)
+
+### S1605 - Hannon et al. Lower Energy-Dense Ready Meal Consumption Affects Self-Reported Appetite Ratings with No Effect on Subsequent Food Intake in Women (2021), doi 10.3390/nu13124505
+- URL: https://www.mdpi.com/2072-6643/13/12/4505
+- Region: United Kingdom
+- Reading status: Read sections 3.1 and 3.3, Figures 3 and 5, Table 2 and funding.
+- Purpose: WM-3. Separate post-lunch ratings from subsequent intake.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1606 - Solah et al. Effect of Fibre Supplementation on Body Weight and Composition, Frequency of Eating and Dietary Choice in Overweight Individuals (2017), doi 10.3390/nu9020149
+- URL: https://www.mdpi.com/2072-6643/9/2/149
+- Region: Australia
+- Reading status: Read sections 3.1–3.3, Tables 2–5, acknowledgements, disclosures and correction.
+- Purpose: WM-3. Check PGX results by analysis population.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1607 - Erratum to Solah et al. Effect of Fibre Supplementation on Body Weight and Composition (2017), doi 10.3390/nu9040409
+- URL: https://www.mdpi.com/2072-6643/9/4/409
+- Region: Australia
+- Reading status: Read the correction to analysis populations, including Tables 4 and 5.
+- Purpose: WM-3. Distinguish per-protocol results from subgroup findings.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1608 - EMA. Mounjaro, tirzepatide, EU product information, 16 December 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read section 5.1 pp. 14–15, Table 3 and SURMOUNT-5 on p. 34.
+- Purpose: WM-5. Compare weight outcomes in direct trials with semaglutide.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1609 - FDA. Mounjaro, tirzepatide injection, US prescribing information, December 2026, NDA 215866/S-065
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s065lbl.pdf
+- Region: United States
+- Reading status: Read section 14.2, Table 5 and notes.
+- Purpose: WM-5. Compare SURPASS-2 estimates with the EU summary.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1610 - FDA. Zepbound, tirzepatide injection, US prescribing information, December 2026, NDA 217806/S-048 and S-066
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf
+- Region: United States
+- Reading status: Read section 14.1, Table 2 and footnotes.
+- Purpose: WM-5. Distinguish placebo comparisons in adults with and without type 2 diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1611 - SURMOUNT-5 protocol NCT05822830, amendment c, 24 August 2023
+- URL: https://cdn.clinicaltrials.gov/large-docs/30/NCT05822830/Prot_000.pdf
+- Region: Adult weight management trial
+- Reading status: Read sections 3, 5.2 and 9.3.2.
+- Purpose: WM-5. Check exclusions and planned analyses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1612 - STEP 8 protocol NCT04074161, version 4.0, 25 November 2020
+- URL: https://cdn.clinicaltrials.gov/large-docs/61/NCT04074161/Prot_000.pdf
+- Region: Adult weight management trial
+- Reading status: Read pp. 22 and 27 for population and analysis design.
+- Purpose: WM-5. Check eligibility and active comparator design.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1613 - FDA. GLP-1 receptor agonists and the potential risk of NAION, drug safety communication, 9 November 2026
+- URL: https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential
+- Region: United States
+- Reading status: Read What Did FDA Find and patient and clinician guidance.
+- Purpose: WM-6. Separate class-level trial counts and comparator-specific observational estimates.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1614 - Grauslund et al. Once-weekly semaglutide doubles the five-year risk of nonarteritic anterior ischemic optic neuropathy in a Danish cohort of 424,152 persons with type 2 diabetes (2024), doi 10.1186/s40942-024-00620-x
+- URL: https://link.springer.com/article/10.1186/s40942-024-00620-x
+- Region: Denmark
+- Reading status: Read methods, Tables 1–2, limitations, disclosures and licence.
+- Purpose: WM-6. Compare weekly semaglutide exposure and non-exposure in a diabetes registry.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1615 - EMA Mysimba, naltrexone/bupropion, 7 October 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/mysimba-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 4.1–4.5, 5.1, Tables 3–4 and notes.
+- Purpose: WM-7. Reassessment, opioid interactions and missing outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1616 - FDA Contrave, November 2025
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/200063s024s026lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1, 2.1, 4, 5.1–5.5, 5.8, 6.1, 7.2–7.3 and 14, Table 6.
+- Purpose: WM-7. Maintenance interval and COR-I analysis.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1617 - ALIMS Mysimba patient leaflet, September 2023
+- URL: https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-03335-22-001.pdf
+- Region: Serbia
+- Reading status: Read Sections 3 and 6.
+- Purpose: WM-7. Local review instructions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1618 - ALIMS Mysimba patient card, February 2026
+- URL: https://www.alims.gov.rs/wp-content/uploads/2026/02/Mysimba_Karticazapacijenta_Feb2026.pdf
+- Region: Serbia
+- Reading status: Read Surgery and opioid use.
+- Purpose: WM-7. Perioperative communication.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1619 - EMA Xenical, orlistat, 10 May 2023
+- URL: https://www.ema.europa.eu/en/documents/product-information/xenical-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 4.1–4.5 and 5.1, visual check of BMI threshold p. 2.
+- Purpose: WM-7. Review criteria, contraindications and interactions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1620 - FDA Xenical, September 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020766s039lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1–2, 4–5, 7, 8.1 and 14.1–14.2.
+- Purpose: WM-7. Age, pregnancy wording and outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1621 - Tasali et al. Sleep extension and energy intake (2022), doi 10.1001/jamainternmed.2021.8098
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8822469/
+- Region: United States
+- Reading status: Read Methods, Results, Table 2, Figures 2–3 and limitations.
+- Purpose: WM-8. Sleep, intake and weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1622 - Peters et al. ChronoFast secondary analysis (2026), doi 10.3389/fnut.2026.1823259
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1823259/full
+- Region: Germany
+- Reading status: Read Sections 2.1, 2.6, 3.4, Discussion and Funding.
+- Purpose: WM-8. Evening appetite under two meal schedules.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1623 - Yu and Ueda. Early Time-Restricted Eating in Young Women (2025), doi 10.3390/nu17061022
+- URL: https://www.mdpi.com/2072-6643/17/6/1022
+- Region: Japan
+- Reading status: Read Sections 2.1–2.3, statistical methods, 3.3 and 4.5.
+- Purpose: WM-8. Time-by-group and adjusted comparisons.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1624 - Melisse et al. Guided CBT-E self-help for binge eating disorder (2023), doi 10.2196/40472
+- URL: https://www.jmir.org/2023/1/e40472/
+- Region: Netherlands
+- Reading status: Read Trial Design, Results, Tables 1–4 and Discussion.
+- Purpose: WM-8. Binge episodes and weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1625 - Jensen et al. Physical fitness after diet-induced weight loss (2026), doi 10.1007/s40279-025-02386-0
+- URL: https://link.springer.com/article/10.1007/s40279-025-02386-0
+- Region: Denmark
+- Reading status: Read Sections 2.8, 3.4, Table 2, Figures 1–4, limitations and disclosures.
+- Purpose: WM-9. Stair performance, absolute and relative strength.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1626 - Binmahfoz et al. Home resistance training during dietary weight loss (2025), doi 10.1186/s12986-025-00986-1
+- URL: https://link.springer.com/article/10.1186/s12986-025-00986-1
+- Region: United Kingdom
+- Reading status: Read Methods, Figure 1, Tables 2–3 and Discussion.
+- Purpose: WM-9. Strength and function versus fat-free mass.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1627 - Rojo-Tirado et al. Body Composition Changes after a Weight Loss Intervention (2021), doi 10.3390/nu13010164
+- URL: https://www.mdpi.com/2072-6643/13/1/164
+- Region: Spain
+- Reading status: Read Sections 2.8–2.10, 3–4, Figures 1–3 and Funding.
+- Purpose: WM-9. Attrition and three-year comparisons.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1628 - CHMP Mounjaro variation assessment, 25 June 2026, EMA/VR/0000310637
+- URL: https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-vr-0000310637-epar-assessment-report-variation_en.pdf
+- Region: European Union
+- Reading status: Read pp. 27–28, 58–59, 72–73, 78, 80–81 and 130, Table 25.
+- Purpose: WM-10. Renal outcomes and eGFR models.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1629 - Diab et al. Subcutaneous semaglutide and human milk (2024), doi 10.3390/nu16172886
+- URL: https://www.mdpi.com/2072-6643/16/17/2886
+- Region: United States
+- Reading status: Read Methods, sections 3.2–3.3, Tables 1–2 and Discussion.
+- Purpose: WM-11. Sampling frequency and detection limits.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1630 - By-Band-Sleeve Collaborative Group. Roux-en-Y gastric bypass, adjustable gastric banding or sleeve gastrectomy for severe obesity. NIHR Journals Library (2026), doi 10.3310/CXSE2951
+- URL: https://www.ncbi.nlm.nih.gov/books/NBK620609/pdf/Bookshelf_NBK620609.pdf
+- Region: United Kingdom
+- Reading status: Read Abstract, scientific summary, Tables 13, 15–16 and 24–25 and Figure 12.
+- Purpose: WM-12. Initial versus excess weight and events by procedure.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1631 - Saarinen et al. SLEEVEPASS ten-year nutritional outcomes (2025), doi 10.1093/bjs/znaf132
+- URL: https://academic.oup.com/bjs/article/112/7/znaf132/8186085
+- Region: Finland
+- Reading status: Read Methods, Results, Figure 1, Tables 1–3 and limitations.
+- Purpose: WM-12. Iron status, anaemia and missingness.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1632 - FDA. Apollo ESG, MERIT, DEN210045 decision summary (2022)
+- URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN210045.pdf
+- Region: United States
+- Reading status: Read pp. 9–12, 14–18 and 25–28, Tables 5, 7, 9–10 and Figure 6.
+- Purpose: WM-12. Randomisation, observed efficacy and safety populations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1633 - FDA. ORBERA intragastric balloon, P140008 safety and effectiveness summary (2015)
+- URL: https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140008B.pdf
+- Region: United States
+- Reading status: Read sections II–III, X, XIII, pp. 14–16, 23–24 and Tables 9–11.
+- Purpose: WM-12. Outcomes at removal and six months later.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1634 - FDA. Weight-Loss and Weight-Management Devices, Reports of Problems, page update March 2026
+- URL: https://www.fda.gov/medical-devices/products-and-medical-procedures/weight-loss-and-weight-management-devices
+- Region: United States
+- Reading status: Read Reports of Problems and scope of the update.
+- Purpose: WM-12. Balloon complications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1635 - Pokushalov et al. Fibre blend trial in adults selected by genetic variants (2024), doi 10.3390/nu16040557
+- URL: https://www.mdpi.com/2072-6643/16/4/557
+- Region: Adults aged 40–60, selected trial
+- Reading status: Read Sections 2.1–2.4, 3.1–3.4, Tables 2, 4–5, funding and disclosures.
+- Purpose: WM-13. Check weight, hunger and adverse-event denominators.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1636 - EU Regulation 432/2012, consolidated 20 August 2025, glucomannan claim
+- URL: https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20
+- Region: European Union
+- Reading status: Read Indexed official annex row on glucomannan. Direct reopening failed.
+- Purpose: WM-13. Check claim conditions and choking warning.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1637 - FDA. Concerns about unapproved GLP-1 drugs used for weight loss, reports through 31 October 2026
+- URL: https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss
+- Region: United States
+- Reading status: Read Fraudulent products, dosing concerns, salt forms and adverse-event reports.
+- Purpose: WM-13. Identify compounded product risks.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1638 - FDA. Counterfeit Ozempic in the US drug supply chain, 5 December 2025 update
+- URL: https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-consumers-not-use-counterfeit-ozempic-semaglutide-found-us-drug-supply-chain
+- Region: United States
+- Reading status: Read Recommendations and ongoing investigation, December update.
+- Purpose: WM-13. Check limits of lot-number verification.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1639 - EMA and HMA. Warning about illegal medicines sold in the EU, 3 September 2025
+- URL: https://www.ema.europa.eu/en/news/warning-about-sharp-rise-illegal-medicines-sold-eu
+- Region: European Union
+- Reading status: Read Warning signs and retailer checks.
+- Purpose: WM-13. Identify false endorsements and check the EU retailer register.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1640 - Rodriguez et al. Discontinuation and reinitiation of GLP-1 receptor agonists (2025)
+- URL: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2829779
+- Region: United States
+- Reading status: Read Methods, Outcomes, Figure 1, Table 2, Reinitiation and limitations.
+- Purpose: WM-14. Compare dispensing gaps and subsequent fills.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1641 - Murugadoss et al. Weight trajectories after last tirzepatide or semaglutide prescription (2026), doi 10.1093/biomethods/bpag020
+- URL: https://doi.org/10.1093/biomethods/bpag020
+- Region: United States
+- Reading status: Read Methods, Figures 2–4, Tables 1–2, Discussion, funding and conflicts.
+- Purpose: WM-14. Check weight after a recorded prescription gap.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1642 - Milani et al. Real-world semaglutide in obesity cohort (2026), doi 10.3389/fendo.2026.1819337
+- URL: https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1819337/full
+- Region: Italy
+- Reading status: Read Sections 2.1–2.2, 4.1–4.2, 4.6, Figure 1, Table 1 and Discussion.
+- Purpose: WM-14. Check treatment persistence, missing measurements and weight outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1643 - MHRA. GLP-1 receptor agonists and pancreatitis, 29 January 2026
+- URL: https://assets.publishing.service.gov.uk/media/697a35293c71d838df6bd3fb/DSU_GLP-1s_and_pancreatitis_for_publishing_29-01-26.pdf
+- Region: United Kingdom
+- Reading status: Read pp. 1–3, advice and reporting periods.
+- Purpose: WM-16. Warning signs and non-comparable reporting periods.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1644 - Alkabbani et al. GLP-1 receptor agonists before upper gastrointestinal endoscopy (2024), doi 10.1136/bmj-2024-080340
+- URL: https://www.bmj.com/content/387/bmj-2024-080340
+- Region: United States
+- Reading status: Read Methods, Figure 2, Table 2, limitations and funding.
+- Purpose: WM-17. Aspiration versus procedure discontinuation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1645 - Chen et al. Postoperative aspiration pneumonia among adults using GLP-1 receptor agonists (2025)
+- URL: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2830835
+- Region: United States
+- Reading status: Read Methods, Tables 2–3 and limitations.
+- Purpose: WM-17. Postoperative pneumonia and exposure definition.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1646 - Ahmad et al. Gastric ultrasound before bariatric surgery (2026)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13719082/pdf/
+- Region: Saudi Arabia
+- Reading status: Read Methods, Tables 1–4, Discussion and licence, pp. 795–799.
+- Purpose: WM-17. Ultrasound findings and predicted risk.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1647 - FDA. Zepbound, tirzepatide injection, April 2026 prescribing information, NDA 217806/S-050
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf
+- Region: United States
+- Reading status: Read Sections 6.1 and 14.1, Study 4, Table 6 and Figure 6.
+- Purpose: WM-18. Historical SURMOUNT-4 analysis for comparison with EMA.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1648 - ATTAIN-MAINTAIN. Orforglipron after injectable treatment (2026), doi 10.1038/s41591-026-04386-7
+- URL: https://www.nature.com/articles/s41591-026-04386-7
+- Region: United States
+- Reading status: Read Results, Figure 1, Tables 1–2, Methods, rescue therapy, funding and disclosures.
+- Purpose: WM-18. Weight retained after switching, subgroup and rescue assumptions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1649 - ALIMS Rybelsus, oral semaglutide, May 2022
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-02195-21-001.pdf
+- Region: Serbia
+- Reading status: Read Sections 1–3, 4.1–4.2, 5.2 and 8–10.
+- Purpose: WM-19. Identify older formulations and local presentation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1650 - EMA Rybelsus product information, 22 April 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 1–3, 4.1–4.2 and 5.1.
+- Purpose: WM-19. Compare strengths and authorised use.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1651 - EMA Rybelsus medication error warning, 1 August 2025
+- URL: https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-rybelsus-oral-semaglutide-risk-medication-error-due-introduction-new-formulation-increased-bioavailability_en.pdf
+- Region: European Union
+- Reading status: Read pp. 1–2, formulation table and warning.
+- Purpose: WM-19. Check bioavailability and transition hazards.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1652 - FDA. Ozempic tablets approval letter, 2 December 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032%2C%20213051Orig1s035ltr.pdf
+- Region: United States
+- Reading status: Read p. 1 and signature page.
+- Purpose: WM-19. Check the additional strength and distribution change.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1653 - Wei et al. TREATY-FLD (2023), doi 10.1001/jamanetworkopen.2023.3513
+- URL: https://doi.org/10.1001/jamanetworkopen.2023.3513
+- Region: China
+- Reading status: Read Methods, Figure 1, Table 2 and Weight Loss and Body Fat.
+- Purpose: WM-20. Compare early and usual eating windows under matched calorie targets.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1654 - Lin et al. Time-restricted eating and calorie restriction (2025), doi 10.3390/nu17071130
+- URL: https://www.mdpi.com/2072-6643/17/7/1130
+- Region: United States
+- Reading status: Read Sections 2.2, 2.4.3, 3.1–3.4, Figure 1 and Table 2.
+- Purpose: WM-20. Separate the direct comparison from changes versus control.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1655 - Hu et al. Low-carbohydrate versus low-fat diets (2015), doi 10.3390/nu7097978
+- URL: https://www.mdpi.com/2072-6643/7/9/7978
+- Region: United States
+- Reading status: Read Sections 2.2–2.4 and 3.1, Tables 2 and A1.
+- Purpose: WM-20. Compare adjusted weight change and intake.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1656 - Landry et al. Diet switching (2024), doi 10.1038/s41598-024-60547-z
+- URL: https://www.nature.com/articles/s41598-024-60547-z.pdf
+- Region: United States
+- Reading status: Read Figures 1 and 3, pp. 2–4, Historical Control and Statistical Analysis.
+- Purpose: WM-20. Check trajectories after diet switching.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1657 - Heymsfield et al. BELIEVE (2026), doi 10.1038/s41591-026-04204-0
+- URL: https://www.nature.com/articles/s41591-026-04204-0.pdf
+- Region: Multicentre adult trial
+- Reading status: Read Figure 2d, Table 2, Grip strength, Extended Data Table 1, Methods and disclosures.
+- Purpose: WM-21. Separate lean tissue and measured strength.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1658 - EMA PRAC meeting, 23–26 October 2023, thyroid cancer review
+- URL: https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-october-2023
+- Region: European Union
+- Reading status: Read GLP-1 receptor agonist safety conclusion.
+- Purpose: WM-22. Distinguish a safety signal from causality.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1659 - Pasternak et al. GLP-1 receptor agonists and risk of thyroid cancer (2024), doi 10.1136/bmj-2023-078225
+- URL: https://www.bmj.com/content/385/bmj-2023-078225
+- Region: Scandinavia
+- Reading status: Read Indexed primary passages from Methods, Results and Table 2. Direct full reopening failed.
+- Purpose: WM-22. Compare all thyroid cancers and MTC separately.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1660 - EMA PRAC meeting, 8–11 April 2024, GLP-1 and suicidal thoughts
+- URL: https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-april-2024
+- Region: European Union
+- Reading status: Read Conclusion and named medicines.
+- Purpose: WM-22. Check regulatory review of suicidal thoughts and self-harm.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1661 - FDA. Request to remove suicidal behaviour and ideation warning from GLP-1 labels, 13 January 2026
+- URL: https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp
+- Region: United States
+- Reading status: Read Patient advice and Data Summary.
+- Purpose: WM-22. Separate trial and Sentinel evidence.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1662 - FDA. Wegovy label change approval letter, 25 February 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215256Orig1s033%2C218316Orig1s004ltr.pdf
+- Region: United States
+- Reading status: Read pp. 1 and 4.
+- Purpose: WM-22. Verify removal for both formulations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1663 - Shapiro et al. GLP-1 receptor agonists and suicidality in adults with type 2 diabetes (2025), doi 10.1136/bmj-2024-080679
+- URL: https://www.bmj.com/content/388/bmj-2024-080679
+- Region: United Kingdom
+- Reading status: Read Methods, Tables 3 and 6, limitations and published correction.
+- Purpose: WM-22. Compare crude and weighted results.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1664 - BMJ correction to Shapiro et al., 28 April 2025, doi 10.1136/bmj.r845
+- URL: https://www.bmj.com/content/389/bmj.r845.full-text.print
+- Region: United Kingdom
+- Reading status: Read Correction notice, baseline Tables 1, 2 and 4.
+- Purpose: WM-22. Check the scope of the correction.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1665 - CHMP Mounjaro OSA assessment, 12 December 2024, II/0027
+- URL: https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0027-epar-assessment-report-variation_en.pdf
+- Region: European Union
+- Reading status: Read pp. 33–34 and 42, Table 10 verified visually.
+- Purpose: WM-23. Compare analyses of apnoea frequency.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1666 - CHMP Mounjaro HFpEF assessment, 29 January 2026, II/0038
+- URL: https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0038-epar-assessment-report-variation_en.pdf
+- Region: European Union
+- Reading status: Read pp. 27–28, 38–42 and 62–64.
+- Purpose: WM-23. Check interpretation of SUMMIT outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1667 - D’Adamo et al. Interventions for internalised weight stigma (2024), doi 10.1186/s40337-024-01132-7
+- URL: https://link.springer.com/article/10.1186/s40337-024-01132-7
+- Region: Multiple settings
+- Reading status: Read Results, Discussion and limitations.
+- Purpose: WM-24. Distinguish within-group changes and controlled comparisons.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1668 - Ramsamy et al. Weight stigma, body image and quality of life (2024), doi 10.3389/fpsyg.2024.1421609
+- URL: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1421609/full
+- Region: Multiple settings
+- Reading status: Read Tables 1–2, Pearl 2020a/b and Discussion.
+- Purpose: WM-24. Check overlapping studies and different scales.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1669 - Moss et al. Motivational interviewing and weight management attendance (2017), doi 10.1186/s13063-017-2094-1
+- URL: https://link.springer.com/article/10.1186/s13063-017-2094-1
+- Region: Canada
+- Reading status: Read Methods, Results, Tables 1–2 and Discussion.
+- Purpose: WM-24. Separate attendance from weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1670 - da Luz et al. HAPIFED and enhanced CBT comparison (2024), doi 10.3390/obesities4020014
+- URL: https://www.mdpi.com/2673-4168/4/2/14
+- Region: Brazil
+- Reading status: Read Sections 2.3–2.5, Figure 1, Tables 2–5 and Discussion.
+- Purpose: WM-24. Compare symptom and weight analyses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1671 - Arnaut et al. INFORM survey of food-related thoughts (2026)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13415491/pdf/
+- Region: United States
+- Reading status: Read Study Design, FNQ Questions, Results, Figures 1–2, Discussion and funding.
+- Purpose: WM-4. Compare recalled and current scores.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1672 - Martin et al. Tirzepatide, appetite and meal intake (2025), doi 10.1038/s41591-025-03774-9
+- URL: https://www.nature.com/articles/s41591-025-03774-9.pdf
+- Region: Adult trial without diabetes
+- Reading status: Read Figure 2, Table 2, Statistical analysis and Acknowledgements.
+- Purpose: WM-4. Distinguish model estimates and appetite measures.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1673 - Jensen et al. S-LiTE eating behaviour (2022), doi 10.1038/s41467-022-32307-y
+- URL: https://www.nature.com/articles/s41467-022-32307-y.pdf
+- Region: Denmark
+- Reading status: Read Figure 1, Table 2, Eating behavior and statistical analyses.
+- Purpose: WM-4. Check post-meal hunger and uncontrolled eating.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1674 - FDA. Vyvanse, lisdexamfetamine, US prescribing information, April 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040%2C021977s052%2C208510s009%2C022063s007lbl.pdf
+- Region: United States
+- Reading status: Read Boxed warning, sections 1 and 14.2, Table 7.
+- Purpose: WM-4. Distinguish binge days from hunger and weight outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1675 - Hsu et al. Diet and resistance exercise in knee osteoarthritis (2021), doi 10.3390/ijerph18157744
+- URL: https://www.mdpi.com/1660-4601/18/15/7744
+- Region: Taiwan
+- Reading status: Read Sections 2.1–2.4, 3.1–3.3, Tables 2, 3 and 5, Discussion.
+- Purpose: WM-23. Compare pain and function with diet and exercise.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1676 - Jenkinson et al. Diet and exercise in adults with knee pain (2009), doi 10.1136/bmj.b3170
+- URL: https://www.bmj.com/content/339/bmj.b3170
+- Region: United Kingdom
+- Reading status: Read Indexed publisher passages from Methods, Table 3, Results and Discussion. Direct reopening unsuccessful.
+- Purpose: WM-23. Check the 30% response outcome at two years.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1677 - Dao et al. GLP-1 receptor agonists in early pregnancy (2024), doi 10.1136/bmjopen-2023-083550
+- URL: https://bmjopen.bmj.com/content/14/4/e083550
+- Region: Six teratology services
+- Reading status: Read pp. 4–8, Tables 1–4, Figure 1 and limitations.
+- Purpose: WM-27. Compare exposed pregnancies and two reference populations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1678 - Cesta et al. Periconceptional antidiabetic treatment and major congenital malformations (2024), doi 10.1001/jamainternmed.2023.6663
+- URL: https://cdn.jamanetwork.com/article-minimal/2812743
+- Region: Six countries
+- Reading status: Read Methods, Results, Table 2 and Strengths and Limitations.
+- Purpose: WM-27. Evaluate major malformations among live births in type 2 diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1679 - Periconceptional GLP-1 receptor agonist exposure and obstetric outcomes: a Danish nationwide cohort study (2026), doi 10.1093/hropen/hoag015
+- URL: https://doi.org/10.1093/hropen/hoag015
+- Region: Denmark
+- Reading status: Read Exposure assessment, Outcomes, Tables 1–5, Figure 2, Discussion and funding.
+- Purpose: WM-27. Distinguish preterm birth and diabetes status.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1680 - NIDDK. Recent Advances and Emerging Opportunities 2025, ARMMS-T2D
+- URL: https://www.niddk.nih.gov/-/media/Files/Strategic-Plans/2025/NIDDK-RecentAdvances_2025-DEM.pdf
+- Region: United States
+- Reading status: Read pp. 38–39, summary of four pooled trials.
+- Purpose: WM-28. Distinguish glycaemic targets from remission.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1681 - Trastulli et al. Sleeve gastrectomy versus conventional therapy in newly diagnosed type 2 diabetes (2026), doi 10.1007/s40618-026-03021-z
+- URL: https://link.springer.com/content/pdf/10.1007/s40618-026-03021-z.pdf
+- Region: Italy
+- Reading status: Read Study endpoints, statistical analysis, Figure 1, Tables 1–2, Glycemic outcomes and funding.
+- Purpose: WM-28. Check primary and secondary remission endpoints.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1682 - West et al. Weight regain after cessation of medication for weight management (2026), doi 10.1136/bmj-2025-085304
+- URL: https://www.bmj.com/content/392/bmj-2025-085304.full
+- Region: Multiple settings
+- Reading status: Read Results, models 1 and 3, Figures 1–2, limitations and funding.
+- Purpose: WM-29. Separate measured follow-up from projected return to baseline.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1683 - Marchetti et al. Weight Regain After Discontinuation of GLP-1 and GIP/GLP-1 Receptor Agonists (2026), doi 10.3390/metabo16100757
+- URL: https://www.mdpi.com/2218-1989/16/10/757
+- Region: Multiple settings
+- Reading status: Read Results, risk-of-bias assessment, Tables 3–4 and limitations.
+- Purpose: WM-29. Check overlap and strategy evidence.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1684 - FDA Qsymia, phentermine and topiramate extended release, March 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1–2.3, 4, 5.1–5.5, 5.9, 8.1, 8.3 and 14, Tables 10 and 13.
+- Purpose: WM-7. Separate adult weight, adolescent BMI and pregnancy restrictions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1685 - EMA Qsiva central application refusal, 21 February 2013
+- URL: https://www.ema.europa.eu/en/medicines/human/EPAR/qsiva
+- Region: European Union
+- Reading status: Read Refusal and reasons.
+- Purpose: WM-7. Separate central and national decisions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1686 - EMA topiramate referral, 11 October 2023
+- URL: https://www.ema.europa.eu/en/medicines/human/referrals/topiramate
+- Region: European Union
+- Reading status: Read Information for healthcare professionals and More about the medicine.
+- Purpose: WM-7. Check the pregnancy prevention programme and indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1687 - DailyMed Adipex-P, phentermine, March 2024
+- URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5b2f9d8-2226-476e-9caf-9d41e6891c46
+- Region: United States
+- Reading status: Read Sections 1, 4, 5.1, 5.4–5.6, 6, 8.1, 9 and 14.
+- Purpose: WM-7. Separate short-term single-agent use.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1688 - FDA Imcivree, setmelanotide, March 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1, 2.1, 5.2, 8.1 and 14.1–14.2, Tables 9–13.
+- Purpose: WM-7. Identify disease-specific eligibility and outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1689 - EMA Imcivree, setmelanotide, 27 May 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/imcivree-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 4.1–4.2, 4.4, 4.6 and 5.1, Tables 15 and 17.
+- Purpose: WM-7. Check genetic confirmation and age restrictions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1690 - Pal et al. Psyllium and PGX trial (2016), doi 10.1186/s12986-016-0141-7
+- URL: https://nutritionandmetabolism.biomedcentral.com/counter/pdf/10.1186/s12986-016-0141-7
+- Region: Australia
+- Reading status: Read Methods, Results, Figures 1–2, funding and competing interests.
+- Purpose: WM-13. Compare trial follow-up and fibre effects.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1691 - Chen et al. Semaglutide and metformin in PCOS (2025), doi 10.1186/s12958-025-01447-3
+- URL: https://link.springer.com/article/10.1186/s12958-025-01447-3
+- Region: China
+- Reading status: Read Methods, Figure 1, Tables 3–6, Results and Discussion.
+- Purpose: WM-23. Separate menstrual bleeding and pregnancy outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1692 - Carmina and Longo. Semaglutide in PCOS (2023), doi 10.3390/jcm12185921
+- URL: https://www.mdpi.com/2077-0383/12/18/5921
+- Region: Italy
+- Reading status: Read Methods, Results, Tables 1–3 and funding.
+- Purpose: WM-23. Identify the selected responders.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1693 - Jensterle et al. Liraglutide, roflumilast and metformin in PCOS (2015), doi 10.1186/s13048-015-0161-3
+- URL: https://link.springer.com/article/10.1186/s13048-015-0161-3
+- Region: Slovenia
+- Reading status: Read Methods, Results, Tables 1–2 and competing interests.
+- Purpose: WM-23. Distinguish weight and menstrual frequency.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1694 - Gorczyca et al. Remote lifestyle support in PCOS (2022), doi 10.3389/frph.2022.940945
+- URL: https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2022.940945/full
+- Region: United States
+- Reading status: Read Participant eligibility, Ovulation, Results, Figure 1 and Tables 1–2.
+- Purpose: WM-23. Check LH testing and ovulation inference.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1695 - Tsushima et al. Ketogenic diet and reproductive outcomes in PCOS (2024), doi 10.3389/fnut.2024.1395977
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1395977/full
+- Region: United States
+- Reading status: Read Methods, sections 3.1–3.5, Tables 1–4 and Discussion.
+- Purpose: WM-23. Examine selection and concurrent treatment.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1696 - Li et al. Dietary protein and appetite (2016), doi 10.3390/nu8020063
+- URL: https://www.mdpi.com/2072-6643/8/2/63
+- Region: United States
+- Reading status: Read Methods, Figures 1–4 and 6, Discussion and Acknowledgments.
+- Purpose: WM-32. Separate fullness, hunger and intake.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1697 - Brandl et al. Fibre-enriched foods (2022), doi 10.3389/fnut.2022.816299
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.816299/full
+- Region: Germany
+- Reading status: Read Figure 1, Tables 1–2, gastrointestinal tolerance and disclosures.
+- Purpose: WM-32. Check fibre intake and weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1698 - Deehan et al. Personalised responses to dietary fibre, medRxiv v1, 21 November 2025, doi 10.1101/2025.11.20.25340625
+- URL: https://www.medrxiv.org/content/10.1101/2025.11.20.25340625v1.full.pdf
+- Region: Adults in a six-week trial
+- Reading status: Read Figures 1, 3g, S5a, Perceived satiety and disclosures.
+- Purpose: WM-32. Check satiety across three fibre groups.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1699 - Hendershot et al. Semaglutide in adults with alcohol use disorder (2025)
+- URL: https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811
+- Region: United States
+- Reading status: Read Methods, Figures 1–3, Limitations and Funding.
+- Purpose: WM-33. Separate laboratory drinking, craving and drinking days.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1700 - Quddos et al. Semaglutide, tirzepatide and alcohol consumption (2023), doi 10.1038/s41598-023-48267-2
+- URL: https://www.nature.com/articles/s41598-023-48267-2
+- Region: Adult online survey
+- Reading status: Read Table 1, Figure 6, TLFB and AUDIT methods, limitations and funding.
+- Purpose: WM-33. Identify self-report and selection limits.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1701 - Cai et al. GLP-1 receptor agonists and risk of substance use disorders (2026), doi 10.1136/bmj-2025-086886
+- URL: https://www.bmj.com/content/392/bmj-2025-086886
+- Region: United States veterans
+- Reading status: Read Protocol 1, Figures 1 and 3, results and funding.
+- Purpose: WM-33. Compare recorded incident diagnoses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1702 - ClinicalTrials.gov NCT07559500, NIAAA, 28 July 2026 registry update
+- URL: https://clinicaltrials.gov/study/NCT07559500
+- Region: United States
+- Reading status: Read Design, Eligibility and Outcomes.
+- Purpose: WM-33. Track planned endpoints and recruitment.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1703 - FDA Foundayo, orforglipron tablets, December 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s008lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1–2, 5.3, 6.1 and 14.1, Table 7 and notes.
+- Purpose: WM-34. Check indications, tolerability and treatment estimates.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1704 - European Commission. Foundayo product information, EU/1/26/2084, 14 December 2026
+- URL: https://ec.europa.eu/health/documents/community-register/2026/20261214171390/anx_171390_en.pdf
+- Region: European Union
+- Reading status: Read Annex I, sections 4.1–4.2, 4.8, 5.1–5.2 and Tables 3–5 and 8.
+- Purpose: WM-34. Compare formulation and trial populations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1705 - ACCESS. Aleniglipron phase 2b trial (2026), doi 10.1038/s41591-026-04476-6
+- URL: https://www.nature.com/articles/s41591-026-04476-6.pdf
+- Region: Adults without diabetes
+- Reading status: Read Methods, Results, Figure 3, Table 2 and funding.
+- Purpose: WM-34. Check the placebo-adjusted outcome separately from the within-arm result.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1706 - ACCESS publisher correction, 24 June 2026, doi 10.1038/s41591-026-04532-1
+- URL: https://www.nature.com/articles/s41591-026-04532-1
+- Region: Adults without diabetes
+- Reading status: Read Correction to Figures 3b and 4.
+- Purpose: WM-34. Check the revised figure against the text.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1707 - Dhali et al. GLP-1 receptor agonists and recorded outcomes in chronic pancreatitis, US TriNetX, 2026
+- URL: https://www.mdpi.com/2075-4426/16/8/437
+- Region: United States
+- Reading status: Read sections 2.1–2.4, 3.1–3.2, Table 2 and limitations.
+- Purpose: WM-37. Check the acute event denominator in chronic pancreatitis without diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1708 - Sun et al. Acute pancreatitis after GLP-1 or SGLT2 treatment initiation in type 2 diabetes, TriNetX, 2026
+- URL: https://www.mdpi.com/2075-4426/16/9/478
+- Region: Multinational
+- Reading status: Read sections 2.1–2.5, Figures 2–3 and discussion.
+- Purpose: WM-37. Compare first recorded acute events and biliary subgroups.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1709 - Johansson et al. Symptomatic gallstones and cholecystectomy after two energy-restricted diets, 2014
+- URL: https://www.nature.com/articles/ijo201383.pdf
+- Region: Sweden
+- Reading status: Read Methods, Tables 1–2, Results and Discussion.
+- Purpose: WM-37. Separate the dietary intervention and weight change from medication exposure.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1710 - RFZO Serbia. Current medicine lists, A, A1, B and C
+- URL: https://rfzo.rs/osiguranalica/lekovi-info/lekovi-actual
+- Region: Serbia
+- Reading status: Read the current list links and workbook entries for the six brands and active ingredients.
+- Purpose: WM-36. Compare current reimbursement listings by brand and JKL.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1711 - RFZO Serbia. List A, effective 26 August 2026
+- URL: https://rfzo.rs/dokumenta/Lista%20A_primena%20od%2026-08-2026-.xlsx
+- Region: Serbia
+- Reading status: Read sheet 1, rows 78–80, columns A, F, L–N.
+- Purpose: WM-36. Check Ozempic presentation, eligibility and continuation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1712 - RFZO Serbia. List A1, effective 26 August 2026
+- URL: https://rfzo.rs/dokumenta/Lista%20A1_primena%20od%2026-08-2026-.xlsx
+- Region: Serbia
+- Reading status: Read sheet 1, row 62 and brand search.
+- Purpose: WM-36. Distinguish Lirux from Saxenda.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1713 - ALIMS Serbia. Ozempic 0.5 mg, 3 mL, JKL 0341041
+- URL: https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=497427
+- Region: Serbia
+- Reading status: Read PIS entry, registration 15 September 2026.
+- Purpose: WM-36. Separate the 3 mL presentation from JKL 0341005.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1714 - ALIMS Serbia. Wegovy 0.5 mg, 3 mL, JKL 0341013
+- URL: https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=497660
+- Region: Serbia
+- Reading status: Read PIS entry, decision 2 October 2026.
+- Purpose: WM-36. Check the additional injectable presentation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1715 - ALIMS Serbia. Mounjaro, tirzepatide, May 2025
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/001451357%202024%2059010%20007%20000%20515%20020%2004%20001.pdf
+- Region: Serbia
+- Reading status: Read sections 1–3 and 4.1, vial presentation.
+- Purpose: WM-36. Verify adult diabetes and weight indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1716 - ALIMS Serbia. Saxenda, liraglutide, March 2022
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-01692-21-001.pdf
+- Region: Serbia
+- Reading status: Read sections 1–3 and 4.1.
+- Purpose: WM-36. Identify weight indications by age.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1717 - ALIMS Serbia. Mysimba, naltrexone and bupropion, September 2023
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-03335-22-001.pdf
+- Region: Serbia
+- Reading status: Read sections 1–3 and 4.1.
+- Purpose: WM-36. Identify the adult weight indication.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1718 - FDA. Wegovy MASH accelerated approval and confirmatory requirements, 15 August 2025
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s024ltr.pdf
+- Region: United States
+- Reading status: Read pp. 1–3 and 5–6, requirement 4882-1.
+- Purpose: WM-39. Check clinical outcomes required after accelerated approval.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1719 - ClinicalTrials.gov. ESSENCE, NCT04822181, updated 9 December 2026
+- URL: https://clinicaltrials.gov/api/v2/studies/NCT04822181
+- Region: Multinational
+- Reading status: Read study status, enrolment, design and current primary outcomes.
+- Purpose: WM-39. Track the confirmatory endpoint and distinguish denominators.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1720 - ClinicalTrials.gov. Semaglutide in compensated cirrhosis, NCT03987451, results update 29 May 2024
+- URL: https://clinicaltrials.gov/api/v2/studies/NCT03987451
+- Region: Multinational
+- Reading status: Read eligibility, study arms, primary outcome, analyses and adverse events.
+- Purpose: WM-39. Assess the separate F4 population.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1721 - Couture et al. Semaglutide and body weight on maintenance haemodialysis, 2025
+- URL: https://journals.sagepub.com/doi/pdf/10.1177/20543581251324588
+- Region: Canada
+- Reading status: Read Methods, Figure 1, Tables 1–2, Figure 2 and Discussion.
+- Purpose: WM-40. Compare target weight and treatment persistence at one year.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1722 - Navaux et al. Semaglutide in kidney transplant candidates, 2025
+- URL: https://www.frontiersin.org/journals/transplantation/articles/10.3389/frtra.2025.1623096/full
+- Region: Belgium
+- Reading status: Read Methods, Table 1, Figures 1–2 and Discussion.
+- Purpose: WM-40. Separate weight change, listing and transplant outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1723 - Yugueros et al. Semaglutide, body composition and haemodialysis, 2026
+- URL: https://www.mdpi.com/1648-9144/62/2/386
+- Region: Spain
+- Reading status: Read sections 2–3.2, Tables 1–2, Figure 1 and Discussion.
+- Purpose: WM-40. Distinguish dry weight, bioimpedance and glucose outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1724 - SELECT. Long-term kidney outcomes in adults with overweight or obesity and cardiovascular disease, 2024
+- URL: https://www.nature.com/articles/s41591-024-03015-5.pdf
+- Region: Multinational
+- Reading status: Read Methods, Figure 2, additional kidney outcomes and limitations.
+- Purpose: WM-40. Distinguish albuminuria and kidney replacement outcomes without diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1725 - Cai et al. OHDSI. Semaglutide and ischemic optic neuropathy in type 2 diabetes, 2025
+- URL: https://cdn.jamanetwork.com/article-minimal/2830475
+- Region: Multinational
+- Reading status: Read Outcome and Time at Risk, NAION Incidence, Results, Strengths and Limitations and Article Information.
+- Purpose: WM-41. Compare sensitive and specific case definitions and within-person outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1726 - Heberer et al. Semaglutide and NAION in US veterans with diabetes, 2026
+- URL: https://cdn.jamanetwork.com/article-minimal/2844873
+- Region: United States
+- Reading status: Read Participants and Exposure, Follow-Up and Outcomes, Primary Outcome, Limitations and Article Information.
+- Purpose: WM-41. Distinguish weighted proportions from unweighted person-time rates.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1727 - Breit et al. Eating behaviour and fasting hormones in 4:3 and daily restriction, 2025
+- URL: https://www.mdpi.com/2072-6643/17/14/2385
+- Region: United States
+- Reading status: Read sections 2.2–2.6 and 3.2–3.4, Tables 2–3, Figures 1–2.
+- Purpose: WM-42. Compare behavioural scales with fasting hormones across one year.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1728 - Andersen et al. SWEET. Test drink, appetite ratings and meal intake, 2026
+- URL: https://www.mdpi.com/2072-6643/18/6/948
+- Region: Denmark
+- Reading status: Read sections 2.1–2.3, 3.1–3.5 and Figures 2–6.
+- Purpose: WM-42. Compare ratings and ad libitum meal intake across six months.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1729 - EMA. Wegovy public assessment report EMA/112307/2022, phase 3a safety
+- URL: https://www.ema.europa.eu/en/documents/assessment-report/wegovy-epar-public-assessment-report_en.pdf
+- Region: European Union
+- Reading status: Read pp. 146, 154 and 171, pancreatitis and pancreatic enzymes.
+- Purpose: WM-43. Separate episodes from affected participants and competing biliary causes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1730 - PANC Study Collaborative. Acute pancreatitis in the UK, 2023
+- URL: https://www.research.ed.ac.uk/files/368398452/PANC_Study.pdf
+- Region: United Kingdom
+- Reading status: Read Methods and Results, p. 5, previous cholecystectomy.
+- Purpose: WM-43. Identify retained stones as a competing explanation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1731 - Verreijen et al. Protein and resistance exercise during weight loss, 2017
+- URL: https://research.hva.nl/files/6002846/s12937_017_0229_6.pdf
+- Region: Netherlands
+- Reading status: Read pp. 1, 3–6, Figure 1, Table 3 and footnotes.
+- Purpose: WM-45. Distinguish interaction estimates from within-group changes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1732 - Kemmler et al. FranSO, whey and electrical stimulation in men with sarcopenic obesity, 2018
+- URL: https://link.springer.com/article/10.1186/s12877-018-0759-6
+- Region: Germany
+- Reading status: Read Methods, Results and Tables 2–4.
+- Purpose: WM-45. Compare body composition in men aged 70 or older.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1733 - Liao et al. Elastic-band exercise in women with sarcopenic obesity, 2018
+- URL: https://www.nature.com/articles/s41598-018-20677-7.pdf
+- Region: Taiwan
+- Reading status: Read Methods, Figure 1, Tables 2–3 and Discussion.
+- Purpose: WM-45. Distinguish chair rises, mobility and muscle mass.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1734 - Suzuki et al. Falls after hospital discharge in adults with type 2 diabetes, 2025
+- URL: https://www.nature.com/articles/s41598-025-91101-0.pdf
+- Region: Japan
+- Reading status: Read pp. 2–3 and 6–7, Table 3, Figure 2 and Discussion.
+- Purpose: WM-45. Check drug class comparisons and interaction.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1735 - FDA. Wegovy cardiovascular outcomes clinical review, NDA 215256/S-011, 2024
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215256Orig1s011.pdf
+- Region: United States
+- Reading status: Read clinical review pp. 119–124, Tables 47–49.
+- Purpose: WM-46. Distinguish coded event groups from confirmed diagnoses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1736 - Gu et al. Semaglutide and retained gastric contents at endoscopy, 2025
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11996017/pdf/
+- Region: United States
+- Reading status: Read Methods, Table 1, Figures 1–3 and 6, Results and Discussion.
+- Purpose: WM-46. Separate retained solids from actual aspiration.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1737 - Wright et al. GLP-1 receptor agonists and postoperative aspiration pneumonia, 2025
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12165584/pdf/
+- Region: United States
+- Reading status: Read Methods, Table 1, Figure 1 and Discussion, pp. 4090–4092.
+- Purpose: WM-46. Compare seven-day clinical events after selected operations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

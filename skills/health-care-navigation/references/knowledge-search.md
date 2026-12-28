@@ -1,6 +1,6 @@
 # Search the packaged knowledge
 
-Give emergency actions before searching. For other questions, locate a passage, read it in context and verify the sources behind any consequential claim. A high rank alone says nothing about clinical relevance.
+Read the full message before selecting search terms. Check who is affected, onset, progression, negation and whether symptoms are current, recently resolved, historical or hypothetical. Give emergency actions before searching. Never truncate a message to screen for danger or use a search rank to decide urgency. For other questions, locate a passage, read it in context and verify the sources behind any consequential claim.
 
 ## Choose a section
 
@@ -46,6 +46,10 @@ python -X utf8 scripts/knowledge_search.py status
 
 For a broad or non-English query, add up to two short English alternatives with `search ORIGINAL_QUERY --alternate-query "focused English query"`. Keep the population, setting, comparison and negation. Never insert an assumed diagnosis. The host supplies the translations. The helper combines ranks by reciprocal rank fusion.
 
+Choose search terms from the question that remains after triage. Keep the complete message for interpretation. For longstanding bloating after meals with severe pain explicitly denied, try `bloating meal`. For a product comparison, search the brands and formulation. In a mixed message, check each concern separately. Never use a negative symptom as affirmative evidence or ignore a new symptom because a different symptom was denied.
+
+If the first result is a clinic directory or an unrelated symptom, read the matched terms and try a focused query. For sudden weakness in one arm with normal speech, give emergency actions first. For later verification, search `sudden weak right arm normal speech` and read the stroke section. A heading about sudden vision loss may also contain advice for stable symptoms. Check the timing in the passage.
+
 The default in-memory index lasts one call. For repeated searches, use a disposable cache outside the notes and installed skills.
 
 ```text
@@ -73,7 +77,7 @@ Without code, read `source-use-policy.json`. Match rule IDs, hostname and path, 
 
 ## Query and result limits
 
-- Use up to 24 tokens and 500 characters per query. Split longer questions. Keep essential qualifiers and omit personal details. Set `--limit` from 1 to 20.
+- Use 1–24 tokens and at most 500 characters per query, including each alternate query. Split unrelated questions. For longer inputs, select a short phrase preserving the decisive symptom, timing, negation, relevant treatment and comparison. Omit personal details. Set `--limit` from 1 to 20.
 - Curated phrases include English, Russian and Serbian. Russian suffix matching applies only to known aliases. Related terms help navigation and do not establish equivalent diagnoses or treatments.
 - The helper removes URL text and common question words. It ranks up to 400 lexical candidates using concept coverage, headings and BM25. When pain has another search concept, even an unknown location, the helper excludes matches on pain alone before combining lists. A query may return no hits. Other qualifiers or translations can still match without the location. Confirm the site in the passage before use. Original notes take priority over indexes and bibliographies unless requested.
 - Inspect unmatched concepts. If nothing useful appears, try synonyms, a topic index or an authorized primary source. An empty result cannot rule out a condition.
