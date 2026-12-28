@@ -13437,3 +13437,107 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-6. Compare weekly semaglutide exposure and non-exposure in a diabetes registry.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1615 - EMA Mysimba, naltrexone/bupropion, 7 October 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/mysimba-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 4.1–4.5, 5.1, Tables 3–4 and notes.
+- Purpose: WM-7. Reassessment, opioid interactions and missing outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1616 - FDA Contrave, November 2025
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/200063s024s026lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1, 2.1, 4, 5.1–5.5, 5.8, 6.1, 7.2–7.3 and 14, Table 6.
+- Purpose: WM-7. Maintenance interval and COR-I analysis.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1617 - ALIMS Mysimba patient leaflet, September 2023
+- URL: https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-03335-22-001.pdf
+- Region: Serbia
+- Reading status: Read Sections 3 and 6.
+- Purpose: WM-7. Local review instructions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1618 - ALIMS Mysimba patient card, February 2026
+- URL: https://www.alims.gov.rs/wp-content/uploads/2026/02/Mysimba_Karticazapacijenta_Feb2026.pdf
+- Region: Serbia
+- Reading status: Read Surgery and opioid use.
+- Purpose: WM-7. Perioperative communication.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1619 - EMA Xenical, orlistat, 10 May 2023
+- URL: https://www.ema.europa.eu/en/documents/product-information/xenical-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 4.1–4.5 and 5.1, visual check of BMI threshold p. 2.
+- Purpose: WM-7. Review criteria, contraindications and interactions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1620 - FDA Xenical, September 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020766s039lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1–2, 4–5, 7, 8.1 and 14.1–14.2.
+- Purpose: WM-7. Age, pregnancy wording and outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1621 - Tasali et al. Sleep extension and energy intake (2022), doi 10.1001/jamainternmed.2021.8098
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8822469/
+- Region: United States
+- Reading status: Read Methods, Results, Table 2, Figures 2–3 and limitations.
+- Purpose: WM-8. Sleep, intake and weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1622 - Peters et al. ChronoFast secondary analysis (2026), doi 10.3389/fnut.2026.1823259
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1823259/full
+- Region: Germany
+- Reading status: Read Sections 2.1, 2.6, 3.4, Discussion and Funding.
+- Purpose: WM-8. Evening appetite under two meal schedules.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1623 - Yu and Ueda. Early Time-Restricted Eating in Young Women (2025), doi 10.3390/nu17061022
+- URL: https://www.mdpi.com/2072-6643/17/6/1022
+- Region: Japan
+- Reading status: Read Sections 2.1–2.3, statistical methods, 3.3 and 4.5.
+- Purpose: WM-8. Time-by-group and adjusted comparisons.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1624 - Melisse et al. Guided CBT-E self-help for binge eating disorder (2023), doi 10.2196/40472
+- URL: https://www.jmir.org/2023/1/e40472/
+- Region: Netherlands
+- Reading status: Read Trial Design, Results, Tables 1–4 and Discussion.
+- Purpose: WM-8. Binge episodes and weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1625 - Jensen et al. Physical fitness after diet-induced weight loss (2026), doi 10.1007/s40279-025-02386-0
+- URL: https://link.springer.com/article/10.1007/s40279-025-02386-0
+- Region: Denmark
+- Reading status: Read Sections 2.8, 3.4, Table 2, Figures 1–4, limitations and disclosures.
+- Purpose: WM-9. Stair performance, absolute and relative strength.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1626 - Binmahfoz et al. Home resistance training during dietary weight loss (2025), doi 10.1186/s12986-025-00986-1
+- URL: https://link.springer.com/article/10.1186/s12986-025-00986-1
+- Region: United Kingdom
+- Reading status: Read Methods, Figure 1, Tables 2–3 and Discussion.
+- Purpose: WM-9. Strength and function versus fat-free mass.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1627 - Rojo-Tirado et al. Body Composition Changes after a Weight Loss Intervention (2021), doi 10.3390/nu13010164
+- URL: https://www.mdpi.com/2072-6643/13/1/164
+- Region: Spain
+- Reading status: Read Sections 2.8–2.10, 3–4, Figures 1–3 and Funding.
+- Purpose: WM-9. Attrition and three-year comparisons.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

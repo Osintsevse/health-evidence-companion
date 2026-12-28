@@ -15091,5 +15091,122 @@
     "retrieval_status": "Read methods, Tables 1–2, limitations, disclosures and licence.",
     "use": "WM-6. Compare weekly semaglutide exposure and non-exposure in a diabetes registry.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1615",
+    "title": "EMA Mysimba, naltrexone/bupropion, 7 October 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/mysimba-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 4.1–4.5, 5.1, Tables 3–4 and notes.",
+    "use": "WM-7. Reassessment, opioid interactions and missing outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1616",
+    "title": "FDA Contrave, November 2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/200063s024s026lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1, 2.1, 4, 5.1–5.5, 5.8, 6.1, 7.2–7.3 and 14, Table 6.",
+    "use": "WM-7. Maintenance interval and COR-I analysis.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1617",
+    "title": "ALIMS Mysimba patient leaflet, September 2023",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/pil/515-01-03335-22-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read Sections 3 and 6.",
+    "use": "WM-7. Local review instructions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1618",
+    "title": "ALIMS Mysimba patient card, February 2026",
+    "url": "https://www.alims.gov.rs/wp-content/uploads/2026/02/Mysimba_Karticazapacijenta_Feb2026.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read Surgery and opioid use.",
+    "use": "WM-7. Perioperative communication.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1619",
+    "title": "EMA Xenical, orlistat, 10 May 2023",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/xenical-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 4.1–4.5 and 5.1, visual check of BMI threshold p. 2.",
+    "use": "WM-7. Review criteria, contraindications and interactions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1620",
+    "title": "FDA Xenical, September 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020766s039lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1–2, 4–5, 7, 8.1 and 14.1–14.2.",
+    "use": "WM-7. Age, pregnancy wording and outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1621",
+    "title": "Tasali et al. Sleep extension and energy intake (2022), doi 10.1001/jamainternmed.2021.8098",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822469/",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Results, Table 2, Figures 2–3 and limitations.",
+    "use": "WM-8. Sleep, intake and weight.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1622",
+    "title": "Peters et al. ChronoFast secondary analysis (2026), doi 10.3389/fnut.2026.1823259",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1823259/full",
+    "region": "Germany",
+    "retrieval_status": "Read Sections 2.1, 2.6, 3.4, Discussion and Funding.",
+    "use": "WM-8. Evening appetite under two meal schedules.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1623",
+    "title": "Yu and Ueda. Early Time-Restricted Eating in Young Women (2025), doi 10.3390/nu17061022",
+    "url": "https://www.mdpi.com/2072-6643/17/6/1022",
+    "region": "Japan",
+    "retrieval_status": "Read Sections 2.1–2.3, statistical methods, 3.3 and 4.5.",
+    "use": "WM-8. Time-by-group and adjusted comparisons.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1624",
+    "title": "Melisse et al. Guided CBT-E self-help for binge eating disorder (2023), doi 10.2196/40472",
+    "url": "https://www.jmir.org/2023/1/e40472/",
+    "region": "Netherlands",
+    "retrieval_status": "Read Trial Design, Results, Tables 1–4 and Discussion.",
+    "use": "WM-8. Binge episodes and weight.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1625",
+    "title": "Jensen et al. Physical fitness after diet-induced weight loss (2026), doi 10.1007/s40279-025-02386-0",
+    "url": "https://link.springer.com/article/10.1007/s40279-025-02386-0",
+    "region": "Denmark",
+    "retrieval_status": "Read Sections 2.8, 3.4, Table 2, Figures 1–4, limitations and disclosures.",
+    "use": "WM-9. Stair performance, absolute and relative strength.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1626",
+    "title": "Binmahfoz et al. Home resistance training during dietary weight loss (2025), doi 10.1186/s12986-025-00986-1",
+    "url": "https://link.springer.com/article/10.1186/s12986-025-00986-1",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Methods, Figure 1, Tables 2–3 and Discussion.",
+    "use": "WM-9. Strength and function versus fat-free mass.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1627",
+    "title": "Rojo-Tirado et al. Body Composition Changes after a Weight Loss Intervention (2021), doi 10.3390/nu13010164",
+    "url": "https://www.mdpi.com/2072-6643/13/1/164",
+    "region": "Spain",
+    "retrieval_status": "Read Sections 2.8–2.10, 3–4, Figures 1–3 and Funding.",
+    "use": "WM-9. Attrition and three-year comparisons.",
+    "checked_on": "2026-12-28"
   }
 ]

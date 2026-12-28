@@ -118,6 +118,22 @@ Ask what the person wants to change. Hunger between meals, cravings, feeling ful
 
 Discuss a feasible change in meal structure or food choice and assess hunger, adequacy and function separately. For semaglutide products and weight regain, see the medicines chapter. A new symptom or distressing restriction needs individual assessment.
 
+## Sleep, eating windows and loss of control over eating
+
+**Short sleep.** A Chicago trial randomised 81 adults aged 21–40 with overweight and habitual sleep below 6.5 hours. Eighty were analysed. After two weeks of sleep counselling, sleep increased by 1.2 hours per night relative to control. The between-group change in estimated intake was −270.4 kcal/day (95% CI −393.4 to −147.4). Intake was calculated from energy expenditure and changing body stores. Insomnia, sleep apnoea and shift work were excluded. This was a short-term intake result, with no established effect on hunger or sustained weight loss. [S1621]
+
+**Meal timing.** In ChronoFast, 31 women completed two weeks each of early and late eating with intended stable intake. Hunger and satiety assessed once at 20:00 on each final day did not differ between windows. In a separate trial of 24 young women, all groups exercised. At eight weeks the mixed model estimated −2.92 kg for early eating versus control (p=0.004). The Tukey-adjusted comparison gave p=0.060. The time-by-group interaction addresses a different question. Small groups and limited intake data prevent attribution to timing alone. [S1622, S1623]
+
+**Binge eating.** Ask sensitively about loss of control, distress and restriction. In a Dutch trial of 180 adults with binge eating disorder or a related subthreshold condition, guided online CBT-E self-help reduced interview-assessed binge episodes over 28 days from 19.4 to 2.6 versus 16.0 to 13.1 on a waiting list. The week-12 difference was −10.4 episodes (95% CI −13.6 to −7.3). After both groups received treatment, differences were no longer detected. BMI did not change. Allocation and abstinence counts differed across sections. Offer assessment for distressing episodes and avoid turning this into a weight-loss plan. [S1624]
+
+## Weight maintenance, strength and everyday function
+
+Check absolute strength, ability to perform tasks and the method used to estimate body composition. Fat-free mass includes tissues other than muscle. Improved performance can coexist with little change in measured strength.
+
+- **S-LiTE.** In 193 adults without diabetes randomised after initial weight loss, exercise plus liraglutide shortened stair-climb time by 1.24 seconds versus liraglutide alone at week 52 (95% CI 0.62–1.85 seconds faster). Absolute knee-extensor torque did not differ significantly between groups. This was an exploratory, unblinded secondary analysis during treatment. [S1625]
+- **Home strength training.** In a 12-week pilot with 39 of 48 adults completing follow-up, adding training to dietary support improved grip by 2.82 kg (95% CI 0.05–5.58) and 30-second chair rises by 4.42 repetitions (2.35–6.49). The between-group difference in fat-free mass was −0.21 kg (−1.45 to 1.04). Bioimpedance and ultrasound were used. [S1626]
+- **Longer follow-up.** In a separate diet and exercise study, 180 of 239 completed the programme and 98 returned at three years. Of those 98, 32 maintained at least 5% weight loss. The complete-case analysis found no significant group-by-time interaction for weight or DXA fat-free mass. Attrition and inconsistent reporting limit interpretation. These trials do not establish maintenance after stopping semaglutide or tirzepatide. [S1627]
+
 ## Allergy, intolerance and restrictive eating
 
 Food allergy and intolerance are distinct; symptoms and timing overlap, so a chat description cannot prove either. Allergy can involve hives, swelling, breathing difficulty or circulatory symptoms; intolerance commonly involves digestive symptoms and is not an immune allergy. A symptom diary can support assessment, but symptom-free ingestion once does not clear a suspected allergen for home challenge. Follow a specialist allergy plan and the exact prescribed emergency product. Suspected anaphylaxis requires emergency help immediately; do not ask for a photo or conduct calorie analysis first. S333 S334

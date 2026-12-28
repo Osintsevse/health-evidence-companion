@@ -138,7 +138,8 @@
         "weight regain and treatment withdrawal",
         "Semaglutide appetite and gastric emptying",
         "Tirzepatide, semaglutide and liraglutide comparisons",
-        "Sudden vision loss, NAION and diabetic retinopathy"
+        "Sudden vision loss, NAION and diabetic retinopathy",
+        "Naltrexone with bupropion and orlistat"
       ],
       "source_ids": [
         "S12",
@@ -202,7 +203,13 @@
         "S1612",
         "S1048",
         "S1613",
-        "S1614"
+        "S1614",
+        "S1615",
+        "S1616",
+        "S1617",
+        "S1618",
+        "S1619",
+        "S1620"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -221,7 +228,8 @@
         "medicines.weight-trajectories",
         "medicines.sem-appetite",
         "medicines.incretin-comparisons",
-        "medicines.sem-vision"
+        "medicines.sem-vision",
+        "medicines.other-weight-medicines"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -253,7 +261,10 @@
         "medicines.incretin-comparisons-1",
         "medicines.incretin-comparisons-2",
         "medicines.sem-vision-1",
-        "medicines.sem-vision-2"
+        "medicines.sem-vision-2",
+        "medicines.other-weight-medicines-1",
+        "medicines.other-weight-medicines-2",
+        "medicines.other-weight-medicines-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -289,7 +300,9 @@
         "LDL/triglycerides",
         "diabetes/renal diets",
         "restricted intake",
-        "hunger, satiety, weight management"
+        "hunger, satiety, weight management",
+        "Sleep, eating windows and loss of control",
+        "Weight maintenance and physical function"
       ],
       "source_ids": [
         "S322",
@@ -316,7 +329,14 @@
         "S1603",
         "S1605",
         "S1606",
-        "S1607"
+        "S1607",
+        "S1621",
+        "S1622",
+        "S1623",
+        "S1624",
+        "S1625",
+        "S1626",
+        "S1627"
       ],
       "route_ids": [
         "nutrition.nutrition-diary",
@@ -330,7 +350,9 @@
         "nutrition.nutrition-allergy",
         "nutrition.nutrition-restriction",
         "nutrition.nutrition-evidence",
-        "nutrition.appetite-evidence"
+        "nutrition.appetite-evidence",
+        "nutrition.sleep-timing",
+        "nutrition.weight-function"
       ],
       "evaluation_ids": [
         "nutrition.nutrition-calc-state",
@@ -348,7 +370,13 @@
         "nutrition.appetite-1",
         "nutrition.appetite-2",
         "nutrition.appetite-3",
-        "nutrition.appetite-4"
+        "nutrition.appetite-4",
+        "nutrition.sleep-timing-1",
+        "nutrition.sleep-timing-2",
+        "nutrition.sleep-timing-3",
+        "nutrition.weight-function-1",
+        "nutrition.weight-function-2",
+        "nutrition.weight-function-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

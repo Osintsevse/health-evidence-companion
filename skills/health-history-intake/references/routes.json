@@ -10740,6 +10740,97 @@
         "S1613",
         "S1614"
       ]
+    },
+    {
+      "id": "medicines.other-weight-medicines",
+      "title": "Naltrexone with bupropion and orlistat",
+      "triggers": [
+        "Contrave",
+        "Mysimba",
+        "Xenical",
+        "Orlistat",
+        "Opioid analgesia"
+      ],
+      "minimum_context": [
+        "Product, country, interval, other medicines and relevant contraindications"
+      ],
+      "actions": [
+        "Check the review clock and missing-data method",
+        "Flag opioid exposure and planned procedures"
+      ],
+      "avoid": [
+        "Independent changes or attempts to overcome blockade",
+        "Transferring thresholds between products"
+      ],
+      "escalation": [
+        "Immediate emergency response for possible overdose",
+        "Prescriber and surgical team review before procedures"
+      ],
+      "source_ids": [
+        "S1615",
+        "S1616",
+        "S1617",
+        "S1618",
+        "S1619",
+        "S1620"
+      ]
+    },
+    {
+      "id": "nutrition.sleep-timing",
+      "title": "Sleep, eating windows and loss of control",
+      "triggers": [
+        "Short sleep",
+        "Eating window",
+        "Binge eating"
+      ],
+      "minimum_context": [
+        "Identify sleep context, appetite, distress and loss of control"
+      ],
+      "actions": [
+        "Check trial duration, measured outcomes and comparator",
+        "Offer assessment for distressing eating patterns"
+      ],
+      "avoid": [
+        "Prescribing restriction for loss of control",
+        "Inferring durable weight change from short-term intake"
+      ],
+      "escalation": [
+        "Clinical assessment for persistent distress or physical deterioration"
+      ],
+      "source_ids": [
+        "S1621",
+        "S1622",
+        "S1623",
+        "S1624"
+      ]
+    },
+    {
+      "id": "nutrition.weight-function",
+      "title": "Weight maintenance and physical function",
+      "triggers": [
+        "Strength during weight loss",
+        "Lean mass",
+        "Stair climbing",
+        "Resistance training"
+      ],
+      "minimum_context": [
+        "Time since intervention, measurement method and ability to perform daily activities"
+      ],
+      "actions": [
+        "Check absolute strength, relative strength, function and body composition separately"
+      ],
+      "avoid": [
+        "Equating fat-free mass with muscle strength",
+        "Projecting treatment results after withdrawal"
+      ],
+      "escalation": [
+        "Clinical review for unexpected weakness, falls or loss of function"
+      ],
+      "source_ids": [
+        "S1625",
+        "S1626",
+        "S1627"
+      ]
     }
   ]
 }

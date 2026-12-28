@@ -53,9 +53,9 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-4 | Appetite mechanisms | Compare measured meal intake, food cravings, nausea and gastric emptying. Check whether each endpoint predicts later weight or function. [Preliminary review · 2026-12-28](#wm-4--preliminary-review) |
 | WM-5 | Other incretin therapies | Compare tirzepatide, liraglutide and semaglutide in direct trials. Separate diabetes and obesity populations. Test whether differences persist after treatment ends. [Preliminary review · 2026-12-28](#wm-5--preliminary-review) |
 | WM-6 | Adverse outcomes and urgent symptoms | Verify product-specific warnings, gastrointestinal events, dehydration, biliary and pancreatic disease, ocular outcomes and perioperative risks. Distinguish warnings from causal estimates. [Preliminary review · 2026-12-28](#wm-6--preliminary-review) |
-| WM-7 | Other medicines | Compare orlistat, naltrexone/bupropion and authorised alternatives by jurisdiction. Examine discontinuation, interactions and contraindications. Keep off-label and investigational uses separate. |
-| WM-8 | Eating behaviour and sleep | Compare structured behavioural support, sleep duration, meal timing and strategies for cravings. Distinguish binge eating from ordinary hunger and review safety in restrictive eating. |
-| WM-9 | Weight maintenance and function | Compare resistance training, aerobic activity and dietary support. Evaluate strength and physical function alongside lean mass, nutrient adequacy and weight regain. |
+| WM-7 | Other medicines | Compare orlistat, naltrexone/bupropion and authorised alternatives by jurisdiction. Examine discontinuation, interactions and contraindications. Keep off-label and investigational uses separate. [Preliminary review · 2026-12-28](#wm-7--preliminary-review) |
+| WM-8 | Eating behaviour and sleep | Compare structured behavioural support, sleep duration, meal timing and strategies for cravings. Distinguish binge eating from ordinary hunger and review safety in restrictive eating. [Preliminary review · 2026-12-28](#wm-8--preliminary-review) |
+| WM-9 | Weight maintenance and function | Compare resistance training, aerobic activity and dietary support. Evaluate strength and physical function alongside lean mass, nutrient adequacy and weight regain. [Preliminary review · 2026-12-28](#wm-9--preliminary-review) |
 | WM-10 | Health outcomes beyond weight | Check cardiovascular, kidney, sleep apnoea and liver outcomes in defined populations. Separate event reduction from surrogate changes and product indications. |
 | WM-11 | Life stages and comorbidities | Check pregnancy, lactation, adolescence, frailty, diabetes medicines, kidney disease and eating disorders. Identify evidence gaps and clinician review triggers. |
 | WM-12 | Surgery and other interventions | Review metabolic surgery and endoscopic interventions, long-term outcomes, complications, nutritional follow-up and selection bias. |
@@ -180,3 +180,17 @@ S1595 and S1608–S1612 distinguish STEP 8, SURMOUNT-5, SURPASS-2 and placebo tr
 ### WM-6 · Preliminary review
 
 S1594, S1596–S1598 and S1613–S1614 distinguish NAION, retinopathy and immediate assessment. Seek independently adjudicated cases in obesity without diabetes. Avoid pooling overlapping registries. The next safety review should cover gallbladder events, pancreatitis, dehydration, perioperative aspiration and changes in oral drug absorption.
+
+## Other medicines, sleep and physical function, 2026-12-28
+
+### WM-7 · Preliminary review
+
+S1615–S1620 separate regional indications, reassessment intervals, opioid interactions and missing-data assumptions. Seek the latest Serbian professional labels and full ALIMS safety notice. Check longer cardiovascular follow-up and treatment discontinuation for each product.
+
+### WM-8 · Preliminary review
+
+S1621–S1624 separate short sleep, meal timing and loss of control. Compare longer sleep trials with measured intake and repeated hunger assessments. Seek active treatment comparisons for binge eating with function and distress outcomes. Verify the allocation and abstinence discrepancies before quoting a remission rate.
+
+### WM-9 · Preliminary review
+
+S1625–S1627 compare absolute strength, task performance and fat-free mass. Seek controlled follow-up after drug withdrawal with repeated weight, strength and functional measurements. The S-LiTE post-treatment article DOI 10.1016/j.eclinm.2024.102475 is a bibliographic pointer only.

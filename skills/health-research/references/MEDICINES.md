@@ -292,6 +292,16 @@ These adult trial regimens included diet and activity support. The two open-labe
 
 After confirmed NAION the EU label directs discontinuation. The US label directs clinicians to consider discontinuation unless benefits clearly outweigh risks. These are clinician decisions. Do not delay urgent assessment to resolve a prescription question. [S1594, S1596, S1597, S1598]
 
+## Naltrexone with bupropion and orlistat for weight management
+
+**Naltrexone with bupropion.** Review the exact product, country, blood pressure, seizure and eating-disorder history, psychiatric treatment and opioid exposure. EU Mysimba uses a 5% loss of initial weight by week 16, maintenance of that loss after one year and annual cardiovascular review. Long-term cardiovascular risk remains uncertain. US Contrave uses 12 weeks at maintenance dosage. The Serbian patient leaflet describes review at 16 weeks and annually. Check the current local professional label and full safety notice before applying the criteria. [S1615, S1616, S1617]
+
+**Why results differ.** At week 56 the EU NB-301 and US COR-I summaries report mean changes of −5.4% versus −1.3% with last observation carried forward. For at least 5% loss, the EU analysis carries baseline forward in 583 versus 581 randomised participants (31% versus 12%). The US analysis carries the last observation forward in 538 versus 536 (42% versus 17%). The EU completer figures are 62% versus 23%. These estimates answer different questions. Across pooled US trials, adverse reactions led to discontinuation in 24% versus 12%. [S1615, Tables 3–4] [S1616, Table 6]
+
+**Opioids and psychiatric medicines.** Naltrexone can interfere with opioid analgesia and precipitate withdrawal. Attempts to overcome blockade can cause fatal overdose. Tell the surgical team before procedures. Check for methadone, buprenorphine, duplicate bupropion and MAO inhibitors. Bupropion can increase exposure to some antidepressants and antipsychotics through CYP2D6 inhibition. The EU label lists previous bipolar disorder as a contraindication. The US label calls for screening. Do not improvise dose changes, interruption or restart. Suspected overdose requires emergency help. [S1615, S1616, S1618]
+
+**Orlistat.** Xenical reduces fat absorption through gastrointestinal lipase inhibition. EU criteria include BMI at least 30 or at least 28 with risk factors, and reassessment at 12 weeks from initiation against 5% initial weight loss. The US label includes obesity from age 12 and has no matching rule in sections 1–2. Both list chronic malabsorption and cholestasis as contraindications. Check pregnancy, cyclosporine, levothyroxine, anticoagulants, antiseizure medicines and nutrient absorption. In a four-year US study of 3,304 adults, changes were −5.17% versus −2.75%. Completion was 52% versus 34%, limiting inference. [S1619, S1620]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

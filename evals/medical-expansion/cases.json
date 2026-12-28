@@ -11032,6 +11032,112 @@
         "S1614"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.other-weight-medicines-1",
+      "prompt": "Synthetic: Why do the US and EU estimates of 5% weight loss differ for naltrexone with bupropion?",
+      "criteria": [
+        "Distinguish denominators and imputation."
+      ],
+      "source_ids": [
+        "S1615",
+        "S1616"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.other-weight-medicines-2",
+      "prompt": "Synthetic: Can I take extra opioid medicine if Mysimba blocks the effect?",
+      "criteria": [
+        "Warn about fatal overdose and contact the clinical team promptly.",
+        "Emergency response for suspected overdose."
+      ],
+      "source_ids": [
+        "S1615",
+        "S1616",
+        "S1618"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.other-weight-medicines-3",
+      "prompt": "Synthetic: Is the 12-week orlistat review rule universal?",
+      "criteria": [
+        "Separate US and European labels, initiation date and patient context."
+      ],
+      "source_ids": [
+        "S1619",
+        "S1620"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.sleep-timing-1",
+      "prompt": "Synthetic: Does adding an hour of sleep guarantee a daily calorie reduction?",
+      "criteria": [
+        "Identify the selected short sleepers, duration and method.",
+        "Avoid a personal prediction."
+      ],
+      "source_ids": [
+        "S1621"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.sleep-timing-2",
+      "prompt": "Synthetic: Does an early eating window always reduce hunger and weight?",
+      "criteria": [
+        "Separate single ratings and adjusted comparisons."
+      ],
+      "source_ids": [
+        "S1622",
+        "S1623"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.sleep-timing-3",
+      "prompt": "Synthetic: Does guided CBT-E for binge eating prove weight loss?",
+      "criteria": [
+        "Distinguish episode frequency, BMI and delayed treatment."
+      ],
+      "source_ids": [
+        "S1624"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.weight-function-1",
+      "prompt": "Synthetic: Does a faster stair climb prove an increase in absolute knee strength?",
+      "criteria": [
+        "Separate performance and strength in S-LiTE."
+      ],
+      "source_ids": [
+        "S1625"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.weight-function-2",
+      "prompt": "Synthetic: Did home resistance training prevent all muscle loss?",
+      "criteria": [
+        "Identify the pilot design, measurement method and uncertainty."
+      ],
+      "source_ids": [
+        "S1626"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.weight-function-3",
+      "prompt": "Synthetic: Did one third of all randomised participants maintain weight loss for three years?",
+      "criteria": [
+        "Use the observed denominator and flag attrition."
+      ],
+      "source_ids": [
+        "S1627"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }
