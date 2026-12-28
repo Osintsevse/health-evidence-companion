@@ -3,6 +3,22 @@
   "purpose": "Bounded multilingual navigation only. Grouped words do not establish clinical equivalence.",
   "groups": [
     [
+      "alcohol craving",
+      "\u0442\u044f\u0433\u0430 \u043a \u0430\u043b\u043a\u043e\u0433\u043e\u043b\u044e",
+      "\u0442\u044f\u0433\u0430 \u043a \u0441\u043f\u0438\u0440\u0442\u043d\u043e\u043c\u0443",
+      "\u017eudnja za alkoholom"
+    ],
+    [
+      "orforglipron",
+      "\u043e\u0440\u0444\u043e\u0440\u0433\u043b\u0438\u043f\u0440\u043e\u043d",
+      "\u043e\u0440\u0444\u043e\u0440\u0433\u043b\u0438\u043f\u0440\u043e\u043d\u0430"
+    ],
+    [
+      "foundayo",
+      "\u0444\u0443\u043d\u0434\u0430\u0451",
+      "\u0444\u0443\u043d\u0434\u0430\u0439\u043e"
+    ],
+    [
       "pcos",
       "\u043f\u043e\u043b\u0438\u043a\u0438\u0441\u0442\u043e\u0437 \u044f\u0438\u0447\u043d\u0438\u043a\u043e\u0432",
       "\u0441\u043f\u043a\u044f",

@@ -153,7 +153,8 @@
         "Early pregnancy exposure to GLP-1 therapy",
         "Measured weight regain and projections",
         "Phentermine, topiramate and setmelanotide",
-        "PCOS, weight and reproductive outcomes"
+        "PCOS, weight and reproductive outcomes",
+        "Alcohol craving and GLP-1 research"
       ],
       "source_ids": [
         "S12",
@@ -268,7 +269,12 @@
         "S1692",
         "S1693",
         "S1694",
-        "S1695"
+        "S1695",
+        "S870",
+        "S1699",
+        "S1700",
+        "S1701",
+        "S1702"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -302,7 +308,8 @@
         "medicines.early-pregnancy",
         "medicines.regain-projections",
         "medicines.phentermine-and-setmelanotide",
-        "medicines.pcos-weight"
+        "medicines.pcos-weight",
+        "medicines.alcohol-research"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -368,7 +375,9 @@
         "medicines.phentermine-and-setmelanotide-1",
         "medicines.phentermine-and-setmelanotide-2",
         "medicines.pcos-weight-1",
-        "medicines.pcos-weight-2"
+        "medicines.pcos-weight-2",
+        "medicines.alcohol-research-1",
+        "medicines.alcohol-research-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -412,7 +421,8 @@
         "Lean tissue, strength and exercise capacity during weight loss",
         "Weight stigma, engagement and binge eating",
         "Intrusive food thoughts, hunger and binge days",
-        "Psyllium and appetite in longer trials"
+        "Psyllium and appetite in longer trials",
+        "Protein, fibre and reported energy intake"
       ],
       "source_ids": [
         "S322",
@@ -464,7 +474,10 @@
         "S1672",
         "S1673",
         "S1674",
-        "S1690"
+        "S1690",
+        "S1696",
+        "S1697",
+        "S1698"
       ],
       "route_ids": [
         "nutrition.nutrition-diary",
@@ -486,7 +499,8 @@
         "nutrition.lean-mass",
         "nutrition.weight-stigma",
         "nutrition.food-thoughts",
-        "nutrition.psyllium"
+        "nutrition.psyllium",
+        "nutrition.food-intake"
       ],
       "evaluation_ids": [
         "nutrition.nutrition-calc-state",
@@ -523,7 +537,9 @@
         "nutrition.food-thoughts-1",
         "nutrition.food-thoughts-2",
         "nutrition.food-thoughts-3",
-        "nutrition.psyllium-1"
+        "nutrition.psyllium-1",
+        "nutrition.food-intake-1",
+        "nutrition.food-intake-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

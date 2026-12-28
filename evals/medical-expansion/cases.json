@@ -11769,6 +11769,52 @@
         "S1690"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.food-intake-1",
+      "prompt": "Synthetic: Does a higher fullness rating guarantee eating less?",
+      "criteria": [
+        "Identify measured endpoints and prescribed intake."
+      ],
+      "source_ids": [
+        "S1696",
+        "S1698"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.food-intake-2",
+      "prompt": "Synthetic: Can the two changes in UPDATE be subtracted to recover the direct estimate?",
+      "criteria": [
+        "Identify the discrepancy and missing contrast definitions."
+      ],
+      "source_ids": [
+        "S889"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.alcohol-research-1",
+      "prompt": "Synthetic: Does the semaglutide study establish alcohol abstinence?",
+      "criteria": [
+        "Distinguish drinking days and drinks per drinking day, identify small paired sample."
+      ],
+      "source_ids": [
+        "S1699"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.alcohol-research-2",
+      "prompt": "Synthetic: Does the planned tirzepatide trial prove benefit in alcohol use disorder?",
+      "criteria": [
+        "Distinguish registration, observational diagnoses and trial results."
+      ],
+      "source_ids": [
+        "S1701",
+        "S1702"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

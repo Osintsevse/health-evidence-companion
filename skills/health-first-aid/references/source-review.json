@@ -23628,6 +23628,90 @@
       "use": "WM-23. Examine selection and concurrent treatment.",
       "limitations": "Retrospective, biased retention. No trial funding, industry relationships disclosed.",
       "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "nutrition",
+      "local_key": "wm28.nutrition.s1696",
+      "source_id": "S1696",
+      "url": "https://www.mdpi.com/2072-6643/8/2/63",
+      "publication_version": "Li et al. Dietary protein and appetite (2016), doi 10.3390/nu8020063",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Methods, Figures 1–4 and 6, Discussion and Acknowledgments.",
+      "use": "WM-32. Separate fullness, hunger and intake.",
+      "limitations": "Energy restriction with changing protein and carbohydrate. Beef Checkoff, National Pork Board and NIH support.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "nutrition",
+      "local_key": "wm28.nutrition.s1697",
+      "source_id": "S1697",
+      "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.816299/full",
+      "publication_version": "Brandl et al. Fibre-enriched foods (2022), doi 10.3389/fnut.2022.816299",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Figure 1, Tables 1–2, gastrointestinal tolerance and disclosures.",
+      "use": "WM-32. Check fibre intake and weight.",
+      "limitations": "Appetite not measured. Public funding and industry-supplied foods.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "nutrition",
+      "local_key": "wm28.nutrition.s1698",
+      "source_id": "S1698",
+      "url": "https://www.medrxiv.org/content/10.1101/2025.11.20.25340625v1.full.pdf",
+      "publication_version": "Deehan et al. Personalised responses to dietary fibre, medRxiv v1, 21 November 2025, doi 10.1101/2025.11.20.25340625",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Figures 1, 3g, S5a, Perceived satiety and disclosures.",
+      "use": "WM-32. Check satiety across three fibre groups.",
+      "limitations": "Preprint. No fibre-free comparator. CIHR, industry-supplied products and partial Nestlé support for bioinformatics.",
+      "rights": "Article-specific CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1699",
+      "source_id": "S1699",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811",
+      "publication_version": "Hendershot et al. Semaglutide in adults with alcohol use disorder (2025)",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Methods, Figures 1–3, Limitations and Funding.",
+      "use": "WM-33. Separate laboratory drinking, craving and drinking days.",
+      "limitations": "Small selected sample, missing paired outcomes. NIAAA and NCATS funding, investigator industry ties.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1700",
+      "source_id": "S1700",
+      "url": "https://www.nature.com/articles/s41598-023-48267-2",
+      "publication_version": "Quddos et al. Semaglutide, tirzepatide and alcohol consumption (2023), doi 10.1038/s41598-023-48267-2",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Table 1, Figure 6, TLFB and AUDIT methods, limitations and funding.",
+      "use": "WM-33. Identify self-report and selection limits.",
+      "limitations": "Cross-sectional, retrospective ratings. Fralin Biomedical Research Institute support.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1701",
+      "source_id": "S1701",
+      "url": "https://www.bmj.com/content/392/bmj-2025-086886",
+      "publication_version": "Cai et al. GLP-1 receptor agonists and risk of substance use disorders (2026), doi 10.1136/bmj-2025-086886",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Protocol 1, Figures 1 and 3, results and funding.",
+      "use": "WM-33. Compare recorded incident diagnoses.",
+      "limitations": "Class-level observational analysis. US Department of Veterans Affairs support.",
+      "rights": "Article-specific CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ . Original factual appraisal only."
+    },
+    {
+      "topic": "medicines",
+      "local_key": "wm28.medicines.s1702",
+      "source_id": "S1702",
+      "url": "https://clinicaltrials.gov/study/NCT07559500",
+      "publication_version": "ClinicalTrials.gov NCT07559500, NIAAA, 28 July 2026 registry update",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Design, Eligibility and Outcomes.",
+      "use": "WM-33. Track planned endpoints and recruitment.",
+      "limitations": "Registry snapshot only, no posted results. Verify status before reuse.",
+      "rights": "Public regulator document. Factual summary and link only. No republication assumed."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

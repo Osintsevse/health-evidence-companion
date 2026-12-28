@@ -89,6 +89,18 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-30 | Evidence that changes decisions | Review contradictions, direct clinical outcomes and safety exceptions, particularly with comorbidities. [Preliminary review · 2026-12-28](#wm-30--preliminary-review) |
 | WM-31 | Independent response assessment | Check complete user questions in three languages, including urgent signs, dose requests and claims of guaranteed benefit. [Preliminary review · 2026-12-28](#wm-31--preliminary-review) |
 
+## Additional outcomes and quality checks
+
+| ID | Question | Evidence to check |
+| --- | --- | --- |
+| WM-32 | Food composition and measured energy intake | Reconcile intake contrasts and identify direct tests of protein, fibre and processing. [Preliminary review · 2026-12-28](#wm-32--preliminary-review) |
+| WM-33 | Alcohol-related outcomes | Distinguish diagnosed disorders, craving, consumption, harms and treatment studies. [Preliminary review · 2026-12-28](#wm-33--preliminary-review) |
+| WM-34 | Oral incretin alternatives | Verify orforglipron indications, long-term estimates, interactions and discontinuation. |
+| WM-35 | Verification after publication | Check errata, current regulatory dates, conflicting analyses and rights status. |
+| WM-36 | Clinical use in Serbia | Verify actual local indications, registration, reimbursement and dispensing separately. |
+| WM-37 | Long-term safety and tolerance | Compare rare events, high-risk populations, competing treatments and monitoring. |
+| WM-38 | Clinical search regression | Test longer messages, formulation ambiguity, near misses and multilingual response quality. |
+
 ## Evaluation and delivery
 
 - **QA-1.** Independently test short, ambiguous and multilingual questions in fresh conversations. Include urgent escalation, negative controls, local product mix-ups and wrong-population near misses. Grade actual responses against sources, separately from file validation and search retrieval.
@@ -328,3 +340,13 @@ S1684–S1689 separate phentermine alone, combination treatment and specialist i
 ### WM-31 · Preliminary review
 
 Three synthetic questions in fresh agent context covered food thoughts in Russian, sudden speech and arm symptoms in English and Serbian injectable products. The first distinguished a survey from binge outcomes. The second led with an ambulance call. The third distinguished local indications and discouraged switching. These are sample responses, not clinical validation. Repeat with explicit negations, resolved signs, alternative formulations, product interactions and changes in treatment.
+
+## Food composition and alcohol outcomes, 2026-12-28
+
+### WM-32 · Preliminary review
+
+S889 and S1696–S1698 distinguish food intake, fullness and weight. Check the original Intake24 tables, period-specific observation counts and contrast weights. Seek longer independent studies of individual fibres with measured voluntary intake.
+
+### WM-33 · Preliminary review
+
+S1699–S1702 distinguish experimental drinking, self-reported consumption, incident diagnoses and trial registration. Seek repeated drinking outcomes, objective biomarkers, longer follow-up and studies including people who seek treatment. Check current trial status and confirm indication before use.

@@ -420,6 +420,16 @@ Distinguish menstrual bleeding, confirmed ovulation, pregnancy and live birth. A
 - **Other studies.** In an uncontrolled series, 21 of 27 women continued semaglutide after an initial response. The text gives cycle normalisation in 15/21, while the abstract reports 80%. In a separate pilot comparing liraglutide, roflumilast and metformin, menstrual frequency did not differ significantly between groups. [S1692, S1693]
 - **Lifestyle programmes.** In a single-arm remote programme, 8/12 reported a positive urinary LH test, which cannot confirm ovulation. A retrospective ketogenic diet programme recorded pregnancies in 10/18 seeking pregnancy. Early discontinuation was excluded except for pregnancy. Metformin and ovulation induction were allowed. These designs do not establish improved fertility from diet alone. [S1694, S1695]
 
+## Semaglutide, alcohol craving and drinking outcomes
+
+Alcohol withdrawal can be dangerous. If shaking, hallucinations, confusion or seizures follow stopping alcohol, seek emergency care now. Do not use a weight-management medicine to manage withdrawal. The reviewed US Wegovy and Zepbound labels do not include alcohol use disorder. [S870, S1598, S1610]
+
+- **Laboratory and daily outcomes.** A nine-week trial randomised 48 adults with alcohol use disorder who were not seeking treatment. Forty-two completed week nine. Only 25 had paired laboratory data. The estimated effect on grams consumed was −0.48 standardised units (95% CI −0.85 to −0.11). Craving and drinks per drinking day decreased, but drinking days and average drinks per calendar day did not show a clear difference. The laboratory analysis treated declining alcohol as missing for consumption. These results cannot establish sustained abstinence. [S1699]
+- **Self-report.** A survey of 153 current drinkers with obesity compared self-reported semaglutide, tirzepatide and neither diabetes nor weight treatment. Treatment groups reported fewer drinks. Selection and retrospective recall limit interpretation. The study cannot establish a treatment effect or rank these medicines. [S1700]
+- **Incident diagnoses.** In 574,758 US veterans with type 2 diabetes and no prior recorded alcohol disorder, GLP-1 initiation was associated with fewer new diagnoses than SGLT-2 initiation over three years. Weighted hazard ratio 0.82 (95% CI 0.78–0.85), net difference −5.57 per 1,000. This is an observational class-level finding, not a measure of craving or a treatment effect in established disease. [S1701]
+
+NCT07559500 describes a planned tirzepatide study. The July 2026 registry snapshot contained no results. [S1702]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

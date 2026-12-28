@@ -14085,3 +14085,59 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-23. Examine selection and concurrent treatment.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1696 - Li et al. Dietary protein and appetite (2016), doi 10.3390/nu8020063
+- URL: https://www.mdpi.com/2072-6643/8/2/63
+- Region: United States
+- Reading status: Read Methods, Figures 1–4 and 6, Discussion and Acknowledgments.
+- Purpose: WM-32. Separate fullness, hunger and intake.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1697 - Brandl et al. Fibre-enriched foods (2022), doi 10.3389/fnut.2022.816299
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.816299/full
+- Region: Germany
+- Reading status: Read Figure 1, Tables 1–2, gastrointestinal tolerance and disclosures.
+- Purpose: WM-32. Check fibre intake and weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1698 - Deehan et al. Personalised responses to dietary fibre, medRxiv v1, 21 November 2025, doi 10.1101/2025.11.20.25340625
+- URL: https://www.medrxiv.org/content/10.1101/2025.11.20.25340625v1.full.pdf
+- Region: Adults in a six-week trial
+- Reading status: Read Figures 1, 3g, S5a, Perceived satiety and disclosures.
+- Purpose: WM-32. Check satiety across three fibre groups.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1699 - Hendershot et al. Semaglutide in adults with alcohol use disorder (2025)
+- URL: https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811
+- Region: United States
+- Reading status: Read Methods, Figures 1–3, Limitations and Funding.
+- Purpose: WM-33. Separate laboratory drinking, craving and drinking days.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1700 - Quddos et al. Semaglutide, tirzepatide and alcohol consumption (2023), doi 10.1038/s41598-023-48267-2
+- URL: https://www.nature.com/articles/s41598-023-48267-2
+- Region: Adult online survey
+- Reading status: Read Table 1, Figure 6, TLFB and AUDIT methods, limitations and funding.
+- Purpose: WM-33. Identify self-report and selection limits.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1701 - Cai et al. GLP-1 receptor agonists and risk of substance use disorders (2026), doi 10.1136/bmj-2025-086886
+- URL: https://www.bmj.com/content/392/bmj-2025-086886
+- Region: United States veterans
+- Reading status: Read Protocol 1, Figures 1 and 3, results and funding.
+- Purpose: WM-33. Compare recorded incident diagnoses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1702 - ClinicalTrials.gov NCT07559500, NIAAA, 28 July 2026 registry update
+- URL: https://clinicaltrials.gov/study/NCT07559500
+- Region: United States
+- Reading status: Read Design, Eligibility and Outcomes.
+- Purpose: WM-33. Track planned endpoints and recruitment.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

@@ -15820,5 +15820,68 @@
     "retrieval_status": "Read Methods, sections 3.1–3.5, Tables 1–4 and Discussion.",
     "use": "WM-23. Examine selection and concurrent treatment.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1696",
+    "title": "Li et al. Dietary protein and appetite (2016), doi 10.3390/nu8020063",
+    "url": "https://www.mdpi.com/2072-6643/8/2/63",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figures 1–4 and 6, Discussion and Acknowledgments.",
+    "use": "WM-32. Separate fullness, hunger and intake.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1697",
+    "title": "Brandl et al. Fibre-enriched foods (2022), doi 10.3389/fnut.2022.816299",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.816299/full",
+    "region": "Germany",
+    "retrieval_status": "Read Figure 1, Tables 1–2, gastrointestinal tolerance and disclosures.",
+    "use": "WM-32. Check fibre intake and weight.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1698",
+    "title": "Deehan et al. Personalised responses to dietary fibre, medRxiv v1, 21 November 2025, doi 10.1101/2025.11.20.25340625",
+    "url": "https://www.medrxiv.org/content/10.1101/2025.11.20.25340625v1.full.pdf",
+    "region": "Adults in a six-week trial",
+    "retrieval_status": "Read Figures 1, 3g, S5a, Perceived satiety and disclosures.",
+    "use": "WM-32. Check satiety across three fibre groups.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1699",
+    "title": "Hendershot et al. Semaglutide in adults with alcohol use disorder (2025)",
+    "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figures 1–3, Limitations and Funding.",
+    "use": "WM-33. Separate laboratory drinking, craving and drinking days.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1700",
+    "title": "Quddos et al. Semaglutide, tirzepatide and alcohol consumption (2023), doi 10.1038/s41598-023-48267-2",
+    "url": "https://www.nature.com/articles/s41598-023-48267-2",
+    "region": "Adult online survey",
+    "retrieval_status": "Read Table 1, Figure 6, TLFB and AUDIT methods, limitations and funding.",
+    "use": "WM-33. Identify self-report and selection limits.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1701",
+    "title": "Cai et al. GLP-1 receptor agonists and risk of substance use disorders (2026), doi 10.1136/bmj-2025-086886",
+    "url": "https://www.bmj.com/content/392/bmj-2025-086886",
+    "region": "United States veterans",
+    "retrieval_status": "Read Protocol 1, Figures 1 and 3, results and funding.",
+    "use": "WM-33. Compare recorded incident diagnoses.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1702",
+    "title": "ClinicalTrials.gov NCT07559500, NIAAA, 28 July 2026 registry update",
+    "url": "https://clinicaltrials.gov/study/NCT07559500",
+    "region": "United States",
+    "retrieval_status": "Read Design, Eligibility and Outcomes.",
+    "use": "WM-33. Track planned endpoints and recruitment.",
+    "checked_on": "2026-12-28"
   }
 ]

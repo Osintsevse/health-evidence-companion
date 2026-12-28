@@ -11534,6 +11534,67 @@
       "source_ids": [
         "S1690"
       ]
+    },
+    {
+      "id": "nutrition.food-intake",
+      "title": "Protein, fibre and reported energy intake",
+      "triggers": [
+        "Diet composition",
+        "Intake24",
+        "Fibre enrichment",
+        "Protein and satiety"
+      ],
+      "minimum_context": [
+        "Food provided or self-selected, measured endpoint, duration and missingness"
+      ],
+      "actions": [
+        "Compare baseline and between-group estimates separately"
+      ],
+      "avoid": [
+        "Equating fullness with lower intake",
+        "Reconstructing unreported model assumptions"
+      ],
+      "escalation": [
+        "Dietitian review for individualized dietary changes with medical conditions"
+      ],
+      "source_ids": [
+        "S889",
+        "S1696",
+        "S1697",
+        "S1698"
+      ]
+    },
+    {
+      "id": "medicines.alcohol-research",
+      "title": "Alcohol craving and GLP-1 research",
+      "triggers": [
+        "Alcohol use disorder",
+        "Craving",
+        "Drinking days"
+      ],
+      "minimum_context": [
+        "Current withdrawal symptoms and danger first, clinical question and population"
+      ],
+      "actions": [
+        "Separate laboratory drinking, reported use and new diagnoses"
+      ],
+      "avoid": [
+        "Using a weight medicine for alcohol withdrawal",
+        "Extrapolating from a small trial or registry"
+      ],
+      "escalation": [
+        "Emergency response for severe withdrawal symptoms",
+        "Clinical assessment for alcohol-related concerns"
+      ],
+      "source_ids": [
+        "S870",
+        "S1598",
+        "S1610",
+        "S1699",
+        "S1700",
+        "S1701",
+        "S1702"
+      ]
     }
   ]
 }

@@ -180,6 +180,16 @@ Ask what the person means by food noise. Intrusive thoughts, hunger, cravings, a
 
 In an Australian trial, 159 adults were randomised to psyllium, PGX or rice flour. Only 127 completed at least three months and entered the analysis. With psyllium, the weight difference versus control was −2.4 kg at six months. At 12 months the difference in weight and reported energy intake was no longer statistically significant. The trial used three-day diaries and did not directly measure satiety. The PGX follow-up counts differ across figures. Factors Group funded the trial and authors disclosed commercial ties. These results do not establish maintenance after stopping a supplement. [S1690]
 
+## Protein, fibre and appetite during controlled dietary changes
+
+**Protein.** A trial enrolled 47 adults and analysed 34. Participants crossed over through three four-week periods at 10%, 20% and 30% of energy from protein. The prescribed energy intake stayed constant within each participant. Carbohydrate replaced protein at lower levels. Daily fullness was higher at 30% than at 10% (p=0.03), without detected differences in hunger or desire to eat. Weight change across all periods cannot identify the effect of a single protein level. [S1696]
+
+**Fibre-enriched foods.** In 115 randomised adults, 108 completed 12 weeks. Intervention-group fibre intake rose from 22.5 to 36.0 g/day, while weight changed from 80.8 to 80.6 kg. Neither weight nor energy intake changed significantly within that group. The primary objective was greater fibre intake. Appetite was not measured. [S1697]
+
+**Isolated fibres.** A November 2025 preprint reports 235 randomised and 195 completing six weeks. Between-meal satiety improved from baseline in all three groups, including the cellulose comparator. No between-group difference was detected, and recalls showed no energy-intake reduction. There was no fibre-free comparator. [S1698]
+
+**UPDATE.** The reported −327.3 kcal/day direct comparison differs from −214.1 kcal/day obtained by subtracting changes from baseline. The 113.2 kcal/day gap remains unresolved. Different periods, missing data or contrasts could matter. The public analysis scripts did not establish the exact intake calculation. The 50 participants with primary outcomes and 43 who completed both periods are weight-outcome counts. Do not substitute them for intake denominators. [S889]
+
 ## Allergy, intolerance and restrictive eating
 
 Food allergy and intolerance are distinct; symptoms and timing overlap, so a chat description cannot prove either. Allergy can involve hives, swelling, breathing difficulty or circulatory symptoms; intolerance commonly involves digestive symptoms and is not an immune allergy. A symptom diary can support assessment, but symptom-free ingestion once does not clear a suspected allergen for home challenge. Follow a specialist allergy plan and the exact prescribed emergency product. Suspected anaphylaxis requires emergency help immediately; do not ask for a photo or conduct calorie analysis first. S333 S334
