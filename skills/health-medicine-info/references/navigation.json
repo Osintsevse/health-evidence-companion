@@ -139,7 +139,9 @@
         "Semaglutide appetite and gastric emptying",
         "Tirzepatide, semaglutide and liraglutide comparisons",
         "Sudden vision loss, NAION and diabetic retinopathy",
-        "Naltrexone with bupropion and orlistat"
+        "Naltrexone with bupropion and orlistat",
+        "Pregnancy, lactation and age with incretin therapy",
+        "Bariatric surgery and endoscopic weight management"
       ],
       "source_ids": [
         "S12",
@@ -209,7 +211,13 @@
         "S1617",
         "S1618",
         "S1619",
-        "S1620"
+        "S1620",
+        "S1629",
+        "S1630",
+        "S1631",
+        "S1632",
+        "S1633",
+        "S1634"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -229,7 +237,9 @@
         "medicines.sem-appetite",
         "medicines.incretin-comparisons",
         "medicines.sem-vision",
-        "medicines.other-weight-medicines"
+        "medicines.other-weight-medicines",
+        "medicines.incretins-life-stage",
+        "medicines.metabolic-procedures"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -264,7 +274,14 @@
         "medicines.sem-vision-2",
         "medicines.other-weight-medicines-1",
         "medicines.other-weight-medicines-2",
-        "medicines.other-weight-medicines-3"
+        "medicines.other-weight-medicines-3",
+        "medicines.incretins-life-stage-1",
+        "medicines.incretins-life-stage-2",
+        "medicines.incretins-life-stage-3",
+        "medicines.metabolic-procedures-1",
+        "medicines.metabolic-procedures-2",
+        "medicines.metabolic-procedures-3",
+        "medicines.metabolic-procedures-4"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -475,7 +492,8 @@
         "asthma/COPD",
         "CKD",
         "vascular disease",
-        "care plans"
+        "care plans",
+        "Semaglutide and tirzepatide cardiovascular and kidney outcomes"
       ],
       "source_ids": [
         "S97",
@@ -512,7 +530,11 @@
         "S744",
         "S759",
         "S795",
-        "S805"
+        "S805",
+        "S1596",
+        "S1598",
+        "S1608",
+        "S1628"
       ],
       "route_ids": [
         "chronic.bp_quality",
@@ -525,7 +547,8 @@
         "chronic.kidney",
         "chronic.cardiovascular",
         "chronic.other_chronic",
-        "chronic.multimorbidity"
+        "chronic.multimorbidity",
+        "chronic.cardiorenal-incretins"
       ],
       "evaluation_ids": [
         "chronic.chronic_bp_symptoms",
@@ -541,7 +564,10 @@
         "chronic.chronic_respiratory",
         "chronic.chronic_kidney",
         "chronic.chronic_af_stroke",
-        "chronic.chronic_frailty"
+        "chronic.chronic_frailty",
+        "chronic.cardiorenal-incretins-1",
+        "chronic.cardiorenal-incretins-2",
+        "chronic.cardiorenal-incretins-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

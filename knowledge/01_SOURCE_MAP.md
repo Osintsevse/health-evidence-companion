@@ -13541,3 +13541,59 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-9. Attrition and three-year comparisons.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1628 - CHMP Mounjaro variation assessment, 25 June 2026, EMA/VR/0000310637
+- URL: https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-vr-0000310637-epar-assessment-report-variation_en.pdf
+- Region: European Union
+- Reading status: Read pp. 27–28, 58–59, 72–73, 78, 80–81 and 130, Table 25.
+- Purpose: WM-10. Renal outcomes and eGFR models.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1629 - Diab et al. Subcutaneous semaglutide and human milk (2024), doi 10.3390/nu16172886
+- URL: https://www.mdpi.com/2072-6643/16/17/2886
+- Region: United States
+- Reading status: Read Methods, sections 3.2–3.3, Tables 1–2 and Discussion.
+- Purpose: WM-11. Sampling frequency and detection limits.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1630 - By-Band-Sleeve Collaborative Group. Roux-en-Y gastric bypass, adjustable gastric banding or sleeve gastrectomy for severe obesity. NIHR Journals Library (2026), doi 10.3310/CXSE2951
+- URL: https://www.ncbi.nlm.nih.gov/books/NBK620609/pdf/Bookshelf_NBK620609.pdf
+- Region: United Kingdom
+- Reading status: Read Abstract, scientific summary, Tables 13, 15–16 and 24–25 and Figure 12.
+- Purpose: WM-12. Initial versus excess weight and events by procedure.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1631 - Saarinen et al. SLEEVEPASS ten-year nutritional outcomes (2025), doi 10.1093/bjs/znaf132
+- URL: https://academic.oup.com/bjs/article/112/7/znaf132/8186085
+- Region: Finland
+- Reading status: Read Methods, Results, Figure 1, Tables 1–3 and limitations.
+- Purpose: WM-12. Iron status, anaemia and missingness.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1632 - FDA. Apollo ESG, MERIT, DEN210045 decision summary (2022)
+- URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN210045.pdf
+- Region: United States
+- Reading status: Read pp. 9–12, 14–18 and 25–28, Tables 5, 7, 9–10 and Figure 6.
+- Purpose: WM-12. Randomisation, observed efficacy and safety populations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1633 - FDA. ORBERA intragastric balloon, P140008 safety and effectiveness summary (2015)
+- URL: https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140008B.pdf
+- Region: United States
+- Reading status: Read sections II–III, X, XIII, pp. 14–16, 23–24 and Tables 9–11.
+- Purpose: WM-12. Outcomes at removal and six months later.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1634 - FDA. Weight-Loss and Weight-Management Devices, Reports of Problems, page update March 2026
+- URL: https://www.fda.gov/medical-devices/products-and-medical-procedures/weight-loss-and-weight-management-devices
+- Region: United States
+- Reading status: Read Reports of Problems and scope of the update.
+- Purpose: WM-12. Balloon complications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

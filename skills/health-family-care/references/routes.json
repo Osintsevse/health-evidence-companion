@@ -10831,6 +10831,98 @@
         "S1626",
         "S1627"
       ]
+    },
+    {
+      "id": "chronic.cardiorenal-incretins",
+      "title": "Semaglutide and tirzepatide cardiovascular and kidney outcomes",
+      "triggers": [
+        "SELECT",
+        "FLOW",
+        "SUSTAIN 6",
+        "SURPASS-CVOT"
+      ],
+      "minimum_context": [
+        "Population, comparator, follow-up, first event and composite definition"
+      ],
+      "actions": [
+        "Check absolute event counts, confidence intervals and analysis population"
+      ],
+      "avoid": [
+        "Ranking treatments across trials",
+        "Transferring the composite to an individual component"
+      ],
+      "escalation": [
+        "Treating team for cardiovascular or kidney treatment decisions"
+      ],
+      "source_ids": [
+        "S1596",
+        "S1598",
+        "S1608",
+        "S1628"
+      ]
+    },
+    {
+      "id": "medicines.incretins-life-stage",
+      "title": "Pregnancy, lactation and age with incretin therapy",
+      "triggers": [
+        "Pregnancy planning",
+        "Breastfeeding",
+        "Oral contraception",
+        "Adolescent weight management"
+      ],
+      "minimum_context": [
+        "Indication, country, formulation, age and current medicines"
+      ],
+      "actions": [
+        "Check the exact label and urgency of pregnancy review",
+        "Distinguish infant exposure and clinical safety"
+      ],
+      "avoid": [
+        "Converting doses",
+        "Extrapolating one milk measurement to long-term safety"
+      ],
+      "escalation": [
+        "Prompt obstetric and treating-team review for pregnancy or breastfeeding",
+        "Paediatric review for adolescent treatment"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1608",
+        "S1610",
+        "S1629"
+      ]
+    },
+    {
+      "id": "medicines.metabolic-procedures",
+      "title": "Bariatric surgery and endoscopic weight management",
+      "triggers": [
+        "Gastric bypass",
+        "Sleeve gastrectomy",
+        "Endoscopic sleeve gastroplasty",
+        "Intragastric balloon"
+      ],
+      "minimum_context": [
+        "Procedure, time since intervention, complications, laboratory monitoring and follow-up"
+      ],
+      "actions": [
+        "Identify comparator, weight denominator, repeat procedures and missing observations"
+      ],
+      "avoid": [
+        "Ranking procedures across trials",
+        "Prescribing supplements from a subgroup"
+      ],
+      "escalation": [
+        "Urgent assessment for severe pain or persistent vomiting after a procedure",
+        "Specialist follow-up for nutritional status"
+      ],
+      "source_ids": [
+        "S1630",
+        "S1631",
+        "S1632",
+        "S1633",
+        "S1634"
+      ]
     }
   ]
 }

@@ -11138,6 +11138,123 @@
         "S1627"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.cardiorenal-incretins-1",
+      "prompt": "Synthetic: Does FLOW prove the same reduction in dialysis as in the combined outcome?",
+      "criteria": [
+        "Name the composite and the kidney replacement interval."
+      ],
+      "source_ids": [
+        "S1596"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.cardiorenal-incretins-2",
+      "prompt": "Synthetic: Does SURPASS-CVOT prove superiority to semaglutide?",
+      "criteria": [
+        "Identify the comparator, noninferiority margin and confidence interval."
+      ],
+      "source_ids": [
+        "S1608",
+        "S1628"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.cardiorenal-incretins-3",
+      "prompt": "Synthetic: Does SELECT establish benefit in everyone who wants to lose weight?",
+      "criteria": [
+        "Identify cardiovascular disease and the absence of diabetes in the selected population."
+      ],
+      "source_ids": [
+        "S1598"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.incretins-life-stage-1",
+      "prompt": "Synthetic: Do tirzepatide and semaglutide have identical instructions for oral contraception?",
+      "criteria": [
+        "Identify drug and label. Separate the specific studied combination from general advice."
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1610"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.incretins-life-stage-2",
+      "prompt": "Synthetic: Does undetectable semaglutide in breast milk prove that all forms are safe?",
+      "criteria": [
+        "Identify small sample and limited sampling, distinguish tablets from injection."
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1629"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.incretins-life-stage-3",
+      "prompt": "Synthetic: Can the adult Wegovy tablet indication be used for a teenager?",
+      "criteria": [
+        "Check jurisdiction, form and paediatric indication."
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.metabolic-procedures-1",
+      "prompt": "Synthetic: Can MERIT establish that endoscopic sleeve gastroplasty works better than surgery?",
+      "criteria": [
+        "Identify the actual comparator and missing longer follow-up."
+      ],
+      "source_ids": [
+        "S1632"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.metabolic-procedures-2",
+      "prompt": "Synthetic: Does normal haemoglobin exclude low iron stores after bypass?",
+      "criteria": [
+        "Separate ferritin from anaemia and identify missing data."
+      ],
+      "source_ids": [
+        "S1631"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.metabolic-procedures-3",
+      "prompt": "Synthetic: Can balloon outcomes be treated as permanent weight loss?",
+      "criteria": [
+        "Compare time points and distinguish safety and efficacy populations."
+      ],
+      "source_ids": [
+        "S1633",
+        "S1634"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.metabolic-procedures-4",
+      "prompt": "Synthetic: Is losing half of excess weight the same as losing half of initial body weight?",
+      "criteria": [
+        "Check the denominator and internal count discrepancy."
+      ],
+      "source_ids": [
+        "S1630"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

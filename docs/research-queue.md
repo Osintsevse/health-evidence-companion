@@ -56,9 +56,9 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-7 | Other medicines | Compare orlistat, naltrexone/bupropion and authorised alternatives by jurisdiction. Examine discontinuation, interactions and contraindications. Keep off-label and investigational uses separate. [Preliminary review · 2026-12-28](#wm-7--preliminary-review) |
 | WM-8 | Eating behaviour and sleep | Compare structured behavioural support, sleep duration, meal timing and strategies for cravings. Distinguish binge eating from ordinary hunger and review safety in restrictive eating. [Preliminary review · 2026-12-28](#wm-8--preliminary-review) |
 | WM-9 | Weight maintenance and function | Compare resistance training, aerobic activity and dietary support. Evaluate strength and physical function alongside lean mass, nutrient adequacy and weight regain. [Preliminary review · 2026-12-28](#wm-9--preliminary-review) |
-| WM-10 | Health outcomes beyond weight | Check cardiovascular, kidney, sleep apnoea and liver outcomes in defined populations. Separate event reduction from surrogate changes and product indications. |
-| WM-11 | Life stages and comorbidities | Check pregnancy, lactation, adolescence, frailty, diabetes medicines, kidney disease and eating disorders. Identify evidence gaps and clinician review triggers. |
-| WM-12 | Surgery and other interventions | Review metabolic surgery and endoscopic interventions, long-term outcomes, complications, nutritional follow-up and selection bias. |
+| WM-10 | Health outcomes beyond weight | Check cardiovascular, kidney, sleep apnoea and liver outcomes in defined populations. Separate event reduction from surrogate changes and product indications. [Preliminary review · 2026-12-28](#wm-10--preliminary-review) |
+| WM-11 | Life stages and comorbidities | Check pregnancy, lactation, adolescence, frailty, diabetes medicines, kidney disease and eating disorders. Identify evidence gaps and clinician review triggers. [Preliminary review · 2026-12-28](#wm-11--preliminary-review) |
+| WM-12 | Surgery and other interventions | Review metabolic surgery and endoscopic interventions, long-term outcomes, complications, nutritional follow-up and selection bias. [Preliminary review · 2026-12-28](#wm-12--preliminary-review) |
 | WM-13 | Supplements and online products | Check claims about appetite suppressants, fibre products, compounded medicines and counterfeits against controlled evidence and regulator alerts. |
 | WM-14 | Access and monitoring | Separate registration, reimbursement, availability and continuity of supply. Look for real-world persistence and outcomes after interruptions. |
 | WM-15 | Clinical search and response quality | Test English, Serbian and Russian product names, ambiguous hunger questions, dangerous symptoms and plausible near misses. Keep clinical judgement separate from retrieval scores. |
@@ -194,3 +194,17 @@ S1621–S1624 separate short sleep, meal timing and loss of control. Compare lon
 ### WM-9 · Preliminary review
 
 S1625–S1627 compare absolute strength, task performance and fat-free mass. Seek controlled follow-up after drug withdrawal with repeated weight, strength and functional measurements. The S-LiTE post-treatment article DOI 10.1016/j.eclinm.2024.102475 is a bibliographic pointer only.
+
+## Organ outcomes, life stages and procedures, 2026-12-28
+
+### WM-10 · Preliminary review
+
+S1596, S1598, S1608 and S1628 distinguish cardiovascular and kidney events, comparator drugs and eGFR models. Check SELECT kidney outcomes with and without macroalbuminuria. Seek event-powered studies of tirzepatide in people without diabetes and organ outcomes beyond changes in weight.
+
+### WM-11 · Preliminary review
+
+S1595, S1598, S1608, S1610 and S1629 distinguish product, formulation and life stage. Seek drug-specific pregnancy cohorts, repeated milk measurements over a dosing interval, infant outcomes and prospective fracture and functional outcomes in older adults.
+
+### WM-12 · Preliminary review
+
+S1630–S1634 distinguish metabolic surgery, endoscopic suturing and temporary balloons. Seek direct comparisons with matched follow-up, repeat procedures and functional outcomes. Resolve contradictory responder counts in By-Band-Sleeve and the imputed safety estimates in MERIT. Check complete nutritional monitoring after surgery.
