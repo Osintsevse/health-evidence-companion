@@ -117,6 +117,18 @@ Separate the diagnosis of atopic dermatitis from specific treatment exposure, HP
 
 Review the exact systemic agent, combination therapy, duration, underlying immune disorder, transplant history and cervical treatment with both teams. US expert advice supports individual discussion for disease-modifying therapies and monoclonal antibodies. England's routine approach to biologics allows local exceptions. Neither a general cancer warning nor this association supplies a CIN recurrence multiplier, an automatic HIV screening schedule, a reason to abandon surveillance or an instruction to stop a medicine. [S1318, S1319, S1461]
 
+## How much does lesion size tell us during CIN 2 observation?
+
+Ask which part of the transformation zone was involved, whether the upper edge was visible, what prompted referral and whether the endocervical sample was adequate. Establish eligibility for observation separately. In Helsinki, 205 of 243 women aged 30 or younger completed surveillance. Of these, 33 progressed to CIN3 or worse. Among those with lesions occupying over half of the transformation zone, 12 of 41 progressed, compared with 9 of 94 when at most a quarter was involved (risk ratio 3.06, 95% CI 1.40–6.69). High-grade referral cytology also marked greater risk, with wide uncertainty. Neither characteristic sets a universal threshold for excision. [S1585, S1501, S1502]
+
+Participants taking immunosuppressive medication were excluded. For someone receiving systemic eczema treatment, confirm the agent and immune status with both teams. An individual patient's risk cannot be read off this cohort or inferred from an isolated report of warts. Bring prior biopsy and excision reports, dated HPV results and the next scheduled review. For the upadacitinib case and dupilumab infection outcomes see the eczema chapter. [S1585, S1318, S1560, S1561]
+
+## Can a negative p16/Ki67 dual stain cancel follow-up for HPV16 or CIN 2?
+
+Identify the sample first. Tissue p16 helps a pathologist interpret biopsy morphology. Dual stain assesses p16 and Ki67 together in cervical cells for specified HPV triage decisions. HPV genotyping measures a different finding. Under US guidance, a negative dual stain cannot by itself defer evaluation of HPV16, HPV18, ASC-H, AGC or HSIL. Use the applicable risk pathway for the result and history. Keep the agreed specialist plan for biopsy-confirmed CIN 2 while clarifying any discrepancy. [S1587, S1501, S1502]
+
+In Italy, 294 of 319 selected participants aged 25–45 had outcomes assessed. Regression was recorded in 165. Negative dual staining was associated with greater odds of regression (odds ratio 2.49, 95% CI 1.38–4.52). The study excluded prior CIN2+ and impaired immunity. These odds cannot authorize discharge, show absence of persistent HPV, or predict recurrence after excision. Ask the clinic to confirm the next test, date and how the result will reach the patient. [S1586, S1587]
+
 ## Scope and reading limits
 
 The source records describe selected guidance sections, study results and access limits. These are original factual summaries. The US society documents and the clinical studies answer different questions. The two Danish cohorts use related registries for different outcomes. Do not count them as independent replications of one outcome. Review current national guidance, the exact pathology and the follow-up plan with the treating clinician. No individual risk calculator, treatment order, general screening schedule or comprehensive management of cancer or glandular lesions is provided.

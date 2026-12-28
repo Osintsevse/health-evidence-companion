@@ -144,6 +144,38 @@ For comparison, a Polish placebo-controlled trial enrolled 37 adults sensitized 
 
 Keep the treatment goals separate when discussing immunotherapy with an allergist. If the tongue suddenly swells or breathing becomes difficult after treatment, use prescribed emergency adrenaline as directed and call emergency services immediately. Do not wait for a rash or the next clinic visit. [S333, S1387]
 
+## What does the infection rate on dupilumab measure?
+
+Start with the symptoms. New groups of painful, similar blisters or punched-out sores over eczema require emergency care for possible eczema herpeticum even without fever. Tell the team immediately about lesions near the eye. A lower average risk in a trial offers no reassurance about a new eruption. [S1337, S1560]
+
+Seven randomized trials followed 2,932 adults with moderate to severe atopic dermatitis. Overall infection rates were similar with dupilumab and placebo. Serious or severe infections were less frequent with dupilumab across regimens combined (risk ratio 0.43). Herpesvirus infections as a group were slightly more frequent, largely from oral herpes. The combined outcome of eczema herpeticum or shingles was less frequent (risk ratio 0.31). That ratio cannot be assigned to either condition alone or used to predict cervical HPV persistence. [S1560]
+
+## Can a report of genital warts guide CIN2 follow-up on upadacitinib?
+
+A report described improvement during local wart treatment followed by resolution three months after withdrawal of oral upadacitinib. Imiquimod continued and the cervical lesions received separate laser treatment. The sequence raises a question for the prescriber. It cannot isolate the effect of withdrawal from local care or natural improvement. Visible wart clearance, a negative high-risk HPV test and absence of recurrent CIN2 or worse on biopsy are different outcomes. [S1561, S1461]
+
+Ask for the medication name, route and dates, the original cervical pathology, treatment history and dated HPV and cytology results. Check who owns the next cervical visit and flag overdue follow-up. Have dermatology and the cervical team review the timeline together. Neither stopping medication on one's own nor changing surveillance based on this report is supported. [S1318, S1319, S1461, S1561]
+
+## Why might hand eczema persist after switching to latex-free gloves?
+
+Nitrile gloves can contain chemicals used to accelerate rubber curing. A change away from latex may leave the relevant exposure in place. Record the exact glove model, tasks, wet work, timing of symptoms and changes on days away. Irritation and delayed contact allergy can coexist. A delayed flare alone cannot identify the chemical. [S1338, S1562]
+
+For suspected glove contact allergy ask the patch test service about a baseline series, additional rubber accelerators and testing individual components of mixes. Ask whether to bring an unused pair of the exact model for specialist testing of both surfaces. The inner and outer layers may have different ingredients. Occupational health can check composition and select protection for the specific task. Vinyl may be more prone to small perforations in nursing work. Do not try bare-handed exposure, home patch testing or a blanket glove substitution. [S1348, S1562]
+
+## Could a seasonal rash come from plant contact?
+
+Ask separately about immediate nose or eye symptoms and delayed flares after gardening, handling cut plants or using products with botanical ingredients. A pollen IgE result cannot identify a delayed contact allergen. Compare the ingredient list and exposure dates with the distribution of the rash and review suspected contact allergy with a patch test service. [S1338, S1563]
+
+In an Australian referral series, clinicians judged 19 of 44 positive patch tests to the daisy family (Compositae or Asteraceae) relevant to the dermatitis. They linked 13 of those 19 to plant contact, often gardening, and six to personal products. These selected referrals cannot estimate the probability of contact allergy in someone with mugwort rhinitis. Neither test alone justifies a broad food exclusion or weed immunotherapy for eczema. [S1563, S1468, S1469]
+
+## Delgocitinib maintenance and response rates in hand eczema
+
+An Italian cohort enrolled 149 adults using topical delgocitinib for moderate to severe chronic hand eczema. Clinicians rated hands clear or almost clear in 55 of 130 people assessed at week 4 (42.3%) and 55 of 74 at week 16 (74.3%). Staggered entry meant some participants had yet to reach later visits. The identical counts do not establish that the same people stayed clear. Counting all 75 without a week 16 assessment as discontinuations would also mislead. [S1564]
+
+For vesicular disease, a reported 94% meeting HECSI-75 describes a reduction of at least 75% in a hand eczema severity score among those assessed. Residual disease is possible. Ask for the visit, denominator, scale and comparator. An uncontrolled cohort cannot establish that one subtype benefits more from treatment than another, predict clearance for an individual or determine when to restart after a flare. [S1343, S1464, S1564]
+
+The same cohort reported that 72 of 76 selected responders remained clear or almost clear during maintenance. The group included 19 continuing twice daily alongside people on less frequent schedules. Pooling these schedules cannot establish the effect of reducing treatment or the chance of remaining clear after stopping. [S1564]
+
 ## Reading limits and credits
 
 Selected evidence checked on 26 December 2026. US, EU, UK, Australian and Korean materials have different scopes. Check current local recommendations, access and product information before applying any claim. The Serbian product file is a bibliographic lead only [S1363]. Current Russian clinical guidance was not independently verified. ClinicalTrials.gov results [S1351] [S1354] reflect the database processed on 22 December 2026. Check current records before reuse.

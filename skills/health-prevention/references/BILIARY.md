@@ -92,6 +92,18 @@ In Camacho's retrospective adult series, 730 of 1,997 scans with a reported frac
 
 An audit of Quach's review found 360 entries classified as improved among 416 operative observations across 14 rows (our simple sum of Table 1). Row counts cannot establish unique patients across publications. One row reports a threshold above 75% despite an eligibility target of at least 80%. Only one study supplies a nonsurgical group, with 18 operated and 50 managed without surgery. The paper's pooled ratio of 3.72 cannot be presented as a comparative benefit over observation across 14 controlled studies. Avoid calculating a number needed to treat or combining the raw counts with a second review whose study overlap remains unverified. [S1373, S1374]
 
+## Why can two HIDA reports use different normal ranges?
+
+Ask for the stimulus, infusion or meal details, timing, fasting and interfering medicines before comparing ejection fractions. An Indian study derived a lower reference limit of 20% from the fifth percentile in 23 healthy adults at 60 minutes after a specific butter and bread meal. A small reference sample gives very little information about the lower tail. Do not transfer that limit to an intravenous sincalide infusion, another meal, a child or an operation decision. Request the reporting service's validated range for the actual protocol. [S1582, S1370, S1372]
+
+A surgical series included 67 patients operated within one month of scanning. Among nine classified in the 38% to 80% range, only 22% had follow-up documented. All those assessed reported relief. This leaves seven outcomes unknown. Follow-up was also incomplete below and above that range (74% and 65% documented respectively). These selected observations cannot rank the groups or estimate benefit compared with continued assessment without surgery. [S1583]
+
+## Biliary symptoms during endometriosis treatment and oral drug absorption
+
+New jaundice, severe persistent upper abdominal pain, fever or repeated vomiting require urgent emergency assessment during a suspected biliary attack. [S1365, S1085] Bring the exact pack. US Myfembree labeling calls for discontinuation with gallbladder signs or symptoms or jaundice. Seek immediate medical review, including possible liver injury. Distinguish this combination from relugolix alone or another hormonal product. Check the product-specific nonhormonal contraception advice with the prescriber. Do not assume symptom suppression prevents pregnancy. [S373]
+
+When reviewing diarrhea after gallbladder removal, ask whether a bile acid binder has been prescribed and why. Colesevelam can reduce exposure to oral contraceptives containing ethinyl estradiol and norethindrone. The US Welchol interaction table specifies taking those contraceptives four hours before the binder. Check actual ingredients, timing, diarrhea, missed pills and pregnancy possibility with a pharmacist promptly, especially after a possible contraceptive failure. This interval cannot be assumed for all binders, all progestins or Myfembree. An interaction entry supplies no indication for starting a binder. [S1581, S373]
+
 ## Children with persistent pain or a high scan result
 
 For pediatric dyskinesia, the Simon review describes a nonrandomized comparison of 35 children who underwent surgery and 20 who did not. Complete pain relief was reported in about 54% and 55%, respectively. Treatment selection can mask or exaggerate differences. Similar proportions cannot establish equivalent effects. The review narrative and table describe follow-up differently. Keep this comparison separate from high-fraction studies. [S1372]

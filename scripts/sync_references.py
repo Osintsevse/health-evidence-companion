@@ -221,10 +221,33 @@ def search_map(skill):
         'scope': 'packaged_project_notes_only', 'entries': entries}
 
 
+def skill_catalog(raw):
+    """Store identical medical reading notes once, preserving independent limits."""
+    from knowledge_search import expand_catalog
+    catalog = json.loads(raw)
+    if catalog.get('schema') != 'unified-source-catalog-v1':
+        raise ValueError('Unexpected catalog schema')
+    records = []
+    for source in catalog['records']:
+        row = source.copy()
+        if row['namespace'] == 'medical' and row['limitations'] == row['reading_status']:
+            del row['limitations']
+        records.append(row)
+    packed = {**catalog, 'schema': 'skill-source-catalog-v2',
+              'medical_limits_default': 'reading_status', 'records': records}
+    if expand_catalog(packed) != catalog:
+        raise ValueError('Skill catalog lost source data')
+    return (json.dumps(packed, ensure_ascii=True, indent=2) + '\n').encode('utf-8')
+
+
 def expected(root=ROOT):
     result = {Path('skills') / skill / 'references' / destination(src): (root / src).read_bytes()
               for skill, sources in MAP.items() for src in sources}
+    packed = skill_catalog((root / 'knowledge/source-catalog.json').read_bytes())
     for skill in SEARCH_SKILLS:
+        # The contribution helper also reads the raw canonical review fields.
+        if skill != 'health-contribute':
+            result[Path('skills') / skill / 'references/source-catalog.json'] = packed
         result[Path('skills') / skill / 'references/knowledge-search-map.json'] = (
             json.dumps(search_map(skill), ensure_ascii=True, indent=2) + '\n').encode('utf-8')
     return result

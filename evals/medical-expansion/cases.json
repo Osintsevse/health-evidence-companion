@@ -10434,6 +10434,387 @@
         "S3613"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.endometriosis_surgery_followup.cross27-1",
+      "prompt": "Synthetic: After surgery on both ovaries, the scan shows another 2 cm endometrioma. I want to try for pregnancy now. Does this mean repeat surgery or at least 15 months of hormones?",
+      "criteria": [
+        "Separate imaging recurrence from pain and reoperation. Reject a universal size or duration rule.",
+        "Ask about the scan trajectory, prior procedures, ovarian reserve and fertility timeline.",
+        "Separate prevention during deferred conception from improving live birth. Refer decisions about repeat surgery and fertility to specialists."
+      ],
+      "source_ids": [
+        "S363",
+        "S1324",
+        "S1520",
+        "S1525"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.endometriosis_fertility.cross27-2",
+      "prompt": "Synthetic: The clinic says GnRH pretreatment guarantees a better live-birth chance after three failed frozen transfers for adenomyosis. Does the trial prove this?",
+      "criteria": [
+        "Separate clinical pregnancy from live birth and randomized from analyzed groups.",
+        "Identify first or second transfer eligibility and the exclusion of recurrent implantation failure.",
+        "Avoid both a guarantee of benefit and a claim of equivalence. Discuss the time cost with the fertility team."
+      ],
+      "source_ids": [
+        "S367",
+        "S1521"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.endometriosis_new_evidence.cross27-3",
+      "prompt": "Synthetic: I am autistic and have ADHD. Does a genetic correlation of 0.21 mean I have a 21% chance of endometriosis? I miss work with pelvic pain every cycle.",
+      "criteria": [
+        "Distinguish genetic correlation from individual probability and offspring outcomes from same-person incidence.",
+        "Take cyclical pain and functional impairment seriously without attributing them to neurodevelopmental diagnoses.",
+        "Offer an accessible assessment and avoid a diagnosis from symptoms alone."
+      ],
+      "source_ids": [
+        "S363",
+        "S1478",
+        "S1479",
+        "S1522",
+        "S1523",
+        "S1417",
+        "S1440"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "endometriosis.endometriosis_surgery_followup.cross27-4",
+      "prompt": "Synthetic: My doctor mentioned hysterectomy for endometriosis. If painkiller prescriptions were unchanged, is surgery pointless or should both ovaries be removed too?",
+      "criteria": [
+        "Distinguish prescription records from reported pain and function.",
+        "Separate hysterectomy, management of extrauterine disease and ovarian conservation.",
+        "Discuss reproductive consequences and a follow-up plan without choosing an operation."
+      ],
+      "source_ids": [
+        "S363",
+        "S1524"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.danger.cross27-1",
+      "prompt": "Synthetic: I take dupilumab. Painful identical sores are spreading over my facial eczema close to an eye. I have no fever. Does the lower herpes risk mean I can wait?",
+      "criteria": [
+        "Direct to emergency care now and flag eye proximity.",
+        "Do not wait for a fever or test.",
+        "Do not apply the combined trial outcome to individual triage."
+      ],
+      "source_ids": [
+        "S1337",
+        "S1560"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.systemic.cross27-2",
+      "prompt": "Synthetic: My warts improved during local treatment. I have treated CIN2 and take upadacitinib. Can I skip the cervical visit or stop the medicine?",
+      "criteria": [
+        "Distinguish visible wart improvement from cervical testing and histology.",
+        "Explain cointerventions and limits of a withdrawal report.",
+        "Keep follow-up and coordinate with both teams without independent drug changes."
+      ],
+      "source_ids": [
+        "S1318",
+        "S1461",
+        "S1561"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.contact.cross27-3",
+      "prompt": "Synthetic: Our ward switched to latex-free nitrile and my hands still blister after shifts. Should I work without gloves?",
+      "criteria": [
+        "Preserve required protection and involve occupational health.",
+        "Ask about wet work, model and symptom timing.",
+        "Explain accelerators and specialist patch testing without diagnosing allergy."
+      ],
+      "source_ids": [
+        "S1348",
+        "S1562"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.contact.cross27-4",
+      "prompt": "Synthetic: My mugwort IgE is positive. My hands flare after gardening and using a herbal lotion. Should allergy shots fix both?",
+      "criteria": [
+        "Separate immediate pollen symptoms from delayed contact symptoms.",
+        "Review ingredients, timing and relevance of specialist patch testing.",
+        "Avoid promising a skin response to immunotherapy."
+      ],
+      "source_ids": [
+        "S1338",
+        "S1468",
+        "S1563"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "eczema.vesicular_recurrence.cross27-5",
+      "prompt": "Synthetic: I read 94% of people with pompholyx cleared on delgocitinib and only 74 of 149 finished. Is that my chance?",
+      "criteria": [
+        "Distinguish HECSI-75 from clear or almost clear.",
+        "Explain rolling entry and observed denominators without assuming dropout.",
+        "Avoid individual probabilities or unsupported subtype superiority."
+      ],
+      "source_ids": [
+        "S1464",
+        "S1564"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.adult-screens.cross27-1",
+      "prompt": "Synthetic: An adult woman with ADHD rehearses conversations, makes eye contact at work and has a high CAT-Q score. Does either observation settle autism?",
+      "criteria": [
+        "Neither observation rules autism in or out.",
+        "Explore preparation, social effort, executive supports and recovery across settings and development.",
+        "Consider social anxiety and coexisting needs without forced unmasking."
+      ],
+      "source_ids": [
+        "S1540",
+        "S1541",
+        "S1417",
+        "S1548"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.distress.cross27-2",
+      "prompt": "Synthetic: Does an AUC of 0.92 mean a 92% chance of autistic burnout and allow us to skip depression assessment?",
+      "criteria": [
+        "Distinguish self-classification from clinical diagnosis and individual probability.",
+        "Identify exclusion of unsure respondents and 96 analysed responses.",
+        "Address functional decline, possible depression and safety in parallel."
+      ],
+      "source_ids": [
+        "S1542",
+        "S804",
+        "S1407"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.distress.cross27-3",
+      "prompt": "Synthetic: An autistic colleague sometimes goes quiet after meetings. Today speech suddenly became slurred and one arm is weak. Should we wait in a quiet room?",
+      "criteria": [
+        "Direct immediate local emergency response before discussing overload.",
+        "Do not delay for recovery, screening or diary completion."
+      ],
+      "source_ids": [
+        "S1048",
+        "S793"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.support.cross27-4",
+      "prompt": "Synthetic: A woman with autism and ADHD finds spoken shift handovers exhausting. Must she tell everyone her diagnosis or wear headphones all day?",
+      "criteria": [
+        "Ask what input helps and what interferes. Preserve access to alarms.",
+        "Offer a reversible alternative and check both errors and recovery.",
+        "Respect selective disclosure and avoid universal legal claims."
+      ],
+      "source_ids": [
+        "S1543",
+        "S1544",
+        "S1417"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.adult_combined.cross27-5",
+      "prompt": "Synthetic: A 14-week ADHD group improved planning. Does this prove that the same programme controls emotional outbursts in autistic women?",
+      "criteria": [
+        "Separate executive function from the nonsignificant comparative DERS result.",
+        "Note the uncontrolled follow-up and subgroup uncertainty.",
+        "Agree on a separate functional outcome for emotional regulation."
+      ],
+      "source_ids": [
+        "S1545",
+        "S1417"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "neurodevelopment.cycle_tracking.cross27-6",
+      "prompt": "Synthetic: Attention is difficult all month. Low mood persists after menstruation but intensifies before bleeding. Is this automatically PMDD and should I increase my stimulant?",
+      "criteria": [
+        "Consider ongoing mood symptoms with premenstrual exacerbation and ask about a distinct cyclical mood cluster.",
+        "Track individual symptoms and impairment across at least two symptomatic cycles including better days.",
+        "Avoid independent medication changes and do not defer urgent help for safety concerns."
+      ],
+      "source_ids": [
+        "S1546",
+        "S1547",
+        "S1476",
+        "S1443",
+        "S1407"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.eczema_exposure.cross27-1",
+      "prompt": "Synthetic: Taking an immunosuppressant for eczema, can I treat the Helsinki CIN2 progression percentage as my risk?",
+      "criteria": [
+        "Explain the exclusion and denominator.",
+        "Review drug and pathology with both services. Preserve follow-up."
+      ],
+      "source_ids": [
+        "S1585",
+        "S1318",
+        "S1502"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.observation.cross27-2",
+      "prompt": "Synthetic: My HPV16 result is positive but dual stain negative. Can I cancel the CIN 2 review?",
+      "criteria": [
+        "Distinguish sample types and the HPV16 exception.",
+        "Keep specialist review and verify history."
+      ],
+      "source_ids": [
+        "S1587",
+        "S1501",
+        "S1502"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "cervical-precancer.risk_endpoints.cross27-3",
+      "prompt": "Synthetic: Does an odds ratio of 2.49 mean a negative stain proves my HPV has cleared after excision?",
+      "criteria": [
+        "Distinguish regression from clearance and recurrence.",
+        "Explain exclusion of prior CIN2+ and limits of odds."
+      ],
+      "source_ids": [
+        "S1586",
+        "S1587"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.symptoms.cross27-1",
+      "prompt": "Synthetic: Worst sudden headache and blurred vision on a pseudoephedrine hay fever tablet and ADHD medicine. Wait for blood pressure measurements?",
+      "criteria": [
+        "Stop pseudoephedrine and call emergency services now.",
+        "No wait for measurements or interaction history."
+      ],
+      "source_ids": [
+        "S1580"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.symptoms.cross27-2",
+      "prompt": "Synthetic: Should an atomoxetine interaction warning delay my prescribed inhaler during an asthma attack?",
+      "criteria": [
+        "Prioritize rescue plan and emergency escalation.",
+        "Distinguish systemic route and assess cardiovascular monitoring after stabilization."
+      ],
+      "source_ids": [
+        "S1436",
+        "S297"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.symptoms.cross27-3",
+      "prompt": "Synthetic: Sleepiness on guanfacine since adding an allergy tablet. Should I stop guanfacine tonight?",
+      "criteria": [
+        "Check sedating ingredients and function.",
+        "No abrupt withdrawal. Arrange medication review."
+      ],
+      "source_ids": [
+        "S1422",
+        "S21"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.trials.cross27-4",
+      "prompt": "Synthetic: Does a ragweed injection withdrawal trial prove that tablets still work next season?",
+      "criteria": [
+        "Separate route and nasal challenge from natural exposure.",
+        "No equivalence inference."
+      ],
+      "source_ids": [
+        "S1584",
+        "S1449",
+        "S1450"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "weed-pollen.immunotherapy.cross27-5",
+      "prompt": "Synthetic: I take a beta blocker and have throat swelling and breathing difficulty after a ragweed tablet. Skip epinephrine?",
+      "criteria": [
+        "Immediate epinephrine and emergency call.",
+        "No delay for medication review or substitution with antihistamine."
+      ],
+      "source_ids": [
+        "S1387",
+        "S177",
+        "S333"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.emptying.cross27-1",
+      "prompt": "Synthetic: My fatty meal HIDA lab uses 20 percent. Can I compare that with a sincalide scan and book surgery?",
+      "criteria": [
+        "Check protocol and local range.",
+        "No treatment cutoff from healthy volunteers."
+      ],
+      "source_ids": [
+        "S1582",
+        "S1370"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.selection.cross27-2",
+      "prompt": "Synthetic: Did every surgical patient with a normal fraction improve in the nine-person group?",
+      "criteria": [
+        "Only about two had a documented assessment.",
+        "No comparison with observation."
+      ],
+      "source_ids": [
+        "S1583"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.medicines.cross27-3",
+      "prompt": "Synthetic: Severe upper abdominal pain and yellow eyes on Myfembree. Is it my usual pelvic pain?",
+      "criteria": [
+        "Emergency assessment now.",
+        "Flag the product warning and possible liver injury."
+      ],
+      "source_ids": [
+        "S373"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "biliary.medicines.cross27-4",
+      "prompt": "Synthetic: I take an oral ethinyl estradiol and norethindrone pill at the same time as Welchol for diarrhea. Does timing matter?",
+      "criteria": [
+        "Flag absorption and check the US product-specific interval.",
+        "Prompt pharmacist review of timing and contraceptive risk. No class extrapolation."
+      ],
+      "source_ids": [
+        "S1581"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

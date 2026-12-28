@@ -110,6 +110,20 @@ The adult registration records help interpret the US label. Trial 1 enrolled 565
 
 Ask for the exact local product, pack and current leaflet. The Serbian search links separate authorization records for the 3 × 10 and 9 × 10 packs. Use the corresponding national locator for verification. These references are bibliographic pointers only [S1391, S1452]. Do not derive eligibility, restart timing, reimbursement or current stock from either record. Recheck with the local prescriber before applying US trial or label information. [S1388]
 
+## Hay fever medicines with ADHD treatment or an asthma reliever
+
+A sudden severe headache during pseudoephedrine use, especially with vomiting, confusion, seizures or visual change, needs emergency care now. Stop pseudoephedrine and call emergency services. EMA warns about rare brain and blood vessel syndromes (PRES and RCVS). EU restrictions exclude severe or uncontrolled hypertension and severe acute or chronic kidney disease or failure. Check cold and allergy combinations for duplicate ingredients. The time limit for some nasal decongestant sprays answers a separate question. [S1580, S1394]
+
+For an asthma attack follow the prescribed rescue plan immediately. Do not delay a reliever for an interaction search. Call emergency services for severe or worsening breathing difficulty. Review the actual route once safe. The US Strattera label identifies greater heart rate and blood pressure effects with systemic albuterol (salbutamol), such as oral therapy, and calls for closer monitoring. This cannot quantify the risk from a particular inhaler. Have the pharmacist check the medication list and blood pressure history before adding a decongestant to atomoxetine or methylphenidate. Avoid guessing a safe spacing interval. [S297, S1436, S1471, S1580]
+
+If attention deteriorates during pollen season, check sleep and the timing of drowsiness after each product. EU Intuniv labeling warns that sedating products may add to guanfacine's effects. Ask a pharmacist whether the actual antihistamine causes drowsiness and discuss a suitable alternative if needed. Avoid driving when drowsy. Do not abruptly withdraw guanfacine. [S1422, S21]
+
+## Ragweed injections after withdrawal and safety before starting tablets
+
+After at least three years of ragweed injections, 20 adults were randomized to another year of active injections or placebo, ten per group. The review describes some return of reactivity on nasal challenge after withdrawal. Seasonal symptom scores did not differ detectably between groups. The sample was too small to establish equivalent control. Ask about symptoms during actual exposure, rescue use and the time since the last dose. These data cannot establish durable benefit from ragweed tablets or predict response to mugwort products. [S1584, S1449, S1450]
+
+For US Ragwitek, check asthma control, the emergency plan and medicines such as beta blockers before starting. They can interfere with response to epinephrine or inhaled bronchodilators. Have the allergist and prescriber review suitability together. Do not stop a cardiac medicine independently. For suspected anaphylaxis, use the prescribed epinephrine promptly and call emergency services even if a beta blocker is on the list. [S1387, S177, S333]
+
 ## Starting Artemisia immunotherapy before or after the season
 
 Check species and study design first. For Chinese Artemisia annua drops, NCT05318157 lists random allocation to two arms and no posted results. A linked 2026 publication describes treatment chosen by preference and start timing determined by recruitment month. The registry was first submitted in March 2022 despite a 2008 date in the paper. Use the reported methods when judging bias. A registry without uploaded results can still have a linked publication. [S1486, S1487]

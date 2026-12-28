@@ -995,7 +995,11 @@
         "endometriosis CBT",
         "HaPPI",
         "EndoFOD",
-        "endometriosis bloating"
+        "endometriosis bloating",
+        "endometrioma recurrence",
+        "adenomyosis frozen embryo transfer",
+        "hysterectomy pain",
+        "endometriosis ADHD genetic correlation"
       ],
       "source_ids": [
         "S361",
@@ -1039,7 +1043,18 @@
         "S1333",
         "S1334",
         "S1462",
-        "S1463"
+        "S1463",
+        "S1520",
+        "S1525",
+        "S1521",
+        "S1524",
+        "S1522",
+        "S1523",
+        "S1417",
+        "S1440",
+        "S1478",
+        "S1479",
+        "S1581"
       ],
       "route_ids": [
         "endometriosis.endometriosis_suspected",
@@ -1101,7 +1116,11 @@
         "endometriosis.extension_windows.case-2",
         "endometriosis.extension_windows.case-3",
         "endometriosis.perioperative_therapy.case-1",
-        "endometriosis.perioperative_therapy.case-2"
+        "endometriosis.perioperative_therapy.case-2",
+        "endometriosis.endometriosis_surgery_followup.cross27-1",
+        "endometriosis.endometriosis_fertility.cross27-2",
+        "endometriosis.endometriosis_new_evidence.cross27-3",
+        "endometriosis.endometriosis_surgery_followup.cross27-4"
       ],
       "reading_depth": "Selected readings and subsequent scope corrections. Consult dated records in source-review.json, including unresolved trial discrepancies and access limits.",
       "coverage_limits": [
@@ -3531,7 +3550,11 @@
         "Pap HSIL",
         "HPV self-collection",
         "home HPV",
-        "cervical screening and immunosuppression"
+        "cervical screening and immunosuppression",
+        "CIN2 lesion extent",
+        "HPV16 dual stain",
+        "p16 Ki67",
+        "CIN2 immunosuppression"
       ],
       "source_ids": [
         "S1501",
@@ -3569,7 +3592,12 @@
         "S1460",
         "S1461",
         "S1493",
-        "S1494"
+        "S1494",
+        "S1585",
+        "S1560",
+        "S1561",
+        "S1587",
+        "S1586"
       ],
       "route_ids": [
         "cervical-precancer.report_grade",
@@ -3619,7 +3647,10 @@
         "cervical-precancer.eczema_exposure.case-2",
         "cervical-precancer.home_devices.audit27",
         "cervical-precancer.hpv_access.followup27-1",
-        "cervical-precancer.hpv_access.followup27-2"
+        "cervical-precancer.hpv_access.followup27-2",
+        "cervical-precancer.eczema_exposure.cross27-1",
+        "cervical-precancer.observation.cross27-2",
+        "cervical-precancer.risk_endpoints.cross27-3"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3655,7 +3686,11 @@
         "dupilumab",
         "delgocitinib",
         "atopijski dermatitis",
-        "ekcem šaka"
+        "ekcem šaka",
+        "nitrile glove allergy",
+        "rubber accelerators",
+        "upadacitinib HPV",
+        "Compositae contact dermatitis"
       ],
       "source_ids": [
         "S1335",
@@ -3710,7 +3745,15 @@
         "S1469",
         "S1470",
         "S1387",
-        "S1390"
+        "S1390",
+        "S1560",
+        "S1561",
+        "S1461",
+        "S1318",
+        "S1319",
+        "S1562",
+        "S1563",
+        "S1564"
       ],
       "route_ids": [
         "eczema.danger",
@@ -3778,7 +3821,12 @@
         "eczema.weed_immunotherapy.case-2",
         "eczema.weed_immunotherapy.case-3",
         "eczema.weed_immunotherapy.case-4",
-        "eczema.prevention_methods.audit27"
+        "eczema.prevention_methods.audit27",
+        "eczema.danger.cross27-1",
+        "eczema.systemic.cross27-2",
+        "eczema.contact.cross27-3",
+        "eczema.contact.cross27-4",
+        "eczema.vesicular_recurrence.cross27-5"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3810,7 +3858,10 @@
         "sphincter of Oddi",
         "cholecystectomy",
         "bile acid diarrhea",
-        "ERCP"
+        "ERCP",
+        "fatty meal HIDA",
+        "colesevelam contraception",
+        "Myfembree jaundice"
       ],
       "source_ids": [
         "S1365",
@@ -3842,7 +3893,11 @@
         "S1382",
         "S368",
         "S1446",
-        "S1447"
+        "S1447",
+        "S1582",
+        "S1583",
+        "S373",
+        "S1581"
       ],
       "route_ids": [
         "biliary.danger",
@@ -3879,7 +3934,11 @@
         "biliary.selection.case-1",
         "biliary.selection.case-2",
         "biliary.selection.case-3",
-        "biliary.selection.audit27"
+        "biliary.selection.audit27",
+        "biliary.emptying.cross27-1",
+        "biliary.selection.cross27-2",
+        "biliary.medicines.cross27-3",
+        "biliary.medicines.cross27-4"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -3909,7 +3968,12 @@
         "pollen-food allergy",
         "RAGWITEK",
         "seasonal allergic rhinitis",
-        "sublingual immunotherapy"
+        "sublingual immunotherapy",
+        "ragweed withdrawal",
+        "pseudoephedrine",
+        "guanfacine hay fever",
+        "atomoxetine salbutamol",
+        "ragweed beta blocker"
       ],
       "source_ids": [
         "S1384",
@@ -3950,7 +4014,14 @@
         "S1450",
         "S1486",
         "S1487",
-        "S1488"
+        "S1488",
+        "S1580",
+        "S1436",
+        "S1471",
+        "S1422",
+        "S1584",
+        "S1563",
+        "S1338"
       ],
       "route_ids": [
         "weed-pollen.emergency",
@@ -3990,7 +4061,12 @@
         "weed-pollen.denominators.case-2",
         "weed-pollen.denominators.case-3",
         "weed-pollen.denominators.case-4",
-        "weed-pollen.trials.audit27"
+        "weed-pollen.trials.audit27",
+        "weed-pollen.symptoms.cross27-1",
+        "weed-pollen.symptoms.cross27-2",
+        "weed-pollen.symptoms.cross27-3",
+        "weed-pollen.trials.cross27-4",
+        "weed-pollen.immunotherapy.cross27-5"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [
@@ -4037,7 +4113,11 @@
         "centanafadine",
         "prolonged-release melatonin",
         "leucovorin",
-        "FOLR1"
+        "FOLR1",
+        "autistic burnout",
+        "PMDD",
+        "premenstrual exacerbation",
+        "emotional regulation"
       ],
       "source_ids": [
         "S1408",
@@ -4105,7 +4185,22 @@
         "S1489",
         "S1490",
         "S1491",
-        "S1492"
+        "S1492",
+        "S1541",
+        "S1548",
+        "S1540",
+        "S793",
+        "S804",
+        "S1542",
+        "S1543",
+        "S1544",
+        "S1545",
+        "S1546",
+        "S1547",
+        "S1580",
+        "S297",
+        "S1522",
+        "S1523"
       ],
       "route_ids": [
         "neurodevelopment.urgent",
@@ -4187,7 +4282,13 @@
         "neurodevelopment.pregnancy_outcomes.followup27-1",
         "neurodevelopment.pregnancy_outcomes.followup27-2",
         "neurodevelopment.pregnancy_outcomes.followup27-3",
-        "neurodevelopment.cervical_access.followup27-1"
+        "neurodevelopment.cervical_access.followup27-1",
+        "neurodevelopment.adult-screens.cross27-1",
+        "neurodevelopment.distress.cross27-2",
+        "neurodevelopment.distress.cross27-3",
+        "neurodevelopment.support.cross27-4",
+        "neurodevelopment.adult_combined.cross27-5",
+        "neurodevelopment.cycle_tracking.cross27-6"
       ],
       "reading_depth": "Selected primary guidance, public information and studies. See source-review.json for each version, sections read, limitations, access and rights.",
       "coverage_limits": [

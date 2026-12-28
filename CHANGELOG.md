@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.23.0 - Unreleased
+
+- Connect cervical follow-up with eczema treatment, pollen season with ADHD medicines and biliary symptoms with endometriosis care. Examine recurrence, fertility outcomes, hand eczema, autistic burnout and cyclical mood changes.
+- Distinguish clinical outcomes from surrogate tests and incomplete follow-up in 27 new synthetic cases. Preserve the full catalog on search while avoiding repeated identical fields in standalone copies.
+
 ## 0.22.0 - Unreleased
 
 - Clarify six pediatric decisions involving ventricular monitoring, hearing, vision, urine sampling, fever medicines and home fall prevention.
