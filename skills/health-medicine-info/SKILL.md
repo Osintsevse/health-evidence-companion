@@ -15,6 +15,8 @@ Reply in the user's language. Apply [limits and the short disclaimer](references
 
 ## Identify the product and decision
 
+For semaglutide, tirzepatide and other weight-management products, consult [medicines](references/MEDICINES.md). Check indication and market before interpreting evidence. Separate treatment, withdrawal, switching and missed doses. Ask about recent changes, other medicines and upcoming procedures. Treat abrupt visual loss or severe persistent abdominal pain as urgent.
+
 Read [medicine notes](references/04_MEDICATIONS.md) and [interaction workflow](references/12_DRUG_INTERACTIONS.md). Use [classes](references/MEDICINES.md) for organ effects, mechanisms and applicable guidance, [pharmacology](references/11_PHARMACOLOGY_FOUNDATIONS.md) as needed. Verify indication and contraindications.
 
 Confirm each INN or ingredient, brand, form, strength, concentration, route and country. Ask only for relevant product text, medicines, allergies and conditions. Use voluntary lists privately in the authorized chat without saving or exporting. Request redacted images. Never request names or credentials. Explain OTC options under module 19 without prescribing. Never infer ingredients or forms by sound. Explicit owner corrections can clarify brands.

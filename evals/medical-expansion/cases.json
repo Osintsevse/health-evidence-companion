@@ -11618,6 +11618,98 @@
         "S1674"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.weight-knee-1",
+      "prompt": "Synthetic: Does a 37.3-point improvement in STEP 9 mean 37.3% relative improvement?",
+      "criteria": [
+        "Identify the absolute scale and trial-specific threshold."
+      ],
+      "source_ids": [
+        "S1595"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.weight-knee-2",
+      "prompt": "Synthetic: Did diet-related weight loss always reduce knee pain?",
+      "criteria": [
+        "Separate programme design, pain and functional outcomes."
+      ],
+      "source_ids": [
+        "S1675",
+        "S1676"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.early-pregnancy-1",
+      "prompt": "Synthetic: Do the live-birth data rule out early pregnancy loss after semaglutide?",
+      "criteria": [
+        "Identify study selection and exposure timing."
+      ],
+      "source_ids": [
+        "S1677",
+        "S1678"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.early-pregnancy-2",
+      "prompt": "Synthetic: Does the Danish registry prove semaglutide causes premature births?",
+      "criteria": [
+        "Explain prescription redemption, diabetes stratification and uncertainty."
+      ],
+      "source_ids": [
+        "S1679"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.metabolic-surgery-1",
+      "prompt": "Synthetic: Does 54% with HbA1c below 7% mean 54% were in remission?",
+      "criteria": [
+        "Identify the glycaemic target and missing remission counts."
+      ],
+      "source_ids": [
+        "S1680"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.metabolic-surgery-2",
+      "prompt": "Synthetic: Does the Italian trial prove permanent diabetes remission?",
+      "criteria": [
+        "Distinguish the primary and per-protocol endpoints and limited follow-up."
+      ],
+      "source_ids": [
+        "S1681"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.regain-projections-1",
+      "prompt": "Synthetic: Did all patients return to their starting weight 18 months after stopping?",
+      "criteria": [
+        "Identify the model projection and observed follow-up limit."
+      ],
+      "source_ids": [
+        "S1682"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.regain-projections-2",
+      "prompt": "Synthetic: Do these reviews establish a diet that prevents weight regain after stopping?",
+      "criteria": [
+        "Distinguish continued counselling from a new intervention."
+      ],
+      "source_ids": [
+        "S1683",
+        "S1595",
+        "S1608"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

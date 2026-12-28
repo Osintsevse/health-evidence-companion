@@ -176,6 +176,21 @@ In STEP-HFpEF and STEP-HFpEF-DM, semaglutide versus placebo improved KCCQ-CSS by
 
 **MASH.** US accelerated approval concerns Wegovy injection in adults with noncirrhotic MASH and F2–F3 fibrosis. In the 800-person week-72 analysis, steatohepatitis resolution without worsening fibrosis was estimated at 63% versus 34%. Fibrosis improvement without worsening steatohepatitis was 37% versus 22%. Missing biopsies were imputed. Prevention of decompensation, transplantation or death remains unestablished by this interim analysis. [S1598, Tables 20–21]
 
+## Knee osteoarthritis, weight change and exercise
+
+Keep pain, physical function and weight separate. Check the scale and whether a response threshold is a percentage of baseline or a fixed number of points. These trials do not compare semaglutide directly with exercise.
+
+- **STEP 9.** In 407 adults with obesity and moderate knee osteoarthritis, both arms received diet and activity counselling. At week 68, weight changes were −13.7% with semaglutide versus −3.2% with placebo. Pain on the 0–100 WOMAC scale changed by −41.7 versus −27.5 points. The adjusted difference was −14.1 points (95% CI −20.0 to −8.3). Model estimates for improvement of at least 37.3 points were 59% and 35%. The trial cannot isolate the effect of weight loss on pain. [S1595, Table 10]
+- **Diet and resistance exercise.** In Taiwan, 63 of 66 participants completed 12 weeks. Combined support improved physical function more than either programme alone. The overall post-treatment pain comparison was inconclusive. Timed Up and Go improved more with combined treatment than exercise alone. The trial excluded severe disease and did not establish durability. [S1675]
+- **Longer follow-up.** In a UK trial of 389 adults with knee pain and BMI at least 28, 289 completed two years. With imputation, exercise increased the proportion with at least 30% relative pain improvement by 11.61 percentage points (95% CI 1.81–21.41). The diet comparison achieved 2.95 kg greater weight loss without a detected pain or function benefit. The study did not require radiographic osteoarthritis. [S1676]
+
+## Type 2 diabetes after metabolic surgery: control and remission
+
+Distinguish meeting a glucose target with treatment from sustained remission without glucose-lowering medication. Continue clinical follow-up, including nutritional monitoring.
+
+- **ARMMS-T2D.** NIDDK summarised follow-up of 262 participants from four US trials. At seven years, 54% after surgery versus 27% with medical and lifestyle care achieved HbA1c below 7%. Mean weight loss was 20% versus 8%. The summary reports more remission after surgery but gives no numerical remission rates, visit-specific denominators or 12-year estimates. It does not compare surgery directly with current incretin regimens. [S1680]
+- **Newly diagnosed type 2 diabetes.** A small Italian trial randomised 30 adults to sleeve gastrectomy plus conventional care or conventional care alone. At 12 months, 13/15 versus 2/15 met the primary endpoint of HbA1c at or below 6.0% without glucose-lowering therapy or ongoing diabetes procedures. A separate remission definition required HbA1c below 6.5% for at least three months without medication. The per-protocol counts were 13/13 versus 2/13. The definition changed during the study. Routine medication withdrawal after surgery versus discretionary withdrawal in controls may favour surgery for medication-free outcomes. Durability is unknown. [S1681]
+
 ## Source register
 
 - S388: [AHA Home Blood Pressure Measurement Instructions](https://professional.heart.org/-/media/Files/Health-Topics/High-Blood-Pressure/How_to_Measure_Your_Blood_Pressure_Letter_Size.pdf). Full one-page PDF inspected

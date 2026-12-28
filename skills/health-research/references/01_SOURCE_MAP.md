@@ -13917,3 +13917,75 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-4. Distinguish binge days from hunger and weight outcomes.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1675 - Hsu et al. Diet and resistance exercise in knee osteoarthritis (2021), doi 10.3390/ijerph18157744
+- URL: https://www.mdpi.com/1660-4601/18/15/7744
+- Region: Taiwan
+- Reading status: Read Sections 2.1–2.4, 3.1–3.3, Tables 2, 3 and 5, Discussion.
+- Purpose: WM-23. Compare pain and function with diet and exercise.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1676 - Jenkinson et al. Diet and exercise in adults with knee pain (2009), doi 10.1136/bmj.b3170
+- URL: https://www.bmj.com/content/339/bmj.b3170
+- Region: United Kingdom
+- Reading status: Read Indexed publisher passages from Methods, Table 3, Results and Discussion. Direct reopening unsuccessful.
+- Purpose: WM-23. Check the 30% response outcome at two years.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1677 - Dao et al. GLP-1 receptor agonists in early pregnancy (2024), doi 10.1136/bmjopen-2023-083550
+- URL: https://bmjopen.bmj.com/content/14/4/e083550
+- Region: Six teratology services
+- Reading status: Read pp. 4–8, Tables 1–4, Figure 1 and limitations.
+- Purpose: WM-27. Compare exposed pregnancies and two reference populations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1678 - Cesta et al. Periconceptional antidiabetic treatment and major congenital malformations (2024), doi 10.1001/jamainternmed.2023.6663
+- URL: https://cdn.jamanetwork.com/article-minimal/2812743
+- Region: Six countries
+- Reading status: Read Methods, Results, Table 2 and Strengths and Limitations.
+- Purpose: WM-27. Evaluate major malformations among live births in type 2 diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1679 - Periconceptional GLP-1 receptor agonist exposure and obstetric outcomes: a Danish nationwide cohort study (2026), doi 10.1093/hropen/hoag015
+- URL: https://doi.org/10.1093/hropen/hoag015
+- Region: Denmark
+- Reading status: Read Exposure assessment, Outcomes, Tables 1–5, Figure 2, Discussion and funding.
+- Purpose: WM-27. Distinguish preterm birth and diabetes status.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1680 - NIDDK. Recent Advances and Emerging Opportunities 2025, ARMMS-T2D
+- URL: https://www.niddk.nih.gov/-/media/Files/Strategic-Plans/2025/NIDDK-RecentAdvances_2025-DEM.pdf
+- Region: United States
+- Reading status: Read pp. 38–39, summary of four pooled trials.
+- Purpose: WM-28. Distinguish glycaemic targets from remission.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1681 - Trastulli et al. Sleeve gastrectomy versus conventional therapy in newly diagnosed type 2 diabetes (2026), doi 10.1007/s40618-026-03021-z
+- URL: https://link.springer.com/content/pdf/10.1007/s40618-026-03021-z.pdf
+- Region: Italy
+- Reading status: Read Study endpoints, statistical analysis, Figure 1, Tables 1–2, Glycemic outcomes and funding.
+- Purpose: WM-28. Check primary and secondary remission endpoints.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1682 - West et al. Weight regain after cessation of medication for weight management (2026), doi 10.1136/bmj-2025-085304
+- URL: https://www.bmj.com/content/392/bmj-2025-085304.full
+- Region: Multiple settings
+- Reading status: Read Results, models 1 and 3, Figures 1–2, limitations and funding.
+- Purpose: WM-29. Separate measured follow-up from projected return to baseline.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1683 - Marchetti et al. Weight Regain After Discontinuation of GLP-1 and GIP/GLP-1 Receptor Agonists (2026), doi 10.3390/metabo16100757
+- URL: https://www.mdpi.com/2218-1989/16/10/757
+- Region: Multiple settings
+- Reading status: Read Results, risk-of-bias assessment, Tables 3–4 and limitations.
+- Purpose: WM-29. Check overlap and strategy evidence.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

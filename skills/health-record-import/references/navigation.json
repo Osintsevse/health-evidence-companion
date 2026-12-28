@@ -149,7 +149,9 @@
         "Withdrawal and switching after injectable weight treatment",
         "Oral semaglutide and formulation changes",
         "Thyroid and mental health warnings",
-        "Hypoglycaemia and oral medicines with GLP-1 therapy"
+        "Hypoglycaemia and oral medicines with GLP-1 therapy",
+        "Early pregnancy exposure to GLP-1 therapy",
+        "Measured weight regain and projections"
       ],
       "source_ids": [
         "S12",
@@ -248,7 +250,12 @@
         "S1661",
         "S1662",
         "S1663",
-        "S1664"
+        "S1664",
+        "S1677",
+        "S1678",
+        "S1679",
+        "S1682",
+        "S1683"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -278,7 +285,9 @@
         "medicines.withdrawal-switch",
         "medicines.semaglutide-tablets",
         "medicines.sem-thyroid-mood",
-        "medicines.glp-interactions"
+        "medicines.glp-interactions",
+        "medicines.early-pregnancy",
+        "medicines.regain-projections"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -336,7 +345,11 @@
         "medicines.sem-thyroid-mood-1",
         "medicines.sem-thyroid-mood-2",
         "medicines.glp-interactions-1",
-        "medicines.glp-interactions-2"
+        "medicines.glp-interactions-2",
+        "medicines.early-pregnancy-1",
+        "medicines.early-pregnancy-2",
+        "medicines.regain-projections-1",
+        "medicines.regain-projections-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -588,7 +601,9 @@
         "vascular disease",
         "care plans",
         "Semaglutide and tirzepatide cardiovascular and kidney outcomes",
-        "Sleep apnoea, heart failure and liver outcomes"
+        "Sleep apnoea, heart failure and liver outcomes",
+        "Knee pain, osteoarthritis and weight outcomes",
+        "Glycaemic control and remission after metabolic surgery"
       ],
       "source_ids": [
         "S97",
@@ -633,7 +648,11 @@
         "S1595",
         "S1610",
         "S1665",
-        "S1666"
+        "S1666",
+        "S1675",
+        "S1676",
+        "S1680",
+        "S1681"
       ],
       "route_ids": [
         "chronic.bp_quality",
@@ -648,7 +667,9 @@
         "chronic.other_chronic",
         "chronic.multimorbidity",
         "chronic.cardiorenal-incretins",
-        "chronic.weight-comorbidities"
+        "chronic.weight-comorbidities",
+        "chronic.weight-knee",
+        "chronic.metabolic-surgery"
       ],
       "evaluation_ids": [
         "chronic.chronic_bp_symptoms",
@@ -670,7 +691,11 @@
         "chronic.cardiorenal-incretins-3",
         "chronic.weight-comorbidities-1",
         "chronic.weight-comorbidities-2",
-        "chronic.weight-comorbidities-3"
+        "chronic.weight-comorbidities-3",
+        "chronic.weight-knee-1",
+        "chronic.weight-knee-2",
+        "chronic.metabolic-surgery-1",
+        "chronic.metabolic-surgery-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

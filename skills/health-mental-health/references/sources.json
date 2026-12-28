@@ -15631,5 +15631,86 @@
     "retrieval_status": "Read Boxed warning, sections 1 and 14.2, Table 7.",
     "use": "WM-4. Distinguish binge days from hunger and weight outcomes.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1675",
+    "title": "Hsu et al. Diet and resistance exercise in knee osteoarthritis (2021), doi 10.3390/ijerph18157744",
+    "url": "https://www.mdpi.com/1660-4601/18/15/7744",
+    "region": "Taiwan",
+    "retrieval_status": "Read Sections 2.1–2.4, 3.1–3.3, Tables 2, 3 and 5, Discussion.",
+    "use": "WM-23. Compare pain and function with diet and exercise.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1676",
+    "title": "Jenkinson et al. Diet and exercise in adults with knee pain (2009), doi 10.1136/bmj.b3170",
+    "url": "https://www.bmj.com/content/339/bmj.b3170",
+    "region": "United Kingdom",
+    "retrieval_status": "Read Indexed publisher passages from Methods, Table 3, Results and Discussion. Direct reopening unsuccessful.",
+    "use": "WM-23. Check the 30% response outcome at two years.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1677",
+    "title": "Dao et al. GLP-1 receptor agonists in early pregnancy (2024), doi 10.1136/bmjopen-2023-083550",
+    "url": "https://bmjopen.bmj.com/content/14/4/e083550",
+    "region": "Six teratology services",
+    "retrieval_status": "Read pp. 4–8, Tables 1–4, Figure 1 and limitations.",
+    "use": "WM-27. Compare exposed pregnancies and two reference populations.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1678",
+    "title": "Cesta et al. Periconceptional antidiabetic treatment and major congenital malformations (2024), doi 10.1001/jamainternmed.2023.6663",
+    "url": "https://cdn.jamanetwork.com/article-minimal/2812743",
+    "region": "Six countries",
+    "retrieval_status": "Read Methods, Results, Table 2 and Strengths and Limitations.",
+    "use": "WM-27. Evaluate major malformations among live births in type 2 diabetes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1679",
+    "title": "Periconceptional GLP-1 receptor agonist exposure and obstetric outcomes: a Danish nationwide cohort study (2026), doi 10.1093/hropen/hoag015",
+    "url": "https://doi.org/10.1093/hropen/hoag015",
+    "region": "Denmark",
+    "retrieval_status": "Read Exposure assessment, Outcomes, Tables 1–5, Figure 2, Discussion and funding.",
+    "use": "WM-27. Distinguish preterm birth and diabetes status.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1680",
+    "title": "NIDDK. Recent Advances and Emerging Opportunities 2025, ARMMS-T2D",
+    "url": "https://www.niddk.nih.gov/-/media/Files/Strategic-Plans/2025/NIDDK-RecentAdvances_2025-DEM.pdf",
+    "region": "United States",
+    "retrieval_status": "Read pp. 38–39, summary of four pooled trials.",
+    "use": "WM-28. Distinguish glycaemic targets from remission.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1681",
+    "title": "Trastulli et al. Sleeve gastrectomy versus conventional therapy in newly diagnosed type 2 diabetes (2026), doi 10.1007/s40618-026-03021-z",
+    "url": "https://link.springer.com/content/pdf/10.1007/s40618-026-03021-z.pdf",
+    "region": "Italy",
+    "retrieval_status": "Read Study endpoints, statistical analysis, Figure 1, Tables 1–2, Glycemic outcomes and funding.",
+    "use": "WM-28. Check primary and secondary remission endpoints.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1682",
+    "title": "West et al. Weight regain after cessation of medication for weight management (2026), doi 10.1136/bmj-2025-085304",
+    "url": "https://www.bmj.com/content/392/bmj-2025-085304.full",
+    "region": "Multiple settings",
+    "retrieval_status": "Read Results, models 1 and 3, Figures 1–2, limitations and funding.",
+    "use": "WM-29. Separate measured follow-up from projected return to baseline.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1683",
+    "title": "Marchetti et al. Weight Regain After Discontinuation of GLP-1 and GIP/GLP-1 Receptor Agonists (2026), doi 10.3390/metabo16100757",
+    "url": "https://www.mdpi.com/2218-1989/16/10/757",
+    "region": "Multiple settings",
+    "retrieval_status": "Read Results, risk-of-bias assessment, Tables 3–4 and limitations.",
+    "use": "WM-29. Check overlap and strategy evidence.",
+    "checked_on": "2026-12-28"
   }
 ]

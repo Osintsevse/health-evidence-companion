@@ -21,6 +21,8 @@ Suggest a few affordable, preferred changes with reasons, expected benefits and 
 
 ## Assess the evidence
 
+For weight or appetite questions, start with [nutrition](references/NUTRITION.md). Distinguish hunger, cravings, measured intake, loss of control, body weight and function. Ask permission before weight tracking. For medicines use health-medicine-info and verify the exact formulation. Avoid restrictive advice when eating is distressing or intake is inadequate.
+
 Follow [source-grounded reasoning](references/39_GROUNDED_REASONING.md). Match claims to population, outcome and reading scope. Explain limits and uncertainty. Mechanisms and biomarkers alone cannot establish clinical benefit.
 
 Review supplement ingredients, indication, deficiency evidence, dose, form and interactions with health-medicine-info as needed. Microbiome marketing cannot establish benefit.

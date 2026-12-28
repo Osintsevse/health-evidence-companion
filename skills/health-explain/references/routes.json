@@ -11337,6 +11337,114 @@
         "S1673",
         "S1674"
       ]
+    },
+    {
+      "id": "chronic.weight-knee",
+      "title": "Knee pain, osteoarthritis and weight outcomes",
+      "triggers": [
+        "WOMAC",
+        "Knee pain with obesity",
+        "STEP 9"
+      ],
+      "minimum_context": [
+        "Diagnosis, scale, measured function and activity limitations"
+      ],
+      "actions": [
+        "Separate pain outcomes from weight and check response thresholds"
+      ],
+      "avoid": [
+        "Comparing different scales directly",
+        "Inferring a joint mechanism from weight loss"
+      ],
+      "escalation": [
+        "Clinical review for functional decline, severe pain or new concerning symptoms"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1675",
+        "S1676"
+      ]
+    },
+    {
+      "id": "medicines.early-pregnancy",
+      "title": "Early pregnancy exposure to GLP-1 therapy",
+      "triggers": [
+        "Periconception",
+        "Unplanned pregnancy",
+        "First trimester"
+      ],
+      "minimum_context": [
+        "Exposure dates, treatment indication and other medicines"
+      ],
+      "actions": [
+        "Coordinate prompt review and distinguish pregnancy outcomes"
+      ],
+      "avoid": [
+        "Inferring safety from live births only",
+        "Using pooled data to predict an individual outcome"
+      ],
+      "escalation": [
+        "Prompt maternity and prescriber assessment"
+      ],
+      "source_ids": [
+        "S1677",
+        "S1678",
+        "S1679"
+      ]
+    },
+    {
+      "id": "chronic.metabolic-surgery",
+      "title": "Glycaemic control and remission after metabolic surgery",
+      "triggers": [
+        "HbA1c after surgery",
+        "Diabetes remission",
+        "ARMMS-T2D"
+      ],
+      "minimum_context": [
+        "Current medicines, outcome definition, duration and follow-up"
+      ],
+      "actions": [
+        "Distinguish a treatment target from remission and review medication status"
+      ],
+      "avoid": [
+        "Inferring durable remission from a single result",
+        "Stopping therapy without review"
+      ],
+      "escalation": [
+        "Diabetes and surgical team follow-up"
+      ],
+      "source_ids": [
+        "S1680",
+        "S1681"
+      ]
+    },
+    {
+      "id": "medicines.regain-projections",
+      "title": "Measured weight regain and projections",
+      "triggers": [
+        "Time to baseline",
+        "Regain forecasts",
+        "Discontinuation reviews"
+      ],
+      "minimum_context": [
+        "Post-treatment baseline, follow-up, support and model assumptions"
+      ],
+      "actions": [
+        "Explain extrapolation and study overlap"
+      ],
+      "avoid": [
+        "Predicting an individual return date",
+        "Counting repeated reports as independent trials"
+      ],
+      "escalation": [
+        "Review treatment interruptions and follow-up with the prescribing team"
+      ],
+      "source_ids": [
+        "S1682",
+        "S1683",
+        "S1595",
+        "S1608"
+      ]
     }
   ]
 }

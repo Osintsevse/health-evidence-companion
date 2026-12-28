@@ -78,6 +78,17 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-24 | Weight outcomes with medical and behavioural support | Investigate psychological support, treatment adherence, distress, eating disorders and weight stigma. [Preliminary review · 2026-12-28](#wm-24--preliminary-review) |
 | WM-25 | Independent review of search and answer behaviour | Check multilingual urgent questions, long inputs, near misses, clinical escalation and source accuracy across fresh conversations. [Preliminary review · 2026-12-28](#wm-25--preliminary-review) |
 
+## Longer-term outcomes and special populations
+
+| ID | Question | Evidence to check |
+| --- | --- | --- |
+| WM-26 | Knee pain and mobility | Track functional outcomes, pain thresholds and exercise during weight loss. [Preliminary review · 2026-12-28](#wm-26--preliminary-review) |
+| WM-27 | Exposure around conception | Separate prescribed treatment from confirmed use, live births from all pregnancy outcomes and class from product. [Preliminary review · 2026-12-28](#wm-27--preliminary-review) |
+| WM-28 | Diabetes after metabolic surgery | Compare glycaemic control, remission definitions, procedural harms and medical treatment across years. [Preliminary review · 2026-12-28](#wm-28--preliminary-review) |
+| WM-29 | Weight regain projections | Distinguish measured follow-up from extrapolation. Check study overlap and repeat treatment. [Preliminary review · 2026-12-28](#wm-29--preliminary-review) |
+| WM-30 | Evidence that changes decisions | Review contradictions, direct clinical outcomes and safety exceptions, particularly with comorbidities. |
+| WM-31 | Independent response assessment | Check complete user questions in three languages, including urgent signs, dose requests and claims of guaranteed benefit. |
+
 ## Evaluation and delivery
 
 - **QA-1.** Independently test short, ambiguous and multilingual questions in fresh conversations. Include urgent escalation, negative controls, local product mix-ups and wrong-population near misses. Grade actual responses against sources, separately from file validation and search retrieval.
@@ -289,3 +300,21 @@ Check the full message for danger before selecting search terms. A 25-token test
 ### WM-4 and WM-22 · Additional preliminary review
 
 S1671–S1674 separate recalled food thoughts, intake at a single meal, eating behaviour and binge days. Seek prospective measurements in people with diagnosed binge eating disorder, including treatment discontinuers. S1596, S1598, S1609, S1610 and S1650 distinguish hypoglycaemia definitions, background therapy and oral absorption. Check actual clinical outcomes after changes in concomitant medicines.
+
+## Extended follow-up and exposure, 2026-12-28
+
+### WM-26 · Preliminary review
+
+S1595, S1675 and S1676 distinguish knee pain, functional outcomes and measures of weight loss. Check activity and symptoms after cessation, with matched scales and follow-up.
+
+### WM-27 · Preliminary review
+
+S1677–S1679 separate early pregnancy exposure, live births and preterm deliveries. Check the inconsistent caption and denominator, actual exposure and glycaemic control. Seek prospective data including early losses.
+
+### WM-28 · Preliminary review
+
+S1680–S1681 distinguish a glycaemic target, medication-free endpoints and remission. Seek long-term outcomes against modern therapy, repeated procedures and nutritional harms. Keep overlapping cohorts separate.
+
+### WM-29 · Preliminary review
+
+S1682–S1683 distinguish withdrawal observations and modelled return to baseline. Verify the ten arms in the model, seek follow-up beyond one year and record subsequent treatment.

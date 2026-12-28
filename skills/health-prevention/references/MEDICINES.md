@@ -385,6 +385,20 @@ Check current symptoms, confirmed glucose readings, insulin and other medicines.
 - **Weight management.** In adults with type 2 diabetes, glucose below 54 mg/dL occurred in 6.2% versus 2.5% with Wegovy injection versus placebo and in 4.2% versus 1.3% with Zepbound versus placebo. Among Zepbound users it occurred in 10.3% with and 2.1% without a sulfonylurea. These subgroups were not randomised by background medicine. The cited weight trials without diabetes did not capture hypoglycaemia systematically. [S1598, S1610]
 - **Oral medicines.** With oral semaglutide a single levothyroxine dose produced 33% higher adjusted thyroxine exposure, with unchanged peak concentration. Discuss thyroid monitoring. EMA Rybelsus calls for frequent INR checks at initiation with warfarin or other coumarins. US Zepbound advises monitoring medicines with a narrow therapeutic range. The oral contraceptive interaction with tirzepatide concerns drug exposure, not a measured contraceptive failure rate. [S1598, S1650, S1610]
 
+## GLP-1 exposure around conception and early pregnancy
+
+Promptly contact the maternity and prescribing teams after a possible exposure. Check timing, exact product, indication, other treatments and glycaemic control. These cohorts do not establish safety of continuing treatment.
+
+- **Pregnancy outcomes.** Six teratology services followed 168 first-trimester GLP-1 exposures, including 51 to semaglutide. Median cessation was at five gestational weeks. Major defects occurred in 3/117 assessable outcomes versus 3/128 with diabetes and 5/127 with overweight or obesity without diabetes. Adjusted odds ratios were 0.98 (95% CI 0.16–5.82) and 0.54 (0.11–2.75). Among 167 pregnancies, estimated cumulative incidences were 59% live birth, 23% pregnancy loss and 18% termination. These time-to-event estimates are distinct from crude counts. The wide intervals and missing glycaemic information limit inference. [S1677]
+- **Live births.** In a multinational cohort with pre-existing type 2 diabetes, major malformations were recorded in 75/938 infants with GLP-1 exposure and 400/5,078 with insulin exposure. Adjusted relative risk 0.95 (95% CI 0.72–1.26). The exposure window included prescription fills before pregnancy, and treatment could overlap. This study cannot assess pregnancy losses. [S1678]
+- **Premature delivery.** In Denmark, 234 of 756,636 singleton pregnancies ending in delivery had a semaglutide prescription redeemed within eight weeks either side of the last menstrual period. There were 32 preterm deliveries among the exposed. The adjusted odds ratio was 1.51 (95% CI 1.06–2.14). Estimates were 1.84 (1.24–2.71) with prior diabetes and 0.71 (0.30–1.70) without. Table results and the Figure 2 caption conflict. Diabetes is a proxy for indication, and dispensing does not prove use. Avoid causal or individual predictions. [S1679]
+
+## Weight regain after medication withdrawal: observed versus projected
+
+A 2026 BMJ review estimated mean regain of 9.9 kg (95% CI 8.4–10.8) over a year after stopping semaglutide or tirzepatide. The model used 1,776 participants across ten intervention arms with different follow-up durations. A separate model projected return to baseline at 1.5 years (1.0–1.9). The figure extrapolates beyond the available 52-week horizon for this analysis. It does not show when an individual will regain weight. Verify which arms entered the model before interpreting the number of studies. [S1682]
+
+A second review grouped 18 reports into 16 study families and did not pool incompatible outcomes. The two randomised withdrawal comparisons with low risk of bias were STEP 4 and SURMOUNT-4. Both continued lifestyle support. They do not establish the effect of starting a new dietary or behavioural programme after withdrawal. [S1683, S1595, S1608]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened
