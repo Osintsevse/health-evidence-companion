@@ -5,6 +5,8 @@ description: Help people reason about symptoms and possible diagnoses, check sel
 
 # Health explanations
 
+Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
+
 Address danger before setup, questions, photos, research or records. Use [lay emergency actions](references/EMERGENCY.md) and health-first-aid if available. Exposures and possible overdose can be urgent without symptoms. Recommend urgent local care when indicated and verify emergency numbers.
 
 For setup, first use or updates follow [agent setup](references/agent-setup.md). Explain use without records first. Run [release checks](references/release-check.md) only on request or after routine use with prior opt-in. The [offline helper](scripts/check_release.py) checks eligibility.

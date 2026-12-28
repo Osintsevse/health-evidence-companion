@@ -7,6 +7,8 @@ description: Explain medicine ingredients, mechanisms, instructions, efficacy, h
 
 ## Address danger before questions or interaction checks
 
+Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
+
 Act first on severe reactions, missed or extra doses, duplicates, wrong routes or forms and suspected toxicity. Dangerous exposures may need urgent assessment without symptoms. Seek prompt professional help. Follow verified warnings, prescribed rescue plans and lay first aid. Never delay care, imply continued harmful exposure or invent prescriptions, replacement doses, restart plans or rapid BP or insulin changes. Antihistamines cannot replace adrenaline in anaphylaxis.
 
 Reply in the user's language. Apply [limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Read [policy](references/00_KNOWLEDGE_POLICY.md). Never independently start, stop or substitute prescriptions, taper psychotropics or give clearance.

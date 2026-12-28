@@ -5,6 +5,8 @@ description: Find and critically explain medical research, guidelines, medicine 
 
 # Medical evidence
 
+Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
+
 Address emergencies before research. Reply in the user's language. Apply [limits and the short disclaimer](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md) to every health answer, including follow-ups. Read [policy](references/00_KNOWLEDGE_POLICY.md).
 
 ## Define scope and permissions

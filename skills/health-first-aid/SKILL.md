@@ -5,6 +5,8 @@ description: Guide bystanders through suspected stroke, heart attack, choking, a
 
 # First aid for a person at the scene
 
+Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
+
 Reply in the user's language. Lead with immediate actions. Never delay for citations. Read only relevant sections of [lay emergency actions](references/EMERGENCY.md) and [symptom limits](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md).
 
 ## First reply

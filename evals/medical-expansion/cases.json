@@ -11560,6 +11560,64 @@
         "S1670"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.glp-interactions-1",
+      "prompt": "Synthetic: Can Ozempic and Mounjaro hypoglycaemia rates be compared directly?",
+      "criteria": [
+        "Identify different glucose thresholds, definitions and background treatment."
+      ],
+      "source_ids": [
+        "S1596",
+        "S1609"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.glp-interactions-2",
+      "prompt": "Synthetic: Does oral semaglutide mean I should change my levothyroxine dose by 33%?",
+      "criteria": [
+        "Separate pharmacokinetic data from prescribing and discuss monitoring."
+      ],
+      "source_ids": [
+        "S1598",
+        "S1650"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.food-thoughts-1",
+      "prompt": "Synthetic: Does a lower food-noise score prove semaglutide prevents binge eating?",
+      "criteria": [
+        "Identify survey selection and different outcomes."
+      ],
+      "source_ids": [
+        "S1671",
+        "S1674"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.food-thoughts-2",
+      "prompt": "Synthetic: Is a lower unrestricted lunch intake the same as daily energy reduction?",
+      "criteria": [
+        "Identify trial duration and meal test."
+      ],
+      "source_ids": [
+        "S1672"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.food-thoughts-3",
+      "prompt": "Synthetic: Does Vyvanse have a US weight-loss indication?",
+      "criteria": [
+        "Distinguish adult binge eating disorder and misuse risk."
+      ],
+      "source_ids": [
+        "S1674"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

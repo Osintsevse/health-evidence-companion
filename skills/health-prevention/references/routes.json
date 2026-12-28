@@ -11276,6 +11276,67 @@
         "S1669",
         "S1670"
       ]
+    },
+    {
+      "id": "medicines.glp-interactions",
+      "title": "Hypoglycaemia and oral medicines with GLP-1 therapy",
+      "triggers": [
+        "Insulin",
+        "Sulfonylurea",
+        "Levothyroxine",
+        "Warfarin"
+      ],
+      "minimum_context": [
+        "Urgency, symptoms, reading and units, exact product and other treatment"
+      ],
+      "actions": [
+        "Check the glucose threshold and trial denominator",
+        "Review monitoring with the clinical team"
+      ],
+      "avoid": [
+        "Independent dose adjustment",
+        "Comparing different definitions of hypoglycaemia"
+      ],
+      "escalation": [
+        "Urgent assessment for suspected severe hypoglycaemia",
+        "Prescriber review of background treatment and monitoring"
+      ],
+      "source_ids": [
+        "S1596",
+        "S1598",
+        "S1609",
+        "S1610",
+        "S1650"
+      ]
+    },
+    {
+      "id": "nutrition.food-thoughts",
+      "title": "Intrusive food thoughts, hunger and binge days",
+      "triggers": [
+        "Food noise",
+        "Loss of control",
+        "Cravings",
+        "Binge frequency"
+      ],
+      "minimum_context": [
+        "Meaning, timing, distress, eating pattern and clinical diagnosis"
+      ],
+      "actions": [
+        "Distinguish recalled ratings, observed intake and diary days"
+      ],
+      "avoid": [
+        "Diagnosing binge eating from a questionnaire score",
+        "Using stimulant treatment for weight loss"
+      ],
+      "escalation": [
+        "Assessment for distressing eating patterns or deteriorating health"
+      ],
+      "source_ids": [
+        "S1671",
+        "S1672",
+        "S1673",
+        "S1674"
+      ]
     }
   ]
 }

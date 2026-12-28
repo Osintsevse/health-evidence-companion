@@ -76,7 +76,7 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-22 | Safety and interactions beyond the initial review | Check thyroid warnings, mental health, hypoglycaemia with other treatment and oral drug absorption. [Preliminary review · 2026-12-28](#wm-22--preliminary-review) |
 | WM-23 | Weight-related conditions | Compare results for sleep apnoea, heart failure, fatty liver disease, osteoarthritis and reproductive symptoms. [Preliminary review · 2026-12-28](#wm-23--preliminary-review) |
 | WM-24 | Weight outcomes with medical and behavioural support | Investigate psychological support, treatment adherence, distress, eating disorders and weight stigma. [Preliminary review · 2026-12-28](#wm-24--preliminary-review) |
-| WM-25 | Independent review of search and answer behaviour | Check multilingual urgent questions, long inputs, near misses, clinical escalation and source accuracy across fresh conversations. |
+| WM-25 | Independent review of search and answer behaviour | Check multilingual urgent questions, long inputs, near misses, clinical escalation and source accuracy across fresh conversations. [Preliminary review · 2026-12-28](#wm-25--preliminary-review) |
 
 ## Evaluation and delivery
 
@@ -279,3 +279,13 @@ S1595, S1598, S1608, S1610 and S1665–S1666 distinguish apnoea measurements, HF
 ### WM-24 · Preliminary review
 
 S1667–S1670 distinguish stigma, attendance, symptoms and weight. Verify paired weight denominators, reasons for missing assessments, symptom deterioration and functional outcomes. Seek prospective safety data in people with disordered eating.
+
+## Full-message safety and appetite follow-up, 2026-12-28
+
+### WM-25 · Preliminary review
+
+Check the full message for danger before selecting search terms. A 25-token test case containing sudden speech changes and arm weakness exceeds the search limit. Taking the first 24 tokens prioritises burnout. A focused query about speech and arm weakness retrieves the stroke section first. A remote history with no current symptoms can also retrieve that section. Verify response behaviour in fresh conversations with negation, resolved symptoms, history and another person affected. Do not infer urgency from rank.
+
+### WM-4 and WM-22 · Additional preliminary review
+
+S1671–S1674 separate recalled food thoughts, intake at a single meal, eating behaviour and binge days. Seek prospective measurements in people with diagnosed binge eating disorder, including treatment discontinuers. S1596, S1598, S1609, S1610 and S1650 distinguish hypoglycaemia definitions, background therapy and oral absorption. Check actual clinical outcomes after changes in concomitant medicines.

@@ -377,6 +377,14 @@ In a Scandinavian cohort, 76 of 145,410 GLP-1 agonist initiators and 184 of 291,
 
 In UK adults with type 2 diabetes, the crude hazard ratio for suicidal ideation, self-harm or suicide versus DPP-4 inhibitors was 2.08. After weighting it was 1.02 (95% CI 0.85–1.23). The weighted comparison with SGLT-2 inhibitors was 0.91 (0.73–1.12). Recorded events may miss symptoms outside care. The correction addressed baseline tables and related text. [S1663, S1664]
 
+## Hypoglycaemia and oral medicine interactions with GLP-1 treatment
+
+Check current symptoms, confirmed glucose readings, insulin and other medicines. Use the existing verified hypoglycaemia plan and urgent pathway when needed. Do not adjust doses independently. Review monitoring with the prescribing team. [S1596, S1598, S1609, S1610]
+
+- **Type 2 diabetes.** Over 30 weeks, documented symptomatic hypoglycaemia at glucose at or below 70 mg/dL occurred in 0%, 1.6% and 3.8% with placebo, Ozempic 0.5 mg and 1 mg alone. With basal insulin the rates were 15.2%, 16.7% and 29.8%. The severe-event definition required another person's help. In a separate Mounjaro study with basal insulin, glucose below 54 mg/dL occurred in 13%, 16%, 19% and 14% with placebo and the three active regimens. The threshold, follow-up and exclusions differ. [S1596, S1609]
+- **Weight management.** In adults with type 2 diabetes, glucose below 54 mg/dL occurred in 6.2% versus 2.5% with Wegovy injection versus placebo and in 4.2% versus 1.3% with Zepbound versus placebo. Among Zepbound users it occurred in 10.3% with and 2.1% without a sulfonylurea. These subgroups were not randomised by background medicine. The cited weight trials without diabetes did not capture hypoglycaemia systematically. [S1598, S1610]
+- **Oral medicines.** With oral semaglutide a single levothyroxine dose produced 33% higher adjusted thyroxine exposure, with unchanged peak concentration. Discuss thyroid monitoring. EMA Rybelsus calls for frequent INR checks at initiation with warfarin or other coumarins. US Zepbound advises monitoring medicines with a narrow therapeutic range. The oral contraceptive interaction with tirzepatide concerns drug exposure, not a measured contraceptive failure rate. [S1598, S1650, S1610]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

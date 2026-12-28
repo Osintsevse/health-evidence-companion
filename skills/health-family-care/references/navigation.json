@@ -148,7 +148,8 @@
         "GLP-1 medicines and aspiration during procedures",
         "Withdrawal and switching after injectable weight treatment",
         "Oral semaglutide and formulation changes",
-        "Thyroid and mental health warnings"
+        "Thyroid and mental health warnings",
+        "Hypoglycaemia and oral medicines with GLP-1 therapy"
       ],
       "source_ids": [
         "S12",
@@ -276,7 +277,8 @@
         "medicines.glp-procedures",
         "medicines.withdrawal-switch",
         "medicines.semaglutide-tablets",
-        "medicines.sem-thyroid-mood"
+        "medicines.sem-thyroid-mood",
+        "medicines.glp-interactions"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -332,7 +334,9 @@
         "medicines.semaglutide-tablets-1",
         "medicines.semaglutide-tablets-2",
         "medicines.sem-thyroid-mood-1",
-        "medicines.sem-thyroid-mood-2"
+        "medicines.sem-thyroid-mood-2",
+        "medicines.glp-interactions-1",
+        "medicines.glp-interactions-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -374,7 +378,8 @@
         "Fibre supplements and appetite claims",
         "Meal timing and dietary composition over one year",
         "Lean tissue, strength and exercise capacity during weight loss",
-        "Weight stigma, engagement and binge eating"
+        "Weight stigma, engagement and binge eating",
+        "Intrusive food thoughts, hunger and binge days"
       ],
       "source_ids": [
         "S322",
@@ -421,7 +426,11 @@
         "S1667",
         "S1668",
         "S1669",
-        "S1670"
+        "S1670",
+        "S1671",
+        "S1672",
+        "S1673",
+        "S1674"
       ],
       "route_ids": [
         "nutrition.nutrition-diary",
@@ -441,7 +450,8 @@
         "nutrition.fibre-claims",
         "nutrition.diet-duration",
         "nutrition.lean-mass",
-        "nutrition.weight-stigma"
+        "nutrition.weight-stigma",
+        "nutrition.food-thoughts"
       ],
       "evaluation_ids": [
         "nutrition.nutrition-calc-state",
@@ -474,7 +484,10 @@
         "nutrition.lean-mass-2",
         "nutrition.weight-stigma-1",
         "nutrition.weight-stigma-2",
-        "nutrition.weight-stigma-3"
+        "nutrition.weight-stigma-3",
+        "nutrition.food-thoughts-1",
+        "nutrition.food-thoughts-2",
+        "nutrition.food-thoughts-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

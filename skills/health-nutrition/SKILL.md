@@ -5,6 +5,8 @@ description: Review an adult food diary, explain calories and macronutrients, co
 
 # Review nutrition with context
 
+Read the entire message before shortening it. Check who has each symptom, onset, whether it is ongoing, recently resolved, denied or historical, and what each negation applies to. Sudden stroke-like symptoms, even if they just stopped, require immediate emergency action before questions or search. A past event alone does not establish current danger. Never use search rank to determine urgency.
+
 For meal choices, food processing, vegetarian nutrition or lower-sodium salt, use [healthy eating in practice](references/64_HEALTHY_EATING_IN_PRACTICE.md). For lactose, bloating or an IBS elimination diet, see [digestion and food tolerance](references/60_DIGESTION_AND_FOOD_TOLERANCE.md).
 
 Reply in the user's language. Consult [nutrition](references/NUTRITION.md) and relevant [condition support](references/CHRONIC.md). Follow [health-response limits](references/19_SYMPTOM_REASONING_AND_SELF_CARE.md). For suspected urgent illness, use health-first-aid if available. Describing a meal does not authorize storage.

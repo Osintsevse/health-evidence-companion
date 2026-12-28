@@ -13885,3 +13885,35 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-24. Compare symptom and weight analyses.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1671 - Arnaut et al. INFORM survey of food-related thoughts (2026)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13415491/pdf/
+- Region: United States
+- Reading status: Read Study Design, FNQ Questions, Results, Figures 1–2, Discussion and funding.
+- Purpose: WM-4. Compare recalled and current scores.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1672 - Martin et al. Tirzepatide, appetite and meal intake (2025), doi 10.1038/s41591-025-03774-9
+- URL: https://www.nature.com/articles/s41591-025-03774-9.pdf
+- Region: Adult trial without diabetes
+- Reading status: Read Figure 2, Table 2, Statistical analysis and Acknowledgements.
+- Purpose: WM-4. Distinguish model estimates and appetite measures.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1673 - Jensen et al. S-LiTE eating behaviour (2022), doi 10.1038/s41467-022-32307-y
+- URL: https://www.nature.com/articles/s41467-022-32307-y.pdf
+- Region: Denmark
+- Reading status: Read Figure 1, Table 2, Eating behavior and statistical analyses.
+- Purpose: WM-4. Check post-meal hunger and uncontrolled eating.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1674 - FDA. Vyvanse, lisdexamfetamine, US prescribing information, April 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040%2C021977s052%2C208510s009%2C022063s007lbl.pdf
+- Region: United States
+- Reading status: Read Boxed warning, sections 1 and 14.2, Table 7.
+- Purpose: WM-4. Distinguish binge days from hunger and weight outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
