@@ -50,9 +50,9 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-1 | Semaglutide products and indications | Compare Ozempic, Wegovy and oral products by formulation and country. Check Serbian ALIMS, EMA and US FDA records, revision dates and indication-specific outcomes. [Preliminary review · 2026-12-28](#wm-1--preliminary-review) |
 | WM-2 | Semaglutide and weight trajectories | Compare adults with and without type 2 diabetes. Distinguish assigned treatment, continued use, withdrawal and post-trial follow-up. [Preliminary review · 2026-12-28](#wm-2--preliminary-review) |
 | WM-3 | Satiety and food choices | Compare food structure, energy density, fibre and protein. Separate hunger ratings, spontaneous intake and sustained weight change. [Preliminary review · 2026-12-28](#wm-3--preliminary-review) |
-| WM-4 | Appetite mechanisms | Compare measured meal intake, food cravings, nausea and gastric emptying. Check whether each endpoint predicts later weight or function. |
-| WM-5 | Other incretin therapies | Compare tirzepatide, liraglutide and semaglutide in direct trials. Separate diabetes and obesity populations. Test whether differences persist after treatment ends. |
-| WM-6 | Adverse outcomes and urgent symptoms | Verify product-specific warnings, gastrointestinal events, dehydration, biliary and pancreatic disease, ocular outcomes and perioperative risks. Distinguish warnings from causal estimates. |
+| WM-4 | Appetite mechanisms | Compare measured meal intake, food cravings, nausea and gastric emptying. Check whether each endpoint predicts later weight or function. [Preliminary review · 2026-12-28](#wm-4--preliminary-review) |
+| WM-5 | Other incretin therapies | Compare tirzepatide, liraglutide and semaglutide in direct trials. Separate diabetes and obesity populations. Test whether differences persist after treatment ends. [Preliminary review · 2026-12-28](#wm-5--preliminary-review) |
+| WM-6 | Adverse outcomes and urgent symptoms | Verify product-specific warnings, gastrointestinal events, dehydration, biliary and pancreatic disease, ocular outcomes and perioperative risks. Distinguish warnings from causal estimates. [Preliminary review · 2026-12-28](#wm-6--preliminary-review) |
 | WM-7 | Other medicines | Compare orlistat, naltrexone/bupropion and authorised alternatives by jurisdiction. Examine discontinuation, interactions and contraindications. Keep off-label and investigational uses separate. |
 | WM-8 | Eating behaviour and sleep | Compare structured behavioural support, sleep duration, meal timing and strategies for cravings. Distinguish binge eating from ordinary hunger and review safety in restrictive eating. |
 | WM-9 | Weight maintenance and function | Compare resistance training, aerobic activity and dietary support. Evaluate strength and physical function alongside lean mass, nutrient adequacy and weight regain. |
@@ -166,3 +166,17 @@ The STEP 4 baseline is week 20. S1599 is a bibliographic pointer only. S1595, S1
 ### WM-3 · Preliminary review
 
 See the nutrition chapter, S889, S1602–S1603 and S1605–S1607. S1604 is a bibliographic pointer only. Appetite, intake and weight were not interchangeable outcomes. The PGX erratum corrects the analysis population. The reported retention fraction still conflicts with its counts. For UPDATE, check supplementary tables 9–13 and analysis code for the intake discrepancy. Seek direct food-intake measurements in longer trials isolating protein and fibre type.
+
+## Appetite mechanisms, comparative trials and eye safety, 2026-12-28
+
+### WM-4 · Preliminary review
+
+S1595 sections 4.5, 4.8 and 5.1 separate an unrestricted meal, a craving questionnaire, gastrointestinal events and an indirect test of gastric emptying. Seek repeated solid-meal measurements with measured intake and symptom trajectories in the same participants. Keep Wiley publications on meal intake, symptoms and emptying as bibliographic leads only. Do not infer adaptation from comparisons across studies.
+
+### WM-5 · Preliminary review
+
+S1595 and S1608–S1612 distinguish STEP 8, SURMOUNT-5, SURPASS-2 and placebo trials. Verify the estimand behind the EMA SURMOUNT-5 results and reconcile analyses in SURPASS-2. Seek adverse-event and discontinuation data by treatment arm and longer follow-up after withdrawal.
+
+### WM-6 · Preliminary review
+
+S1594, S1596–S1598 and S1613–S1614 distinguish NAION, retinopathy and immediate assessment. Seek independently adjudicated cases in obesity without diabetes. Avoid pooling overlapping registries. The next safety review should cover gallbladder events, pancreatitis, dehydration, perioperative aspiration and changes in oral drug absorption.

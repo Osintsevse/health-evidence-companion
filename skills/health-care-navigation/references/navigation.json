@@ -135,7 +135,10 @@
         "ALIMS patient reporting",
         "inhaler dose counter",
         "Ozempic, Wegovy, semaglutide",
-        "weight regain and treatment withdrawal"
+        "weight regain and treatment withdrawal",
+        "Semaglutide appetite and gastric emptying",
+        "Tirzepatide, semaglutide and liraglutide comparisons",
+        "Sudden vision loss, NAION and diabetic retinopathy"
       ],
       "source_ids": [
         "S12",
@@ -191,7 +194,15 @@
         "S1597",
         "S1598",
         "S1600",
-        "S1601"
+        "S1601",
+        "S1608",
+        "S1609",
+        "S1610",
+        "S1611",
+        "S1612",
+        "S1048",
+        "S1613",
+        "S1614"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -207,7 +218,10 @@
         "medicines.alims-report",
         "medicines.inhaler-counter",
         "medicines.semaglutide-identification",
-        "medicines.weight-trajectories"
+        "medicines.weight-trajectories",
+        "medicines.sem-appetite",
+        "medicines.incretin-comparisons",
+        "medicines.sem-vision"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -233,7 +247,13 @@
         "medicines.sem-weight-1",
         "medicines.sem-weight-2",
         "medicines.sem-weight-3",
-        "medicines.sem-weight-4"
+        "medicines.sem-weight-4",
+        "medicines.sem-appetite-1",
+        "medicines.sem-appetite-2",
+        "medicines.incretin-comparisons-1",
+        "medicines.incretin-comparisons-2",
+        "medicines.sem-vision-1",
+        "medicines.sem-vision-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

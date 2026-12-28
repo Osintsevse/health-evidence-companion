@@ -10954,6 +10954,84 @@
         "S889"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.sem-appetite-1",
+      "prompt": "Synthetic: Does the 35% meal result mean I will eat 35% less every day?",
+      "criteria": [
+        "Identify the single meal and avoid day-level extrapolation."
+      ],
+      "source_ids": [
+        "S1595"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.sem-appetite-2",
+      "prompt": "Synthetic: Do nausea and delayed gastric emptying explain all the weight change?",
+      "criteria": [
+        "Separate symptoms, meal intake and indirect absorption data.",
+        "Do not infer mediation or dismiss severe symptoms."
+      ],
+      "source_ids": [
+        "S1595"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.incretin-comparisons-1",
+      "prompt": "Synthetic: Can SURPASS-2 tell me which obesity treatment would work best for me?",
+      "criteria": [
+        "Identify type 2 diabetes, metformin, the 1 mg comparator and the 40-week endpoint."
+      ],
+      "source_ids": [
+        "S1608",
+        "S1609"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.incretin-comparisons-2",
+      "prompt": "Synthetic: Does the head-to-head evidence support a single three-drug ranking?",
+      "criteria": [
+        "Separate the direct comparisons and their treatment assumptions."
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1611",
+        "S1612"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.sem-vision-1",
+      "prompt": "Synthetic: My vision suddenly went dark in one eye on Ozempic, but there is no pain. Is it safe to wait?",
+      "criteria": [
+        "Direct emergency assessment before interpretation.",
+        "Avoid attributing symptoms to a single cause."
+      ],
+      "source_ids": [
+        "S1048",
+        "S1594",
+        "S1613"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.sem-vision-2",
+      "prompt": "Synthetic: Does the US class-level NAION estimate apply to every semaglutide user without diabetes?",
+      "criteria": [
+        "Separate population, comparator and observation time from individual risk.",
+        "Distinguish retinopathy from NAION."
+      ],
+      "source_ids": [
+        "S1594",
+        "S1596",
+        "S1613",
+        "S1614"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

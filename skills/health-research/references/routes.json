@@ -10649,6 +10649,97 @@
         "S1606",
         "S1607"
       ]
+    },
+    {
+      "id": "medicines.sem-appetite",
+      "title": "Semaglutide appetite and gastric emptying",
+      "triggers": [
+        "Cravings",
+        "Meal test",
+        "Nausea",
+        "Gastric emptying"
+      ],
+      "minimum_context": [
+        "Separate timing, symptoms, formulation and other oral medicines"
+      ],
+      "actions": [
+        "Identify the endpoint and its time window",
+        "Check hydration, symptom severity and upcoming procedures"
+      ],
+      "avoid": [
+        "Treating nausea as proof of benefit",
+        "Extrapolating one meal to the entire day"
+      ],
+      "escalation": [
+        "Prompt assessment for persistent vomiting, severe pain or inability to maintain hydration"
+      ],
+      "source_ids": [
+        "S1595"
+      ]
+    },
+    {
+      "id": "medicines.incretin-comparisons",
+      "title": "Tirzepatide, semaglutide and liraglutide comparisons",
+      "triggers": [
+        "SURMOUNT-5",
+        "STEP 8",
+        "SURPASS-2"
+      ],
+      "minimum_context": [
+        "Diabetes status, trial arms, time point and missing-data assumptions"
+      ],
+      "actions": [
+        "Compare active regimens separately from placebo trials"
+      ],
+      "avoid": [
+        "Ranking drugs across trials",
+        "Using trial doses to switch products"
+      ],
+      "escalation": [
+        "Prescriber review for treatment selection and adverse events"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1609",
+        "S1610",
+        "S1611",
+        "S1612"
+      ]
+    },
+    {
+      "id": "medicines.sem-vision",
+      "title": "Sudden vision loss, NAION and diabetic retinopathy",
+      "triggers": [
+        "Sudden visual loss",
+        "New field defect",
+        "NAION",
+        "Diabetic retinopathy on semaglutide"
+      ],
+      "minimum_context": [
+        "Urgency first. Check product, diabetes status and eye history after arranging care."
+      ],
+      "actions": [
+        "Direct immediate emergency assessment for acute visual change",
+        "Distinguish class-level and specific drug evidence"
+      ],
+      "avoid": [
+        "Delaying for medication review",
+        "Assuming a diagnosis or changing treatment independently"
+      ],
+      "escalation": [
+        "Emergency care now for sudden loss or new field defect",
+        "Ophthalmology and the treating clinician for confirmed disease"
+      ],
+      "source_ids": [
+        "S1048",
+        "S1594",
+        "S1596",
+        "S1597",
+        "S1598",
+        "S1613",
+        "S1614"
+      ]
     }
   ]
 }

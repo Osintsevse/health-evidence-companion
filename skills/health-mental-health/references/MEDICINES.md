@@ -265,6 +265,33 @@ The STEP comparisons below concern weekly subcutaneous semaglutide 2.4 mg in adu
 
 Discuss goals, adverse effects, treatment access and support after interruption with the treating team. The results cannot predict an individual's response or establish a restart schedule. For hunger and satiety without medicines, see the nutrition chapter.
 
+## How semaglutide changes appetite, cravings and gastric emptying
+
+In the EU Wegovy information, a phase 1 study measured energy intake at a single meal with unrestricted portions after 20 weeks. Intake was 35% lower with semaglutide than with placebo. The result covers that meal only. In STEP 5 at week 104, a questionnaire favoured semaglutide for control of cravings and cravings for savoury food. The effect on sweet cravings was unclear. A questionnaire cannot measure calories consumed. [S1595, section 5.1]
+
+In the 68-week trials, nausea was reported by 43.9% versus 16.1% and vomiting by 24.5% versus 6.3%. Gastrointestinal events led to permanent discontinuation in 4.3% of semaglutide recipients. These frequencies do not establish that nausea caused the weight change. Persistent vomiting, inability to maintain hydration or severe abdominal pain requires prompt medical assessment. [S1595, sections 4.4 and 4.8]
+
+Gastric emptying affects the timing of absorption. In a standardised meal test with semaglutide 1 mg, paracetamol exposure in the first hour was 27% lower, with no change in total exposure over five hours. This indirect measure cannot establish how much solid food remained in the stomach. The same label reports no clinically relevant effect on emptying rate at 2.4 mg and notes that 7.2 mg was not investigated for that outcome. Verify the formulation, oral medicines and procedure plans with the clinical team. [S1595, section 4.5]
+
+## Tirzepatide, semaglutide and liraglutide: direct weight comparisons
+
+These adult trial regimens included diet and activity support. The two open-label active comparisons for weight management excluded diabetes. Do not combine them into a ranking or use trial doses as conversion instructions.
+
+- **SURMOUNT-5.** In 751 adults, lower maintenance doses were permitted for intolerance. At week 72, EMA reports mean changes of −21.6% with tirzepatide and −15.4% with semaglutide, a difference of −6.2 percentage points (95% CI −7.8 to −4.6). The protocol planned analyses with different assumptions about discontinuation. The EMA paragraph does not specify which analysis produced these values. [S1608, S1611]
+- **STEP 8.** Of 338 participants, 126 received semaglutide and 127 liraglutide. At week 68, estimated changes were −15.8% and −6.4%, a difference of −9.4 percentage points (95% CI −12.0 to −6.8). Permanent discontinuation was 13.5% and 27.6%. Assuming continued treatment without rescue gave −17.1% and −6.9%. [S1595, Table 9] [S1612]
+- **SURPASS-2.** In 1,879 adults with type 2 diabetes on metformin, the 40-week comparator was semaglutide 1 mg. For tirzepatide 5, 10 and 15 mg and semaglutide, EMA reports −7.8, −10.3, −12.4 and −6.2 kg on treatment without rescue. FDA reports −7.6, −9.3, −11.2 and −5.7 kg. The US footnote describes imputation, but its missingness percentages concern HbA1c. The weight discrepancy needs separate verification. [S1608, S1609]
+- **Placebo comparisons.** At week 72, tirzepatide 15 mg versus placebo yielded −20.9% versus −3.1% in SURMOUNT-1 and −14.7% versus −3.2% in SURMOUNT-2. These were separate trials. The latter excluded insulin and injectable GLP-1 receptor agonist users. [S1610]
+
+## Sudden vision loss during semaglutide treatment
+
+**Seek immediate emergency assessment for sudden vision loss or a new field defect, even without pain.** Do not wait for a routine visit or assume a drug reaction. Stroke and other emergencies require prompt evaluation. Suspected non-arteritic anterior ischaemic optic neuropathy (NAION) requires urgent ophthalmological review. [S1048, S1594, S1613]
+
+- **NAION.** The EU label describes about one additional case per 10,000 person-years in observational studies of semaglutide in adults with type 2 diabetes. The FDA analysis across 126 trials of multiple GLP-1 agonists found 15 probable cases. Rates were 6.4 versus 3.8 per 100,000 person-years (10/156,947 versus 5/131,932). These populations, comparators and units differ. The US data do not establish a causal effect for an individual medicine. [S1594, S1613]
+- **Comparators matter.** In FDA Sentinel data the adjusted hazard ratio was 1.19 (95% CI 0.91–1.54) versus SGLT-2 inhibitors and 1.43 (1.02–2.01) versus DPP-4 inhibitors. In a Danish diabetes cohort of 424,152 people, weekly semaglutide exposure versus non-exposure gave an adjusted hazard ratio of 2.19 (1.54–3.12). Prescription redemption does not prove use. Smoking, blood pressure and BMI were unavailable. Do not transfer these estimates to obesity without diabetes. [S1613, S1614]
+- **Diabetic retinopathy.** This is a distinct outcome. In a two-year trial in adults with type 2 diabetes and high cardiovascular risk, complications occurred in 3.0% with Ozempic injection versus 1.8% with placebo. With prior retinopathy the rates were 8.2% versus 5.2%. The US label calls for monitoring patients with prior retinopathy. [S1596, section 5.3]
+
+After confirmed NAION the EU label directs discontinuation. The US label directs clinicians to consider discontinuation unless benefits clearly outweigh risks. These are clinician decisions. Do not delay urgent assessment to resolve a prescription question. [S1594, S1596, S1597, S1598]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

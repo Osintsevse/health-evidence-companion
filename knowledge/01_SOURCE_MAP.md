@@ -13381,3 +13381,59 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-3. Distinguish per-protocol results from subgroup findings.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1608 - EMA. Mounjaro, tirzepatide, EU product information, 16 December 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read section 5.1 pp. 14–15, Table 3 and SURMOUNT-5 on p. 34.
+- Purpose: WM-5. Compare weight outcomes in direct trials with semaglutide.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1609 - FDA. Mounjaro, tirzepatide injection, US prescribing information, December 2026, NDA 215866/S-065
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s065lbl.pdf
+- Region: United States
+- Reading status: Read section 14.2, Table 5 and notes.
+- Purpose: WM-5. Compare SURPASS-2 estimates with the EU summary.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1610 - FDA. Zepbound, tirzepatide injection, US prescribing information, December 2026, NDA 217806/S-048 and S-066
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf
+- Region: United States
+- Reading status: Read section 14.1, Table 2 and footnotes.
+- Purpose: WM-5. Distinguish placebo comparisons in adults with and without type 2 diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1611 - SURMOUNT-5 protocol NCT05822830, amendment c, 24 August 2023
+- URL: https://cdn.clinicaltrials.gov/large-docs/30/NCT05822830/Prot_000.pdf
+- Region: Adult weight management trial
+- Reading status: Read sections 3, 5.2 and 9.3.2.
+- Purpose: WM-5. Check exclusions and planned analyses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1612 - STEP 8 protocol NCT04074161, version 4.0, 25 November 2020
+- URL: https://cdn.clinicaltrials.gov/large-docs/61/NCT04074161/Prot_000.pdf
+- Region: Adult weight management trial
+- Reading status: Read pp. 22 and 27 for population and analysis design.
+- Purpose: WM-5. Check eligibility and active comparator design.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1613 - FDA. GLP-1 receptor agonists and the potential risk of NAION, drug safety communication, 9 November 2026
+- URL: https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential
+- Region: United States
+- Reading status: Read What Did FDA Find and patient and clinician guidance.
+- Purpose: WM-6. Separate class-level trial counts and comparator-specific observational estimates.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1614 - Grauslund et al. Once-weekly semaglutide doubles the five-year risk of nonarteritic anterior ischemic optic neuropathy in a Danish cohort of 424,152 persons with type 2 diabetes (2024), doi 10.1186/s40942-024-00620-x
+- URL: https://link.springer.com/article/10.1186/s40942-024-00620-x
+- Region: Denmark
+- Reading status: Read methods, Tables 1–2, limitations, disclosures and licence.
+- Purpose: WM-6. Compare weekly semaglutide exposure and non-exposure in a diabetes registry.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
