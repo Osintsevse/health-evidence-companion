@@ -13,13 +13,13 @@ When asked to use spare time or tokens for this project, check the actual time a
 
 ## Priority 1 — findings that could change decisions
 
-Consult the activity log before selecting an item. The original questions below are retained for traceability. The log identifies the remaining work.
+Consult the activity log before selecting an item. Keep every topic in the queue. After a review, mark it as preliminary, link the dated findings and record the next unresolved question. A preliminary review remains open for further evidence.
 
 | ID | Starting point | Next question and definition of done |
 | --- | --- | --- |
 | GYN-1 | ENDOMETRIOSIS, EDELWEISS 6 | Check for errata and reconcile the participant flow and responder arithmetic across the journal report, EMA tables and trial registration. Track randomized, exposed, completed and assessed groups separately. Preserve discrepancies if unresolved. |
 | CIN-1 | CERVICAL_PRECANCER, post-excision surveillance | Check current FDA labeling of a particular home collection kit paired with its exact assay and the US Enduring update. Record authorized setting, prior treatment exclusions, when clinician collection is preferred and where the evidence ends. |
-| DER-1 | ECZEMA and CERVICAL_PRECANCER | Look for direct CIN persistence, recurrence or progression data by named systemic dermatitis therapy. Separate infection, cytology and histology. Do not borrow a surveillance interval from HIV care. |
+| DER-1 | ECZEMA and CERVICAL_PRECANCER | Look for direct CIN persistence, recurrence or progression data by named systemic dermatitis therapy. Separate infection, cytology and histology. Do not borrow a surveillance interval from HIV care. [Preliminary review · 2026-12-28](#der-1--preliminary-review) |
 | BIL-1 | BILIARY, Rome V | Look for permitted direct adult criteria and society implementation guidance. Reconcile the secondary account with prior criteria, especially whether a scan has diagnostic or predictive value. Preserve an edition-specific limit. |
 | POL-1 | WEED_POLLEN, Serbia | Verify the current Ragwizax registration, authorized local information and reuse terms, pack by pack. Track eligibility and interruption instructions only with usable evidence. Keep supply and registration distinct. |
 | DEV-1 | NEURODEVELOPMENT, planning pregnancy | Pair FDA and EMA labels with independent cohorts by substance, trimester and outcome. Account for confounding by indication and functional consequences of discontinuation. Avoid a class-wide conclusion. |
@@ -37,8 +37,8 @@ Consult the activity log before selecting an item. The original questions below 
 | POL-2 | ECZEMA and WEED_POLLEN | Find randomized trials of weed pollen immunotherapy with skin outcomes in atopic dermatitis. Keep mite extracts and respiratory outcomes separate. Report absence of direct evidence if appropriate. |
 | POL-3 | WEED_POLLEN, trial endpoints | Check primary protocols and reports behind the US ragweed label for missing peak-season observations, pediatric safety denominators and durability across seasons. Look for prospective replication of the Artemisia sensitization subgroup. |
 | BIL-2 | BILIARY, children and surgery | Compare pediatric prospective surgical and nonsurgical cohorts with standardized tests, pain outcomes, loss to follow-up and long-term function. Test applicability to adolescents with coexisting constipation. |
-| BIL-3 | BILIARY, high ejection fraction | Audit overlapping cohorts in recent reviews, define the actual comparator and reconstruct only independently supportable treatment effects. Include protocol, adverse outcomes and follow-up. |
-| DEV-2 | NEURODEVELOPMENT, menstrual cycle | Search for prospective daily ADHD data with measured phases, treatment exposure and assessment of premenstrual dysphoric disorder. Separate within-person effects from retrospective impressions. |
+| BIL-3 | BILIARY, high ejection fraction | Audit overlapping cohorts in recent reviews, define the actual comparator and reconstruct only independently supportable treatment effects. Include protocol, adverse outcomes and follow-up. [Preliminary review · 2026-12-28](#bil-3--preliminary-review) |
+| DEV-2 | NEURODEVELOPMENT, menstrual cycle | Search for prospective daily ADHD data with measured phases, treatment exposure and assessment of premenstrual dysphoric disorder. Separate within-person effects from retrospective impressions. [Preliminary review · 2026-12-28](#dev-2--preliminary-review) |
 | DEV-3 | NEURODEVELOPMENT, combined autism and ADHD | Update adult evidence for combined support, communication adaptations and medication tolerability. Separate direct adult studies from pediatric extrapolation and expert advice. |
 
 ## Evaluation and delivery
@@ -106,3 +106,27 @@ Completed targeted assessments are in the six clinical chapters. The following a
 - CIN-2. S1585–S1587 separate triage and prognostic studies. Check the Italian full outcome definitions, biopsy ascertainment and missing biomarker strata. Seek independent cohorts with specified systemic eczema treatment and documented immune status.
 - POL-1. S1580 and S1584. Seek off-treatment natural-season outcomes for named tablets and head-to-head evidence on symptom burden versus sedating medication exposure in ADHD. Do not pool injection challenges and tablet diaries.
 - Biliary. S1581–S1583. Seek prospective comparisons using the same stimulus with patient-reported outcomes in operated and unoperated patients. Check local binder formulations and current contraceptive guidance for severe diarrhea separately.
+
+## Preliminary reviews, 2026-12-28
+
+Three open questions received separate source searches and independent appraisals. These were targeted searches, not systematic reviews. The clinical chapters and routes were not revised. The new records document reading scope and limitations. Keep the following questions in the queue.
+
+### DER-1 · Preliminary review
+
+- [S1588](https://doi.org/10.1159/000551616), case 2, pp. 226–227 and Figure 2. Lebrikizumab began while surgery for CIN3 was pending. Weeks 8, 12 and 20 document skin response. The report provides no excision date, margin status, subsequent HPV testing or cervical histology.
+- [S1589](https://doi.org/10.3389/fonc.2026.1786335), sections 2.1–2.3 and Tables 1–2. In a retrospective LEEP cohort, 334 of 2,230 participants had histologically confirmed CIN2+ at least six months after treatment. The broad immunosuppression group had 11 events among 66 participants versus 323 among 2,164 others. The unadjusted hazard ratio was 1.14 (95% CI 0.62–2.09). The mixed exposures and wide interval leave drug-specific risk unresolved.
+- S1560 reports infections. S1561 describes warts during upadacitinib treatment with concurrent local care. Its abstract and Figure 1 give three months to resolution after withdrawal, while the case narrative implies four weeks plus three months. Verify the timing before relying on it.
+- **Next search.** Look for post-excision cohorts by named dermatitis treatment, with dates of exposure, margin status, high-risk HPV persistence by genotype, comparable surveillance and biopsy-confirmed recurrence. Keep residual disease separate.
+
+### DEV-2 · Preliminary review
+
+- [S1590](https://doi.org/10.1177/17455057261476912), Participants, PSST, Table 1 and Discussion. A one-time screen for provisional PMDD was positive in 61.5% of the autism group (39 participants), 66.3% of the ADHD group (89) and 33.8% of controls (71). The two control samples differed sharply (60.5% of 38 versus 3.2% of 31). Recruitment may explain part of the difference. No combined autism and ADHD subgroup was analysed.
+- [S1477](https://doi.org/10.64898/2026.11.09.26367690), preprint Results pp. 7–8 and Tables 1–2. Of 106 adults with ADHD, 87 had sufficient daily data for individual analysis and 47 met the study's cyclicity criterion in at least one ADHD domain. Retrospective PMDD criteria were endorsed by 39 of 78 interviewed. None of 80 prospectively assessed cycles in 77 participants met the cycle criterion. Median coverage was one cycle. Different denominators and short follow-up preclude estimating false positives or ruling out PMDD. No peer-reviewed replacement was identified.
+- **Next search.** Seek a cohort with both diagnoses and daily ratings over at least two cycles. Check symptoms outside the premenstrual phase, functional impairment, medication exposure and missing days. Distinguish PMDD from exacerbation of an existing disorder. [Zaritsky et al.](https://doi.org/10.1177/10870547251400038) remains a bibliographic lead pending rights review.
+
+### BIL-3 · Preliminary review
+
+- [S1591](https://doi.org/10.7759/cureus.64726), Introduction, Results and Tables 5–6. A retrospective audit reports a common HIDA protocol using sincalide 0.02 micrograms/kg over 60 minutes. Among 15 patients with GBEF above 80%, improvement was recorded in both operated patients and one of 13 managed without surgery. The remaining 12 include missing follow-up and non-response. Selection, uncertain assessment times and incomplete harms data prevent an estimate of comparative benefit.
+- [S1373](https://doi.org/10.1016/j.sopen.2025.06.001), Results, Table 1 and forest plot. The review includes Williford but omits Abuahmed. The plot compares 16 improvements with two non-improvements within the same 18 operated patients. The 50 nonoperative respondents are outside that calculation. The publisher's notice on p. 128 specifies CC BY-NC-ND 4.0, correcting the earlier licence record.
+- [Williford et al.](https://pubmed.ncbi.nlm.nih.gov/33284026/), abstract only. The printed 15.7% conflicts with 194 of 4,785 scans (4.05% by division). Only 68 patients completed the questionnaire. Keep the discrepancy open pending clarification.
+- **Next search.** Verify S1374's study list before combining cohorts. Seek a prospective comparison with identical stimulation, common follow-up intervals, patient-reported outcomes, attrition and adverse events. [Graham](https://pubmed.ncbi.nlm.nih.gov/42957197/) and [Carr](https://pubmed.ncbi.nlm.nih.gov/19542850/) are bibliographic leads pending rights review. Check the composite endpoint in the former and the low ejection fraction population in the latter.

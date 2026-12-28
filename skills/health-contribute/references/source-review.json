@@ -21996,6 +21996,78 @@
       "use": "Compare documented follow-up with headline rates.",
       "limitations": "Selected operated group, incomplete records, no unoperated comparator.",
       "rights": "Article-specific CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ . No commercial reuse assumed. Independent factual analysis only. No article, table, test, figure or label reproduced."
+    },
+    {
+      "topic": "eczema",
+      "local_key": "prelim28.eczema.s1588",
+      "source_id": "S1588",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13171092/pdf/",
+      "publication_version": "Rossi et al. Use of Lebrikizumab in Moderate-to-Severe Atopic Dermatitis in Challenging Clinical Scenarios Including Atypical Presentations, Comorbidities, and Tattooed Skin Involvement: Four Case Reports (2026), doi 10.1159/000551616",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read case 2, pp. 226–227, Figure 2, funding, disclosures and licence.",
+      "use": "DER-1 preliminary review. Distinguish skin response from cervical outcomes.",
+      "limitations": "Single case with CIN3 pending surgery. No post-excision outcomes. Almirall supported editorial work and publication.",
+      "rights": "Article-specific CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ . Independent factual appraisal only. No article text, tables or figures reproduced."
+    },
+    {
+      "topic": "cervical-precancer",
+      "local_key": "prelim28.cervical-precancer.s1589",
+      "source_id": "S1589",
+      "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1786335/full",
+      "publication_version": "Shang et al. Risk-stratified surveillance after LEEP: a nomogram integrating HPV persistence, margin status, and clinical factors to predict CIN2+ recurrence (2026), doi 10.3389/fonc.2026.1786335",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read methods sections 2.1–2.3, Tables 1–2, limitations, disclosures and licence.",
+      "use": "DER-1 preliminary review. Check the definition of recurrence and the immunosuppression comparison.",
+      "limitations": "Retrospective single-centre cohort. Mixed exposures, no drug-specific estimate for dermatitis. HIV and early loss to follow-up excluded. Provincial grants, no commercial conflicts declared.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Independent factual appraisal only. No article text, tables or figures reproduced."
+    },
+    {
+      "topic": "neurodevelopment",
+      "local_key": "prelim28.neurodevelopment.s1590",
+      "source_id": "S1590",
+      "url": "https://journals.sagepub.com/doi/10.1177/17455057261476912",
+      "publication_version": "Groenman, Welling and Pieters. The monthly spectrum: Premenstrual symptoms across ADHD and autism (2026), doi 10.1177/17455057261476912",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read Participants, PSST, Table 1 and following paragraph, Discussion, Limitations, funding and disclosures.",
+      "use": "DEV-2 preliminary review. Compare recruitment samples and distinguish screening from prospective diagnosis.",
+      "limitations": "One-time self-report. No separately analysed combined autism and ADHD group. Control results vary by recruitment. No funding or conflicts declared.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Independent factual appraisal only. No article text, tables or figures reproduced."
+    },
+    {
+      "topic": "biliary",
+      "local_key": "prelim28.biliary.s1591",
+      "source_id": "S1591",
+      "url": "https://assets.cureus.com/uploads/original_article/pdf/269158/20240816-786188-6om5t2.pdf",
+      "publication_version": "Abuahmed et al. The Management of Dysfunctional Gallbladder Disease and the Role of Laparoscopic Cholecystectomy on Symptom Improvement: A Retrospective Cohort Study (2024), doi 10.7759/cureus.64726",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Read publisher PDF pp. 1–4 and 7–10, Tables 1, 5–6, Discussion, disclosures and licence.",
+      "use": "BIL-3 preliminary review. Check stimulation protocol, treatment selection and follow-up.",
+      "limitations": "Retrospective audit. Two operated patients above 80%. Missing outcomes mixed with non-response, no common assessment time or systematic harms data. No funding or conflicts declared.",
+      "rights": "Article-specific CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Independent factual appraisal only. No article text, tables or figures reproduced."
+    },
+    {
+      "topic": "biliary",
+      "local_key": "prelim28.biliary.s1373",
+      "source_id": "S1373",
+      "url": "https://www.surgopensci.org/action/showPdf?pii=S2589845025000491",
+      "publication_version": "Surgery Open Science 2025, 26, 128–134, DOI 10.1016/j.sopen.2025.06.001",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Rechecked publisher licence on p. 128 and the comparator in Results, Table 1 and the forest plot.",
+      "use": "BIL-3 preliminary review. Correct the earlier licence description and identify the actual comparator.",
+      "limitations": "The comparison within the surgical group cannot estimate benefit over observation. The publisher notice supersedes the earlier CC BY entry.",
+      "rights": "Article-specific CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ . Independent factual appraisal only. No article text, tables or figures reproduced."
+    },
+    {
+      "topic": "neurodevelopment",
+      "local_key": "prelim28.neurodevelopment.s1477",
+      "source_id": "S1477",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779055/pdf/",
+      "publication_version": "Eisenlohr-Moul et al. medRxiv v1, 11 November 2026, DOI 10.64898/2026.11.09.26367690",
+      "checked_on": "2026-12-28",
+      "retrieval_status": "Rechecked Results pp. 7–8, Tables 1–2 and references to eTables 11–12 in the text. Supplement not independently inspected.",
+      "use": "DEV-2 preliminary review. Check the denominators for individual cyclicity and the two PMDD assessments.",
+      "limitations": "Preprint. No peer-reviewed replacement identified in this search. Short follow-up, different denominators and no separate combined autism and ADHD analysis.",
+      "rights": "Article-specific CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ . Independent factual appraisal only. No article text, tables or figures reproduced."
     }
   ],
   "limit": "Later targeted section reviews preserve original canonical IDs/history; not a whole-corpus refresh or systematic review."

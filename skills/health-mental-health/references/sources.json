@@ -14848,5 +14848,41 @@
     "retrieval_status": "Read methods and postoperative results by scan category, including missing assessments.",
     "use": "Compare documented follow-up with headline rates.",
     "checked_on": "2026-12-27"
+  },
+  {
+    "id": "S1588",
+    "title": "Rossi et al. Use of Lebrikizumab in Moderate-to-Severe Atopic Dermatitis in Challenging Clinical Scenarios Including Atypical Presentations, Comorbidities, and Tattooed Skin Involvement: Four Case Reports (2026), doi 10.1159/000551616",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13171092/pdf/",
+    "region": "Italy",
+    "retrieval_status": "Read case 2, pp. 226–227, Figure 2, funding, disclosures and licence.",
+    "use": "DER-1 preliminary review. Distinguish skin response from cervical outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1589",
+    "title": "Shang et al. Risk-stratified surveillance after LEEP: a nomogram integrating HPV persistence, margin status, and clinical factors to predict CIN2+ recurrence (2026), doi 10.3389/fonc.2026.1786335",
+    "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1786335/full",
+    "region": "China",
+    "retrieval_status": "Read methods sections 2.1–2.3, Tables 1–2, limitations, disclosures and licence.",
+    "use": "DER-1 preliminary review. Check the definition of recurrence and the immunosuppression comparison.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1590",
+    "title": "Groenman, Welling and Pieters. The monthly spectrum: Premenstrual symptoms across ADHD and autism (2026), doi 10.1177/17455057261476912",
+    "url": "https://journals.sagepub.com/doi/10.1177/17455057261476912",
+    "region": "Netherlands",
+    "retrieval_status": "Read Participants, PSST, Table 1 and following paragraph, Discussion, Limitations, funding and disclosures.",
+    "use": "DEV-2 preliminary review. Compare recruitment samples and distinguish screening from prospective diagnosis.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1591",
+    "title": "Abuahmed et al. The Management of Dysfunctional Gallbladder Disease and the Role of Laparoscopic Cholecystectomy on Symptom Improvement: A Retrospective Cohort Study (2024), doi 10.7759/cureus.64726",
+    "url": "https://assets.cureus.com/uploads/original_article/pdf/269158/20240816-786188-6om5t2.pdf",
+    "region": "United Kingdom",
+    "retrieval_status": "Read publisher PDF pp. 1–4 and 7–10, Tables 1, 5–6, Discussion, disclosures and licence.",
+    "use": "BIL-3 preliminary review. Check stimulation protocol, treatment selection and follow-up.",
+    "checked_on": "2026-12-28"
   }
 ]
