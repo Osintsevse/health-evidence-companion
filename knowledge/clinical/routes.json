@@ -11183,6 +11183,99 @@
         "S1608",
         "S1657"
       ]
+    },
+    {
+      "id": "medicines.sem-thyroid-mood",
+      "title": "Thyroid and mental health warnings",
+      "triggers": [
+        "Medullary thyroid carcinoma",
+        "MEN2",
+        "New mental health symptoms"
+      ],
+      "minimum_context": [
+        "Immediate safety first, product, country and history"
+      ],
+      "actions": [
+        "Check the current label, distinguish animal and human evidence",
+        "Review psychiatric symptoms independently of causal attribution"
+      ],
+      "avoid": [
+        "Declaring absence of risk",
+        "Overriding contraindications from observational findings"
+      ],
+      "escalation": [
+        "Immediate help for imminent danger",
+        "Prompt assessment for suicidal thoughts and clinician review of contraindications"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1658",
+        "S1659",
+        "S1660",
+        "S1661",
+        "S1662",
+        "S1663",
+        "S1664"
+      ]
+    },
+    {
+      "id": "chronic.weight-comorbidities",
+      "title": "Sleep apnoea, heart failure and liver outcomes",
+      "triggers": [
+        "PAP",
+        "HFpEF",
+        "MASH"
+      ],
+      "minimum_context": [
+        "Established diagnosis, country, therapy, follow-up and primary endpoint"
+      ],
+      "actions": [
+        "Distinguish regulatory indications, clinical events and surrogate endpoints"
+      ],
+      "avoid": [
+        "Stopping PAP independently",
+        "Inferring a mortality benefit from symptoms or histology"
+      ],
+      "escalation": [
+        "Specialist review for changes to treatment or deteriorating symptoms"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1608",
+        "S1610",
+        "S1665",
+        "S1666"
+      ]
+    },
+    {
+      "id": "nutrition.weight-stigma",
+      "title": "Weight stigma, engagement and binge eating",
+      "triggers": [
+        "Internalised stigma",
+        "Motivational interviewing",
+        "Guided psychological treatment"
+      ],
+      "minimum_context": [
+        "Goals, distress, eating patterns, barriers and function"
+      ],
+      "actions": [
+        "Ask permission before discussing weight and assess each outcome separately"
+      ],
+      "avoid": [
+        "Assuming adherence from attendance",
+        "Prescribing restriction for loss of control"
+      ],
+      "escalation": [
+        "Clinical assessment for distressing episodes or worsening restriction"
+      ],
+      "source_ids": [
+        "S1667",
+        "S1668",
+        "S1669",
+        "S1670"
+      ]
     }
   ]
 }

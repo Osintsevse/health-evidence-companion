@@ -166,6 +166,16 @@ Compare the population, first event counted, comparator and follow-up. A differe
 - **SURPASS-CVOT.** In adults with type 2 diabetes and established cardiovascular disease, 13,165 of 13,299 randomised patients were analysed. First major cardiovascular events occurred in 801/6,586 with tirzepatide versus 862/6,579 with dulaglutide over a median four years. Hazard ratio 0.92 (95.3% CI 0.83–1.01). The upper bound met the noninferiority margin of 1.05. Superiority was not established. [S1608, S1628]
 - **Kidney outcomes in SURPASS-CVOT.** The secondary endpoint used persistent eGFR decline of at least 40%, end-stage kidney disease or kidney death. Events occurred in 334/6,586 versus 370/6,579, hazard ratio 0.90 (95% CI 0.77–1.04). The high-risk subgroup finding was nominal. At month 36 the reported eGFR difference of +3.90 mL/min/1.73 m² came from repeated measurements on treatment. An imputed analysis yielded +3.17. These models and the FLOW endpoint differ. [S1628, Table 25 and p. 73]
 
+## Sleep apnoea, heart failure and MASH fibrosis in obesity
+
+**Obstructive sleep apnoea.** US Zepbound covers moderate-to-severe disease in adults with obesity. EU Mounjaro lists apnoea as a weight-related condition. In two 52-week trials, 469 adults without type 2 diabetes were randomised and 467 treated. FDA reports placebo-adjusted changes in apnoea–hypopnoea index of −20.0 and −23.8 events/hour, accounting for discontinuation. EMA reports −22.5 and −24.4 under continued-treatment assumptions. Study 1 included people unable or unwilling to use positive airway pressure (PAP). Study 2 suspended PAP for seven days before measurement. These results do not establish when it is safe to stop PAP. [S1610, S1608, S1665]
+
+**Heart failure with preserved ejection fraction.** In SUMMIT, cardiovascular death or a first worsening heart failure event occurred in 36/364 with tirzepatide versus 56/367 with placebo over a median 104 weeks. Hazard ratio 0.62 (95% CI 0.41–0.95). Worsening included urgent visits and intensified oral diuretics. Cardiovascular deaths were 10 versus five, leaving mortality uncertain. The EU summary reports a week-52 adjusted mean difference of +9.8 KCCQ-CSS points versus +6.9 for a median analysis in the assessment report. The EU label presents trial findings under weight management. [S1608, S1666]
+
+In STEP-HFpEF and STEP-HFpEF-DM, semaglutide versus placebo improved KCCQ-CSS by 7.8 and 7.3 points at week 52. The trials included 529 adults without diabetes and 616 with type 2 diabetes. These symptom and function endpoints cannot establish a mortality effect or superiority over tirzepatide. [S1595]
+
+**MASH.** US accelerated approval concerns Wegovy injection in adults with noncirrhotic MASH and F2–F3 fibrosis. In the 800-person week-72 analysis, steatohepatitis resolution without worsening fibrosis was estimated at 63% versus 34%. Fibrosis improvement without worsening steatohepatitis was 37% versus 22%. Missing biopsies were imputed. Prevention of decompensation, transplantation or death remains unestablished by this interim analysis. [S1598, Tables 20–21]
+
 ## Source register
 
 - S388: [AHA Home Blood Pressure Measurement Instructions](https://professional.heart.org/-/media/Files/Health-Topics/High-Blood-Pressure/How_to_Measure_Your_Blood_Pressure_Letter_Size.pdf). Full one-page PDF inspected

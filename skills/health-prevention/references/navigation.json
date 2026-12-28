@@ -147,7 +147,8 @@
         "Pancreatitis, gallbladder events and fluid loss",
         "GLP-1 medicines and aspiration during procedures",
         "Withdrawal and switching after injectable weight treatment",
-        "Oral semaglutide and formulation changes"
+        "Oral semaglutide and formulation changes",
+        "Thyroid and mental health warnings"
       ],
       "source_ids": [
         "S12",
@@ -239,7 +240,14 @@
         "S1649",
         "S1650",
         "S1651",
-        "S1652"
+        "S1652",
+        "S1658",
+        "S1659",
+        "S1660",
+        "S1661",
+        "S1662",
+        "S1663",
+        "S1664"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -267,7 +275,8 @@
         "medicines.glp-biliary",
         "medicines.glp-procedures",
         "medicines.withdrawal-switch",
-        "medicines.semaglutide-tablets"
+        "medicines.semaglutide-tablets",
+        "medicines.sem-thyroid-mood"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -321,7 +330,9 @@
         "medicines.withdrawal-switch-1",
         "medicines.withdrawal-switch-2",
         "medicines.semaglutide-tablets-1",
-        "medicines.semaglutide-tablets-2"
+        "medicines.semaglutide-tablets-2",
+        "medicines.sem-thyroid-mood-1",
+        "medicines.sem-thyroid-mood-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -362,7 +373,8 @@
         "Weight maintenance and physical function",
         "Fibre supplements and appetite claims",
         "Meal timing and dietary composition over one year",
-        "Lean tissue, strength and exercise capacity during weight loss"
+        "Lean tissue, strength and exercise capacity during weight loss",
+        "Weight stigma, engagement and binge eating"
       ],
       "source_ids": [
         "S322",
@@ -405,7 +417,11 @@
         "S1656",
         "S1595",
         "S1608",
-        "S1657"
+        "S1657",
+        "S1667",
+        "S1668",
+        "S1669",
+        "S1670"
       ],
       "route_ids": [
         "nutrition.nutrition-diary",
@@ -424,7 +440,8 @@
         "nutrition.weight-function",
         "nutrition.fibre-claims",
         "nutrition.diet-duration",
-        "nutrition.lean-mass"
+        "nutrition.lean-mass",
+        "nutrition.weight-stigma"
       ],
       "evaluation_ids": [
         "nutrition.nutrition-calc-state",
@@ -454,7 +471,10 @@
         "nutrition.diet-duration-1",
         "nutrition.diet-duration-2",
         "nutrition.lean-mass-1",
-        "nutrition.lean-mass-2"
+        "nutrition.lean-mass-2",
+        "nutrition.weight-stigma-1",
+        "nutrition.weight-stigma-2",
+        "nutrition.weight-stigma-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -554,7 +574,8 @@
         "CKD",
         "vascular disease",
         "care plans",
-        "Semaglutide and tirzepatide cardiovascular and kidney outcomes"
+        "Semaglutide and tirzepatide cardiovascular and kidney outcomes",
+        "Sleep apnoea, heart failure and liver outcomes"
       ],
       "source_ids": [
         "S97",
@@ -595,7 +616,11 @@
         "S1596",
         "S1598",
         "S1608",
-        "S1628"
+        "S1628",
+        "S1595",
+        "S1610",
+        "S1665",
+        "S1666"
       ],
       "route_ids": [
         "chronic.bp_quality",
@@ -609,7 +634,8 @@
         "chronic.cardiovascular",
         "chronic.other_chronic",
         "chronic.multimorbidity",
-        "chronic.cardiorenal-incretins"
+        "chronic.cardiorenal-incretins",
+        "chronic.weight-comorbidities"
       ],
       "evaluation_ids": [
         "chronic.chronic_bp_symptoms",
@@ -628,7 +654,10 @@
         "chronic.chronic_frailty",
         "chronic.cardiorenal-incretins-1",
         "chronic.cardiorenal-incretins-2",
-        "chronic.cardiorenal-incretins-3"
+        "chronic.cardiorenal-incretins-3",
+        "chronic.weight-comorbidities-1",
+        "chronic.weight-comorbidities-2",
+        "chronic.weight-comorbidities-3"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

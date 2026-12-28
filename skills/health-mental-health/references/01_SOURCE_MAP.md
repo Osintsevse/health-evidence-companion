@@ -13781,3 +13781,107 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-21. Separate lean tissue and measured strength.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1658 - EMA PRAC meeting, 23–26 October 2023, thyroid cancer review
+- URL: https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-october-2023
+- Region: European Union
+- Reading status: Read GLP-1 receptor agonist safety conclusion.
+- Purpose: WM-22. Distinguish a safety signal from causality.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1659 - Pasternak et al. GLP-1 receptor agonists and risk of thyroid cancer (2024), doi 10.1136/bmj-2023-078225
+- URL: https://www.bmj.com/content/385/bmj-2023-078225
+- Region: Scandinavia
+- Reading status: Read Indexed primary passages from Methods, Results and Table 2. Direct full reopening failed.
+- Purpose: WM-22. Compare all thyroid cancers and MTC separately.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1660 - EMA PRAC meeting, 8–11 April 2024, GLP-1 and suicidal thoughts
+- URL: https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-april-2024
+- Region: European Union
+- Reading status: Read Conclusion and named medicines.
+- Purpose: WM-22. Check regulatory review of suicidal thoughts and self-harm.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1661 - FDA. Request to remove suicidal behaviour and ideation warning from GLP-1 labels, 13 January 2026
+- URL: https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp
+- Region: United States
+- Reading status: Read Patient advice and Data Summary.
+- Purpose: WM-22. Separate trial and Sentinel evidence.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1662 - FDA. Wegovy label change approval letter, 25 February 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215256Orig1s033%2C218316Orig1s004ltr.pdf
+- Region: United States
+- Reading status: Read pp. 1 and 4.
+- Purpose: WM-22. Verify removal for both formulations.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1663 - Shapiro et al. GLP-1 receptor agonists and suicidality in adults with type 2 diabetes (2025), doi 10.1136/bmj-2024-080679
+- URL: https://www.bmj.com/content/388/bmj-2024-080679
+- Region: United Kingdom
+- Reading status: Read Methods, Tables 3 and 6, limitations and published correction.
+- Purpose: WM-22. Compare crude and weighted results.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1664 - BMJ correction to Shapiro et al., 28 April 2025, doi 10.1136/bmj.r845
+- URL: https://www.bmj.com/content/389/bmj.r845.full-text.print
+- Region: United Kingdom
+- Reading status: Read Correction notice, baseline Tables 1, 2 and 4.
+- Purpose: WM-22. Check the scope of the correction.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1665 - CHMP Mounjaro OSA assessment, 12 December 2024, II/0027
+- URL: https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0027-epar-assessment-report-variation_en.pdf
+- Region: European Union
+- Reading status: Read pp. 33–34 and 42, Table 10 verified visually.
+- Purpose: WM-23. Compare analyses of apnoea frequency.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1666 - CHMP Mounjaro HFpEF assessment, 29 January 2026, II/0038
+- URL: https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-ii-0038-epar-assessment-report-variation_en.pdf
+- Region: European Union
+- Reading status: Read pp. 27–28, 38–42 and 62–64.
+- Purpose: WM-23. Check interpretation of SUMMIT outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1667 - D’Adamo et al. Interventions for internalised weight stigma (2024), doi 10.1186/s40337-024-01132-7
+- URL: https://link.springer.com/article/10.1186/s40337-024-01132-7
+- Region: Multiple settings
+- Reading status: Read Results, Discussion and limitations.
+- Purpose: WM-24. Distinguish within-group changes and controlled comparisons.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1668 - Ramsamy et al. Weight stigma, body image and quality of life (2024), doi 10.3389/fpsyg.2024.1421609
+- URL: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1421609/full
+- Region: Multiple settings
+- Reading status: Read Tables 1–2, Pearl 2020a/b and Discussion.
+- Purpose: WM-24. Check overlapping studies and different scales.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1669 - Moss et al. Motivational interviewing and weight management attendance (2017), doi 10.1186/s13063-017-2094-1
+- URL: https://link.springer.com/article/10.1186/s13063-017-2094-1
+- Region: Canada
+- Reading status: Read Methods, Results, Tables 1–2 and Discussion.
+- Purpose: WM-24. Separate attendance from weight.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1670 - da Luz et al. HAPIFED and enhanced CBT comparison (2024), doi 10.3390/obesities4020014
+- URL: https://www.mdpi.com/2673-4168/4/2/14
+- Region: Brazil
+- Reading status: Read Sections 2.3–2.5, Figure 1, Tables 2–5 and Discussion.
+- Purpose: WM-24. Compare symptom and weight analyses.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

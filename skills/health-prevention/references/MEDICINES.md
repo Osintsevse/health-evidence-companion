@@ -367,6 +367,16 @@ Check the country, brand, formulation, strength, imprint and prescription togeth
 - **European Union.** The April 2026 Rybelsus information lists 1.5, 4, 9, 25 and 50 mg for type 2 diabetes. The August 2025 safety notice documents three specific bioequivalent pairs for a more bioavailable formulation. The two highest strengths have no counterpart in that table. Combining tablets or confusing formulations can cause excess exposure. [S1650, S1651]
 - **United States.** The December 2026 FDA letter added a 25 mg Ozempic maintenance strength and records the manufacturer's discontinuation of distribution of the earlier Rybelsus formulation. The US tablet label has specific transition rules and excludes milligram-for-milligram substitution. No transition table authorises transfer to Wegovy. Ask the pharmacist or prescriber to reconcile any unexpected change before use. [S1597, S1652]
 
+## Ozempic and Wegovy: semaglutide, thyroid cancer and mental health warnings
+
+**Thyroid C-cell tumours.** Semaglutide caused C-cell tumours in rodents. Human relevance remains uncertain. US Wegovy contraindications include personal or family history of medullary thyroid carcinoma (MTC) and MEN2. The EU contraindication section lists hypersensitivity. The European safety review did not establish causation. This does not override US contraindications. [S1595, S1598, S1658]
+
+In a Scandinavian cohort, 76 of 145,410 GLP-1 agonist initiators and 184 of 291,667 DPP-4 inhibitor initiators developed thyroid cancer. Adjusted hazard ratio 0.93 (95% CI 0.66–1.31). For MTC there were four versus 11 events, hazard ratio 1.19 (0.37–3.86). The class-level design, short follow-up for a cancer outcome and few MTC events leave long-term drug-specific risk uncertain. [S1659]
+
+**Mental health.** New suicidal thoughts need prompt assessment. Immediate danger takes priority over medicine review. The European review found no evidence supporting a causal link for the medicines reviewed. In January 2026 FDA reported no increased risk of suicidal ideation or behaviour across 91 placebo-controlled trials with 107,910 participants. It requested removal of the warning for Wegovy, Saxenda and Zepbound. The February letter confirmed removal for both Wegovy forms. The December US Wegovy section 5.10 covers vision loss. [S1660, S1661, S1662, S1598]
+
+In UK adults with type 2 diabetes, the crude hazard ratio for suicidal ideation, self-harm or suicide versus DPP-4 inhibitors was 2.08. After weighting it was 1.02 (95% CI 0.85–1.23). The weighted comparison with SGLT-2 inhibitors was 0.91 (0.73–1.12). Recorded events may miss symptoms outside care. The correction addressed baseline tables and related text. [S1663, S1664]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

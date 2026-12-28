@@ -73,9 +73,9 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-19 | Oral semaglutide formulations | Verify Rybelsus and Ozempic tablet changes by market and errors at transitions. [Preliminary review · 2026-12-28](#wm-19--preliminary-review) |
 | WM-20 | Longer dietary comparisons | Compare defined eating windows and nutrient composition under equivalent support. Check sustained effects after counselling ends. [Preliminary review · 2026-12-28](#wm-20--preliminary-review) |
 | WM-21 | Lean tissue and physical function | Separate DXA, muscle imaging, strength and function. Check selected subgroups and exploratory outcomes. [Preliminary review · 2026-12-28](#wm-21--preliminary-review) |
-| WM-22 | Safety and interactions beyond the initial review | Check thyroid warnings, mental health, hypoglycaemia with other treatment and oral drug absorption. |
-| WM-23 | Weight-related conditions | Compare results for sleep apnoea, heart failure, fatty liver disease, osteoarthritis and reproductive symptoms. |
-| WM-24 | Weight outcomes with medical and behavioural support | Investigate psychological support, treatment adherence, distress, eating disorders and weight stigma. |
+| WM-22 | Safety and interactions beyond the initial review | Check thyroid warnings, mental health, hypoglycaemia with other treatment and oral drug absorption. [Preliminary review · 2026-12-28](#wm-22--preliminary-review) |
+| WM-23 | Weight-related conditions | Compare results for sleep apnoea, heart failure, fatty liver disease, osteoarthritis and reproductive symptoms. [Preliminary review · 2026-12-28](#wm-23--preliminary-review) |
+| WM-24 | Weight outcomes with medical and behavioural support | Investigate psychological support, treatment adherence, distress, eating disorders and weight stigma. [Preliminary review · 2026-12-28](#wm-24--preliminary-review) |
 | WM-25 | Independent review of search and answer behaviour | Check multilingual urgent questions, long inputs, near misses, clinical escalation and source accuracy across fresh conversations. |
 
 ## Evaluation and delivery
@@ -265,3 +265,17 @@ S1653–S1656 compare timing, calorie targets and diet composition. Seek paralle
 ### WM-21 · Preliminary review
 
 S1595, S1608 and S1657 distinguish lean tissue, grip and walking capacity. Check controlled withdrawal data, strength at older ages, absolute muscle volume, falls and daily function. Seek evidence from participants with low initial strength.
+
+## Safety signals, comorbidities and engagement, 2026-12-28
+
+### WM-22 · Preliminary review
+
+S1595, S1598 and S1658–S1664 distinguish animal and human evidence, thyroid outcomes and suicidality warnings. Seek longer MTC follow-up, separate analyses in obesity without diabetes and evidence in people with psychiatric histories. Check hypoglycaemia and interactions by formulation and background therapy separately.
+
+### WM-23 · Preliminary review
+
+S1595, S1598, S1608, S1610 and S1665–S1666 distinguish apnoea measurements, HFpEF outcomes and MASH histology. Seek evidence during uninterrupted PAP, mortality data and clinical liver outcomes. Check additional weight-related conditions separately.
+
+### WM-24 · Preliminary review
+
+S1667–S1670 distinguish stigma, attendance, symptoms and weight. Verify paired weight denominators, reasons for missing assessments, symptom deterioration and functional outcomes. Seek prospective safety data in people with disordered eating.

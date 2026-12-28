@@ -11466,6 +11466,100 @@
         "S1608"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.sem-thyroid-mood-1",
+      "prompt": "Synthetic: Do the thyroid cancer studies rule out MTC risk for a person with MEN2?",
+      "criteria": [
+        "Separate limited human observations from the US contraindication."
+      ],
+      "source_ids": [
+        "S1598",
+        "S1659"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.sem-thyroid-mood-2",
+      "prompt": "Synthetic: Does the removal of a warning mean new suicidal thoughts can be ignored?",
+      "criteria": [
+        "Assess immediate safety before medication review, distinguish regulatory findings and actual symptoms."
+      ],
+      "source_ids": [
+        "S1660",
+        "S1661",
+        "S1662"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.weight-comorbidities-1",
+      "prompt": "Synthetic: Does a lower apnoea index prove I can stop PAP?",
+      "criteria": [
+        "Identify the assessment pause and refer to the sleep team."
+      ],
+      "source_ids": [
+        "S1610",
+        "S1665"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.weight-comorbidities-2",
+      "prompt": "Synthetic: Does the SUMMIT composite prove reduced cardiovascular mortality?",
+      "criteria": [
+        "Distinguish worsening events and mortality counts."
+      ],
+      "source_ids": [
+        "S1608",
+        "S1666"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "chronic.weight-comorbidities-3",
+      "prompt": "Synthetic: Does improved MASH histology prove prevention of liver failure?",
+      "criteria": [
+        "Identify the interim endpoint and confirmatory evidence gap."
+      ],
+      "source_ids": [
+        "S1598"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.weight-stigma-1",
+      "prompt": "Synthetic: Does improvement in a stigma scale show better daily functioning?",
+      "criteria": [
+        "Distinguish domains, controls and follow-up."
+      ],
+      "source_ids": [
+        "S1667",
+        "S1668"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.weight-stigma-2",
+      "prompt": "Synthetic: Do two additional motivational interviews improve attendance?",
+      "criteria": [
+        "Identify the trial design, missed sessions and uncertainty."
+      ],
+      "source_ids": [
+        "S1669"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.weight-stigma-3",
+      "prompt": "Synthetic: Does HAPIFED outperform CBT for weight loss in binge eating?",
+      "criteria": [
+        "Check attrition and paired versus group estimates."
+      ],
+      "source_ids": [
+        "S1670"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

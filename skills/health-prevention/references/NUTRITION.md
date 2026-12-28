@@ -159,6 +159,14 @@ Check whether the comparison matched calorie targets, provided food or relied on
 
 **Walking capacity.** In obesity with heart failure and preserved ejection fraction, the estimated differences versus placebo at week 52 in six-minute walking distance were +20.3 m in STEP-HFpEF, +14.3 m in STEP-HFpEF-DM and +30.3 m in SUMMIT. These are separate trials. A change in walking capacity does not identify a muscle mechanism or establish a drug ranking. [S1595, Table 12] [S1608, Table 15]
 
+## Weight stigma, treatment engagement and binge eating
+
+Ask permission to discuss weight. Check what the person wants help with, including distress, eating patterns, function and barriers to attending care. Review these outcomes separately from body weight.
+
+- **Weight stigma.** One review found improvement within 16 of 20 studies. Six controlled studies favoured intervention and five found no between-group difference. A second review included overlapping reports. In a behavioural weight-loss trial, additional stigma-focused CBT improved one self-devaluation subscale, while another scale did not differ. Neither total score differed at six months after treatment. These reviews do not establish sustained improvement in daily functioning. [S1667, S1668]
+- **Attendance.** In 135 self-enrolled Canadian adults, two motivational interviews versus matched attention-control interviews yielded 3.71 versus 4.07 missed sessions out of 24 (p=0.65). The attendance analysis denominator was unclear. No extra weight benefit was detected at follow-up. Attendance cannot establish dietary adherence. [S1669]
+- **Binge eating disorder.** A Brazilian trial compared online HAPIFED with enhanced CBT in 119 adults. Only 55 had six-month assessments. No outcome showed a significant treatment-by-time interaction. Weight losses computed from group means were 6.8% versus 3.9%, while paired individual estimates were 2.4% versus 3.8% (p=0.419). These estimates cannot establish superior remission or weight benefit. Check individual deterioration and loss of control even if a group mean improves. [S1670]
+
 ## Allergy, intolerance and restrictive eating
 
 Food allergy and intolerance are distinct; symptoms and timing overlap, so a chat description cannot prove either. Allergy can involve hives, swelling, breathing difficulty or circulatory symptoms; intolerance commonly involves digestive symptoms and is not an immune allergy. A symptom diary can support assessment, but symptom-free ingestion once does not clear a suspected allergen for home challenge. Follow a specialist allergy plan and the exact prescribed emergency product. Suspected anaphylaxis requires emergency help immediately; do not ask for a photo or conduct calorie analysis first. S333 S334
