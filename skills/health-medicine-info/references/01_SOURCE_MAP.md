@@ -13661,3 +13661,51 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-14. Check treatment persistence, missing measurements and weight outcomes.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1643 - MHRA. GLP-1 receptor agonists and pancreatitis, 29 January 2026
+- URL: https://assets.publishing.service.gov.uk/media/697a35293c71d838df6bd3fb/DSU_GLP-1s_and_pancreatitis_for_publishing_29-01-26.pdf
+- Region: United Kingdom
+- Reading status: Read pp. 1–3, advice and reporting periods.
+- Purpose: WM-16. Warning signs and non-comparable reporting periods.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1644 - Alkabbani et al. GLP-1 receptor agonists before upper gastrointestinal endoscopy (2024), doi 10.1136/bmj-2024-080340
+- URL: https://www.bmj.com/content/387/bmj-2024-080340
+- Region: United States
+- Reading status: Read Methods, Figure 2, Table 2, limitations and funding.
+- Purpose: WM-17. Aspiration versus procedure discontinuation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1645 - Chen et al. Postoperative aspiration pneumonia among adults using GLP-1 receptor agonists (2025)
+- URL: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2830835
+- Region: United States
+- Reading status: Read Methods, Tables 2–3 and limitations.
+- Purpose: WM-17. Postoperative pneumonia and exposure definition.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1646 - Ahmad et al. Gastric ultrasound before bariatric surgery (2026)
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13719082/pdf/
+- Region: Saudi Arabia
+- Reading status: Read Methods, Tables 1–4, Discussion and licence, pp. 795–799.
+- Purpose: WM-17. Ultrasound findings and predicted risk.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1647 - FDA. Zepbound, tirzepatide injection, April 2026 prescribing information, NDA 217806/S-050
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf
+- Region: United States
+- Reading status: Read Sections 6.1 and 14.1, Study 4, Table 6 and Figure 6.
+- Purpose: WM-18. Historical SURMOUNT-4 analysis for comparison with EMA.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1648 - ATTAIN-MAINTAIN. Orforglipron after injectable treatment (2026), doi 10.1038/s41591-026-04386-7
+- URL: https://www.nature.com/articles/s41591-026-04386-7
+- Region: United States
+- Reading status: Read Results, Figure 1, Tables 1–2, Methods, rescue therapy, funding and disclosures.
+- Purpose: WM-18. Weight retained after switching, subgroup and rescue assumptions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

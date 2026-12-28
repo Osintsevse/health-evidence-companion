@@ -143,7 +143,10 @@
         "Pregnancy, lactation and age with incretin therapy",
         "Bariatric surgery and endoscopic weight management",
         "Compounded products and counterfeit GLP-1 medicines",
-        "Weight after the last recorded prescription"
+        "Weight after the last recorded prescription",
+        "Pancreatitis, gallbladder events and fluid loss",
+        "GLP-1 medicines and aspiration during procedures",
+        "Withdrawal and switching after injectable weight treatment"
       ],
       "source_ids": [
         "S12",
@@ -225,7 +228,13 @@
         "S1639",
         "S1640",
         "S1641",
-        "S1642"
+        "S1642",
+        "S1643",
+        "S1644",
+        "S1645",
+        "S1646",
+        "S1647",
+        "S1648"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -249,7 +258,10 @@
         "medicines.incretins-life-stage",
         "medicines.metabolic-procedures",
         "medicines.product-authenticity",
-        "medicines.treatment-interruption"
+        "medicines.treatment-interruption",
+        "medicines.glp-biliary",
+        "medicines.glp-procedures",
+        "medicines.withdrawal-switch"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -295,7 +307,13 @@
         "medicines.product-authenticity-1",
         "medicines.product-authenticity-2",
         "medicines.treatment-interruption-1",
-        "medicines.treatment-interruption-2"
+        "medicines.treatment-interruption-2",
+        "medicines.glp-biliary-1",
+        "medicines.glp-biliary-2",
+        "medicines.glp-procedures-1",
+        "medicines.glp-procedures-2",
+        "medicines.withdrawal-switch-1",
+        "medicines.withdrawal-switch-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

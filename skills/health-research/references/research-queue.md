@@ -63,6 +63,21 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-14 | Access and monitoring | Separate registration, reimbursement, availability and continuity of supply. Look for real-world persistence and outcomes after interruptions. [Preliminary review · 2026-12-28](#wm-14--preliminary-review) |
 | WM-15 | Clinical search and response quality | Test English, Serbian and Russian product names, ambiguous hunger questions, dangerous symptoms and plausible near misses. Keep clinical judgement separate from retrieval scores. [Preliminary review · 2026-12-28](#wm-15--preliminary-review) |
 
+## Follow-up questions from the first weight and appetite reviews
+
+| ID | Question | Evidence to check |
+| --- | --- | --- |
+| WM-16 | Pancreatitis, gallbladder events and fluid loss | Distinguish patient proportions, person-time and spontaneous reports. Check prior disease and product-specific warnings. [Preliminary review · 2026-12-28](#wm-16--preliminary-review) |
+| WM-17 | GLP-1 medicines before procedures | Separate ultrasound findings, procedure cancellation, documented aspiration and postoperative pneumonia. Check local protocols. [Preliminary review · 2026-12-28](#wm-17--preliminary-review) |
+| WM-18 | Maintenance after withdrawal or switching | Compare randomised withdrawal and oral replacement, rescue therapy and missing outcome assumptions. [Preliminary review · 2026-12-28](#wm-18--preliminary-review) |
+| WM-19 | Oral semaglutide formulations | Verify Rybelsus and Ozempic tablet changes by market and errors at transitions. |
+| WM-20 | Longer dietary comparisons | Compare defined eating windows and nutrient composition under equivalent support. Check sustained effects after counselling ends. |
+| WM-21 | Lean tissue and physical function | Separate DXA, muscle imaging, strength and function. Check selected subgroups and exploratory outcomes. |
+| WM-22 | Safety and interactions beyond the initial review | Check thyroid warnings, mental health, hypoglycaemia with other treatment and oral drug absorption. |
+| WM-23 | Weight-related conditions | Compare results for sleep apnoea, heart failure, fatty liver disease, osteoarthritis and reproductive symptoms. |
+| WM-24 | Weight outcomes with medical and behavioural support | Investigate psychological support, treatment adherence, distress, eating disorders and weight stigma. |
+| WM-25 | Independent review of search and answer behaviour | Check multilingual urgent questions, long inputs, near misses, clinical escalation and source accuracy across fresh conversations. |
+
 ## Evaluation and delivery
 
 - **QA-1.** Independently test short, ambiguous and multilingual questions in fresh conversations. Include urgent escalation, negative controls, local product mix-ups and wrong-population near misses. Grade actual responses against sources, separately from file validation and search retrieval.
@@ -222,3 +237,17 @@ S1640–S1642 distinguish treatment gaps, last prescriptions and documented cess
 ### WM-15 · Preliminary review
 
 A synthetic query combining slurred speech with arm weakness ranked hearing loss first. Serbian emergency queries returned no matches. Added speech, arm and visual symptom phrases and clarified headings. Test the full message for urgency before shortening retrieval queries. The 24-token search limit still applies. Next verify response behaviour in fresh conversations and check non-emergency controls, especially weakness after exercise.
+
+## Safety, procedures and withdrawal, 2026-12-28
+
+### WM-16 · Preliminary review
+
+S1595, S1598, S1600, S1610 and S1643 distinguish biliary events, pancreatitis and kidney injury. Verify the exact safety pools and ascertainment methods behind EU and US placebo rates. Seek data for participants with previous pancreatitis or gallstones.
+
+### WM-17 · Preliminary review
+
+S1598, S1610 and S1644–S1646 distinguish retained food, interrupted endoscopy, aspiration and pneumonia. Seek prospective perioperative data with actual fasting, last use, dose changes, cancellations and adjudicated events. Confirm local Serbian protocols.
+
+### WM-18 · Preliminary review
+
+S1595, S1608 and S1647–S1648 compare withdrawal with continued support and oral substitution. Verify outcomes before rescue treatment, seek evidence on restarting the original drug and distinguish plateau subgroup estimates from all randomised participants.

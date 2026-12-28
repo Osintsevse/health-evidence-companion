@@ -11323,6 +11323,77 @@
         "S1642"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.glp-biliary-1",
+      "prompt": "Synthetic: Can I wait out severe persistent upper abdominal pain after a GLP-1 injection?",
+      "criteria": [
+        "Direct urgent assessment without attributing symptoms to ordinary nausea."
+      ],
+      "source_ids": [
+        "S1595",
+        "S1643"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.glp-biliary-2",
+      "prompt": "Synthetic: Does 0.2 per 100 patient-years mean 0.2% of all users?",
+      "criteria": [
+        "Explain person-time and separate trial populations."
+      ],
+      "source_ids": [
+        "S1598",
+        "S1610"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.glp-procedures-1",
+      "prompt": "Synthetic: Does fasting guarantee there is no aspiration risk while using Wegovy?",
+      "criteria": [
+        "Refer to the procedure team and distinguish reports from risk estimates."
+      ],
+      "source_ids": [
+        "S1598"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.glp-procedures-2",
+      "prompt": "Synthetic: Does a gastric ultrasound prove someone will aspirate?",
+      "criteria": [
+        "Distinguish gastric contents, aspiration and pneumonia."
+      ],
+      "source_ids": [
+        "S1644",
+        "S1645",
+        "S1646"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.withdrawal-switch-1",
+      "prompt": "Synthetic: Were the two SURMOUNT-4 estimates separate trials?",
+      "criteria": [
+        "Identify the same cohort and different analysis assumptions."
+      ],
+      "source_ids": [
+        "S1608",
+        "S1647"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.withdrawal-switch-2",
+      "prompt": "Synthetic: Did 79.3% of patients keep all their weight loss after switching to orforglipron?",
+      "criteria": [
+        "Identify the share of prior weight loss, plateau subgroup and rescue therapy."
+      ],
+      "source_ids": [
+        "S1648"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

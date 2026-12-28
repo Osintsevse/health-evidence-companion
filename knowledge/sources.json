@@ -15343,5 +15343,59 @@
     "retrieval_status": "Read Sections 2.1–2.2, 4.1–4.2, 4.6, Figure 1, Table 1 and Discussion.",
     "use": "WM-14. Check treatment persistence, missing measurements and weight outcomes.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1643",
+    "title": "MHRA. GLP-1 receptor agonists and pancreatitis, 29 January 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/697a35293c71d838df6bd3fb/DSU_GLP-1s_and_pancreatitis_for_publishing_29-01-26.pdf",
+    "region": "United Kingdom",
+    "retrieval_status": "Read pp. 1–3, advice and reporting periods.",
+    "use": "WM-16. Warning signs and non-comparable reporting periods.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1644",
+    "title": "Alkabbani et al. GLP-1 receptor agonists before upper gastrointestinal endoscopy (2024), doi 10.1136/bmj-2024-080340",
+    "url": "https://www.bmj.com/content/387/bmj-2024-080340",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Figure 2, Table 2, limitations and funding.",
+    "use": "WM-17. Aspiration versus procedure discontinuation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1645",
+    "title": "Chen et al. Postoperative aspiration pneumonia among adults using GLP-1 receptor agonists (2025)",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2830835",
+    "region": "United States",
+    "retrieval_status": "Read Methods, Tables 2–3 and limitations.",
+    "use": "WM-17. Postoperative pneumonia and exposure definition.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1646",
+    "title": "Ahmad et al. Gastric ultrasound before bariatric surgery (2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719082/pdf/",
+    "region": "Saudi Arabia",
+    "retrieval_status": "Read Methods, Tables 1–4, Discussion and licence, pp. 795–799.",
+    "use": "WM-17. Ultrasound findings and predicted risk.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1647",
+    "title": "FDA. Zepbound, tirzepatide injection, April 2026 prescribing information, NDA 217806/S-050",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 6.1 and 14.1, Study 4, Table 6 and Figure 6.",
+    "use": "WM-18. Historical SURMOUNT-4 analysis for comparison with EMA.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1648",
+    "title": "ATTAIN-MAINTAIN. Orforglipron after injectable treatment (2026), doi 10.1038/s41591-026-04386-7",
+    "url": "https://www.nature.com/articles/s41591-026-04386-7",
+    "region": "United States",
+    "retrieval_status": "Read Results, Figure 1, Tables 1–2, Methods, rescue therapy, funding and disclosures.",
+    "use": "WM-18. Weight retained after switching, subgroup and rescue assumptions.",
+    "checked_on": "2026-12-28"
   }
 ]

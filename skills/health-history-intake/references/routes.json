@@ -11006,6 +11006,95 @@
         "S1641",
         "S1642"
       ]
+    },
+    {
+      "id": "medicines.glp-biliary",
+      "title": "Pancreatitis, gallbladder events and fluid loss",
+      "triggers": [
+        "Persistent abdominal pain",
+        "Dehydration",
+        "Biliary disease",
+        "GLP-1 medicines"
+      ],
+      "minimum_context": [
+        "Urgent symptoms before history, product and form"
+      ],
+      "actions": [
+        "Separate patient proportions, person-time and spontaneous reports"
+      ],
+      "avoid": [
+        "Inferring incidence from alerts",
+        "Using different trial pools for direct comparison"
+      ],
+      "escalation": [
+        "Urgent assessment for severe persistent pain, inability to maintain hydration or severe deterioration"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1610",
+        "S1600",
+        "S1643"
+      ]
+    },
+    {
+      "id": "medicines.glp-procedures",
+      "title": "GLP-1 medicines and aspiration during procedures",
+      "triggers": [
+        "Anaesthesia",
+        "Sedation",
+        "Endoscopy",
+        "Gastric ultrasound"
+      ],
+      "minimum_context": [
+        "Procedure, symptoms, exact medicine and last use"
+      ],
+      "actions": [
+        "Bring the medication history to the procedural team",
+        "Distinguish predicted risk and observed events"
+      ],
+      "avoid": [
+        "Independent fasting or withholding schedules",
+        "Equating residual contents with pneumonia"
+      ],
+      "escalation": [
+        "Procedural team review before surgery or endoscopy"
+      ],
+      "source_ids": [
+        "S1598",
+        "S1610",
+        "S1644",
+        "S1645",
+        "S1646"
+      ]
+    },
+    {
+      "id": "medicines.withdrawal-switch",
+      "title": "Withdrawal and switching after injectable weight treatment",
+      "triggers": [
+        "SURMOUNT-4",
+        "ATTAIN-MAINTAIN",
+        "Orforglipron"
+      ],
+      "minimum_context": [
+        "Lead-in, treatment continuation, rescue and analysis set"
+      ],
+      "actions": [
+        "Check the time origin and denominator for weight retained"
+      ],
+      "avoid": [
+        "Independent switching advice",
+        "Interpreting retained weight as a responder rate"
+      ],
+      "escalation": [
+        "Treating-team review for access and withdrawal"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1608",
+        "S1647",
+        "S1648"
+      ]
     }
   ]
 }
