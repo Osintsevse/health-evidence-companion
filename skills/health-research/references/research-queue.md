@@ -96,10 +96,21 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-32 | Food composition and measured energy intake | Reconcile intake contrasts and identify direct tests of protein, fibre and processing. [Preliminary review · 2026-12-28](#wm-32--preliminary-review) |
 | WM-33 | Alcohol-related outcomes | Distinguish diagnosed disorders, craving, consumption, harms and treatment studies. [Preliminary review · 2026-12-28](#wm-33--preliminary-review) |
 | WM-34 | Oral incretin alternatives | Verify orforglipron indications, long-term estimates, interactions and discontinuation. [Preliminary review · 2026-12-28](#wm-34--preliminary-review) |
-| WM-35 | Verification after publication | Check errata, current regulatory dates, conflicting analyses and rights status. |
-| WM-36 | Clinical use in Serbia | Verify actual local indications, registration, reimbursement and dispensing separately. |
-| WM-37 | Long-term safety and tolerance | Compare rare events, high-risk populations, competing treatments and monitoring. |
-| WM-38 | Clinical search regression | Test longer messages, formulation ambiguity, near misses and multilingual response quality. |
+| WM-35 | Verification after publication | Check errata, current regulatory dates, conflicting analyses and rights status. [Preliminary review · 2026-12-28](#wm-35--preliminary-review) |
+| WM-36 | Clinical use in Serbia | Verify actual local indications, registration, reimbursement and dispensing separately. [Preliminary review · 2026-12-28](#wm-36--preliminary-review) |
+| WM-37 | Long-term safety and tolerance | Compare rare events, high-risk populations, competing treatments and monitoring. [Preliminary review · 2026-12-28](#wm-37--preliminary-review) |
+| WM-38 | Clinical search regression | Test longer messages, formulation ambiguity, near misses and multilingual response quality. [Preliminary review · 2026-12-28](#wm-38--preliminary-review) |
+
+## Organ-specific evidence and appetite over time
+
+| ID | Question | Evidence to check |
+| --- | --- | --- |
+| WM-39 | MASH and cirrhosis | Separate biopsy endpoints, clinical progression, impairment and approval by jurisdiction. |
+| WM-40 | Kidney disease and dialysis | Compare weight, volume status, albuminuria, clinical outcomes and treatment persistence. |
+| WM-41 | Vision loss and NAION | Compare diagnosis definitions, baseline risks and non-diabetic populations. |
+| WM-42 | Appetite over time | Compare appetite ratings, food intake and changes during maintenance or withdrawal. |
+| WM-43 | Evidence after acute pancreatitis | Seek subsequent attacks in patients with prior confirmed disease and evaluate competing causes. |
+| WM-44 | Distinguishing urgent from planned care | Retest colloquial symptoms, resolved events, multiple concerns and negative controls. |
 
 ## Evaluation and delivery
 
@@ -356,3 +367,21 @@ S1699–S1702 distinguish experimental drinking, self-reported consumption, inci
 ### WM-34 · Preliminary review
 
 S1703–S1706 and S1595, S1598 distinguish oral orforglipron, oral semaglutide and investigational aleniglipron. Resolve regulatory safety-pool differences. Seek a direct obesity comparison with oral semaglutide 25 mg and independently verified evidence on oral drug interactions.
+
+## Clinical verification and local access, 2026-12-28
+
+### WM-35 · Preliminary review
+
+Rechecked S1632, S1642, S1679 and S1691. No correction resolving the discrepancies was located. Compare FDA MERIT Table 9 with page 28, Milani's Table 1 median with its interquartile range, the Danish Figure 2 caption with Tables 3 and 5, and the PCOS pregnancy counts with the participant flow. Keep both reported versions until a correction or author clarification is available.
+
+### WM-36 · Preliminary review
+
+S1592, S1593, S1649 and S1710–S1717 distinguish Serbian labels from RFZO coverage. Recheck List D, changes to the professional texts for the two newer pens, individual reimbursement routes and actual dispensing before making availability claims.
+
+### WM-37 · Preliminary review
+
+S1085, S1595, S1598 and S1707–S1709 separate urgent pain, past pancreatitis and gallstones during weight loss. Seek direct evidence on recurrent attacks among people with prior confirmed acute pancreatitis and comparable follow-up. Check the role of a treated biliary cause.
+
+### WM-38 · Preliminary review
+
+The corrected queries now find the planned secondary prevention passage in Russian and Serbian, the sudden vision loss passage in Serbian and the oral formulation passage for the short Serbian query. Retest longer utterances and confirm emergency priority in responses independent of the ranking.

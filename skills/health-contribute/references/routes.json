@@ -11626,6 +11626,132 @@
         "S1705",
         "S1706"
       ]
+    },
+    {
+      "id": "medicines.pancreatitis-history",
+      "title": "Previous pancreatitis, gallstones and GLP-1 treatment",
+      "triggers": [
+        "Past pancreatitis and weight treatment",
+        "Gallstones with rapid weight loss",
+        "Repeated abdominal pain after GLP-1 initiation"
+      ],
+      "minimum_context": [
+        "Current pain, vomiting and red flags",
+        "Prior diagnosis and cause, treatment and jurisdiction"
+      ],
+      "actions": [
+        "Prioritise emergency assessment for severe persistent pain",
+        "Check the exact product label and distinguish first events from recurrence"
+      ],
+      "avoid": [
+        "Interpreting a selected cohort as protection",
+        "Automatic restart after an acute attack"
+      ],
+      "escalation": [
+        "Emergency care for severe persistent pain or collapse",
+        "Prescriber review for a prior episode"
+      ],
+      "source_ids": [
+        "S1085",
+        "S1595",
+        "S1598",
+        "S1707",
+        "S1708",
+        "S1709"
+      ]
+    },
+    {
+      "id": "chronic.stroke-secondary-prevention",
+      "title": "Secondary prevention after ischemic stroke or TIA",
+      "triggers": [
+        "Prior stroke without new symptoms",
+        "New focal symptoms after a previous stroke"
+      ],
+      "minimum_context": [
+        "New or resolved symptoms and onset time",
+        "Stroke type, cause and existing care plan"
+      ],
+      "actions": [
+        "For new signs prioritise emergency assessment",
+        "For stable follow-up distinguish ischemic stroke from haemorrhage and review prevention according to cause"
+      ],
+      "avoid": [
+        "Assuming the stroke type",
+        "Changing antithrombotics by chat"
+      ],
+      "escalation": [
+        "Emergency services for new focal signs even if resolved"
+      ],
+      "source_ids": [
+        "S402",
+        "S275"
+      ]
+    },
+    {
+      "id": "medicines.formulation-safety",
+      "title": "Semaglutide formulation changes and urgent vision symptoms",
+      "triggers": [
+        "Switch from tablets to injections",
+        "Sudden loss of sight during treatment"
+      ],
+      "minimum_context": [
+        "New symptoms and timing",
+        "Brand, formulation, strength and country"
+      ],
+      "actions": [
+        "Triage sudden vision loss first",
+        "Check switching instructions for the exact product with a professional"
+      ],
+      "avoid": [
+        "Presuming a medicine reaction or matching doses by milligrams"
+      ],
+      "escalation": [
+        "Emergency assessment for abrupt vision loss even when resolved"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1613",
+        "S275"
+      ]
+    },
+    {
+      "id": "medicines.serbia-coverage",
+      "title": "Serbian ALIMS registration and RFZO reimbursement for weight medicines",
+      "triggers": [
+        "Ozempic on prescription in Serbia",
+        "RFZO reimbursement or a new pen code",
+        "Wegovy, Mounjaro or Saxenda coverage"
+      ],
+      "minimum_context": [
+        "Product, JKL, presentation and current list date",
+        "Indication and applicable insurance conditions"
+      ],
+      "actions": [
+        "Check ALIMS and RFZO separately",
+        "Identify initiation and continuation criteria and refer to the insurer and pharmacy"
+      ],
+      "avoid": [
+        "Using another pack code, brand or country as proof",
+        "Claiming stock or individual coverage"
+      ],
+      "escalation": [
+        "Verify a changed product with the dispensing pharmacist before use"
+      ],
+      "source_ids": [
+        "S12",
+        "S1592",
+        "S1593",
+        "S1649",
+        "S1710",
+        "S1711",
+        "S1712",
+        "S1713",
+        "S1714",
+        "S1715",
+        "S1716",
+        "S1717"
+      ]
     }
   ]
 }

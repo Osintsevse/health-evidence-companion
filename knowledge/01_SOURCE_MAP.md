@@ -14173,3 +14173,91 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-34. Check the revised figure against the text.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1707 - Dhali et al. GLP-1 receptor agonists and recorded outcomes in chronic pancreatitis, US TriNetX, 2026
+- URL: https://www.mdpi.com/2075-4426/16/8/437
+- Region: United States
+- Reading status: Read sections 2.1–2.4, 3.1–3.2, Table 2 and limitations.
+- Purpose: WM-37. Check the acute event denominator in chronic pancreatitis without diabetes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1708 - Sun et al. Acute pancreatitis after GLP-1 or SGLT2 treatment initiation in type 2 diabetes, TriNetX, 2026
+- URL: https://www.mdpi.com/2075-4426/16/9/478
+- Region: Multinational
+- Reading status: Read sections 2.1–2.5, Figures 2–3 and discussion.
+- Purpose: WM-37. Compare first recorded acute events and biliary subgroups.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1709 - Johansson et al. Symptomatic gallstones and cholecystectomy after two energy-restricted diets, 2014
+- URL: https://www.nature.com/articles/ijo201383.pdf
+- Region: Sweden
+- Reading status: Read Methods, Tables 1–2, Results and Discussion.
+- Purpose: WM-37. Separate the dietary intervention and weight change from medication exposure.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1710 - RFZO Serbia. Current medicine lists, A, A1, B and C
+- URL: https://rfzo.rs/osiguranalica/lekovi-info/lekovi-actual
+- Region: Serbia
+- Reading status: Read the current list links and workbook entries for the six brands and active ingredients.
+- Purpose: WM-36. Compare current reimbursement listings by brand and JKL.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1711 - RFZO Serbia. List A, effective 26 August 2026
+- URL: https://rfzo.rs/dokumenta/Lista%20A_primena%20od%2026-08-2026-.xlsx
+- Region: Serbia
+- Reading status: Read sheet 1, rows 78–80, columns A, F, L–N.
+- Purpose: WM-36. Check Ozempic presentation, eligibility and continuation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1712 - RFZO Serbia. List A1, effective 26 August 2026
+- URL: https://rfzo.rs/dokumenta/Lista%20A1_primena%20od%2026-08-2026-.xlsx
+- Region: Serbia
+- Reading status: Read sheet 1, row 62 and brand search.
+- Purpose: WM-36. Distinguish Lirux from Saxenda.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1713 - ALIMS Serbia. Ozempic 0.5 mg, 3 mL, JKL 0341041
+- URL: https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=497427
+- Region: Serbia
+- Reading status: Read PIS entry, registration 15 September 2026.
+- Purpose: WM-36. Separate the 3 mL presentation from JKL 0341005.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1714 - ALIMS Serbia. Wegovy 0.5 mg, 3 mL, JKL 0341013
+- URL: https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/?id=497660
+- Region: Serbia
+- Reading status: Read PIS entry, decision 2 October 2026.
+- Purpose: WM-36. Check the additional injectable presentation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1715 - ALIMS Serbia. Mounjaro, tirzepatide, May 2025
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/001451357%202024%2059010%20007%20000%20515%20020%2004%20001.pdf
+- Region: Serbia
+- Reading status: Read sections 1–3 and 4.1, vial presentation.
+- Purpose: WM-36. Verify adult diabetes and weight indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1716 - ALIMS Serbia. Saxenda, liraglutide, March 2022
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-01692-21-001.pdf
+- Region: Serbia
+- Reading status: Read sections 1–3 and 4.1.
+- Purpose: WM-36. Identify weight indications by age.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1717 - ALIMS Serbia. Mysimba, naltrexone and bupropion, September 2023
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-03335-22-001.pdf
+- Region: Serbia
+- Reading status: Read sections 1–3 and 4.1.
+- Purpose: WM-36. Identify the adult weight indication.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

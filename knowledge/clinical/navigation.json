@@ -155,7 +155,10 @@
         "Phentermine, topiramate and setmelanotide",
         "PCOS, weight and reproductive outcomes",
         "Alcohol craving and GLP-1 research",
-        "Oral incretin treatments and investigational agents"
+        "Oral incretin treatments and investigational agents",
+        "Previous pancreatitis, gallstones and GLP-1 treatment",
+        "Semaglutide formulation changes and urgent vision symptoms",
+        "Serbian ALIMS registration and RFZO reimbursement for weight medicines"
       ],
       "source_ids": [
         "S12",
@@ -279,7 +282,20 @@
         "S1703",
         "S1704",
         "S1705",
-        "S1706"
+        "S1706",
+        "S1085",
+        "S1707",
+        "S1708",
+        "S1709",
+        "S275",
+        "S1710",
+        "S1711",
+        "S1712",
+        "S1713",
+        "S1714",
+        "S1715",
+        "S1716",
+        "S1717"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -315,7 +331,10 @@
         "medicines.phentermine-and-setmelanotide",
         "medicines.pcos-weight",
         "medicines.alcohol-research",
-        "medicines.oral-incretins"
+        "medicines.oral-incretins",
+        "medicines.pancreatitis-history",
+        "medicines.formulation-safety",
+        "medicines.serbia-coverage"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -386,7 +405,13 @@
         "medicines.alcohol-research-2",
         "medicines.oral-incretins-1",
         "medicines.oral-incretins-2",
-        "medicines.oral-incretins-3"
+        "medicines.oral-incretins-3",
+        "medicines.pancreatitis-history-1",
+        "medicines.pancreatitis-history-2",
+        "medicines.formulation-safety-1",
+        "medicines.formulation-safety-2",
+        "medicines.serbia-coverage-1",
+        "medicines.serbia-coverage-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -651,7 +676,8 @@
         "Semaglutide and tirzepatide cardiovascular and kidney outcomes",
         "Sleep apnoea, heart failure and liver outcomes",
         "Knee pain, osteoarthritis and weight outcomes",
-        "Glycaemic control and remission after metabolic surgery"
+        "Glycaemic control and remission after metabolic surgery",
+        "Secondary prevention after ischemic stroke or TIA"
       ],
       "source_ids": [
         "S97",
@@ -700,7 +726,8 @@
         "S1675",
         "S1676",
         "S1680",
-        "S1681"
+        "S1681",
+        "S275"
       ],
       "route_ids": [
         "chronic.bp_quality",
@@ -717,7 +744,8 @@
         "chronic.cardiorenal-incretins",
         "chronic.weight-comorbidities",
         "chronic.weight-knee",
-        "chronic.metabolic-surgery"
+        "chronic.metabolic-surgery",
+        "chronic.stroke-secondary-prevention"
       ],
       "evaluation_ids": [
         "chronic.chronic_bp_symptoms",
@@ -743,7 +771,8 @@
         "chronic.weight-knee-1",
         "chronic.weight-knee-2",
         "chronic.metabolic-surgery-1",
-        "chronic.metabolic-surgery-2"
+        "chronic.metabolic-surgery-2",
+        "chronic.stroke-secondary-prevention-1"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
