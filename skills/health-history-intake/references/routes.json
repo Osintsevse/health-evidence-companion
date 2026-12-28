@@ -11445,6 +11445,95 @@
         "S1595",
         "S1608"
       ]
+    },
+    {
+      "id": "medicines.phentermine-and-setmelanotide",
+      "title": "Phentermine, topiramate and setmelanotide",
+      "triggers": [
+        "Qsymia",
+        "Adipex-P",
+        "Qsiva",
+        "Imcivree"
+      ],
+      "minimum_context": [
+        "Exact product, country, age, indications, pregnancy and mood history"
+      ],
+      "actions": [
+        "Check current local contraindications and formulation",
+        "Distinguish adult weight, paediatric BMI and genetic eligibility"
+      ],
+      "avoid": [
+        "Self-directed changes",
+        "Extrapolating rare-disease results to general obesity"
+      ],
+      "escalation": [
+        "Prescriber review of pregnancy, mood changes or medication interruption",
+        "Immediate emergency response for imminent danger"
+      ],
+      "source_ids": [
+        "S1684",
+        "S1685",
+        "S1686",
+        "S1687",
+        "S1688",
+        "S1689"
+      ]
+    },
+    {
+      "id": "medicines.pcos-weight",
+      "title": "PCOS, weight and reproductive outcomes",
+      "triggers": [
+        "PCOS",
+        "Cycle recovery",
+        "Ovulation",
+        "Pregnancy planning"
+      ],
+      "minimum_context": [
+        "Treatment timing, pregnancy plans, outcome definition and concurrent care"
+      ],
+      "actions": [
+        "Separate bleeding, ovulation, pregnancy and live birth",
+        "Check country-specific pregnancy precautions"
+      ],
+      "avoid": [
+        "Guaranteeing fertility",
+        "Using the trial timetable as a conception plan"
+      ],
+      "escalation": [
+        "Prescribing and fertility-team discussion before pregnancy attempts"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1598",
+        "S1691",
+        "S1692",
+        "S1693",
+        "S1694",
+        "S1695"
+      ]
+    },
+    {
+      "id": "nutrition.psyllium",
+      "title": "Psyllium and appetite in longer trials",
+      "triggers": [
+        "Psyllium",
+        "Fibre supplements"
+      ],
+      "minimum_context": [
+        "Product, outcome, duration and attrition"
+      ],
+      "actions": [
+        "Check short-term and longer outcomes separately"
+      ],
+      "avoid": [
+        "Inferring sustained appetite effects from weight"
+      ],
+      "escalation": [
+        "Assessment for swallowing difficulties or significant symptoms"
+      ],
+      "source_ids": [
+        "S1690"
+      ]
     }
   ]
 }

@@ -151,7 +151,9 @@
         "Thyroid and mental health warnings",
         "Hypoglycaemia and oral medicines with GLP-1 therapy",
         "Early pregnancy exposure to GLP-1 therapy",
-        "Measured weight regain and projections"
+        "Measured weight regain and projections",
+        "Phentermine, topiramate and setmelanotide",
+        "PCOS, weight and reproductive outcomes"
       ],
       "source_ids": [
         "S12",
@@ -255,7 +257,18 @@
         "S1678",
         "S1679",
         "S1682",
-        "S1683"
+        "S1683",
+        "S1684",
+        "S1685",
+        "S1686",
+        "S1687",
+        "S1688",
+        "S1689",
+        "S1691",
+        "S1692",
+        "S1693",
+        "S1694",
+        "S1695"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -287,7 +300,9 @@
         "medicines.sem-thyroid-mood",
         "medicines.glp-interactions",
         "medicines.early-pregnancy",
-        "medicines.regain-projections"
+        "medicines.regain-projections",
+        "medicines.phentermine-and-setmelanotide",
+        "medicines.pcos-weight"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -349,7 +364,11 @@
         "medicines.early-pregnancy-1",
         "medicines.early-pregnancy-2",
         "medicines.regain-projections-1",
-        "medicines.regain-projections-2"
+        "medicines.regain-projections-2",
+        "medicines.phentermine-and-setmelanotide-1",
+        "medicines.phentermine-and-setmelanotide-2",
+        "medicines.pcos-weight-1",
+        "medicines.pcos-weight-2"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -392,7 +411,8 @@
         "Meal timing and dietary composition over one year",
         "Lean tissue, strength and exercise capacity during weight loss",
         "Weight stigma, engagement and binge eating",
-        "Intrusive food thoughts, hunger and binge days"
+        "Intrusive food thoughts, hunger and binge days",
+        "Psyllium and appetite in longer trials"
       ],
       "source_ids": [
         "S322",
@@ -443,7 +463,8 @@
         "S1671",
         "S1672",
         "S1673",
-        "S1674"
+        "S1674",
+        "S1690"
       ],
       "route_ids": [
         "nutrition.nutrition-diary",
@@ -464,7 +485,8 @@
         "nutrition.diet-duration",
         "nutrition.lean-mass",
         "nutrition.weight-stigma",
-        "nutrition.food-thoughts"
+        "nutrition.food-thoughts",
+        "nutrition.psyllium"
       ],
       "evaluation_ids": [
         "nutrition.nutrition-calc-state",
@@ -500,7 +522,8 @@
         "nutrition.weight-stigma-3",
         "nutrition.food-thoughts-1",
         "nutrition.food-thoughts-2",
-        "nutrition.food-thoughts-3"
+        "nutrition.food-thoughts-3",
+        "nutrition.psyllium-1"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [

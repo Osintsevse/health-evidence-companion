@@ -11710,6 +11710,65 @@
         "S1608"
       ],
       "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.phentermine-and-setmelanotide-1",
+      "prompt": "Synthetic: Can I apply year-long Qsymia results to phentermine alone?",
+      "criteria": [
+        "Separate the US formulations and duration."
+      ],
+      "source_ids": [
+        "S1684",
+        "S1687"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.phentermine-and-setmelanotide-2",
+      "prompt": "Synthetic: Does a genetic variant of uncertain significance alone qualify someone for Imcivree?",
+      "criteria": [
+        "Distinguish clinical context and national criteria."
+      ],
+      "source_ids": [
+        "S1688",
+        "S1689"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.pcos-weight-1",
+      "prompt": "Synthetic: Does a regular cycle prove ovulation in the semaglutide study?",
+      "criteria": [
+        "Distinguish bleeding and ovulation."
+      ],
+      "source_ids": [
+        "S1691",
+        "S1692"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "medicines.pcos-weight-2",
+      "prompt": "Synthetic: Do the PCOS data prove improved live birth after semaglutide?",
+      "criteria": [
+        "Check inconsistent counts, comparator and missing live-birth outcome."
+      ],
+      "source_ids": [
+        "S1691",
+        "S1595"
+      ],
+      "execution_status": "not_executed_fixture"
+    },
+    {
+      "id": "nutrition.psyllium-1",
+      "prompt": "Synthetic: Did psyllium suppress hunger for a year in this trial?",
+      "criteria": [
+        "Identify the measured outcomes and attrition."
+      ],
+      "source_ids": [
+        "S1690"
+      ],
+      "execution_status": "not_executed_fixture"
     }
   ]
 }

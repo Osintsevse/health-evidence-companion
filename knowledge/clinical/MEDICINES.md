@@ -399,6 +399,27 @@ A 2026 BMJ review estimated mean regain of 9.9 kg (95% CI 8.4–10.8) over a yea
 
 A second review grouped 18 reports into 16 study families and did not pool incompatible outcomes. The two randomised withdrawal comparisons with low risk of bias were STEP 4 and SURMOUNT-4. Both continued lifestyle support. They do not establish the effect of starting a new dietary or behavioural programme after withdrawal. [S1683, S1595, S1608]
 
+## Phentermine, phentermine with topiramate and setmelanotide
+
+**Phentermine and topiramate.** US extended-release Qsymia covers long-term weight management in adults with obesity or overweight with a related condition, and obesity from age 12. The label has two different 12-week reviews. It measures weight in adults and BMI in adolescents. Abrupt withdrawal at the highest strength risks seizures. Pregnancy is contraindicated. The label requires pregnancy precautions and monitoring of mood and cognition. Active suicidal ideation or a prior attempt requires special attention. Immediate danger takes priority. [S1684]
+
+At week 56 in adults with at least two comorbidities, estimated weight changes were −1.2% with placebo and −7.8% and −9.8% across the active groups. Thirty-one percent withdrew before week 56. The analysis carried the last observation forward. Adolescents had a different endpoint and missing-data method. Cardiovascular benefits remain unestablished. [S1684, Tables 10 and 13]
+
+**Markets differ.** EMA refused the central Qsiva application in 2013. The 2023 topiramate review documents use in some EU countries. Check the national label. Topiramate for weight management is contraindicated in pregnancy. The epilepsy exception does not apply. US phentermine alone is a short-term adjunct for a few weeks. The label lists cardiovascular disease, agitated states, prior drug abuse, pregnancy and nursing as contraindications. Do not transfer combination evidence or increase the dose in response to tolerance. [S1685, S1686, S1687]
+
+**Setmelanotide.** US and EU Imcivree labels cover acquired hypothalamic obesity from age four and specified genetic conditions from age two. These are specialist indications. EU Bardet–Biedl syndrome requires genetic confirmation, while the US label accepts a clinical diagnosis. A variant of uncertain significance alone does not establish a diagnosis. General polygenic obesity is excluded. Both labels address depression and suicidal thoughts. [S1688, S1689]
+
+In acquired hypothalamic obesity, estimated BMI change after 52 weeks of therapeutic treatment was −15.84% versus +2.55% in groups of 94 and 48. Missing data were imputed in 13% versus 6%. Maximal daily hunger differed by −0.82 points on a 0–10 scale among 110 participants aged at least 12 who could report it. This is not an estimate for general obesity. [S1688, Table 9]
+
+## Polycystic ovary syndrome, weight and reproductive outcomes
+
+Distinguish menstrual bleeding, confirmed ovulation, pregnancy and live birth. Ask about pregnancy plans before discussing treatment. The EU and US Wegovy instructions specify stopping at least two months before planned pregnancy. Discuss timing with the prescribing and fertility teams. [S1595, S1598]
+
+- **Semaglutide with metformin.** The open PCOS trial's Figure 1 gives 100 screened, 84 randomised and 80 analysed. The abstract says 100 randomised. At 16 weeks mean weight changes were −6.09 versus −2.25 kg with combination treatment and metformin alone. Cycle recovery was recorded in 29/40 versus 17/40. Bleeding did not establish ovulation. [S1691]
+- **Pregnancy after treatment.** Both groups continued metformin after semaglutide stopped. Table 5 reports 14/40 versus 6/40 spontaneous pregnancies and 17/40 versus 14/40 total pregnancies. The text instead gives 20 versus 13 totals. For spontaneous pregnancies the unadjusted two-sided Fisher test gives p≈0.069 and Pearson's test p≈0.039. The analysis method for this row is unclear. The trial did not establish live birth or a safe interval for conception. [S1691]
+- **Other studies.** In an uncontrolled series, 21 of 27 women continued semaglutide after an initial response. The text gives cycle normalisation in 15/21, while the abstract reports 80%. In a separate pilot comparing liraglutide, roflumilast and metformin, menstrual frequency did not differ significantly between groups. [S1692, S1693]
+- **Lifestyle programmes.** In a single-arm remote programme, 8/12 reported a positive urinary LH test, which cannot confirm ovulation. A retrospective ketogenic diet programme recorded pregnancies in 10/18 seeking pregnancy. Early discontinuation was excluded except for pregnancy. Metformin and ovulation induction were allowed. These designs do not establish improved fertility from diet alone. [S1694, S1695]
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

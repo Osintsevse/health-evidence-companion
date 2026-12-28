@@ -136,7 +136,7 @@ Check absolute strength, ability to perform tasks and the method used to estimat
 
 ## Glucomannan, psyllium and inulin for appetite and weight
 
-A trial randomised 112 adults with selected genetic variants. Both groups received nutrition and activity support. At day 180, mean changes were −7.3% with a three-fibre blend versus −2.4% with placebo. At least 5% weight loss was reported in 42/71 and 9/34. The post-breakfast hunger difference was −9.2 scale points. The mixture prevents attribution to an individual fibre. S.Lab provided the product. [S1635]
+A trial randomised 112 adults with selected genetic variants. Both groups received nutrition and activity support. At day 180, mean changes were −7.3% with a three-fibre blend versus −2.4% with placebo. At least 5% weight loss was reported in 42/71 and 9/34. The post-breakfast hunger difference was −9.2 scale points. The mixture prevents attribution to an individual fibre. For psyllium alone, see the separate trial below. S.Lab provided the product. [S1635]
 
 Table 2 lists 105 participants despite the stated intention-to-treat approach. The reported p value below 0.01 for at least 10% loss cannot be reproduced with an unadjusted comparison of 15/71 and 3/34. This does not reconstruct the adjusted analysis. Adverse events were reported by 74.6% of the active group, mainly gastrointestinal. Table 5 lists 9/71 as 9.9% for moderate flatulence, although the fraction is 12.7%. [S1635]
 
@@ -175,6 +175,10 @@ Ask what the person means by food noise. Intrusive thoughts, hunger, cravings, a
 - **Tirzepatide.** A six-week trial in 114 adults without diabetes measured intake at one unrestricted lunch. At week three, the baseline-adjusted difference versus placebo was −534.1 kcal (95% CI −668.2 to −400.0). The abstract's −524.6 kcal came from a different repeated-measures model. Fasting hunger declined, while post-meal ratings did not differ significantly. This does not estimate daily intake or binge frequency. [S1672]
 - **Liraglutide.** In S-LiTE, 195 adults were randomised after initial weight loss and 130 adhered to protocol. An exploratory per-protocol comparison found post-meal hunger changed by −1.7% versus +21.9% with placebo at one year. Emotional and uncontrolled eating scores showed no significant change. These ratings do not count binge days. [S1673]
 - **Binge eating disorder.** The US Vyvanse label covers moderate-to-severe disorder in adults and excludes weight loss as an indication. In two 12-week trials, differences versus placebo were −1.35 and −1.66 binge days per week. A day with multiple episodes counted once. The label warns about misuse and dependence. A change in food thoughts cannot establish a change in binge days. [S1674]
+
+## Psyllium, appetite and weight loss: short-term versus sustained effects
+
+In an Australian trial, 159 adults were randomised to psyllium, PGX or rice flour. Only 127 completed at least three months and entered the analysis. With psyllium, the weight difference versus control was −2.4 kg at six months. At 12 months the difference in weight and reported energy intake was no longer statistically significant. The trial used three-day diaries and did not directly measure satiety. The PGX follow-up counts differ across figures. Factors Group funded the trial and authors disclosed commercial ties. These results do not establish maintenance after stopping a supplement. [S1690]
 
 ## Allergy, intolerance and restrictive eating
 

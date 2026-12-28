@@ -13989,3 +13989,99 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: WM-29. Check overlap and strategy evidence.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1684 - FDA Qsymia, phentermine and topiramate extended release, March 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1–2.3, 4, 5.1–5.5, 5.9, 8.1, 8.3 and 14, Tables 10 and 13.
+- Purpose: WM-7. Separate adult weight, adolescent BMI and pregnancy restrictions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1685 - EMA Qsiva central application refusal, 21 February 2013
+- URL: https://www.ema.europa.eu/en/medicines/human/EPAR/qsiva
+- Region: European Union
+- Reading status: Read Refusal and reasons.
+- Purpose: WM-7. Separate central and national decisions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1686 - EMA topiramate referral, 11 October 2023
+- URL: https://www.ema.europa.eu/en/medicines/human/referrals/topiramate
+- Region: European Union
+- Reading status: Read Information for healthcare professionals and More about the medicine.
+- Purpose: WM-7. Check the pregnancy prevention programme and indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1687 - DailyMed Adipex-P, phentermine, March 2024
+- URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5b2f9d8-2226-476e-9caf-9d41e6891c46
+- Region: United States
+- Reading status: Read Sections 1, 4, 5.1, 5.4–5.6, 6, 8.1, 9 and 14.
+- Purpose: WM-7. Separate short-term single-agent use.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1688 - FDA Imcivree, setmelanotide, March 2026
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf
+- Region: United States
+- Reading status: Read Sections 1, 2.1, 5.2, 8.1 and 14.1–14.2, Tables 9–13.
+- Purpose: WM-7. Identify disease-specific eligibility and outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1689 - EMA Imcivree, setmelanotide, 27 May 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/imcivree-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read Sections 4.1–4.2, 4.4, 4.6 and 5.1, Tables 15 and 17.
+- Purpose: WM-7. Check genetic confirmation and age restrictions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1690 - Pal et al. Psyllium and PGX trial (2016), doi 10.1186/s12986-016-0141-7
+- URL: https://nutritionandmetabolism.biomedcentral.com/counter/pdf/10.1186/s12986-016-0141-7
+- Region: Australia
+- Reading status: Read Methods, Results, Figures 1–2, funding and competing interests.
+- Purpose: WM-13. Compare trial follow-up and fibre effects.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1691 - Chen et al. Semaglutide and metformin in PCOS (2025), doi 10.1186/s12958-025-01447-3
+- URL: https://link.springer.com/article/10.1186/s12958-025-01447-3
+- Region: China
+- Reading status: Read Methods, Figure 1, Tables 3–6, Results and Discussion.
+- Purpose: WM-23. Separate menstrual bleeding and pregnancy outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1692 - Carmina and Longo. Semaglutide in PCOS (2023), doi 10.3390/jcm12185921
+- URL: https://www.mdpi.com/2077-0383/12/18/5921
+- Region: Italy
+- Reading status: Read Methods, Results, Tables 1–3 and funding.
+- Purpose: WM-23. Identify the selected responders.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1693 - Jensterle et al. Liraglutide, roflumilast and metformin in PCOS (2015), doi 10.1186/s13048-015-0161-3
+- URL: https://link.springer.com/article/10.1186/s13048-015-0161-3
+- Region: Slovenia
+- Reading status: Read Methods, Results, Tables 1–2 and competing interests.
+- Purpose: WM-23. Distinguish weight and menstrual frequency.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1694 - Gorczyca et al. Remote lifestyle support in PCOS (2022), doi 10.3389/frph.2022.940945
+- URL: https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2022.940945/full
+- Region: United States
+- Reading status: Read Participant eligibility, Ovulation, Results, Figure 1 and Tables 1–2.
+- Purpose: WM-23. Check LH testing and ovulation inference.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1695 - Tsushima et al. Ketogenic diet and reproductive outcomes in PCOS (2024), doi 10.3389/fnut.2024.1395977
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1395977/full
+- Region: United States
+- Reading status: Read Methods, sections 3.1–3.5, Tables 1–4 and Discussion.
+- Purpose: WM-23. Examine selection and concurrent treatment.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

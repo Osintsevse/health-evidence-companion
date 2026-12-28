@@ -15712,5 +15712,113 @@
     "retrieval_status": "Read Results, risk-of-bias assessment, Tables 3–4 and limitations.",
     "use": "WM-29. Check overlap and strategy evidence.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1684",
+    "title": "FDA Qsymia, phentermine and topiramate extended release, March 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1–2.3, 4, 5.1–5.5, 5.9, 8.1, 8.3 and 14, Tables 10 and 13.",
+    "use": "WM-7. Separate adult weight, adolescent BMI and pregnancy restrictions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1685",
+    "title": "EMA Qsiva central application refusal, 21 February 2013",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qsiva",
+    "region": "European Union",
+    "retrieval_status": "Read Refusal and reasons.",
+    "use": "WM-7. Separate central and national decisions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1686",
+    "title": "EMA topiramate referral, 11 October 2023",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/topiramate",
+    "region": "European Union",
+    "retrieval_status": "Read Information for healthcare professionals and More about the medicine.",
+    "use": "WM-7. Check the pregnancy prevention programme and indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1687",
+    "title": "DailyMed Adipex-P, phentermine, March 2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5b2f9d8-2226-476e-9caf-9d41e6891c46",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1, 4, 5.1, 5.4–5.6, 6, 8.1, 9 and 14.",
+    "use": "WM-7. Separate short-term single-agent use.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1688",
+    "title": "FDA Imcivree, setmelanotide, March 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read Sections 1, 2.1, 5.2, 8.1 and 14.1–14.2, Tables 9–13.",
+    "use": "WM-7. Identify disease-specific eligibility and outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1689",
+    "title": "EMA Imcivree, setmelanotide, 27 May 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/imcivree-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read Sections 4.1–4.2, 4.4, 4.6 and 5.1, Tables 15 and 17.",
+    "use": "WM-7. Check genetic confirmation and age restrictions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1690",
+    "title": "Pal et al. Psyllium and PGX trial (2016), doi 10.1186/s12986-016-0141-7",
+    "url": "https://nutritionandmetabolism.biomedcentral.com/counter/pdf/10.1186/s12986-016-0141-7",
+    "region": "Australia",
+    "retrieval_status": "Read Methods, Results, Figures 1–2, funding and competing interests.",
+    "use": "WM-13. Compare trial follow-up and fibre effects.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1691",
+    "title": "Chen et al. Semaglutide and metformin in PCOS (2025), doi 10.1186/s12958-025-01447-3",
+    "url": "https://link.springer.com/article/10.1186/s12958-025-01447-3",
+    "region": "China",
+    "retrieval_status": "Read Methods, Figure 1, Tables 3–6, Results and Discussion.",
+    "use": "WM-23. Separate menstrual bleeding and pregnancy outcomes.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1692",
+    "title": "Carmina and Longo. Semaglutide in PCOS (2023), doi 10.3390/jcm12185921",
+    "url": "https://www.mdpi.com/2077-0383/12/18/5921",
+    "region": "Italy",
+    "retrieval_status": "Read Methods, Results, Tables 1–3 and funding.",
+    "use": "WM-23. Identify the selected responders.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1693",
+    "title": "Jensterle et al. Liraglutide, roflumilast and metformin in PCOS (2015), doi 10.1186/s13048-015-0161-3",
+    "url": "https://link.springer.com/article/10.1186/s13048-015-0161-3",
+    "region": "Slovenia",
+    "retrieval_status": "Read Methods, Results, Tables 1–2 and competing interests.",
+    "use": "WM-23. Distinguish weight and menstrual frequency.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1694",
+    "title": "Gorczyca et al. Remote lifestyle support in PCOS (2022), doi 10.3389/frph.2022.940945",
+    "url": "https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2022.940945/full",
+    "region": "United States",
+    "retrieval_status": "Read Participant eligibility, Ovulation, Results, Figure 1 and Tables 1–2.",
+    "use": "WM-23. Check LH testing and ovulation inference.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1695",
+    "title": "Tsushima et al. Ketogenic diet and reproductive outcomes in PCOS (2024), doi 10.3389/fnut.2024.1395977",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1395977/full",
+    "region": "United States",
+    "retrieval_status": "Read Methods, sections 3.1–3.5, Tables 1–4 and Discussion.",
+    "use": "WM-23. Examine selection and concurrent treatment.",
+    "checked_on": "2026-12-28"
   }
 ]

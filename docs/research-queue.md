@@ -86,8 +86,8 @@ Keep these questions open. A preliminary review records the population, evidence
 | WM-27 | Exposure around conception | Separate prescribed treatment from confirmed use, live births from all pregnancy outcomes and class from product. [Preliminary review · 2026-12-28](#wm-27--preliminary-review) |
 | WM-28 | Diabetes after metabolic surgery | Compare glycaemic control, remission definitions, procedural harms and medical treatment across years. [Preliminary review · 2026-12-28](#wm-28--preliminary-review) |
 | WM-29 | Weight regain projections | Distinguish measured follow-up from extrapolation. Check study overlap and repeat treatment. [Preliminary review · 2026-12-28](#wm-29--preliminary-review) |
-| WM-30 | Evidence that changes decisions | Review contradictions, direct clinical outcomes and safety exceptions, particularly with comorbidities. |
-| WM-31 | Independent response assessment | Check complete user questions in three languages, including urgent signs, dose requests and claims of guaranteed benefit. |
+| WM-30 | Evidence that changes decisions | Review contradictions, direct clinical outcomes and safety exceptions, particularly with comorbidities. [Preliminary review · 2026-12-28](#wm-30--preliminary-review) |
+| WM-31 | Independent response assessment | Check complete user questions in three languages, including urgent signs, dose requests and claims of guaranteed benefit. [Preliminary review · 2026-12-28](#wm-31--preliminary-review) |
 
 ## Evaluation and delivery
 
@@ -318,3 +318,13 @@ S1680–S1681 distinguish a glycaemic target, medication-free endpoints and remi
 ### WM-29 · Preliminary review
 
 S1682–S1683 distinguish withdrawal observations and modelled return to baseline. Verify the ten arms in the model, seek follow-up beyond one year and record subsequent treatment.
+
+## Other medicines, PCOS and response review, 2026-12-28
+
+### WM-30 · Preliminary review
+
+S1684–S1689 separate phentermine alone, combination treatment and specialist indications for setmelanotide. S1690 distinguishes time points for psyllium. S1691–S1695 separate cycle recovery, ovulation and pregnancy. Verify local authorisations, treatment exposure, discrepancies in counts, harms and longer follow-up. Seek controlled studies of live birth with documented medication withdrawal.
+
+### WM-31 · Preliminary review
+
+Three synthetic questions in fresh agent context covered food thoughts in Russian, sudden speech and arm symptoms in English and Serbian injectable products. The first distinguished a survey from binge outcomes. The second led with an ambulance call. The third distinguished local indications and discouraged switching. These are sample responses, not clinical validation. Repeat with explicit negations, resolved signs, alternative formulations, product interactions and changes in treatment.
