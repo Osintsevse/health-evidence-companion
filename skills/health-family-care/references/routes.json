@@ -10548,6 +10548,107 @@
         "S1485",
         "S1545"
       ]
+    },
+    {
+      "id": "medicines.semaglutide-identification",
+      "title": "Semaglutide formulations and country-specific indications",
+      "triggers": [
+        "Ozempic",
+        "Wegovy",
+        "Semaglutide tablets or injections",
+        "Visual change during treatment"
+      ],
+      "minimum_context": [
+        "Current symptoms first",
+        "Country, product, form and indication",
+        "Age, related conditions and other medicines"
+      ],
+      "actions": [
+        "Check exact local label and revision",
+        "Separate weight, diabetes and organ indications",
+        "Use the urgent pathway before research for sudden visual loss"
+      ],
+      "avoid": [
+        "Dose conversion between products",
+        "Using another market's indication",
+        "Independent starts, stops or restarts"
+      ],
+      "escalation": [
+        "Immediate assessment for sudden visual loss or new field defect",
+        "Pharmacist or prescriber review for uncertain product identity"
+      ],
+      "source_ids": [
+        "S1592",
+        "S1593",
+        "S1594",
+        "S1595",
+        "S1596",
+        "S1597",
+        "S1598"
+      ]
+    },
+    {
+      "id": "medicines.weight-trajectories",
+      "title": "Semaglutide outcomes during treatment and after withdrawal",
+      "triggers": [
+        "Weight regained after stopping semaglutide",
+        "STEP or SELECT outcomes"
+      ],
+      "minimum_context": [
+        "Study population and treatment form",
+        "Time origin, support and follow-up"
+      ],
+      "actions": [
+        "Distinguish trial averages, observed outcomes and estimates accounting for missing data",
+        "Compare continued treatment and withdrawal with attention to support"
+      ],
+      "avoid": [
+        "Personal predictions",
+        "Assuming all regain follows drug withdrawal alone",
+        "Inferring an individual restart schedule"
+      ],
+      "escalation": [
+        "Ask the treating team about adverse effects, interruptions and access"
+      ],
+      "source_ids": [
+        "S1595",
+        "S1600",
+        "S1601"
+      ]
+    },
+    {
+      "id": "nutrition.appetite-evidence",
+      "title": "Appetite ratings, voluntary intake and weight",
+      "triggers": [
+        "Hunger between meals",
+        "Satiety and food composition",
+        "Weight maintenance",
+        "Fibre supplements"
+      ],
+      "minimum_context": [
+        "Goal, age, clinical context, food access and restrictive eating",
+        "Separate appetite, food intake, weight and function"
+      ],
+      "actions": [
+        "Identify what changed in the comparison and over what interval",
+        "Check adequacy and symptom changes before discussing restriction"
+      ],
+      "avoid": [
+        "Inferring weight loss from fullness",
+        "Prescribing a deficit or supplement from trial averages"
+      ],
+      "escalation": [
+        "Assessment for unexplained weight loss or persistent low intake",
+        "Appropriate specialist review for distressing restriction or loss of control"
+      ],
+      "source_ids": [
+        "S889",
+        "S1602",
+        "S1603",
+        "S1605",
+        "S1606",
+        "S1607"
+      ]
     }
   ]
 }

@@ -14884,5 +14884,149 @@
     "retrieval_status": "Read publisher PDF pp. 1–4 and 7–10, Tables 1, 5–6, Discussion, disclosures and licence.",
     "use": "BIL-3 preliminary review. Check stimulation protocol, treatment selection and follow-up.",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1592",
+    "title": "ALIMS. Ozempic, semaglutide injection, Serbian summary of product characteristics, March 2025",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/002110686%202024%2059010%20007%20000%20515%20021%2004%20001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read sections 1, 3, 4.1, 4.3 and 9–10.",
+    "use": "WM-1. Identify the injectable product and diabetes indication.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1593",
+    "title": "ALIMS. Wegovy, semaglutide injection, Serbian summary of product characteristics, December 2023, corrected 11 June 2025",
+    "url": "https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-04149-22-001.pdf",
+    "region": "Serbia",
+    "retrieval_status": "Read sections 1, 3, 4.1, 4.3, 8–10 and correction note.",
+    "use": "WM-1. Compare age and baseline weight criteria for injectable treatment.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1594",
+    "title": "EMA. Ozempic, semaglutide injection, EU product information, 25 August 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/ozempic-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read sections 4.1, 4.3, 4.4 and 4.8.",
+    "use": "WM-1. Distinguish indication and warnings by formulation.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1595",
+    "title": "EMA. Wegovy, semaglutide, EU product information, 26 October 2026",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+    "region": "European Union",
+    "retrieval_status": "Read sections 4.1, 4.3, 4.4, 4.8 and 5.1, including STEP Tables 4, 5, 7, 8, 11 and notes.",
+    "use": "WM-1 and WM-2. Distinguish indications and trial estimates by population and baseline.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1596",
+    "title": "FDA. Ozempic injection, US prescribing information, December 2026, NDA 209637/S-047",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read sections 1, 3, 4, 5.10 and 8.4.",
+    "use": "WM-1. Separate glycaemic, cardiovascular and kidney indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1597",
+    "title": "FDA. Ozempic tablets, US prescribing information, December 2026, NDA 213051/S-032 and S-035",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read sections 1, 3, 4, 5.9 and 8.4.",
+    "use": "WM-1. Distinguish tablet indications from injection indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1598",
+    "title": "FDA. Wegovy injection and tablets, US prescribing information, December 2026, NDA 215256/S-051 and 218316/S-012",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051%3B218316s012lbl.pdf",
+    "region": "United States",
+    "retrieval_status": "Read sections 1, 3, 4, 5.10 and 8.4.",
+    "use": "WM-1. Compare adult, adolescent, cardiovascular and liver indications.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1599",
+    "title": "Wilding et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension (2022), doi 10.1111/dom.14725",
+    "url": "https://dom-pubs.onlinelibrary.wiley.com/doi/pdf/10.1111/dom.14725",
+    "region": "Selected international STEP 1 sites",
+    "retrieval_status": "Bibliographic pointer only. Publisher policy hold, no active evidence use.",
+    "use": "Identify the study for future rights review.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1600",
+    "title": "Garvey et al. Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial (2022), doi 10.1038/s41591-022-02026-4",
+    "url": "https://www.nature.com/articles/s41591-022-02026-4",
+    "region": "International adult trial without diabetes",
+    "retrieval_status": "Read Results, Figure 2, Tables 2–3, Methods, funding and licence.",
+    "use": "WM-2. Compare measured outcomes with estimates under different treatment assumptions.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1601",
+    "title": "Ryan et al. Long-term weight loss effects of semaglutide in obesity without diabetes in the SELECT trial (2024), doi 10.1038/s41591-024-02996-7",
+    "url": "https://www.nature.com/articles/s41591-024-02996-7",
+    "region": "International adult cardiovascular disease trial",
+    "retrieval_status": "Read Figure 1, Percentage weight loss, Methods, funding and licence.",
+    "use": "WM-2. Compare long-term in-trial estimates and observations available at week 208.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1602",
+    "title": "Zhu et al. PREVIEW appetite analysis, Frontiers in Nutrition (2021), doi 10.3389/fnut.2021.685648",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.685648/full",
+    "region": "Multinational adults with prediabetes",
+    "retrieval_status": "Read Methods, Figures 1–2, Discussion, funding and disclosures.",
+    "use": "WM-3. Compare hunger ratings and weight regain after initial weight loss.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1603",
+    "title": "Zhu et al. PREVIEW appetite analysis corrigendum (2021), doi 10.3389/fnut.2021.736531",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.736531/full",
+    "region": "Multinational",
+    "retrieval_status": "Read correction to affiliations and competing interests.",
+    "use": "WM-3. Check disclosures for S1602.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1604",
+    "title": "Raben et al. The PREVIEW intervention study (2021), doi 10.1111/dom.14219",
+    "url": "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.14219",
+    "region": "Multinational adults with prediabetes",
+    "retrieval_status": "Bibliographic pointer only. Publisher policy hold, no active evidence use.",
+    "use": "Identify the study for future rights review.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1605",
+    "title": "Hannon et al. Lower Energy-Dense Ready Meal Consumption Affects Self-Reported Appetite Ratings with No Effect on Subsequent Food Intake in Women (2021), doi 10.3390/nu13124505",
+    "url": "https://www.mdpi.com/2072-6643/13/12/4505",
+    "region": "United Kingdom",
+    "retrieval_status": "Read sections 3.1 and 3.3, Figures 3 and 5, Table 2 and funding.",
+    "use": "WM-3. Separate post-lunch ratings from subsequent intake.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1606",
+    "title": "Solah et al. Effect of Fibre Supplementation on Body Weight and Composition, Frequency of Eating and Dietary Choice in Overweight Individuals (2017), doi 10.3390/nu9020149",
+    "url": "https://www.mdpi.com/2072-6643/9/2/149",
+    "region": "Australia",
+    "retrieval_status": "Read sections 3.1–3.3, Tables 2–5, acknowledgements, disclosures and correction.",
+    "use": "WM-3. Check PGX results by analysis population.",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "S1607",
+    "title": "Erratum to Solah et al. Effect of Fibre Supplementation on Body Weight and Composition (2017), doi 10.3390/nu9040409",
+    "url": "https://www.mdpi.com/2072-6643/9/4/409",
+    "region": "Australia",
+    "retrieval_status": "Read the correction to analysis populations, including Tables 4 and 5.",
+    "use": "WM-3. Distinguish per-protocol results from subgroup findings.",
+    "checked_on": "2026-12-28"
   }
 ]

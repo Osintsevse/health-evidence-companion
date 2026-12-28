@@ -244,6 +244,27 @@ These seven families extend the atlas to 87 rows. They remain exact-label and in
 
 For insulin questions, verify exact product, concentration, device and the existing written prescription/plan. Do not infer interchangeability, transfer pen units to a syringe or improvise a concentration conversion. Technique support requires the actual device instructions and trained team; uncertainty or a possible wrong product needs prompt advice. No regimen is derived from this class atlas. S303 S309
 
+## Semaglutide for weight management: Ozempic, Wegovy and appetite
+
+**Check the product before discussing weight loss.** Both brands contain semaglutide. The reviewed Ozempic labels cover type 2 diabetes and do not list appetite control or weight loss as a standalone indication. Verify the country, exact product, formulation, indication and current leaflet. Do not transfer doses or combine products. [S1592, S1594, S1596, S1597, S1598]
+
+- **Serbia.** The reviewed ALIMS documents describe injections. For adult weight reduction and maintenance alongside diet and activity, Wegovy specifies initial BMI at least 30 kg/m² or 27 to below 30 with a weight-related condition. The adolescent indication requires age at least 12, obesity and weight above 60 kg. Verify tablet registration, supply and reimbursement separately. [S1592, S1593]
+- **European Union.** The October 2026 Wegovy information includes adult injections and tablets for weight management. The adolescent indication applies to injections only. The August 2026 Ozempic information covers injections for adults with inadequately controlled type 2 diabetes. [S1594, S1595]
+- **United States.** Both Ozempic forms cover glycaemic control in adults with type 2 diabetes. The cardiovascular indication differs by form. The kidney indication applies to injection in adults with type 2 diabetes and chronic kidney disease. Both Wegovy forms cover adult weight management and cardiovascular risk reduction in adults with established cardiovascular disease and overweight or obesity. Only injection covers adolescent obesity from age 12 and accelerated approval for adult noncirrhotic MASH with F2–F3 fibrosis. Check US contraindications including personal or family history of medullary thyroid carcinoma and MEN2. [S1596, S1597, S1598]
+
+**Sudden loss of vision or a new visual field defect needs immediate assessment.** Do not wait for a medicine review. EU and US warnings differ in the populations and evidence used. The US warning is in section 5.9 for Ozempic tablets and 5.10 for Ozempic injection and Wegovy. Do not decide whether to stop or restart treatment from a chat. [S1594, S1595, S1596, S1597, S1598]
+
+## Weight regain after stopping semaglutide: how to read the trials
+
+The STEP comparisons below concern weekly subcutaneous semaglutide 2.4 mg in adult weight management trials. Both groups received dietary and activity support. These are study regimens, not dosing instructions or forecasts for other products. [S1595]
+
+- **Weight change at 68 weeks.** In STEP 1 without diabetes, estimated mean changes with semaglutide and placebo were −14.9% and −2.4% (1,306 and 655 participants). In STEP 2 with type 2 diabetes, they were −9.6% and −3.4% (404 and 403, excluding the separate 1 mg arm). Estimates accounted for missing data and included discontinuations. Diabetes status was not randomised between trials. [S1595, Tables 4–5]
+- **Withdrawal with continuing support.** In STEP 4, 803 of 902 starters reached the maintenance dose and were randomised. From week 20 to week 68, mean weight changed by −7.9% with continuation and +6.9% after switching to placebo. Both groups continued support. The baseline here is week 20. [S1595, Table 7]
+- **Two years.** STEP 5 randomised 152 per group without diabetes. At week 104, estimated mean changes were −15.2% and −2.6%. Among those weighed, 111/144 and 44/128 lost at least 5%. Model estimates for the same threshold were 74.7% and 37.3%. Adverse events led to discontinuation in 9/152 and 7/152. [S1595, Table 8] [S1600]
+- **Four years.** SELECT enrolled 17,604 adults aged at least 45 with established cardiovascular disease, BMI at least 27 and no diabetes. Estimated changes at week 208 were −10.2% and −1.5%, a difference of −8.7 percentage points (95% CI −9.42 to −7.88). The 921 and 898 measurements at that visit are not completion rates. [S1601]
+
+Discuss goals, adverse effects, treatment access and support after interruption with the treating team. The results cannot predict an individual's response or establish a restart schedule. For hunger and satiety without medicines, see the nutrition chapter.
+
 ## Source register
 
 - S298: [ATC/DDD Index 2026](https://atcddd.fhi.no/atc_ddd_index/). Full index landing page inspected; individual classes not exhaustively opened

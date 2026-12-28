@@ -13253,3 +13253,131 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: BIL-3 preliminary review. Check stimulation protocol, treatment selection and follow-up.
 - Checked: 2026-12-28
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1592 - ALIMS. Ozempic, semaglutide injection, Serbian summary of product characteristics, March 2025
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/002110686%202024%2059010%20007%20000%20515%20021%2004%20001.pdf
+- Region: Serbia
+- Reading status: Read sections 1, 3, 4.1, 4.3 and 9–10.
+- Purpose: WM-1. Identify the injectable product and diabetes indication.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1593 - ALIMS. Wegovy, semaglutide injection, Serbian summary of product characteristics, December 2023, corrected 11 June 2025
+- URL: https://www.alims.gov.rs/doc_file/lekovi/smpc/515-01-04149-22-001.pdf
+- Region: Serbia
+- Reading status: Read sections 1, 3, 4.1, 4.3, 8–10 and correction note.
+- Purpose: WM-1. Compare age and baseline weight criteria for injectable treatment.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1594 - EMA. Ozempic, semaglutide injection, EU product information, 25 August 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/ozempic-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read sections 4.1, 4.3, 4.4 and 4.8.
+- Purpose: WM-1. Distinguish indication and warnings by formulation.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1595 - EMA. Wegovy, semaglutide, EU product information, 26 October 2026
+- URL: https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf
+- Region: European Union
+- Reading status: Read sections 4.1, 4.3, 4.4, 4.8 and 5.1, including STEP Tables 4, 5, 7, 8, 11 and notes.
+- Purpose: WM-1 and WM-2. Distinguish indications and trial estimates by population and baseline.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1596 - FDA. Ozempic injection, US prescribing information, December 2026, NDA 209637/S-047
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf
+- Region: United States
+- Reading status: Read sections 1, 3, 4, 5.10 and 8.4.
+- Purpose: WM-1. Separate glycaemic, cardiovascular and kidney indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1597 - FDA. Ozempic tablets, US prescribing information, December 2026, NDA 213051/S-032 and S-035
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf
+- Region: United States
+- Reading status: Read sections 1, 3, 4, 5.9 and 8.4.
+- Purpose: WM-1. Distinguish tablet indications from injection indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1598 - FDA. Wegovy injection and tablets, US prescribing information, December 2026, NDA 215256/S-051 and 218316/S-012
+- URL: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051%3B218316s012lbl.pdf
+- Region: United States
+- Reading status: Read sections 1, 3, 4, 5.10 and 8.4.
+- Purpose: WM-1. Compare adult, adolescent, cardiovascular and liver indications.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1599 - Wilding et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension (2022), doi 10.1111/dom.14725
+- URL: https://dom-pubs.onlinelibrary.wiley.com/doi/pdf/10.1111/dom.14725
+- Region: Selected international STEP 1 sites
+- Reading status: Bibliographic pointer only. Publisher policy hold, no active evidence use.
+- Purpose: Identify the study for future rights review.
+- Checked: 2026-12-28
+- Active-use disposition: bibliographic_only (not a permission grant)
+
+### S1600 - Garvey et al. Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial (2022), doi 10.1038/s41591-022-02026-4
+- URL: https://www.nature.com/articles/s41591-022-02026-4
+- Region: International adult trial without diabetes
+- Reading status: Read Results, Figure 2, Tables 2–3, Methods, funding and licence.
+- Purpose: WM-2. Compare measured outcomes with estimates under different treatment assumptions.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1601 - Ryan et al. Long-term weight loss effects of semaglutide in obesity without diabetes in the SELECT trial (2024), doi 10.1038/s41591-024-02996-7
+- URL: https://www.nature.com/articles/s41591-024-02996-7
+- Region: International adult cardiovascular disease trial
+- Reading status: Read Figure 1, Percentage weight loss, Methods, funding and licence.
+- Purpose: WM-2. Compare long-term in-trial estimates and observations available at week 208.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1602 - Zhu et al. PREVIEW appetite analysis, Frontiers in Nutrition (2021), doi 10.3389/fnut.2021.685648
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.685648/full
+- Region: Multinational adults with prediabetes
+- Reading status: Read Methods, Figures 1–2, Discussion, funding and disclosures.
+- Purpose: WM-3. Compare hunger ratings and weight regain after initial weight loss.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1603 - Zhu et al. PREVIEW appetite analysis corrigendum (2021), doi 10.3389/fnut.2021.736531
+- URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.736531/full
+- Region: Multinational
+- Reading status: Read correction to affiliations and competing interests.
+- Purpose: WM-3. Check disclosures for S1602.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1604 - Raben et al. The PREVIEW intervention study (2021), doi 10.1111/dom.14219
+- URL: https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.14219
+- Region: Multinational adults with prediabetes
+- Reading status: Bibliographic pointer only. Publisher policy hold, no active evidence use.
+- Purpose: Identify the study for future rights review.
+- Checked: 2026-12-28
+- Active-use disposition: bibliographic_only (not a permission grant)
+
+### S1605 - Hannon et al. Lower Energy-Dense Ready Meal Consumption Affects Self-Reported Appetite Ratings with No Effect on Subsequent Food Intake in Women (2021), doi 10.3390/nu13124505
+- URL: https://www.mdpi.com/2072-6643/13/12/4505
+- Region: United Kingdom
+- Reading status: Read sections 3.1 and 3.3, Figures 3 and 5, Table 2 and funding.
+- Purpose: WM-3. Separate post-lunch ratings from subsequent intake.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1606 - Solah et al. Effect of Fibre Supplementation on Body Weight and Composition, Frequency of Eating and Dietary Choice in Overweight Individuals (2017), doi 10.3390/nu9020149
+- URL: https://www.mdpi.com/2072-6643/9/2/149
+- Region: Australia
+- Reading status: Read sections 3.1–3.3, Tables 2–5, acknowledgements, disclosures and correction.
+- Purpose: WM-3. Check PGX results by analysis population.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1607 - Erratum to Solah et al. Effect of Fibre Supplementation on Body Weight and Composition (2017), doi 10.3390/nu9040409
+- URL: https://www.mdpi.com/2072-6643/9/4/409
+- Region: Australia
+- Reading status: Read the correction to analysis populations, including Tables 4 and 5.
+- Purpose: WM-3. Distinguish per-protocol results from subgroup findings.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)

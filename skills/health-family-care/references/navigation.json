@@ -133,7 +133,9 @@
         "monitoring",
         "new therapies",
         "ALIMS patient reporting",
-        "inhaler dose counter"
+        "inhaler dose counter",
+        "Ozempic, Wegovy, semaglutide",
+        "weight regain and treatment withdrawal"
       ],
       "source_ids": [
         "S12",
@@ -180,7 +182,16 @@
         "S1276",
         "S1277",
         "S469",
-        "S297"
+        "S297",
+        "S1592",
+        "S1593",
+        "S1594",
+        "S1595",
+        "S1596",
+        "S1597",
+        "S1598",
+        "S1600",
+        "S1601"
       ],
       "route_ids": [
         "medicines.medicine-identity",
@@ -194,7 +205,9 @@
         "medicines.medicine-evidence-new",
         "medicines.medicine-treatment-method",
         "medicines.alims-report",
-        "medicines.inhaler-counter"
+        "medicines.inhaler-counter",
+        "medicines.semaglutide-identification",
+        "medicines.weight-trajectories"
       ],
       "evaluation_ids": [
         "medicines.synthetic-01",
@@ -213,7 +226,14 @@
         "medicines.alims-report-2",
         "medicines.inhaler-counter-1",
         "medicines.inhaler-counter-2",
-        "medicines.inhaler-counter-3"
+        "medicines.inhaler-counter-3",
+        "medicines.sem-identify-1",
+        "medicines.sem-identify-2",
+        "medicines.sem-identify-3",
+        "medicines.sem-weight-1",
+        "medicines.sem-weight-2",
+        "medicines.sem-weight-3",
+        "medicines.sem-weight-4"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -229,7 +249,8 @@
         "S308",
         "S313",
         "S278",
-        "S288"
+        "S288",
+        "S1599"
       ]
     },
     {
@@ -247,7 +268,8 @@
         "food labels",
         "LDL/triglycerides",
         "diabetes/renal diets",
-        "restricted intake"
+        "restricted intake",
+        "hunger, satiety, weight management"
       ],
       "source_ids": [
         "S322",
@@ -268,7 +290,13 @@
         "S797",
         "S798",
         "S799",
-        "S800"
+        "S800",
+        "S889",
+        "S1602",
+        "S1603",
+        "S1605",
+        "S1606",
+        "S1607"
       ],
       "route_ids": [
         "nutrition.nutrition-diary",
@@ -281,7 +309,8 @@
         "nutrition.nutrition-life-stage",
         "nutrition.nutrition-allergy",
         "nutrition.nutrition-restriction",
-        "nutrition.nutrition-evidence"
+        "nutrition.nutrition-evidence",
+        "nutrition.appetite-evidence"
       ],
       "evaluation_ids": [
         "nutrition.nutrition-calc-state",
@@ -295,7 +324,11 @@
         "nutrition.nutrition-older-low-intake",
         "nutrition.nutrition-reaction-change",
         "nutrition.nutrition-restriction-tracking",
-        "nutrition.nutrition-microbiome-upf"
+        "nutrition.nutrition-microbiome-upf",
+        "nutrition.appetite-1",
+        "nutrition.appetite-2",
+        "nutrition.appetite-3",
+        "nutrition.appetite-4"
       ],
       "reading_depth": "Original targeted synthesis; actual section/abstract/indexed access, versions and rights are in source-review.json. Full courses and exhaustive evidence appraisal are not claimed.",
       "coverage_limits": [
@@ -307,7 +340,8 @@
         "S329",
         "S330",
         "S331",
-        "S337"
+        "S337",
+        "S1604"
       ]
     },
     {

@@ -41,6 +41,28 @@ Consult the activity log before selecting an item. Keep every topic in the queue
 | DEV-2 | NEURODEVELOPMENT, menstrual cycle | Search for prospective daily ADHD data with measured phases, treatment exposure and assessment of premenstrual dysphoric disorder. Separate within-person effects from retrospective impressions. [Preliminary review · 2026-12-28](#dev-2--preliminary-review) |
 | DEV-3 | NEURODEVELOPMENT, combined autism and ADHD | Update adult evidence for combined support, communication adaptations and medication tolerability. Separate direct adult studies from pediatric extrapolation and expert advice. |
 
+## Weight management and appetite
+
+Keep these questions open. A preliminary review records the population, evidence limits and what to seek next. Separate authorised use, observed outcomes and individual decisions. Compare appetite ratings, actual intake, weight, function, harms and durability as distinct outcomes. Record formulation, comparator, follow-up, missing observations, treatment discontinuation and funding. Use public evidence and synthetic cases only.
+
+| ID | Question | Next evidence to check |
+| --- | --- | --- |
+| WM-1 | Semaglutide products and indications | Compare Ozempic, Wegovy and oral products by formulation and country. Check Serbian ALIMS, EMA and US FDA records, revision dates and indication-specific outcomes. [Preliminary review · 2026-12-28](#wm-1--preliminary-review) |
+| WM-2 | Semaglutide and weight trajectories | Compare adults with and without type 2 diabetes. Distinguish assigned treatment, continued use, withdrawal and post-trial follow-up. [Preliminary review · 2026-12-28](#wm-2--preliminary-review) |
+| WM-3 | Satiety and food choices | Compare food structure, energy density, fibre and protein. Separate hunger ratings, spontaneous intake and sustained weight change. [Preliminary review · 2026-12-28](#wm-3--preliminary-review) |
+| WM-4 | Appetite mechanisms | Compare measured meal intake, food cravings, nausea and gastric emptying. Check whether each endpoint predicts later weight or function. |
+| WM-5 | Other incretin therapies | Compare tirzepatide, liraglutide and semaglutide in direct trials. Separate diabetes and obesity populations. Test whether differences persist after treatment ends. |
+| WM-6 | Adverse outcomes and urgent symptoms | Verify product-specific warnings, gastrointestinal events, dehydration, biliary and pancreatic disease, ocular outcomes and perioperative risks. Distinguish warnings from causal estimates. |
+| WM-7 | Other medicines | Compare orlistat, naltrexone/bupropion and authorised alternatives by jurisdiction. Examine discontinuation, interactions and contraindications. Keep off-label and investigational uses separate. |
+| WM-8 | Eating behaviour and sleep | Compare structured behavioural support, sleep duration, meal timing and strategies for cravings. Distinguish binge eating from ordinary hunger and review safety in restrictive eating. |
+| WM-9 | Weight maintenance and function | Compare resistance training, aerobic activity and dietary support. Evaluate strength and physical function alongside lean mass, nutrient adequacy and weight regain. |
+| WM-10 | Health outcomes beyond weight | Check cardiovascular, kidney, sleep apnoea and liver outcomes in defined populations. Separate event reduction from surrogate changes and product indications. |
+| WM-11 | Life stages and comorbidities | Check pregnancy, lactation, adolescence, frailty, diabetes medicines, kidney disease and eating disorders. Identify evidence gaps and clinician review triggers. |
+| WM-12 | Surgery and other interventions | Review metabolic surgery and endoscopic interventions, long-term outcomes, complications, nutritional follow-up and selection bias. |
+| WM-13 | Supplements and online products | Check claims about appetite suppressants, fibre products, compounded medicines and counterfeits against controlled evidence and regulator alerts. |
+| WM-14 | Access and monitoring | Separate registration, reimbursement, availability and continuity of supply. Look for real-world persistence and outcomes after interruptions. |
+| WM-15 | Clinical search and response quality | Test English, Serbian and Russian product names, ambiguous hunger questions, dangerous symptoms and plausible near misses. Keep clinical judgement separate from retrieval scores. |
+
 ## Evaluation and delivery
 
 - **QA-1.** Independently test short, ambiguous and multilingual questions in fresh conversations. Include urgent escalation, negative controls, local product mix-ups and wrong-population near misses. Grade actual responses against sources, separately from file validation and search retrieval.
@@ -130,3 +152,17 @@ Three open questions received separate source searches and independent appraisal
 - [S1373](https://doi.org/10.1016/j.sopen.2025.06.001), Results, Table 1 and forest plot. The review includes Williford but omits Abuahmed. The plot compares 16 improvements with two non-improvements within the same 18 operated patients. The 50 nonoperative respondents are outside that calculation. The publisher's notice on p. 128 specifies CC BY-NC-ND 4.0, correcting the earlier licence record.
 - [Williford et al.](https://pubmed.ncbi.nlm.nih.gov/33284026/), abstract only. The printed 15.7% conflicts with 194 of 4,785 scans (4.05% by division). Only 68 patients completed the questionnaire. Keep the discrepancy open pending clarification.
 - **Next search.** Verify S1374's study list before combining cohorts. Seek a prospective comparison with identical stimulation, common follow-up intervals, patient-reported outcomes, attrition and adverse events. [Graham](https://pubmed.ncbi.nlm.nih.gov/42957197/) and [Carr](https://pubmed.ncbi.nlm.nih.gov/19542850/) are bibliographic leads pending rights review. Check the composite endpoint in the former and the low ejection fraction population in the latter.
+
+## Weight and appetite follow-up, 2026-12-28
+
+### WM-1 · Preliminary review
+
+Compare the medicines chapter and records S1592–S1598. The Serbian labels cover injections. EMA Wegovy includes tablets for adults, and the US labels distinguish indications by formulation. Verify the current Serbian register before inferring availability. Next check the exact Rybelsus and Ozempic tablet formulations, registration changes and coverage. Keep oral and injectable evidence separate.
+
+### WM-2 · Preliminary review
+
+The STEP 4 baseline is week 20. S1599 is a bibliographic pointer only. S1595, S1600 and S1601 distinguish observed counts from model estimates and selected follow-up. Next seek evidence on maintained support after withdrawal, continuity of access and outcomes after interruption in type 2 diabetes. Compare higher-dose trial benefits and harms using matched analysis populations.
+
+### WM-3 · Preliminary review
+
+See the nutrition chapter, S889, S1602–S1603 and S1605–S1607. S1604 is a bibliographic pointer only. Appetite, intake and weight were not interchangeable outcomes. The PGX erratum corrects the analysis population. The reported retention fraction still conflicts with its counts. For UPDATE, check supplementary tables 9–13 and analysis code for the intake discrepancy. Seek direct food-intake measurements in longer trials isolating protein and fibre type.

@@ -30,8 +30,8 @@ For a targeted search, conflicting findings or a source update, read [the verifi
 | Module | Question families | Evidence records / routes / synthetic cases |
 |---|---|
 | [Lay emergencies and first aid](EMERGENCY.md) | stroke/TIA, chest symptoms, CPR/AED, choking, bleeding, anaphylaxis, poisoning, heat/cold, carbon monoxide alarm | 36 / 16 / 22 |
-| [Medicine and therapy class navigation](MEDICINES.md) | classes/mechanisms, exact products, prescription review, errors, monitoring, new therapies, ALIMS patient reporting, inhaler dose counter | 45 / 12 / 17 |
-| [Nutrition and food-diary review](NUTRITION.md) | calories/macros, food labels, LDL/triglycerides, diabetes/renal diets, restricted intake | 19 / 11 / 12 |
+| [Medicine and therapy class navigation](MEDICINES.md) | classes/mechanisms, exact products, prescription review, errors, monitoring, new therapies, ALIMS patient reporting, inhaler dose counter, Ozempic, Wegovy, semaglutide, weight regain and treatment withdrawal | 54 / 14 / 24 |
+| [Nutrition and food-diary review](NUTRITION.md) | calories/macros, food labels, LDL/triglycerides, diabetes/renal diets, restricted intake, hunger, satiety, weight management | 25 / 12 / 16 |
 | [Anatomy, physiology and disease families](ANATOMY.md) | organ networks, disease mechanisms, sex/life stages, ancestry, measurement bias | 20 / 7 / 12 |
 | [Chronic conditions and multimorbidity](CHRONIC.md) | blood pressure, diabetes/insulin plans, asthma/COPD, CKD, vascular disease, care plans | 35 / 11 / 14 |
 | [Neuropsychiatry and dementia](NEURO.md) | brain physiology, psychiatry, withdrawal, delirium, Alzheimer, antiamyloid/biomarkers | 28 / 8 / 14 |
