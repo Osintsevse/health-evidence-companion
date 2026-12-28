@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.23.1 - Unreleased
+
+- Keep DER-1, DEV-2 and BIL-3 open with dated preliminary reviews, source links and questions for the next search.
+- Add four study records, clarify follow-up and comparison groups, and correct the recorded licence for S1373.
+
 ## 0.23.0 - Unreleased
 
 - Connect cervical follow-up with eczema treatment, pollen season with ADHD medicines and biliary symptoms with endometriosis care. Examine recurrence, fertility outcomes, hand eczema, autistic burnout and cyclical mood changes.

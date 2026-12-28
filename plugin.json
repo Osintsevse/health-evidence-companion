@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "health-evidence-companion",
-  "version": "0.23.0",
+  "version": "0.23.1",
   "description": "Evidence-based medical and adult psychological education with separate private-record workflows.",
   "author": {
     "name": "Osintsevse",
@@ -66,7 +66,7 @@
       },
       "onboardingSkill": "./skills/health-explain/SKILL.md",
       "publication": {
-        "release_notes": "Version 0.23.0 adds cross-specialty evidence, medicine safety checks and smaller searchable reference catalogs."
+        "release_notes": "Version 0.23.1 records preliminary reviews of cervical recurrence, menstrual symptoms and gallbladder outcomes in the open research queue."
       }
     }
   }

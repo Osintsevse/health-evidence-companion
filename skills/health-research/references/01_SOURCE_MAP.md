@@ -13221,3 +13221,35 @@ The clinical navigation extension has additional reading records in knowledge/cl
 - Purpose: Compare documented follow-up with headline rates.
 - Checked: 2026-12-27
 - Active-use disposition: not_determined (not a permission grant)
+
+### S1588 - Rossi et al. Use of Lebrikizumab in Moderate-to-Severe Atopic Dermatitis in Challenging Clinical Scenarios Including Atypical Presentations, Comorbidities, and Tattooed Skin Involvement: Four Case Reports (2026), doi 10.1159/000551616
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13171092/pdf/
+- Region: Italy
+- Reading status: Read case 2, pp. 226–227, Figure 2, funding, disclosures and licence.
+- Purpose: DER-1 preliminary review. Distinguish skin response from cervical outcomes.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1589 - Shang et al. Risk-stratified surveillance after LEEP: a nomogram integrating HPV persistence, margin status, and clinical factors to predict CIN2+ recurrence (2026), doi 10.3389/fonc.2026.1786335
+- URL: https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1786335/full
+- Region: China
+- Reading status: Read methods sections 2.1–2.3, Tables 1–2, limitations, disclosures and licence.
+- Purpose: DER-1 preliminary review. Check the definition of recurrence and the immunosuppression comparison.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1590 - Groenman, Welling and Pieters. The monthly spectrum: Premenstrual symptoms across ADHD and autism (2026), doi 10.1177/17455057261476912
+- URL: https://journals.sagepub.com/doi/10.1177/17455057261476912
+- Region: Netherlands
+- Reading status: Read Participants, PSST, Table 1 and following paragraph, Discussion, Limitations, funding and disclosures.
+- Purpose: DEV-2 preliminary review. Compare recruitment samples and distinguish screening from prospective diagnosis.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
+
+### S1591 - Abuahmed et al. The Management of Dysfunctional Gallbladder Disease and the Role of Laparoscopic Cholecystectomy on Symptom Improvement: A Retrospective Cohort Study (2024), doi 10.7759/cureus.64726
+- URL: https://assets.cureus.com/uploads/original_article/pdf/269158/20240816-786188-6om5t2.pdf
+- Region: United Kingdom
+- Reading status: Read publisher PDF pp. 1–4 and 7–10, Tables 1, 5–6, Discussion, disclosures and licence.
+- Purpose: BIL-3 preliminary review. Check stimulation protocol, treatment selection and follow-up.
+- Checked: 2026-12-28
+- Active-use disposition: not_determined (not a permission grant)
